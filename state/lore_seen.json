@@ -1,5 +1,5 @@
 {
-  "last_run_date": "20261128",
+  "last_run_date": "20261129",
   "opened_finding_keys": [
     "73ccf6: all: fix typo in avrcp_attribute_ilegal",
     "alsa: pcm: wake linked drain waiters on unlink",
@@ -1926,6 +1926,7 @@
     "https://lore.kernel.org/all/20261127123851.2402756-3-giulio.benetti@benettiengineering.com",
     "https://lore.kernel.org/all/20261127123851.2402756-4-giulio.benetti@benettiengineering.com",
     "https://lore.kernel.org/all/20261127123851.2402756-5-giulio.benetti@benettiengineering.com",
+    "https://lore.kernel.org/all/20261128-ath10k-txbf-disassoc-v1-1-c714edd639a3@gmail.com",
     "https://lore.kernel.org/all/20261128074912.20008-1-vlku.milos.fun@gmail.com",
     "https://lore.kernel.org/all/2051859.PYKUYFuaPT@weasel",
     "https://lore.kernel.org/all/2054463495.18023214.1793866940338.JavaMail.zimbra@desy.de",
