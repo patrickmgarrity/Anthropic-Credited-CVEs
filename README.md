@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 520**
+**CVEs: 521**
 
 **GHSAs w/o CVE: 17**
 
@@ -59,6 +59,7 @@ This project is maintained on a best effort basis.
 | CVE | Date | Vendor | Product | CVSS | Ledger | vcKEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [CVE-2026-133638](https://www.cve.org/CVERecord?id=CVE-2026-133638) | 2026-11-30 | Apache Software Foundation | Apache Struts |  |  |  | Adam Korczynski of Ada Logics, for Anthropic |
+| [CVE-2026-133637](https://www.cve.org/CVERecord?id=CVE-2026-133637) | 2026-11-30 | Apache Software Foundation | Apache Struts |  |  |  | Adam Korczynski of Ada Logics, for Anthropic |
 | [CVE-2026-129394](https://www.cve.org/CVERecord?id=CVE-2026-129394) | 2026-11-24 | Joomla! Project | Joomla! CMS | 7.0 |  |  | Aria Akhavan \| Ada Logics in collaboration with Anthropic |
 | [CVE-2026-129381](https://www.cve.org/CVERecord?id=CVE-2026-129381) | 2026-11-24 | Joomla! Project | Joomla! CMS | 7.4 |  |  | Ada Logics in collaboration with Anthropic |
 | [CVE-2026-129380](https://www.cve.org/CVERecord?id=CVE-2026-129380) | 2026-11-24 | Joomla! Project | Joomla! CMS | 8.2 |  |  | Aria Akhavan \| thb2601 \| Ada Logics in collaboration with Anthropic \| VulnCheck for Alex Williams (Pellera Technologies) |
