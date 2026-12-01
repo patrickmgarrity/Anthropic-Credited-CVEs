@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 522**
+**CVEs: 523**
 
 **GHSAs w/o CVE: 17**
 
@@ -58,6 +58,7 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | Ledger | vcKEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [CVE-2026-139219](https://www.cve.org/CVERecord?id=CVE-2026-139219) | 2026-11-30 | Linux | Linux |  |  |  |  |
 | [CVE-2026-133638](https://www.cve.org/CVERecord?id=CVE-2026-133638) | 2026-11-30 | Apache Software Foundation | Apache Struts |  |  |  | Adam Korczynski of Ada Logics, for Anthropic |
 | [CVE-2026-133637](https://www.cve.org/CVERecord?id=CVE-2026-133637) | 2026-11-30 | Apache Software Foundation | Apache Struts | 8.8 |  |  | Adam Korczynski of Ada Logics, for Anthropic |
 | [CVE-2026-100019](https://www.cve.org/CVERecord?id=CVE-2026-100019) | 2026-11-30 | Linux | Linux |  |  |  |  |
