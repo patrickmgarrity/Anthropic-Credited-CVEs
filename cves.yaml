@@ -1,13 +1,171 @@
+- cve: CVE-2026-141294
+  ghsa: null
+  date: '2026-12-01'
+  vendor: GitroomHQ
+  product: postiz-app
+  cvss: 7.6
+  credit: Anthropic, PBC | Enno Gelhaus | Enno Gelhaus
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141294
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-141291
+  ghsa: null
+  date: '2026-12-01'
+  vendor: GitroomHQ
+  product: postiz-app
+  cvss: 8.2
+  credit: Anthropic, PBC | Enno Gelhaus | Enno Gelhaus
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141291
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-141289
+  ghsa: null
+  date: '2026-12-01'
+  vendor: GitroomHQ
+  product: postiz-app
+  cvss: 6.9
+  credit: Anthropic, PBC | Enno Gelhaus | Enno Gelhaus
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141289
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-141287
+  ghsa: null
+  date: '2026-12-01'
+  vendor: GitroomHQ
+  product: postiz-app
+  cvss: 5.0
+  credit: Anthropic, PBC | Enno Gelhaus | Enno Gelhaus
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141287
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-141285
+  ghsa: null
+  date: '2026-12-01'
+  vendor: GitroomHQ
+  product: postiz-app
+  cvss: 5.0
+  credit: Anthropic, PBC | Enno Gelhaus | Enno Gelhaus
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141285
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-141283
+  ghsa: null
+  date: '2026-12-01'
+  vendor: GitroomHQ
+  product: postiz-app
+  cvss: 8.1
+  credit: Anthropic, PBC | Enno Gelhaus | Enno Gelhaus
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141283
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-141281
+  ghsa: null
+  date: '2026-12-01'
+  vendor: GitroomHQ
+  product: postiz-app
+  cvss: 8.5
+  credit: Anthropic, PBC | Enno Gelhaus | Enno Gelhaus
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141281
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-123780
+  ghsa: null
+  date: '2026-12-01'
+  vendor: OpenSSL
+  product: OpenSSL
+  cvss: 7.5
+  credit: Anthropic's OSS Scanner | Areg Gasparyan | Matt Caswell
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-123780
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-120665
+  ghsa: null
+  date: '2026-12-01'
+  vendor: OpenSSL
+  product: OpenSSL
+  cvss: null
+  credit: >-
+    Anthropic's OSS Scanner | Laurent Gaffie (secorizon.com) | Igor Morgenstern (Aisle Research) | Khaled
+    Suliman (Aisle Research) | Sabith Saheb | Sabith Saheb
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-120665
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-115532
+  ghsa: null
+  date: '2026-12-01'
+  vendor: illumos
+  product: illumos-gate
+  cvss: 6.9
+  credit: Project Glasswing | Dan McDonald
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-115532
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-115531
+  ghsa: null
+  date: '2026-12-01'
+  vendor: illumos
+  product: illumos-gate
+  cvss: 2.3
+  credit: Project Glasswing | Dan McDonald
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-115531
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-115530
+  ghsa: null
+  date: '2026-12-01'
+  vendor: illumos
+  product: illumos-gate
+  cvss: 6.9
+  credit: Project Glasswing | Dan McDonald
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-115530
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-139219
   ghsa: null
   date: '2026-11-30'
   vendor: Linux
   product: Linux
-  cvss: null
+  cvss: 7.8
   credit: ''
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-139219
   ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-135388
+  ghsa: GHSA-7c2r-jhm9-43vf
+  date: '2026-11-30'
+  vendor: github.com
+  product: pion/dtls/v3
+  cvss: 9.1
+  credit: '@JoTurk (remediation_developer)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-135388
+  ghsa_link: https://github.com/advisories/GHSA-7c2r-jhm9-43vf
   notes: null
   auto_discovered: true
 - cve: CVE-2026-133638
@@ -32,6 +190,8 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-133637
   ghsa_link: null
+  vulncheck_kev: true
+  kev_date_added: '2026-12-01'
   notes: null
   auto_discovered: true
 - cve: CVE-2026-100019

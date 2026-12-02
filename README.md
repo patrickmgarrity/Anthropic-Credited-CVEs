@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 523**
+**CVEs: 536**
 
 **GHSAs w/o CVE: 17**
 
@@ -58,9 +58,22 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | Ledger | vcKEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [CVE-2026-139219](https://www.cve.org/CVERecord?id=CVE-2026-139219) | 2026-11-30 | Linux | Linux |  |  |  |  |
+| [CVE-2026-141294](https://www.cve.org/CVERecord?id=CVE-2026-141294) | 2026-12-01 | GitroomHQ | postiz-app | 7.6 |  |  | Anthropic, PBC \| Enno Gelhaus \| Enno Gelhaus |
+| [CVE-2026-141291](https://www.cve.org/CVERecord?id=CVE-2026-141291) | 2026-12-01 | GitroomHQ | postiz-app | 8.2 |  |  | Anthropic, PBC \| Enno Gelhaus \| Enno Gelhaus |
+| [CVE-2026-141289](https://www.cve.org/CVERecord?id=CVE-2026-141289) | 2026-12-01 | GitroomHQ | postiz-app | 6.9 |  |  | Anthropic, PBC \| Enno Gelhaus \| Enno Gelhaus |
+| [CVE-2026-141287](https://www.cve.org/CVERecord?id=CVE-2026-141287) | 2026-12-01 | GitroomHQ | postiz-app | 5.0 |  |  | Anthropic, PBC \| Enno Gelhaus \| Enno Gelhaus |
+| [CVE-2026-141285](https://www.cve.org/CVERecord?id=CVE-2026-141285) | 2026-12-01 | GitroomHQ | postiz-app | 5.0 |  |  | Anthropic, PBC \| Enno Gelhaus \| Enno Gelhaus |
+| [CVE-2026-141283](https://www.cve.org/CVERecord?id=CVE-2026-141283) | 2026-12-01 | GitroomHQ | postiz-app | 8.1 |  |  | Anthropic, PBC \| Enno Gelhaus \| Enno Gelhaus |
+| [CVE-2026-141281](https://www.cve.org/CVERecord?id=CVE-2026-141281) | 2026-12-01 | GitroomHQ | postiz-app | 8.5 |  |  | Anthropic, PBC \| Enno Gelhaus \| Enno Gelhaus |
+| [CVE-2026-123780](https://www.cve.org/CVERecord?id=CVE-2026-123780) | 2026-12-01 | OpenSSL | OpenSSL | 7.5 |  |  | Anthropic's OSS Scanner \| Areg Gasparyan \| Matt Caswell |
+| [CVE-2026-120665](https://www.cve.org/CVERecord?id=CVE-2026-120665) | 2026-12-01 | OpenSSL | OpenSSL |  |  |  | Anthropic's OSS Scanner \| Laurent Gaffie (secorizon.com) \| Igor Morgenstern (Aisle Research) \| Khaled Suliman (Aisle Research) \| Sabith Saheb \| Sabith Saheb |
+| [CVE-2026-115532](https://www.cve.org/CVERecord?id=CVE-2026-115532) | 2026-12-01 | illumos | illumos-gate | 6.9 |  |  | Project Glasswing \| Dan McDonald |
+| [CVE-2026-115531](https://www.cve.org/CVERecord?id=CVE-2026-115531) | 2026-12-01 | illumos | illumos-gate | 2.3 |  |  | Project Glasswing \| Dan McDonald |
+| [CVE-2026-115530](https://www.cve.org/CVERecord?id=CVE-2026-115530) | 2026-12-01 | illumos | illumos-gate | 6.9 |  |  | Project Glasswing \| Dan McDonald |
+| [CVE-2026-139219](https://www.cve.org/CVERecord?id=CVE-2026-139219) | 2026-11-30 | Linux | Linux | 7.8 |  |  |  |
+| [CVE-2026-135388](https://www.cve.org/CVERecord?id=CVE-2026-135388) | 2026-11-30 | github.com | pion/dtls/v3 | 9.1 |  |  | @JoTurk (remediation_developer) |
 | [CVE-2026-133638](https://www.cve.org/CVERecord?id=CVE-2026-133638) | 2026-11-30 | Apache Software Foundation | Apache Struts |  |  |  | Adam Korczynski of Ada Logics, for Anthropic |
-| [CVE-2026-133637](https://www.cve.org/CVERecord?id=CVE-2026-133637) | 2026-11-30 | Apache Software Foundation | Apache Struts | 8.8 |  |  | Adam Korczynski of Ada Logics, for Anthropic |
+| [CVE-2026-133637](https://www.cve.org/CVERecord?id=CVE-2026-133637) | 2026-11-30 | Apache Software Foundation | Apache Struts | 8.8 |  | ✅ | Adam Korczynski of Ada Logics, for Anthropic |
 | [CVE-2026-100019](https://www.cve.org/CVERecord?id=CVE-2026-100019) | 2026-11-30 | Linux | Linux |  |  |  |  |
 | [CVE-2026-129394](https://www.cve.org/CVERecord?id=CVE-2026-129394) | 2026-11-24 | Joomla! Project | Joomla! CMS | 7.0 |  |  | Aria Akhavan \| Ada Logics in collaboration with Anthropic |
 | [CVE-2026-129381](https://www.cve.org/CVERecord?id=CVE-2026-129381) | 2026-11-24 | Joomla! Project | Joomla! CMS | 7.4 |  |  | Ada Logics in collaboration with Anthropic |
