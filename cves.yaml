@@ -10,6 +10,18 @@
   ghsa_link: https://github.com/advisories/GHSA-cqhp-ggp7-58qj
   notes: null
   auto_discovered: true
+- cve: CVE-2026-135389
+  ghsa: GHSA-hhpj-h56m-9f2p
+  date: '2026-12-03'
+  vendor: github.com
+  product: pion/dtls/v2
+  cvss: 9.1
+  credit: '@JoTurk (remediation_developer)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-135389
+  ghsa_link: https://github.com/advisories/GHSA-hhpj-h56m-9f2p
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-141294
   ghsa: null
   date: '2026-12-01'
