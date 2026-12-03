@@ -34,6 +34,30 @@
   ghsa_link: https://github.com/advisories/GHSA-qpgj-64qg-5m4r
   notes: null
   auto_discovered: true
+- cve: CVE-2026-135392
+  ghsa: GHSA-jm57-r6vj-mwg9
+  date: '2026-12-02'
+  vendor: github.com
+  product: pion/dtls/v3
+  cvss: null
+  credit: '@JoTurk (remediation_developer)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-135392
+  ghsa_link: https://github.com/advisories/GHSA-jm57-r6vj-mwg9
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-135391
+  ghsa: GHSA-jp25-wc3w-p9xp
+  date: '2026-12-02'
+  vendor: github.com
+  product: pion/dtls/v3
+  cvss: null
+  credit: '@JoTurk (remediation_developer)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-135391
+  ghsa_link: https://github.com/advisories/GHSA-jp25-wc3w-p9xp
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-141294
   ghsa: null
   date: '2026-12-01'
