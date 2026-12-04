@@ -22,12 +22,24 @@
   ghsa_link: https://github.com/advisories/GHSA-hhpj-h56m-9f2p
   notes: null
   auto_discovered: true
+- cve: CVE-2026-115490
+  ghsa: null
+  date: '2026-12-03'
+  vendor: TrustedFirmware
+  product: Mbed TLS
+  cvss: null
+  credit: Claude (Anthropic) and Ada Logics
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-115490
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-135393
   ghsa: GHSA-qpgj-64qg-5m4r
   date: '2026-12-02'
   vendor: github.com
   product: pion/dtls
-  cvss: null
+  cvss: 6.9
   credit: '@JoTurk (remediation_developer)'
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-135393
@@ -39,7 +51,7 @@
   date: '2026-12-02'
   vendor: github.com
   product: pion/dtls/v3
-  cvss: null
+  cvss: 8.7
   credit: '@JoTurk (remediation_developer)'
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-135392
@@ -51,7 +63,7 @@
   date: '2026-12-02'
   vendor: github.com
   product: pion/dtls/v3
-  cvss: null
+  cvss: 6.9
   credit: '@JoTurk (remediation_developer)'
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-135391
