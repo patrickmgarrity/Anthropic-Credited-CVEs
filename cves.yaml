@@ -10,6 +10,18 @@
   ghsa_link: https://github.com/advisories/GHSA-5qxg-3g64-7g62
   notes: null
   auto_discovered: true
+- cve: CVE-2026-144334
+  ghsa: GHSA-fmp2-7mgr-gp5h
+  date: '2026-12-04'
+  vendor: pip
+  product: filelock
+  cvss: 4.7
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-144334
+  ghsa_link: https://github.com/advisories/GHSA-fmp2-7mgr-gp5h
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-135390
   ghsa: GHSA-cqhp-ggp7-58qj
   date: '2026-12-03'

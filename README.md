@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 543**
+**CVEs: 544**
 
 **GHSAs w/o CVE: 17**
 
@@ -59,6 +59,7 @@ This project is maintained on a best effort basis.
 | CVE | Date | Vendor | Product | CVSS | Ledger | vcKEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [CVE-2026-144338](https://www.cve.org/CVERecord?id=CVE-2026-144338) | 2026-12-04 | pip | filelock | 3.3 |  |  |  |
+| [CVE-2026-144334](https://www.cve.org/CVERecord?id=CVE-2026-144334) | 2026-12-04 | pip | filelock | 4.7 |  |  |  |
 | [CVE-2026-135390](https://www.cve.org/CVERecord?id=CVE-2026-135390) | 2026-12-03 | github.com | pion/dtls/v2 | 7.4 |  |  | @JoTurk (remediation_developer) |
 | [CVE-2026-135389](https://www.cve.org/CVERecord?id=CVE-2026-135389) | 2026-12-03 | github.com | pion/dtls/v2 | 9.1 |  |  | @JoTurk (remediation_developer) |
 | [CVE-2026-115490](https://www.cve.org/CVERecord?id=CVE-2026-115490) | 2026-12-03 | TrustedFirmware | Mbed TLS |  |  |  | Claude (Anthropic) and Ada Logics |
