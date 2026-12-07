@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 560**
+**CVEs: 561**
 
 **GHSAs w/o CVE: 17**
 
@@ -58,6 +58,7 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | Ledger | vcKEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [CVE-2026-144403](https://www.cve.org/CVERecord?id=CVE-2026-144403) | 2026-12-04 | pip | filelock | 2.5 |  |  |  |
 | [CVE-2026-144392](https://www.cve.org/CVERecord?id=CVE-2026-144392) | 2026-12-04 | pip | filelock | 3.3 |  |  |  |
 | [CVE-2026-144391](https://www.cve.org/CVERecord?id=CVE-2026-144391) | 2026-12-04 | pip | filelock | 3.6 |  |  |  |
 | [CVE-2026-144389](https://www.cve.org/CVERecord?id=CVE-2026-144389) | 2026-12-04 | pip | filelock | 2.5 |  |  |  |
