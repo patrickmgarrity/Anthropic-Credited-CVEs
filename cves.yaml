@@ -1,3 +1,15 @@
+- cve: CVE-2026-144382
+  ghsa: GHSA-7mx6-8qvh-pvc4
+  date: '2026-12-04'
+  vendor: pip
+  product: filelock
+  cvss: 3.6
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-144382
+  ghsa_link: https://github.com/advisories/GHSA-7mx6-8qvh-pvc4
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-144381
   ghsa: GHSA-gqj6-5294-r46r
   date: '2026-12-04'
