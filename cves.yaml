@@ -1,3 +1,15 @@
+- cve: CVE-2026-144338
+  ghsa: GHSA-5qxg-3g64-7g62
+  date: '2026-12-04'
+  vendor: pip
+  product: filelock
+  cvss: 3.3
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-144338
+  ghsa_link: https://github.com/advisories/GHSA-5qxg-3g64-7g62
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-135390
   ghsa: GHSA-cqhp-ggp7-58qj
   date: '2026-12-03'
@@ -245,7 +257,7 @@
   date: '2026-11-30'
   vendor: Apache Software Foundation
   product: Apache Struts
-  cvss: null
+  cvss: 8.8
   credit: Adam Korczynski of Ada Logics, for Anthropic
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-133638
@@ -362,6 +374,8 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-59726
   ghsa_link: https://github.com/advisories/GHSA-c4hm-4h84-2cf3
+  vulncheck_kev: true
+  kev_date_added: '2026-12-05'
   notes: null
   auto_discovered: true
 - cve: CVE-2026-134847

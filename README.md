@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 542**
+**CVEs: 543**
 
 **GHSAs w/o CVE: 17**
 
@@ -58,6 +58,7 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | Ledger | vcKEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [CVE-2026-144338](https://www.cve.org/CVERecord?id=CVE-2026-144338) | 2026-12-04 | pip | filelock | 3.3 |  |  |  |
 | [CVE-2026-135390](https://www.cve.org/CVERecord?id=CVE-2026-135390) | 2026-12-03 | github.com | pion/dtls/v2 | 7.4 |  |  | @JoTurk (remediation_developer) |
 | [CVE-2026-135389](https://www.cve.org/CVERecord?id=CVE-2026-135389) | 2026-12-03 | github.com | pion/dtls/v2 | 9.1 |  |  | @JoTurk (remediation_developer) |
 | [CVE-2026-115490](https://www.cve.org/CVERecord?id=CVE-2026-115490) | 2026-12-03 | TrustedFirmware | Mbed TLS |  |  |  | Claude (Anthropic) and Ada Logics |
@@ -78,7 +79,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-115530](https://www.cve.org/CVERecord?id=CVE-2026-115530) | 2026-12-01 | illumos | illumos-gate | 6.9 |  |  | Project Glasswing \| Dan McDonald |
 | [CVE-2026-139219](https://www.cve.org/CVERecord?id=CVE-2026-139219) | 2026-11-30 | Linux | Linux | 7.8 |  |  |  |
 | [CVE-2026-135388](https://www.cve.org/CVERecord?id=CVE-2026-135388) | 2026-11-30 | github.com | pion/dtls/v3 | 9.1 |  |  | @JoTurk (remediation_developer) |
-| [CVE-2026-133638](https://www.cve.org/CVERecord?id=CVE-2026-133638) | 2026-11-30 | Apache Software Foundation | Apache Struts |  |  |  | Adam Korczynski of Ada Logics, for Anthropic |
+| [CVE-2026-133638](https://www.cve.org/CVERecord?id=CVE-2026-133638) | 2026-11-30 | Apache Software Foundation | Apache Struts | 8.8 |  |  | Adam Korczynski of Ada Logics, for Anthropic |
 | [CVE-2026-133637](https://www.cve.org/CVERecord?id=CVE-2026-133637) | 2026-11-30 | Apache Software Foundation | Apache Struts | 8.8 |  | ✅ | Adam Korczynski of Ada Logics, for Anthropic |
 | [CVE-2026-100019](https://www.cve.org/CVERecord?id=CVE-2026-100019) | 2026-11-30 | Linux | Linux |  |  |  |  |
 | [CVE-2026-129394](https://www.cve.org/CVERecord?id=CVE-2026-129394) | 2026-11-24 | Joomla! Project | Joomla! CMS | 7.0 |  |  | Aria Akhavan \| Ada Logics in collaboration with Anthropic |
@@ -87,7 +88,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-129378](https://www.cve.org/CVERecord?id=CVE-2026-129378) | 2026-11-24 | Joomla! Project | Joomla! CMS | 7.6 |  |  | Ada Logics in collaboration with Anthropic |
 | [CVE-2026-127303](https://www.cve.org/CVERecord?id=CVE-2026-127303) | 2026-11-24 | Joomla! Project | Joomla! CMS | 8.6 |  |  | Ada Logics in collaboration with Anthropic |
 | [CVE-2026-127300](https://www.cve.org/CVERecord?id=CVE-2026-127300) | 2026-11-24 | Joomla! Project | Joomla! CMS | 8.4 |  |  | Aria Akhavan \| Ada Logics in collaboration with Anthropic |
-| [CVE-2026-59726](https://www.cve.org/CVERecord?id=CVE-2026-59726) | 2026-11-24 | npm | ruflo | 10.0 |  |  | @ruvnet (coordinator) |
+| [CVE-2026-59726](https://www.cve.org/CVERecord?id=CVE-2026-59726) | 2026-11-24 | npm | ruflo | 10.0 |  | ✅ | @ruvnet (coordinator) |
 | [CVE-2026-134847](https://www.cve.org/CVERecord?id=CVE-2026-134847) | 2026-11-23 | pgjdbc | pgjdbc | 6.5 |  |  | Anthropic OSS Scanner (ANT-2026-6FX8KOK1) |
 | [CVE-2026-134846](https://www.cve.org/CVERecord?id=CVE-2026-134846) | 2026-11-23 | pgjdbc | pgjdbc | 6.5 |  |  | Anthropic OSS Scanner (ANT-2026-XN4FNDUA) \| Anthropic OSS Scanner (ANT-2026-VWAJRJ3T) |
 | [CVE-2026-134845](https://www.cve.org/CVERecord?id=CVE-2026-134845) | 2026-11-23 | pgjdbc | pgjdbc | 7.4 |  |  | Anthropic OSS Scanner (ANT-2026-JON5W0PA) \| Anthropic OSS Scanner (ANT-2026-CHV7PJLQ) \| Anthropic OSS Scanner (ANT-2026-QMR87C71) |
