@@ -262,6 +262,18 @@
   ghsa_link: https://github.com/advisories/GHSA-5qxg-3g64-7g62
   notes: null
   auto_discovered: true
+- cve: CVE-2026-144336
+  ghsa: GHSA-qg3h-xpfc-449f
+  date: '2026-12-04'
+  vendor: pip
+  product: filelock
+  cvss: 3.3
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-144336
+  ghsa_link: https://github.com/advisories/GHSA-qg3h-xpfc-449f
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-144335
   ghsa: GHSA-cx2x-xp53-fq3w
   date: '2026-12-04'
