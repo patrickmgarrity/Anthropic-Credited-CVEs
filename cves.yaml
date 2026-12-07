@@ -10,6 +10,18 @@
   ghsa_link: https://github.com/advisories/GHSA-f37p-fqrx-f498
   notes: null
   auto_discovered: true
+- cve: CVE-2026-144391
+  ghsa: GHSA-q5j8-xrw5-8mhf
+  date: '2026-12-04'
+  vendor: pip
+  product: filelock
+  cvss: 3.6
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-144391
+  ghsa_link: https://github.com/advisories/GHSA-q5j8-xrw5-8mhf
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-144389
   ghsa: GHSA-6hxh-7x44-pwfg
   date: '2026-12-04'
@@ -80,6 +92,18 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-144384
   ghsa_link: https://github.com/advisories/GHSA-h4mc-mqxc-5vrm
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-144383
+  ghsa: GHSA-8gxc-gmm5-cjc4
+  date: '2026-12-04'
+  vendor: pip
+  product: filelock
+  cvss: 3.6
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-144383
+  ghsa_link: https://github.com/advisories/GHSA-8gxc-gmm5-cjc4
   notes: null
   auto_discovered: true
 - cve: CVE-2026-144382
