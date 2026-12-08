@@ -1,5 +1,5 @@
 {
-  "fixed_findings_without_cve": 127,
-  "findings_withdrawn": 415,
+  "fixed_findings_without_cve": 124,
+  "findings_withdrawn": 0,
   "findings_without_cve_or_ghsa": 120
 }
