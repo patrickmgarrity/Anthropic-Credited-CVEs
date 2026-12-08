@@ -1,7 +1,7 @@
 {
   "ghsa_retry_ids": [],
   "last_fetch_timestamp": "2026-12-08T04:58:21.482Z",
-  "last_ghsa_modified": "2026-12-07T12:31:45Z",
+  "last_ghsa_modified": "2026-12-08T03:32:35Z",
   "seen_cve_ids": [
     "CVE-2019-12384",
     "CVE-2025-37947",
@@ -549,6 +549,7 @@
     "GHSA-2cvf-wqm6-wr9g",
     "GHSA-2f4g-hjp3-9wf4",
     "GHSA-2g95-wg33-c5x2",
+    "GHSA-2j4q-f2vm-c8hx",
     "GHSA-2mg2-p7r7-g27f",
     "GHSA-2p2f-4rq4-gjwc",
     "GHSA-2phq-3phc-84px",
@@ -658,6 +659,7 @@
     "GHSA-fg94-h982-f3mm",
     "GHSA-fj95-fr6c-h845",
     "GHSA-fmp2-7mgr-gp5h",
+    "GHSA-fpxw-qr53-pxfp",
     "GHSA-fq2m-6wqh-x44g",
     "GHSA-fq56-3cx3-fjxp",
     "GHSA-g28j-ffjc-vcrh",
@@ -724,6 +726,7 @@
     "GHSA-r9jg-fmfx-2gv6",
     "GHSA-rfpc-qcw5-3pc4",
     "GHSA-rgh6-rfwx-v388",
+    "GHSA-rh46-vc3j-w2w3",
     "GHSA-rh79-75qm-gwjr",
     "GHSA-rwvh-fw6r-pwvp",
     "GHSA-v4x8-3wr5-3wq8",
