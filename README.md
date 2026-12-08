@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 573**
+**CVEs: 574**
 
 **GHSAs w/o CVE: 16**
 
@@ -60,6 +60,7 @@ This project is maintained on a best effort basis.
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [CVE-2026-123984](https://www.cve.org/CVERecord?id=CVE-2026-123984) | 2026-12-07 | HP Inc. | HP Linux Imaging and Printing Software (HPLIP) | 6.8 |  |  | Calif.io in collaboration with Anthropic |
 | [CVE-2026-123979](https://www.cve.org/CVERecord?id=CVE-2026-123979) | 2026-12-07 | HP Inc. | HP Linux Imaging and Printing Software (HPLIP) | 8.7 |  |  | Calif.io in collaboration with Anthropic |
+| [CVE-2026-123978](https://www.cve.org/CVERecord?id=CVE-2026-123978) | 2026-12-07 | HP Inc. | HP Linux Imaging and Printing Software (HPLIP) | 6.9 |  |  | Calif.io in collaboration with Anthropic |
 | [CVE-2026-144404](https://www.cve.org/CVERecord?id=CVE-2026-144404) | 2026-12-04 | pip | filelock | 3.3 |  |  |  |
 | [CVE-2026-144403](https://www.cve.org/CVERecord?id=CVE-2026-144403) | 2026-12-04 | pip | filelock | 2.5 |  |  |  |
 | [CVE-2026-144395](https://www.cve.org/CVERecord?id=CVE-2026-144395) | 2026-12-04 | pip | filelock | 4.4 |  |  |  |
