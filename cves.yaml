@@ -1,3 +1,15 @@
+- cve: CVE-2026-123984
+  ghsa: null
+  date: '2026-12-07'
+  vendor: HP Inc.
+  product: HP Linux Imaging and Printing Software (HPLIP)
+  cvss: 6.8
+  credit: Calif.io in collaboration with Anthropic
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-123984
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-144404
   ghsa: GHSA-qhq2-c99f-cqjv
   date: '2026-12-04'
@@ -507,7 +519,7 @@
   date: '2026-12-01'
   vendor: OpenSSL
   product: OpenSSL
-  cvss: null
+  cvss: 9.8
   credit: >-
     Anthropic's OSS Scanner | Laurent Gaffie (secorizon.com) | Igor Morgenstern (Aisle Research) | Khaled
     Suliman (Aisle Research) | Sabith Saheb | Sabith Saheb
@@ -1823,6 +1835,7 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-90629
   ghsa_link: null
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-CRFDC4JM
   notes: null
   auto_discovered: true
 - cve: CVE-2026-90628
@@ -1847,6 +1860,7 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-90626
   ghsa_link: null
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-J00S1S9Y
   notes: null
   auto_discovered: true
 - cve: CVE-2026-90624
@@ -1871,6 +1885,7 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-59267
   ghsa_link: null
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-8FZYKRTH
   notes: null
   auto_discovered: true
 - cve: CVE-2026-111959
@@ -3254,6 +3269,19 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-19204
+  ghsa: GHSA-85fq-fc5f-7j7g
+  date: '2026-09-28'
+  vendor: jetty
+  product: jetty.project
+  cvss: 8.7
+  credit: Anthropic
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-19204
+  ghsa_link: null
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-Y9CTVKPP
+  notes: null
+  auto_discovered: true
 - cve: null
   ghsa: GHSA-44h9-v855-6rj3
   date: '2026-09-28'
@@ -3265,19 +3293,6 @@
   cve_link: null
   ghsa_link: null
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-573F8CSS
-  notes: null
-  auto_discovered: true
-- cve: null
-  ghsa: GHSA-85fq-fc5f-7j7g
-  date: '2026-09-28'
-  vendor: jetty
-  product: jetty.project
-  cvss: null
-  credit: Anthropic
-  status: published
-  cve_link: null
-  ghsa_link: null
-  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-Y9CTVKPP
   notes: null
   auto_discovered: true
 - cve: CVE-2026-94419
@@ -6255,6 +6270,7 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-40034
   ghsa_link: https://github.com/advisories/GHSA-m4f9-c775-wg56
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-6SNS6KMP
   notes: null
   auto_discovered: false
 - cve: CVE-2026-40033
@@ -7160,6 +7176,7 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-32267
   ghsa_link: https://github.com/advisories/GHSA-cc7p-2j3x-x7xf
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-ZQ8AY22X
   notes: null
   auto_discovered: false
 - cve: CVE-2026-28208

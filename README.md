@@ -3,13 +3,13 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 570**
+**CVEs: 572**
 
-**GHSAs w/o CVE: 17**
+**GHSAs w/o CVE: 16**
 
 **Advisories w/o GHSA/CVE: 120**
 
-**Findings Withdrawn by Anthropic: 415**
+**Findings Withdrawn by Anthropic: 0**
 
 ## Distributions
 
@@ -58,6 +58,7 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | Ledger | vcKEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [CVE-2026-123984](https://www.cve.org/CVERecord?id=CVE-2026-123984) | 2026-12-07 | HP Inc. | HP Linux Imaging and Printing Software (HPLIP) | 6.8 |  |  | Calif.io in collaboration with Anthropic |
 | [CVE-2026-144404](https://www.cve.org/CVERecord?id=CVE-2026-144404) | 2026-12-04 | pip | filelock | 3.3 |  |  |  |
 | [CVE-2026-144403](https://www.cve.org/CVERecord?id=CVE-2026-144403) | 2026-12-04 | pip | filelock | 2.5 |  |  |  |
 | [CVE-2026-144395](https://www.cve.org/CVERecord?id=CVE-2026-144395) | 2026-12-04 | pip | filelock | 4.4 |  |  |  |
@@ -100,7 +101,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-141283](https://www.cve.org/CVERecord?id=CVE-2026-141283) | 2026-12-01 | GitroomHQ | postiz-app | 8.1 |  |  | Anthropic, PBC \| Enno Gelhaus \| Enno Gelhaus |
 | [CVE-2026-141281](https://www.cve.org/CVERecord?id=CVE-2026-141281) | 2026-12-01 | GitroomHQ | postiz-app | 8.5 |  |  | Anthropic, PBC \| Enno Gelhaus \| Enno Gelhaus |
 | [CVE-2026-123780](https://www.cve.org/CVERecord?id=CVE-2026-123780) | 2026-12-01 | OpenSSL | OpenSSL | 7.5 |  |  | Anthropic's OSS Scanner \| Areg Gasparyan \| Matt Caswell |
-| [CVE-2026-120665](https://www.cve.org/CVERecord?id=CVE-2026-120665) | 2026-12-01 | OpenSSL | OpenSSL |  |  |  | Anthropic's OSS Scanner \| Laurent Gaffie (secorizon.com) \| Igor Morgenstern (Aisle Research) \| Khaled Suliman (Aisle Research) \| Sabith Saheb \| Sabith Saheb |
+| [CVE-2026-120665](https://www.cve.org/CVERecord?id=CVE-2026-120665) | 2026-12-01 | OpenSSL | OpenSSL | 9.8 |  |  | Anthropic's OSS Scanner \| Laurent Gaffie (secorizon.com) \| Igor Morgenstern (Aisle Research) \| Khaled Suliman (Aisle Research) \| Sabith Saheb \| Sabith Saheb |
 | [CVE-2026-115532](https://www.cve.org/CVERecord?id=CVE-2026-115532) | 2026-12-01 | illumos | illumos-gate | 6.9 |  |  | Project Glasswing \| Dan McDonald |
 | [CVE-2026-115531](https://www.cve.org/CVERecord?id=CVE-2026-115531) | 2026-12-01 | illumos | illumos-gate | 2.3 |  |  | Project Glasswing \| Dan McDonald |
 | [CVE-2026-115530](https://www.cve.org/CVERecord?id=CVE-2026-115530) | 2026-12-01 | illumos | illumos-gate | 6.9 |  |  | Project Glasswing \| Dan McDonald |
@@ -200,11 +201,11 @@ This project is maintained on a best effort basis.
 | [CVE-2026-119776](https://www.cve.org/CVERecord?id=CVE-2026-119776) | 2026-11-04 | frrouting | frrouting | 6.1 |  |  | Bing Shui <bingshui@smail.nju.edu.cn> (not reported as security issue) \| Anthropic OSS-scanner (re-report, ANT-2026-N0E1INIV) |
 | [CVE-2026-102704](https://www.cve.org/CVERecord?id=CVE-2026-102704) | 2026-11-04 | Xen | Xen | 4.4 |  |  | This issue was discovered by Anthropic using Claude, then validated by Stephan Lipp of Ada Logics.  It was then independently reported by the CodeAnt AI Security Research Team. |
 | [CVE-2026-102703](https://www.cve.org/CVERecord?id=CVE-2026-102703) | 2026-11-04 | Xen | Xen | 4.4 |  |  | This issue was discovered by Anthropic using Claude, then validated by Stephan Lipp of Ada Logics.  It was then independently reported by the CodeAnt AI Security Research Team. |
-| [CVE-2026-90629](https://www.cve.org/CVERecord?id=CVE-2026-90629) | 2026-11-04 | Apache Software Foundation | Apache OpenOffice | 7.3 |  |  | Anthropic and Ada Logics |
+| [CVE-2026-90629](https://www.cve.org/CVERecord?id=CVE-2026-90629) | 2026-11-04 | Apache Software Foundation | Apache OpenOffice | 7.3 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-CRFDC4JM) |  | Anthropic and Ada Logics |
 | [CVE-2026-90628](https://www.cve.org/CVERecord?id=CVE-2026-90628) | 2026-11-04 | Apache Software Foundation | Apache OpenOffice | 7.3 |  |  | Anthropic and Ada Logics |
-| [CVE-2026-90626](https://www.cve.org/CVERecord?id=CVE-2026-90626) | 2026-11-04 | Apache Software Foundation | Apache OpenOffice | 7.3 |  |  | Anthropic and Ada Logics |
+| [CVE-2026-90626](https://www.cve.org/CVERecord?id=CVE-2026-90626) | 2026-11-04 | Apache Software Foundation | Apache OpenOffice | 7.3 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-J00S1S9Y) |  | Anthropic and Ada Logics |
 | [CVE-2026-90624](https://www.cve.org/CVERecord?id=CVE-2026-90624) | 2026-11-04 | Apache Software Foundation | Apache OpenOffice | 7.3 |  |  | Anonymous working with TrendAI Zero Day Initiative \| Anthropic and Ada Logics |
-| [CVE-2026-59267](https://www.cve.org/CVERecord?id=CVE-2026-59267) | 2026-11-04 | Apache Software Foundation | Apache OpenOffice | 5.8 |  |  | Trail of Bits, in collaboration with Anthropic |
+| [CVE-2026-59267](https://www.cve.org/CVERecord?id=CVE-2026-59267) | 2026-11-04 | Apache Software Foundation | Apache OpenOffice | 5.8 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-8FZYKRTH) |  | Trail of Bits, in collaboration with Anthropic |
 | [CVE-2026-111959](https://www.cve.org/CVERecord?id=CVE-2026-111959) | 2026-11-02 | Apache Software Foundation | Apache Arrow Rust | 9.1 |  |  | Adam Korczynski of Ada Logics \| Anthropic |
 | [CVE-2026-109142](https://www.cve.org/CVERecord?id=CVE-2026-109142) | 2026-11-02 | NLnet Labs | Krill | 8.4 |  |  | Anthropic and Ada Logics |
 | [CVE-2026-109141](https://www.cve.org/CVERecord?id=CVE-2026-109141) | 2026-11-02 | NLnet Labs | Krill | 8.4 |  |  | Anthropic and Ada Logics |
@@ -315,8 +316,8 @@ This project is maintained on a best effort basis.
 | [CVE-2026-96416](https://www.cve.org/CVERecord?id=CVE-2026-96416) | 2026-09-29 | Wireshark Foundation | Wireshark | 5.5 |  |  | Claude and Ada Logics |
 | [CVE-2026-92222](https://www.cve.org/CVERecord?id=CVE-2026-92222) | 2026-09-29 | Joomla! Project | Joomla! CMS | 8.9 |  |  | Aria Akhavan \| Calif.io in collaboration with Anthropic |
 | [CVE-2026-90915](https://www.cve.org/CVERecord?id=CVE-2026-90915) | 2026-09-29 | Joomla! Project | Joomla! CMS | 7.0 |  |  | Aria Akhavan \| Calif.io in collaboration with Anthropic |
+| [CVE-2026-19204](https://www.cve.org/CVERecord?id=CVE-2026-19204) | 2026-09-28 | jetty | jetty.project | 8.7 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-Y9CTVKPP) |  | Anthropic |
 | [GHSA-44h9-v855-6rj3](https://red.anthropic.com/2026/cvd/findings/ANT-2026-573F8CSS) | 2026-09-28 | cesnet | libyang |  | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-573F8CSS) |  | Anthropic |
-| [GHSA-85fq-fc5f-7j7g](https://red.anthropic.com/2026/cvd/findings/ANT-2026-Y9CTVKPP) | 2026-09-28 | jetty | jetty.project |  | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-Y9CTVKPP) |  | Anthropic |
 | [CVE-2026-94419](https://www.cve.org/CVERecord?id=CVE-2026-94419) | 2026-09-27 | wolfSSL | wolfSSL | 2.3 |  |  | Anthropic OSS program |
 | [CVE-2026-94418](https://www.cve.org/CVERecord?id=CVE-2026-94418) | 2026-09-27 | wolfSSL | wolfSSL | 2.3 |  |  | Anthropic OSS program |
 | [CVE-2026-94417](https://www.cve.org/CVERecord?id=CVE-2026-94417) | 2026-09-27 | wolfSSL | wolfSSL | 2.3 |  |  | Anthropic OSS program |
@@ -551,7 +552,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-41401](https://www.cve.org/CVERecord?id=CVE-2026-41401) | 2026-05-26 | libyang | libyang | 6.9 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-TZQ1KH7E) |  | https://www.vulncheck.com/advisories/libyang-heap-use-after-free-write-in-xml-metadata-parsing |
 | [CVE-2026-40384](https://www.cve.org/CVERecord?id=CVE-2026-40384) | 2026-05-26 | Joomla! | Joomla! CMS | 5.9 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-GSV3GS1G) |  | Doyensec in collaboration with Claude and Anthropic Research |
 | [CVE-2026-40383](https://www.cve.org/CVERecord?id=CVE-2026-40383) | 2026-05-26 | Joomla! | Joomla! CMS | 7.5 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-HHD77M82) |  | Doyensec in collaboration with Claude and Anthropic Research |
-| [CVE-2026-40034](https://www.cve.org/CVERecord?id=CVE-2026-40034) | 2026-05-26 | gitoxide | gitoxide | 7.3 |  |  | https://www.vulncheck.com/advisories/gitoxide-command-injection-via-partial-gitmodules-override-in-gix-submodule |
+| [CVE-2026-40034](https://www.cve.org/CVERecord?id=CVE-2026-40034) | 2026-05-26 | gitoxide | gitoxide | 7.3 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-6SNS6KMP) |  | https://www.vulncheck.com/advisories/gitoxide-command-injection-via-partial-gitmodules-override-in-gix-submodule |
 | [CVE-2026-40033](https://www.cve.org/CVERecord?id=CVE-2026-40033) | 2026-05-26 | FreeRDP | FreeRDP | 8.6 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-RXYVE4DZ) |  | https://www.vulncheck.com/advisories/freerdp-heap-buffer-overflow-in-gdi-cachetosurface-via-rectangle-validation-bypass |
 | [CVE-2026-46640](https://www.cve.org/CVERecord?id=CVE-2026-46640) | 2026-05-21 | twig | twig | 8.7 |  |  | @vladko312 (analyst) |
 | [CVE-2026-46638](https://www.cve.org/CVERecord?id=CVE-2026-46638) | 2026-05-21 | twig | twig | 6.0 |  |  |  |
@@ -620,7 +621,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-4702](https://www.cve.org/CVERecord?id=CVE-2026-4702) | 2026-03-24 | Mozilla | Firefox | 9.8 |  |  | Evyatar Ben Asher, Keane Lucas, Nicholas Carlini, Newton Cheng, Daniel Freeman, Alex Gaynor, and Joel Weinberger using Claude from Anthropic |
 | [CVE-2026-4600](https://www.cve.org/CVERecord?id=CVE-2026-4600) | 2026-03-23 | jsrsasign | jsrsasign | 9.1 |  |  | [reported by Koda Reef, Nicholas Carlini and @Kr0emer](https://github.com/kjur/jsrsasign/blob/5d677193b72a3d67b387b6fe2d070a22ff4e7876/ChangeLog.txt#L24) |
 | [CVE-2026-61627](https://www.cve.org/CVERecord?id=CVE-2026-61627) | Reserved | libass | libass |  | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-9WB9SMM6) |  | Anthropic |
-| [CVE-2026-32267](https://www.cve.org/CVERecord?id=CVE-2026-32267) | 2026-03-16 | craftcms | cms | 7.7 |  |  | [Anthropic Advisory](https://red.anthropic.com/2026/cvd/findings/ANT-2026-ZQ8AY22X) |
+| [CVE-2026-32267](https://www.cve.org/CVERecord?id=CVE-2026-32267) | 2026-03-16 | craftcms | cms | 7.7 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-ZQ8AY22X) |  | [Anthropic Advisory](https://red.anthropic.com/2026/cvd/findings/ANT-2026-ZQ8AY22X) |
 | [CVE-2026-28208](https://www.cve.org/CVERecord?id=CVE-2026-28208) | 2026-02-26 | junrar | junrar | 5.9 |  |  | [Anthropic Advisory](https://red.anthropic.com/2026/cvd/findings/ANT-2026-6SNS6KMP) |
 | [CVE-2026-2805](https://www.cve.org/CVERecord?id=CVE-2026-2805) | 2026-02-24 | Mozilla | Firefox | 9.8 |  |  | Evyatar Ben Asher, Keane Lucas, Nicholas Carlini, Newton Cheng, Daniel Freeman, Alex Gaynor, and Joel Weinberger using Claude from Anthropic |
 | [CVE-2026-2804](https://www.cve.org/CVERecord?id=CVE-2026-2804) | 2026-02-24 | Mozilla | Firefox | 5.4 |  |  | Evyatar Ben Asher, Keane Lucas, Nicholas Carlini, Newton Cheng, Daniel Freeman, Alex Gaynor, and Joel Weinberger using Claude from Anthropic |
