@@ -1,5 +1,5 @@
 {
-  "last_run_date": "20261207",
+  "last_run_date": "20261208",
   "opened_finding_keys": [
     "73ccf6: all: fix typo in avrcp_attribute_ilegal",
     "alsa: pcm: wake linked drain waiters on unlink",
@@ -234,6 +234,7 @@
     "https://lore.kernel.org/all/179649846281.3148.13079176381668961620@kernel.org",
     "https://lore.kernel.org/all/187134BD-0DC1-4548-AA87-526A45213FEF@doyensec.com",
     "https://lore.kernel.org/all/18bd4e6909fbb600-webhooks-bot@alsa-project.org",
+    "https://lore.kernel.org/all/18ef1606b9aad300-webhooks-bot@alsa-project.org",
     "https://lore.kernel.org/all/194a81b0-bb39-4e0d-aaf1-b8e5b2283ef5@adalogics.com",
     "https://lore.kernel.org/all/19d76abb-baff-4249-9f17-d0460b418d56@arm.com",
     "https://lore.kernel.org/all/1E196589-DEBE-40AC-AFEA-D420DAAB067F@doyensec.com",
@@ -2264,6 +2265,7 @@
     "https://lore.kernel.org/all/9c87165a-e8ca-4d76-aa5d-ebf01f377c93@deltatee.com",
     "https://lore.kernel.org/all/9ec2de4c-9404-4c9b-9d86-c5aad9cde721@arm.com",
     "https://lore.kernel.org/all/9f6bb2ec-afe3-4a1c-ade2-addf73f8681d@mtasv.net",
+    "https://lore.kernel.org/all/9fbf3ff9-3b70-4ea9-a421-64ffb6a6e244@bubu1.eu",
     "https://lore.kernel.org/all/9fddeb390e49431fe54ae72e45abfb43@free.fr",
     "https://lore.kernel.org/all/A0705100-D10B-4286-9980-0142ABEEAD51@doyensec.com",
     "https://lore.kernel.org/all/A0ABE170-488A-49CD-8A6C-4D9EB94A18A8@doyensec.com",
@@ -2297,6 +2299,7 @@
     "https://lore.kernel.org/all/CAAhSdy3hFT8-oeZ_rybXZ7Gr79pehC0+diq-f=ZB0W2jyN7BhA@mail.gmail.com",
     "https://lore.kernel.org/all/CABBYNZ+0HUHJV-3Jg1HTqg-KSBSbbkcuCkKVuHw40ZWfQWQ--Q@mail.gmail.com",
     "https://lore.kernel.org/all/CABBYNZJ9+RQy2zLshp8oPSahrarhHE0RDv=9V_fO4EuSH53KQw@mail.gmail.com",
+    "https://lore.kernel.org/all/CABBYNZJcVEfVuhW-58zMv6xSr6kDxYh3S+JGipZTo=dTcqfG6w@mail.gmail.com",
     "https://lore.kernel.org/all/CABBYNZKGQiYi4dt2hp03yr4xp-HWBOWnxW0en8zpH9eYeLDtVA@mail.gmail.com",
     "https://lore.kernel.org/all/CABgObfbWPE+uLuzuTbANbrf00ohaJFj2R_u9oW4c68iiafHhLA@mail.gmail.com",
     "https://lore.kernel.org/all/CABykktEd-rn04SeFQqqpnB0npDaSxVLx5vQ1f9LmJGJpVckv6w@mail.gmail.com",
