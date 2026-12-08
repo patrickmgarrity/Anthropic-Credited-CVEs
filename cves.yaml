@@ -10,6 +10,18 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-123979
+  ghsa: null
+  date: '2026-12-07'
+  vendor: HP Inc.
+  product: HP Linux Imaging and Printing Software (HPLIP)
+  cvss: 8.7
+  credit: Calif.io in collaboration with Anthropic
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-123979
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-144404
   ghsa: GHSA-qhq2-c99f-cqjv
   date: '2026-12-04'
