@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 574**
+**CVEs: 575**
 
 **GHSAs w/o CVE: 16**
 
@@ -58,6 +58,7 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | Ledger | vcKEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [CVE-2026-110796](https://www.cve.org/CVERecord?id=CVE-2026-110796) | 2026-12-09 | github.com | zitadel/zitadel |  |  |  | @Ibonok (reporter) \| @IAM-marco (coordinator) \| @lucasdodgson (reporter) \| @livio-a (remediation_reviewer) \| @dkonis (reporter) \| @FerasTr (reporter) \| @pelegw (reporter) \| @AdamKorcz (reporter) |
 | [CVE-2026-123984](https://www.cve.org/CVERecord?id=CVE-2026-123984) | 2026-12-07 | HP Inc. | HP Linux Imaging and Printing Software (HPLIP) | 6.8 |  |  | Calif.io in collaboration with Anthropic |
 | [CVE-2026-123979](https://www.cve.org/CVERecord?id=CVE-2026-123979) | 2026-12-07 | HP Inc. | HP Linux Imaging and Printing Software (HPLIP) | 8.7 |  |  | Calif.io in collaboration with Anthropic |
 | [CVE-2026-123978](https://www.cve.org/CVERecord?id=CVE-2026-123978) | 2026-12-07 | HP Inc. | HP Linux Imaging and Printing Software (HPLIP) | 6.9 |  |  | Calif.io in collaboration with Anthropic |
@@ -91,7 +92,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-144333](https://www.cve.org/CVERecord?id=CVE-2026-144333) | 2026-12-04 | pip | filelock | 3.3 |  |  |  |
 | [CVE-2026-135390](https://www.cve.org/CVERecord?id=CVE-2026-135390) | 2026-12-03 | github.com | pion/dtls/v2 | 7.4 |  |  | @JoTurk (remediation_developer) |
 | [CVE-2026-135389](https://www.cve.org/CVERecord?id=CVE-2026-135389) | 2026-12-03 | github.com | pion/dtls/v2 | 9.1 |  |  | @JoTurk (remediation_developer) |
-| [CVE-2026-115490](https://www.cve.org/CVERecord?id=CVE-2026-115490) | 2026-12-03 | TrustedFirmware | Mbed TLS |  |  |  | Claude (Anthropic) and Ada Logics |
+| [CVE-2026-115490](https://www.cve.org/CVERecord?id=CVE-2026-115490) | 2026-12-03 | TrustedFirmware | Mbed TLS | 7.5 |  |  | Claude (Anthropic) and Ada Logics |
 | [CVE-2026-135393](https://www.cve.org/CVERecord?id=CVE-2026-135393) | 2026-12-02 | github.com | pion/dtls | 6.9 |  |  | @JoTurk (remediation_developer) |
 | [CVE-2026-135392](https://www.cve.org/CVERecord?id=CVE-2026-135392) | 2026-12-02 | github.com | pion/dtls/v3 | 8.7 |  |  | @JoTurk (remediation_developer) |
 | [CVE-2026-135391](https://www.cve.org/CVERecord?id=CVE-2026-135391) | 2026-12-02 | github.com | pion/dtls/v3 | 6.9 |  |  | @JoTurk (remediation_developer) |

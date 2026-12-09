@@ -1,3 +1,17 @@
+- cve: CVE-2026-110796
+  ghsa: GHSA-45f2-5q3r-xgg6
+  date: '2026-12-09'
+  vendor: github.com
+  product: zitadel/zitadel
+  cvss: null
+  credit: >-
+    @Ibonok (reporter) | @IAM-marco (coordinator) | @lucasdodgson (reporter) | @livio-a (remediation_reviewer)
+    | @dkonis (reporter) | @FerasTr (reporter) | @pelegw (reporter) | @AdamKorcz (reporter)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-110796
+  ghsa_link: https://github.com/advisories/GHSA-45f2-5q3r-xgg6
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-123984
   ghsa: null
   date: '2026-12-07'
@@ -399,7 +413,7 @@
   date: '2026-12-03'
   vendor: TrustedFirmware
   product: Mbed TLS
-  cvss: null
+  cvss: 7.5
   credit: Claude (Anthropic) and Ada Logics
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-115490
