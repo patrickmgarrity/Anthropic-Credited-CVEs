@@ -11,6 +11,19 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-133557
+  ghsa: null
+  date: '2026-12-09'
+  vendor: NLnet Labs
+  product: Unbound
+  cvss: 9.3
+  credit: >-
+    Ben Morris (Anthropic) | huhpn (Independent Security Researcher) | OpenAI Security Research
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-133557
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-110801
   ghsa: GHSA-738m-7888-jfv8
   date: '2026-12-09'
