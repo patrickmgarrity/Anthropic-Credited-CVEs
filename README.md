@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 580**
+**CVEs: 581**
 
 **GHSAs w/o CVE: 17**
 
@@ -58,6 +58,7 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | Ledger | vcKEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [CVE-2026-140264](https://www.cve.org/CVERecord?id=CVE-2026-140264) | 2026-12-10 | CISA | Malcolm | 7.5 |  |  | Found by Anthropic using Claude to study the security of open-source software, and validated by Ada Logics. |
 | [CVE-2026-97050](https://www.cve.org/CVERecord?id=CVE-2026-97050) | 2026-12-10 | Go standard library | encoding/json |  |  |  | Anthropic and Ada Logics |
 | [CVE-2026-97048](https://www.cve.org/CVERecord?id=CVE-2026-97048) | 2026-12-10 | Go standard library | mime/multipart |  |  |  | Anthropic and Ada Logics |
 | [CVE-2026-144283](https://www.cve.org/CVERecord?id=CVE-2026-144283) | 2026-12-09 | nodejs | node | 5.9 |  |  | Chris Rohlf in collaboration with Claude and Anthropic Research \| ShogunPanda \| aduh95 |
