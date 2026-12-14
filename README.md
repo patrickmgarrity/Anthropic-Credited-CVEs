@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 578**
+**CVEs: 579**
 
 **GHSAs w/o CVE: 17**
 
@@ -58,10 +58,11 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | Ledger | vcKEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [CVE-2026-97050](https://www.cve.org/CVERecord?id=CVE-2026-97050) | 2026-12-10 | Go standard library | encoding/json |  |  |  | Anthropic and Ada Logics |
 | [CVE-2026-144283](https://www.cve.org/CVERecord?id=CVE-2026-144283) | 2026-12-09 | nodejs | node | 5.9 |  |  | Chris Rohlf in collaboration with Claude and Anthropic Research \| ShogunPanda \| aduh95 |
 | [CVE-2026-133557](https://www.cve.org/CVERecord?id=CVE-2026-133557) | 2026-12-09 | NLnet Labs | Unbound | 9.3 |  |  | Ben Morris (Anthropic) \| huhpn (Independent Security Researcher) \| OpenAI Security Research |
 | [CVE-2026-110801](https://www.cve.org/CVERecord?id=CVE-2026-110801) | 2026-12-09 | github.com | zitadel/zitadel | 9.1 |  |  | @Ibonok (reporter) \| @livio-a (remediation_reviewer) \| @IAM-marco (coordinator) \| @AdamKorcz (reporter) |
-| [CVE-2026-110796](https://www.cve.org/CVERecord?id=CVE-2026-110796) | 2026-12-09 | github.com | zitadel/zitadel |  |  |  | @Ibonok (reporter) \| @IAM-marco (coordinator) \| @lucasdodgson (reporter) \| @livio-a (remediation_reviewer) \| @dkonis (reporter) \| @FerasTr (reporter) \| @pelegw (reporter) \| @AdamKorcz (reporter) |
+| [CVE-2026-110796](https://www.cve.org/CVERecord?id=CVE-2026-110796) | 2026-12-09 | github.com | zitadel/zitadel | 9.3 |  |  | @Ibonok (reporter) \| @IAM-marco (coordinator) \| @lucasdodgson (reporter) \| @livio-a (remediation_reviewer) \| @dkonis (reporter) \| @FerasTr (reporter) \| @pelegw (reporter) \| @AdamKorcz (reporter) |
 | [GHSA-3j9g-mpfq-47pc](https://github.com/advisories/GHSA-3j9g-mpfq-47pc) | 2026-12-08 | @wbce-d9 | api | 6.5 |  |  |  |
 | [CVE-2026-123984](https://www.cve.org/CVERecord?id=CVE-2026-123984) | 2026-12-07 | HP Inc. | HP Linux Imaging and Printing Software (HPLIP) | 6.8 |  |  | Calif.io in collaboration with Anthropic |
 | [CVE-2026-123979](https://www.cve.org/CVERecord?id=CVE-2026-123979) | 2026-12-07 | HP Inc. | HP Linux Imaging and Printing Software (HPLIP) | 8.7 |  |  | Calif.io in collaboration with Anthropic |
