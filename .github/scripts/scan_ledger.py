@@ -66,6 +66,7 @@ from scan_cves import (  # noqa: E402
     write_cve_entry,
 )
 from recheck_reserved import fetch_record  # noqa: E402  (MITRE cveawg lookup)
+from scan_ghsas import fetch_repo_advisory  # noqa: E402  (repo-only advisories)
 
 LEDGER_JSON_URL = "https://red.anthropic.com/2026/cvd/data/ledger.json"
 STATS_PATH = Path("state/ledger_stats.json")
@@ -219,6 +220,20 @@ def fetch_global_advisory(ghsa_id: str, retries: int = 3) -> dict | None:
     raise RuntimeError(f"Failed to fetch {ghsa_id}: {last_err}")
 
 
+def ghsa_link_for(ghsa_id: str, advisory: dict | None) -> str | None:
+    """Public page for an advisory: the global database page, or the repo's
+    Security tab for advisories published only on the repository."""
+    if advisory is None:
+        return None
+    return advisory.get("_repo_url") or GHSA_PUBLIC_URL.format(ghsa_id=ghsa_id)
+
+
+def finding_repos(row: dict) -> list[str]:
+    """owner/repo candidates for a finding's repository advisories."""
+    repos = [row.get("project") or ""] + list(row.get("additional_projects") or [])
+    return [r for r in dict.fromkeys(str(x).strip() for x in repos) if r.count("/") == 1]
+
+
 def load_all_entries() -> dict[Path, dict]:
     out: dict[Path, dict] = {}
     for path in sorted(CVES_DIR.glob("*.yaml")):
@@ -269,7 +284,7 @@ def ghsa_only_entry(ghsa_id: str, ant_id: str, row: dict,
         "credit": "Anthropic",
         "status": "published",
         "cve_link": None,
-        "ghsa_link": GHSA_PUBLIC_URL.format(ghsa_id=ghsa_id) if advisory else None,
+        "ghsa_link": ghsa_link_for(ghsa_id, advisory),
         "ledger_link": ledger_link_for(ant_id),
         "notes": None,
         "auto_discovered": True,
@@ -280,14 +295,22 @@ def sync_ghsas(ledger: list[dict]) -> tuple[int, int]:
     """GHSA pass (see module docstring). Returns (added, attached)."""
     entries = load_all_entries()
     by_ghsa = {e.get("ghsa"): p for p, e in entries.items() if e.get("ghsa")}
-    added = attached = 0
+    added = attached = linked = 0
 
     class _LookupFailed(Exception):
         pass
 
-    def lookup(ghsa_id: str) -> dict | None:
+    def lookup(ghsa_id: str, row: dict) -> dict | None:
+        """Global database first; then a repository advisory published on the
+        finding's project (many never reach the global database)."""
         try:
-            return fetch_global_advisory(ghsa_id)
+            adv = fetch_global_advisory(ghsa_id)
+            if adv is None:
+                for repo in finding_repos(row):
+                    adv = fetch_repo_advisory(repo, ghsa_id)
+                    if adv:
+                        break
+            return adv
         except RuntimeError as exc:
             # Rate limit / network blip: skip this GHSA for this run rather than
             # aborting the whole sync (which would also skip the commit step).
@@ -302,7 +325,7 @@ def sync_ghsas(ledger: list[dict]) -> tuple[int, int]:
             return False  # missing, or already carries a (possibly other) GHSA
         entry["ghsa"] = ghsa_id
         if advisory is not None and not entry.get("ghsa_link"):
-            entry["ghsa_link"] = GHSA_PUBLIC_URL.format(ghsa_id=ghsa_id)
+            entry["ghsa_link"] = ghsa_link_for(ghsa_id, advisory)
         write_cve_entry(normalize(entry))
         by_ghsa[ghsa_id] = path
         print(f"  ~ attached {ghsa_id} to {cve_id}")
@@ -317,7 +340,20 @@ def sync_ghsas(ledger: list[dict]) -> tuple[int, int]:
         row_cves = row.get("cve_ids") or []
         for ghsa_id in row.get("ghsa_ids") or []:
             if ghsa_id in by_ghsa:
-                continue  # already tracked somewhere
+                # Already tracked. If it was private when added (no link), see
+                # whether it has been published since and fill in the link.
+                tracked = load_entry(by_ghsa[ghsa_id])
+                if tracked is not None and not tracked.get("ghsa_link"):
+                    try:
+                        adv = lookup(ghsa_id, row)
+                    except _LookupFailed:
+                        continue
+                    if adv is not None:
+                        tracked["ghsa_link"] = ghsa_link_for(ghsa_id, adv)
+                        write_cve_entry(normalize(tracked))
+                        linked += 1
+                        print(f"  ~ {ghsa_id} is public now: {tracked['ghsa_link']}")
+                continue
 
             if len(row_cves) == 1:
                 # Unambiguous: the finding's only CVE. Check the record first so
@@ -329,13 +365,13 @@ def sync_ghsas(ledger: list[dict]) -> tuple[int, int]:
                 if current is None or current.get("ghsa"):
                     continue
                 try:
-                    attached += attach(row_cves[0], ghsa_id, lookup(ghsa_id))
+                    attached += attach(row_cves[0], ghsa_id, lookup(ghsa_id, row))
                 except _LookupFailed:
                     pass
                 continue
 
             try:
-                advisory = lookup(ghsa_id)
+                advisory = lookup(ghsa_id, row)
             except _LookupFailed:
                 continue
             adv_cve = (advisory or {}).get("cve_id")
@@ -360,6 +396,8 @@ def sync_ghsas(ledger: list[dict]) -> tuple[int, int]:
             added += 1
             note = "" if advisory else " (private advisory)"
             print(f"  + added {ghsa_id}{note} -> {ant_id}")
+    if linked:
+        print(f"  {linked} previously private GHSA(s) now public; links added")
     return added, attached
 
 

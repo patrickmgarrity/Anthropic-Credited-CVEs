@@ -1,14 +1,18 @@
 name: Surface ANT-2026 findings on GitHub that have a CVE
 
 # Searches public GitHub issues/PRs for Anthropic finding ids (ANT-2026-...),
-# links each id to any CVE/GHSA quoted alongside it, and opens one issue in this
-# repo per finding that has a CVE (any state) the tracker doesn't have yet.
+# links each id to any CVE/GHSA quoted alongside it, and opens one candidate PR
+# (cves/<CVE or GHSA>.yaml) per finding the tracker doesn't have yet: from the
+# public GHSA when there is one, otherwise from each linked CVE (any state).
 # CVEs published before 2026 are ignored as references ("variant of CVE-2022-x").
-# Issues are de-duplicated by CVE + ANT id, so overlapping windows are safe.
+# A PR in any state with the id in its title blocks re-proposal (closing a PR
+# rejects it for good), so overlapping windows are safe. Old [ant-github]
+# issues are closed once their id is tracked or has a PR.
 
 on:
   schedule:
-    - cron: "7 7 * * *"   # daily, 07:07 UTC
+    - cron: "7 7 * * *"    # daily, 07:07 UTC: last 2 days
+    - cron: "37 8 * * 0"   # Sundays 08:37 UTC: full year, to catch GHSAs that went public later
   workflow_dispatch:
     inputs:
       since:
@@ -16,7 +20,7 @@ on:
         required: false
         default: ""
       dry_run:
-        description: "Only print the issues that would be opened"
+        description: "Only print the PRs that would be opened"
         type: boolean
         default: false
 
@@ -25,13 +29,14 @@ concurrency:
   cancel-in-progress: false
 
 permissions:
-  contents: read   # checkout + read cves/
-  issues: write    # open [ant-github] issues
+  contents: write       # push candidate branches
+  pull-requests: write  # open candidate PRs
+  issues: write         # close old [ant-github] issues
 
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
 
@@ -41,21 +46,29 @@ jobs:
 
       - run: pip install pyyaml
 
-      - name: Search GitHub and open issues for findings with a CVE
+      - name: Configure git
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Search GitHub and open PRs for findings with a CVE or GHSA
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}          # read/open issues in this repo
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}          # PRs/issues in this repo, GHSA lookups
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}              # gh pr create
           SEARCH_TOKEN: ${{ secrets.ANT_SEARCH_TOKEN }}      # personal token for GitHub-wide search
           SINCE_INPUT: ${{ inputs.since }}
+          SCHEDULE: ${{ github.event.schedule }}
           DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
         run: |
           since="${SINCE_INPUT:-$(date -u -d '2 days ago' +%F)}"
+          [[ "$SCHEDULE" == "37 8 * * 0" ]] && since="$(date -u +%Y)-01-01"
           create="--create"
           [[ -n "$DRY_RUN" ]] && create=""
           if [[ -z "$SEARCH_TOKEN" ]]; then
             echo "::warning::ANT_SEARCH_TOKEN secret not set; searching with GITHUB_TOKEN returns far fewer results"
           fi
           python -u .github/scripts/report_ant_github.py \
-            --since "$since" --issues $create --out "$RUNNER_TEMP/ant_report"
+            --since "$since" --prs $create --out "$RUNNER_TEMP/ant_report"
 
       - name: Upload report
         if: always()

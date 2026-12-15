@@ -71,6 +71,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
           GHSA_BACKFILL: ${{ inputs.ghsa_backfill && '1' || '' }}
+          SEARCH_TOKEN: ${{ secrets.ANT_SEARCH_TOKEN }}  # read other repos' advisories
         run: python .github/scripts/scan_ghsas.py
 
       - name: Commit GHSA state changes (if any)
@@ -90,6 +91,7 @@ jobs:
         # main directly, unlike the PR-gated keyword scanners above.
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}  # GHSA lookups (1000/hr vs 60/hr anonymous)
+          SEARCH_TOKEN: ${{ secrets.ANT_SEARCH_TOKEN }}  # read other repos' advisories
         run: python .github/scripts/scan_ledger.py
 
       - name: Commit ledger sync (if any)

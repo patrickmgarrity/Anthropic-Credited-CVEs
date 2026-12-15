@@ -133,6 +133,49 @@ def parse_next_link(link_header: str | None) -> str | None:
     return None
 
 
+def fetch_repo_advisory(repo: str, ghsa_id: str) -> dict | None:
+    """A *published* repository advisory, reshaped like a global one, or None.
+
+    Maintainers often publish a repository advisory that never reaches (or
+    lags) GitHub's global advisory database: e.g. pypa/virtualenv published
+    GHSA-h9q4-wgv4-6jq4 on 2026-11-21 but /advisories/<id> still 404s. Those
+    are public and trackable; their page lives under the repo."""
+    headers = {"User-Agent": USER_AGENT, "Accept": "application/vnd.github+json",
+               "X-GitHub-Api-Version": "2022-11-28"}
+    # The personal search token reads other repos' advisories; the Actions
+    # token is scoped to this repo and gets 403 elsewhere.
+    token = (os.environ.get("SEARCH_TOKEN") or os.environ.get("GITHUB_TOKEN")
+             or os.environ.get("GH_TOKEN"))
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    url = f"https://api.github.com/repos/{repo}/security-advisories/{ghsa_id}"
+    try:
+        with urlopen(Request(url, headers=headers), timeout=30) as r:
+            adv = json.loads(r.read().decode("utf-8"))
+    except HTTPError as e:
+        if e.code in (403, 404):
+            return None
+        raise
+    except (URLError, TimeoutError):
+        return None
+    if adv.get("state") != "published":
+        return None
+    # Repository advisories put user objects under credits_detailed.
+    adv["credits"] = adv.get("credits_detailed") or []
+    adv["_repo_url"] = adv.get("html_url")
+    return adv
+
+
+REPO_ADVISORY_LINK_RE = re.compile(
+    r"https://github\.com/([^/]+/[^/]+)/security/advisories/(GHSA-[\w-]+)")
+
+
+def repo_from_ghsa_link(link: str | None) -> str | None:
+    """owner/repo from a repository-advisory link, else None."""
+    m = REPO_ADVISORY_LINK_RE.match(link or "")
+    return m.group(1) if m else None
+
+
 # ---------- Matching ----------
 
 def advisory_matches(advisory: dict, keywords: list[str],
@@ -528,7 +571,7 @@ updates the entry in `cves.yaml` to set the CVE ID and its `cve_link`.
 {desc}
 
 ### Links
-- GHSA: https://github.com/advisories/{ghsa_id}
+- GHSA: {advisory.get('_repo_url') or 'https://github.com/advisories/' + ghsa_id}
 - CVE.org: https://www.cve.org/CVERecord?id={cve_id}
 
 ---
@@ -735,7 +778,12 @@ def cve_assignment_recheck(repo: str, existing_yaml: list[dict]) -> int:
             print(f"  {ghsa_id}: fetch failed: {e}", file=sys.stderr)
             continue
         if body is None:
-            print(f"  {ghsa_id}: 404 (withdrawn or removed); skipping")
+            # Not in the global database: a repository-only advisory (linked to
+            # its repo's Security tab) can still get a CVE assigned.
+            src_repo = repo_from_ghsa_link(entry.get("ghsa_link"))
+            body = fetch_repo_advisory(src_repo, ghsa_id) if src_repo else None
+        if body is None:
+            print(f"  {ghsa_id}: not in the global database or its repo; skipping")
             continue
         cve_id = body.get("cve_id")
         if not cve_id:

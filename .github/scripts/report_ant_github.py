@@ -3,8 +3,10 @@
 Local, read-only report: where do Anthropic finding IDs (ANT-2026-...) show up
 in GitHub issues and PRs, and which of them does this tracker not know about?
 
-Nothing is written to GitHub and nothing in the repo is modified; output goes to
---out (default: ./ant_github_report/).
+The report goes to --out (default: ./ant_github_report/). With --prs --create
+it also opens one candidate PR per GAP finding (cves/<CVE or GHSA>.yaml, like
+the CVE/GHSA scanners) and closes old [ant-github] issues whose id is now
+tracked or has a PR. Without --create those steps are only printed.
 
 How it works
 ------------
@@ -45,6 +47,7 @@ import datetime as dt
 import json
 import os
 import re
+import subprocess
 import sys
 import time
 from collections import defaultdict
@@ -181,7 +184,7 @@ def classify(ant: str, ledger: dict, tracked: tuple[set, set, set],
 
 
 
-# ---------- issues for reserved CVEs ----------
+# ---------- MITRE / GitHub helpers ----------
 
 _MITRE_CACHE: dict[str, tuple[str, str]] = {}
 
@@ -229,66 +232,220 @@ def gh_api(method: str, path: str, token: str, body: dict | None = None):
         return json.loads(r.read().decode("utf-8") or "null")
 
 
-def existing_issue_titles(token: str | None) -> list[str]:
-    """Titles of all issues (open and closed) in OWN_REPO, for de-duping."""
-    titles, page = [], 1
-    while True:
-        path = f"/repos/{OWN_REPO}/issues?state=all&per_page=100&page={page}"
-        if token:
-            batch = gh_api("GET", path, token)
-        else:
-            with urlopen(Request(f"https://api.github.com{path}",
-                                 headers={"User-Agent": UA}), timeout=60) as r:
-                batch = json.loads(r.read().decode("utf-8"))
-        titles += [i["title"] for i in batch if "pull_request" not in i]
-        if len(batch) < 100:
-            return titles
-        page += 1
+def repo_items(token: str | None) -> list[dict]:
+    """Every issue and PR (open and closed) in OWN_REPO: number, title, state,
+    url, is_pr. Used to de-dupe: a PR in any state whose title has the id means
+    it was already proposed (closed unmerged = rejected, never re-proposed)."""
+    # Page numbers stop at 1,000 results (422 past page 10); follow the
+    # cursor-based Link: rel="next" header instead.
+    headers = {"User-Agent": UA, "Accept": "application/vnd.github+json",
+               "X-GitHub-Api-Version": "2022-11-28"}
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    url = f"https://api.github.com/repos/{OWN_REPO}/issues?state=all&per_page=100"
+    items = []
+    while url:
+        with urlopen(Request(url, headers=headers), timeout=60) as r:
+            batch = json.loads(r.read().decode("utf-8"))
+            link = r.headers.get("Link") or ""
+        items += [{"number": i["number"], "title": i["title"], "state": i["state"],
+                   "url": i["html_url"], "is_pr": "pull_request" in i} for i in batch]
+        m = re.search(r'<([^>]+)>;\s*rel="next"', link)
+        url = m.group(1) if m else None
+    return items
 
 
-def cve_issues(rows: list[dict], by_id: dict) -> list[dict]:
-    """One issue draft per (GAP finding, linked CVE), whatever the CVE's state."""
-    drafts = []
+def upstream_repo(r: dict, rec: dict) -> str:
+    """The repo with the most maintainer activity (the likely upstream), not
+    whichever repo sorts first alphabetically."""
+    counts = defaultdict(int)
+    for h in rec["human"]:
+        counts[h["repo"]] += 1
+    return max(counts, key=counts.get) if counts else r["repos"].split()[0]
+
+
+ENTRY_KEYS = ("cve", "ghsa", "date", "vendor", "product", "cvss", "credit", "status",
+              "cve_link", "ghsa_link", "ledger_link", "notes", "auto_discovered")
+
+
+def find_advisory(ghsa_id: str, repos: list[str]) -> dict | None:
+    from scan_ghsas import fetch_repo_advisory
+    from scan_ledger import fetch_global_advisory
+    adv = fetch_global_advisory(ghsa_id)
+    if adv:
+        return adv
+    for repo in repos[:3]:
+        adv = fetch_repo_advisory(repo, ghsa_id)
+        if adv:
+            return adv
+        time.sleep(0.5)
+    return None
+
+
+def candidates(rows: list[dict], by_id: dict, ledger: dict) -> tuple[list[dict], list[str]]:
+    """One candidate record per GAP finding, the way the other scanners build
+    them: from the public GHSA when there is one (GHSAs are tracked even
+    without a CVE), otherwise one per linked CVE from MITRE (reserved CVEs get
+    a stub that recheck_reserved.py fills in once published).
+    Returns (candidates, notes about GAP findings that can't be recorded)."""
+    from scan_cves import extract_summary
+    from scan_ghsas import extract_ghsa_summary
+    from scan_ledger import ledger_link_for
+    from recheck_reserved import fetch_record
+
+    out, skipped = [], []
     for r in rows:
-        if r["class"] != "GAP" or not r["cve_ids"]:
+        if r["class"] != "GAP":
             continue
-        for cve in r["cve_ids"].split():
-            state, _ = mitre_info(cve)
-            rec = by_id[r["ant_id"]]
-            links = [h["url"] for h in rec["human"]][:10]
-            # Name the repo with the most maintainer activity (the likely
-            # upstream), not whichever repo sorts first alphabetically.
-            counts = defaultdict(int)
-            for h in rec["human"]:
-                counts[h["repo"]] += 1
-            all_repos = r["repos"].split()
-            repo = max(counts, key=counts.get) if counts else all_repos[0]
-            shown = ", ".join(all_repos[:5]) + (
-                f" and {len(all_repos) - 5} more" if len(all_repos) > 5 else "")
-            title = f"[ant-github] {cve} ({state.lower()}) — {r['ant_id']} in {repo}"
-            body = "\n".join([
-                f"An Anthropic finding id was seen on GitHub next to a CVE "
-                f"that this tracker doesn't have yet.",
-                "",
-                f"- **CVE:** [{cve}](https://www.cve.org/CVERecord?id={cve}) "
-                f"({state} at MITRE as of {dt.date.today()})",
-                f"- **Finding:** {r['ant_id']}",
-                f"- **Upstream (most maintainer activity):** {repo}",
-                f"- **Seen in {len(all_repos)} repo(s):** {shown}",
-                f"- **GHSA(s) quoted:** {r['ghsa_ids'] or 'none'}",
-                f"- **First seen:** {r['first_seen']}",
-                "",
-                "**Where it was seen:**",
-                *[f"- {u}" for u in links],
-                "",
-                "Add it to `cves/` if the CVE is this finding's (as a reserved entry if it "
-                "isn't published yet). Close this issue if the CVE is only referenced, "
-                "e.g. an older, similar bug the finding is a variant or regression of.",
-                "",
-                "_Surfaced by `.github/scripts/report_ant_github.py`._",
-            ])
-            drafts.append({"cve": cve, "ant": r["ant_id"], "title": title, "body": body})
-    return drafts
+        ant, rec = r["ant_id"], by_id[r["ant_id"]]
+        cves, ghsas = r["cve_ids"].split(), r["ghsa_ids"].split()
+        repo = upstream_repo(r, rec)
+        links = [h["url"] for h in rec["human"]][:10]
+        extra = {"ledger_link": ledger_link_for(ant) if ant in ledger else None,
+                 "notes": f"Anthropic finding {ant}, seen on GitHub"
+                          + (f": {links[0]}" if links else f" in {repo}")}
+
+        # 1) a public GHSA. Prefer the advisory for the CVE quoted alongside.
+        # Global database first, then a published repository advisory in the
+        # upstream / other repos where maintainers discussed the finding.
+        repos = [repo] + [x for x in dict.fromkeys(h["repo"] for h in rec["human"]) if x != repo]
+        advisories = [a for a in (find_advisory(g, repos) for g in ghsas)
+                      if a and not a.get("withdrawn_at")]
+        advisories.sort(key=lambda a: a.get("cve_id") not in cves)
+        if advisories:
+            adv = advisories[0]
+            e = extract_ghsa_summary(adv)
+            e.update(extra)
+            if adv.get("_repo_url"):  # repository advisory only: link its page
+                e["ghsa_link"] = adv["_repo_url"]
+            ident = e["cve"] or e["ghsa"]
+            label = f"{e['cve']} (via {e['ghsa']})" if e["cve"] else f"{e['ghsa']} - no CVE yet"
+            out.append({"ant": ant, "ids": [i for i in (e["cve"], e["ghsa"]) if i],
+                        "entry": {k: e.get(k) for k in ENTRY_KEYS}, "repo": repo,
+                        "links": links, "title": f"[candidate] {label} — {ant} in {repo}",
+                        "description": adv.get("description") or adv.get("summary") or "",
+                        "source": e["ghsa_link"],
+                        "ident": ident})
+            continue
+
+        # 2) no public GHSA: one record per linked CVE.
+        if not cves:
+            skipped.append(f"{ant}: GHSA {' '.join(ghsas)} not published (global DB or {repo})")
+            continue
+        for cve in cves:
+            record = fetch_record(cve)
+            if record:
+                if (record.get("cveMetadata") or {}).get("state") == "REJECTED":
+                    skipped.append(f"{ant}: {cve} rejected")
+                    continue
+                e = extract_summary(record)
+                desc = e.get("description") or ""
+            else:  # reserved: MITRE only serves published records
+                owner, _, name = repo.partition("/")
+                e = {"cve": cve, "ghsa": None, "date": r["first_seen"] or None,
+                     "vendor": owner, "product": name, "cvss": None, "credit": "",
+                     "status": "reserved",
+                     "cve_link": f"https://www.cve.org/CVERecord?id={cve}",
+                     "ghsa_link": None, "auto_discovered": True}
+                desc = "_Reserved: no published record yet._"
+            e.update(extra)
+            state = e["status"]
+            out.append({"ant": ant, "ids": [cve], "entry": {k: e.get(k) for k in ENTRY_KEYS},
+                        "repo": repo, "links": links,
+                        "title": f"[candidate] {cve} ({state}) — {ant} in {repo}",
+                        "description": desc,
+                        "source": f"https://www.cve.org/CVERecord?id={cve}", "ident": cve})
+    return out, skipped
+
+
+def render_body(c: dict) -> str:
+    e = c["entry"]
+    cvss = f"{e['cvss']:.1f}" if e.get("cvss") is not None else "(none)"
+    return "\n".join([
+        f"## Auto-detected (via GitHub issues/PRs): {c['ident']}",
+        "",
+        f"Anthropic finding id **{c['ant']}** was quoted on GitHub next to this "
+        f"advisory. This PR adds `cves/{c['ident']}.yaml`; `README.md` and the "
+        "`cves.yaml` aggregate regenerate on merge.",
+        "",
+        f"**CVE:** {e.get('cve') or '(none yet)'}",
+        f"**GHSA:** {e.get('ghsa') or '(none)'}",
+        f"**Package:** {e.get('vendor') or '?'} / {e.get('product') or '?'}",
+        f"**Date:** {e.get('date') or 'Unknown'}",
+        f"**CVSS:** {cvss}",
+        f"**Status:** {e.get('status')}",
+        f"**Upstream (most maintainer activity):** {c['repo']}",
+        "",
+        "### Where the finding id was seen",
+        *([f"- {u}" for u in c["links"]] or ["- (only in bot dependency-bump PRs)"]),
+        "",
+        "### Credits field",
+        "```",
+        e.get("credit") or "(empty: the attribution is the ANT id on GitHub)",
+        "```",
+        "",
+        "### Description",
+        c["description"] or "_no description_",
+        "",
+        "### Links",
+        f"- {c['source']}",
+        *([f"- Ledger: {e['ledger_link']}"] if e.get("ledger_link") else []),
+        "",
+        "---",
+        "**To accept:** merge this PR.",
+        "**To reject:** close it (e.g. the CVE/GHSA is only referenced, not this "
+        "finding's). A closed PR is never re-proposed.",
+        "**To tweak:** edit the YAML on this branch before merging.",
+        "",
+        "_Surfaced automatically by `.github/scripts/report_ant_github.py`._",
+    ])
+
+
+def open_candidate_pr(c: dict) -> bool:
+    from scan_cves import cve_file_path, run, write_cve_entry
+    from scan_ghsas import open_pr, reset_to_base
+
+    branch = f"auto-ant/{c['ident'].lower()}"
+    base = run(["git", "rev-parse", "--abbrev-ref", "HEAD"]).stdout.strip()
+    try:
+        run(["git", "fetch", "origin", base], check=False)
+        run(["git", "branch", "-D", branch], check=False)
+        run(["git", "checkout", "-b", branch])
+        if cve_file_path(c["ident"]).exists():
+            print(f"  {c['ident']} already in cves/; skipping")
+            return False
+        path = write_cve_entry(c["entry"])
+        run(["git", "add", str(path)])
+        run(["git", "commit", "-m", f"auto: add {c['ident']} ({c['ant']}, seen on GitHub)"])
+        return open_pr(branch, c["title"], render_body(c), OWN_REPO, base)
+    finally:
+        reset_to_base(base)
+
+
+def close_stale_issues(items: list[dict], token: str, create: bool) -> None:
+    """Close open [ant-github] issues (the old issue-based flow) once their
+    CVE/GHSA has a record or a candidate PR."""
+    prs = [i for i in items if i["is_pr"]]
+    for it in items:
+        if it["is_pr"] or it["state"] != "open" or not it["title"].startswith("[ant-github]"):
+            continue
+        ids = CVE_RE.findall(it["title"]) + GHSA_RE.findall(it["title"])
+        tracked = next((i for i in ids if Path(f"cves/{i}.yaml").exists()), None)
+        pr = next((p for p in prs for i in ids if i in p["title"]), None)
+        if tracked:
+            msg = f"`{tracked}` is tracked in `cves/{tracked}.yaml`. Closing."
+        elif pr:
+            msg = f"Superseded by candidate PR {pr['url']}. Closing."
+        else:
+            continue
+        if not create:
+            print(f"  [dry run] would close #{it['number']}: {msg}")
+            continue
+        gh_api("POST", f"/repos/{OWN_REPO}/issues/{it['number']}/comments", token, {"body": msg})
+        gh_api("PATCH", f"/repos/{OWN_REPO}/issues/{it['number']}", token,
+               {"state": "closed", "state_reason": "completed"})
+        print(f"  closed #{it['number']}: {msg}")
+
 
 # ---------- main ----------
 
@@ -299,12 +456,12 @@ def main() -> int:
     ap.add_argument("--until", default=dt.date.today().isoformat(),
                     help="last creation date to search, inclusive (default today)")
     ap.add_argument("--out", default="ant_github_report", help="output directory")
-    ap.add_argument("--issues", action="store_true",
-                    help="draft one issue in this repo per GAP finding with a linked CVE, "
-                         "any state (dry run: prints only)")
+    ap.add_argument("--prs", "--issues", dest="prs", action="store_true",
+                    help="propose one candidate record PR per GAP finding (public GHSA, "
+                         "else each linked CVE); dry run: prints only")
     ap.add_argument("--create", action="store_true",
-                    help="with --issues: actually open the issues (token needs "
-                         "Issues: read/write on this repo)")
+                    help="with --prs: actually open the PRs (needs gh, git push access, "
+                         "and a clean working tree)")
     ap.add_argument("--reuse", action="store_true",
                     help="skip searching; rebuild the report from <out>/hits.json")
     args = ap.parse_args()
@@ -452,31 +609,43 @@ def main() -> int:
         lines.append("")
     (out / "report.md").write_text("\n".join(lines), encoding="utf-8")
 
-    if args.issues:
-        print("\nChecking linked CVEs at MITRE ...")
-        drafts = cve_issues(rows, by_id)
-        # Issues are read/created with GITHUB_TOKEN (in Actions: the workflow
-        # token with issues: write); fall back to the search token locally.
-        issue_token = (os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
-                       or os.environ.get("SEARCH_TOKEN"))
-        existing = existing_issue_titles(issue_token)
-        for d in drafts:
-            if any(d["cve"] in t and d["ant"] in t for t in existing):
-                print(f"  skip {d['cve']} / {d['ant']}: issue already exists")
+    if args.prs:
+        os.chdir(repo_root)  # helpers use repo-relative paths (cves/, state/)
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        # Read/write this repo with GITHUB_TOKEN (in Actions: the workflow
+        # token); fall back to the search token locally.
+        token = (os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+                 or os.environ.get("SEARCH_TOKEN"))
+        if args.create:
+            if not token:
+                print("--create needs GITHUB_TOKEN", file=sys.stderr)
+                return 1
+            if subprocess.run(["git", "status", "--porcelain"], capture_output=True,
+                              text=True).stdout.strip():
+                print("--create resets the working tree between PRs; "
+                      "commit or stash local changes first", file=sys.stderr)
+                return 1
+        print("\nBuilding candidate records for GAP findings ...")
+        cands, skipped = candidates(rows, by_id, ledger)
+        items = repo_items(token)
+        opened = 0
+        for c in cands:
+            prior = next((i for i in items if i["is_pr"] and any(x in i["title"] for x in c["ids"])), None)
+            if prior:
+                print(f"  skip {c['ident']} / {c['ant']}: PR #{prior['number']} ({prior['state']}) exists")
                 continue
-            if args.create:
-                if not issue_token:
-                    print("  --create needs GITHUB_TOKEN with Issues: read/write", file=sys.stderr)
-                    break
-                res = gh_api("POST", f"/repos/{OWN_REPO}/issues", issue_token,
-                             {"title": d["title"], "body": d["body"]})
-                print(f"  opened {res['html_url']}")
-                existing.append(d["title"])
-            else:
-                print(f"\n  [dry run] would open: {d['title']}\n" +
-                      "\n".join("    " + ln for ln in d["body"].splitlines()))
-        if not drafts:
-            print("  no GAP findings with a linked CVE")
+            if not args.create:
+                print(f"  [dry run] would open PR: {c['title']}")
+                continue
+            if open_candidate_pr(c):
+                opened += 1
+                items.append({"number": 0, "title": c["title"], "state": "open",
+                              "url": f"(new PR for {c['ident']})", "is_pr": True})
+        for note in skipped:
+            print(f"  can't record yet: {note}")
+        print(f"  {len(cands)} candidate(s), {opened} PR(s) opened, {len(skipped)} not recordable yet")
+        print("\nOld [ant-github] issues:")
+        close_stale_issues(items, token, args.create)
 
     print(f"\nDone in {s.requests} search request(s).")
     print("\n".join(lines[2:9]))
