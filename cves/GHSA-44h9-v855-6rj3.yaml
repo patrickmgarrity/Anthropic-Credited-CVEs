@@ -7,7 +7,7 @@ cvss: null
 credit: Anthropic
 status: published
 cve_link: null
-ghsa_link: null
+ghsa_link: https://github.com/CESNET/libyang/security/advisories/GHSA-44h9-v855-6rj3
 ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-573F8CSS
 notes: null
 auto_discovered: true
