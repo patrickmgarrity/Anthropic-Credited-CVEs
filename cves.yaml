@@ -37,6 +37,46 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-150604
+  ghsa: null
+  date: '2026-12-12'
+  vendor: nvm-sh
+  product: nvm
+  cvss: 4.1
+  credit: >-
+    Anthropic's OSS Scanner, as vulnerability ANT-2026-WJUJDPM2 | OsamaEid65 (https://github.com/OsamaEid65)
+    | Jordan Harband (https://github.com/ljharb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-150604
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-150603
+  ghsa: null
+  date: '2026-12-12'
+  vendor: nvm-sh
+  product: nvm
+  cvss: 7.5
+  credit: >-
+    Anthropic's OSS Scanner, as vulnerability ANT-2026-XUXR5LQ4 | Jordan Harband (https://github.com/ljharb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-150603
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-150602
+  ghsa: null
+  date: '2026-12-12'
+  vendor: nvm-sh
+  product: nvm
+  cvss: 7.1
+  credit: >-
+    Anthropic's OSS Scanner, as vulnerability ANT-2026-ZF4UWQNS | Jordan Harband (https://github.com/ljharb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-150602
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-140264
   ghsa: null
   date: '2026-12-10'
