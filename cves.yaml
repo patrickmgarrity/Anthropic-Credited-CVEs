@@ -1,3 +1,29 @@
+- cve: CVE-2026-150608
+  ghsa: null
+  date: '2026-12-12'
+  vendor: nvm-sh
+  product: nvm
+  cvss: 7.1
+  credit: >-
+    Anthropic's OSS Scanner, as vulnerability ANT-2026-QQHSENI8 | Jordan Harband (https://github.com/ljharb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-150608
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-150607
+  ghsa: null
+  date: '2026-12-12'
+  vendor: nvm-sh
+  product: nvm
+  cvss: 1.8
+  credit: >-
+    Anthropic's OSS Scanner, as vulnerability ANT-2026-B4Q5F9JP | Jordan Harband (https://github.com/ljharb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-150607
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-140264
   ghsa: null
   date: '2026-12-10'
