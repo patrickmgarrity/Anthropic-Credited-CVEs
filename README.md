@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 585**
+**CVEs: 586**
 
 **GHSAs w/o CVE: 17**
 
@@ -60,6 +60,7 @@ This project is maintained on a best effort basis.
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [CVE-2026-150608](https://www.cve.org/CVERecord?id=CVE-2026-150608) | 2026-12-12 | nvm-sh | nvm | 7.1 |  |  | Anthropic's OSS Scanner, as vulnerability ANT-2026-QQHSENI8 \| Jordan Harband (https://github.com/ljharb) |
 | [CVE-2026-150607](https://www.cve.org/CVERecord?id=CVE-2026-150607) | 2026-12-12 | nvm-sh | nvm | 1.8 |  |  | Anthropic's OSS Scanner, as vulnerability ANT-2026-B4Q5F9JP \| Jordan Harband (https://github.com/ljharb) |
+| [CVE-2026-150605](https://www.cve.org/CVERecord?id=CVE-2026-150605) | 2026-12-12 | nvm-sh | nvm | 4.4 |  |  | Anthropic's OSS Scanner, as vulnerability ANT-2026-EXZRTATX \| Jordan Harband (https://github.com/ljharb) |
 | [CVE-2026-140264](https://www.cve.org/CVERecord?id=CVE-2026-140264) | 2026-12-10 | CISA | Malcolm | 7.5 |  |  | Found by Anthropic using Claude to study the security of open-source software, and validated by Ada Logics. |
 | [CVE-2026-140180](https://www.cve.org/CVERecord?id=CVE-2026-140180) | 2026-12-10 | CISA | Malcolm | 8.1 |  |  | Found by Anthropic using Claude to study the security of open-source software, and validated by Ada Logics. |
 | [CVE-2026-116611](https://www.cve.org/CVERecord?id=CVE-2026-116611) | 2026-12-10 | Red Hat | Red Hat Enterprise Linux 10 | 5.4 |  |  | Upstream acknowledges Ada Logics (Ada Logics) and Claude (Anthropic) as the original reporters. |

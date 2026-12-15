@@ -24,6 +24,19 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-150605
+  ghsa: null
+  date: '2026-12-12'
+  vendor: nvm-sh
+  product: nvm
+  cvss: 4.4
+  credit: >-
+    Anthropic's OSS Scanner, as vulnerability ANT-2026-EXZRTATX | Jordan Harband (https://github.com/ljharb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-150605
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-140264
   ghsa: null
   date: '2026-12-10'
