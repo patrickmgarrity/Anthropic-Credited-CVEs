@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 589**
+**CVEs: 590**
 
 **GHSAs w/o CVE: 17**
 
@@ -64,6 +64,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-150604](https://www.cve.org/CVERecord?id=CVE-2026-150604) | 2026-12-12 | nvm-sh | nvm | 4.1 |  |  | Anthropic's OSS Scanner, as vulnerability ANT-2026-WJUJDPM2 \| OsamaEid65 (https://github.com/OsamaEid65) \| Jordan Harband (https://github.com/ljharb) |
 | [CVE-2026-150603](https://www.cve.org/CVERecord?id=CVE-2026-150603) | 2026-12-12 | nvm-sh | nvm | 7.5 |  |  | Anthropic's OSS Scanner, as vulnerability ANT-2026-XUXR5LQ4 \| Jordan Harband (https://github.com/ljharb) |
 | [CVE-2026-150602](https://www.cve.org/CVERecord?id=CVE-2026-150602) | 2026-12-12 | nvm-sh | nvm | 7.1 |  |  | Anthropic's OSS Scanner, as vulnerability ANT-2026-ZF4UWQNS \| Jordan Harband (https://github.com/ljharb) |
+| [CVE-2026-150601](https://www.cve.org/CVERecord?id=CVE-2026-150601) | 2026-12-12 | nvm-sh | nvm | 4.1 |  |  | Anthropic's OSS Scanner, as vulnerability ANT-2026-MNDN98RD \| Jordan Harband (https://github.com/ljharb) |
 | [CVE-2026-140264](https://www.cve.org/CVERecord?id=CVE-2026-140264) | 2026-12-10 | CISA | Malcolm | 7.5 |  |  | Found by Anthropic using Claude to study the security of open-source software, and validated by Ada Logics. |
 | [CVE-2026-140180](https://www.cve.org/CVERecord?id=CVE-2026-140180) | 2026-12-10 | CISA | Malcolm | 8.1 |  |  | Found by Anthropic using Claude to study the security of open-source software, and validated by Ada Logics. |
 | [CVE-2026-116611](https://www.cve.org/CVERecord?id=CVE-2026-116611) | 2026-12-10 | Red Hat | Red Hat Enterprise Linux 10 | 5.4 |  |  | Upstream acknowledges Ada Logics (Ada Logics) and Claude (Anthropic) as the original reporters. |
