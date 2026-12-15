@@ -73,7 +73,14 @@ UA = "anthropic-cve-tracker-local-report"
 
 class Searcher:
     def __init__(self) -> None:
-        self.token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+        # Search with SEARCH_TOKEN when set: a personal token. In Actions the
+        # built-in GITHUB_TOKEN returns far fewer cross-repo search results
+        # (and is:pr / is:issue appeared to return the same items), so it's
+        # only used for search as a fallback.
+        self.token = (os.environ.get("SEARCH_TOKEN") or os.environ.get("GITHUB_TOKEN")
+                      or os.environ.get("GH_TOKEN"))
+        self.source = ("SEARCH_TOKEN" if os.environ.get("SEARCH_TOKEN")
+                       else "GITHUB_TOKEN" if self.token else "anonymous")
         self.interval = 2.1 if self.token else 6.2  # 30/min vs 10/min
         self.last = 0.0
         self.requests = 0
@@ -314,7 +321,7 @@ def main() -> int:
         day = stop  # skip the search loop
     else:
         print(f"Searching {args.since}..{args.until} "
-              f"({'token' if s.token else 'anonymous, slower'})")
+              f"(search auth: {s.source})")
     day = stop if args.reuse else start
     while day < stop:
         nxt = min(day + dt.timedelta(days=1), stop)
@@ -448,16 +455,20 @@ def main() -> int:
     if args.issues:
         print("\nChecking linked CVEs at MITRE ...")
         drafts = cve_issues(rows, by_id)
-        existing = existing_issue_titles(s.token)
+        # Issues are read/created with GITHUB_TOKEN (in Actions: the workflow
+        # token with issues: write); fall back to the search token locally.
+        issue_token = (os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+                       or os.environ.get("SEARCH_TOKEN"))
+        existing = existing_issue_titles(issue_token)
         for d in drafts:
             if any(d["cve"] in t and d["ant"] in t for t in existing):
                 print(f"  skip {d['cve']} / {d['ant']}: issue already exists")
                 continue
             if args.create:
-                if not s.token:
+                if not issue_token:
                     print("  --create needs GITHUB_TOKEN with Issues: read/write", file=sys.stderr)
                     break
-                res = gh_api("POST", f"/repos/{OWN_REPO}/issues", s.token,
+                res = gh_api("POST", f"/repos/{OWN_REPO}/issues", issue_token,
                              {"title": d["title"], "body": d["body"]})
                 print(f"  opened {res['html_url']}")
                 existing.append(d["title"])

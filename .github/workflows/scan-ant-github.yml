@@ -43,14 +43,18 @@ jobs:
 
       - name: Search GitHub and open issues for findings with a CVE
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}          # read/open issues in this repo
+          SEARCH_TOKEN: ${{ secrets.ANT_SEARCH_TOKEN }}      # personal token for GitHub-wide search
           SINCE_INPUT: ${{ inputs.since }}
           DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
         run: |
           since="${SINCE_INPUT:-$(date -u -d '2 days ago' +%F)}"
           create="--create"
           [[ -n "$DRY_RUN" ]] && create=""
-          python .github/scripts/report_ant_github.py \
+          if [[ -z "$SEARCH_TOKEN" ]]; then
+            echo "::warning::ANT_SEARCH_TOKEN secret not set; searching with GITHUB_TOKEN returns far fewer results"
+          fi
+          python -u .github/scripts/report_ant_github.py \
             --since "$since" --issues $create --out "$RUNNER_TEMP/ant_report"
 
       - name: Upload report
