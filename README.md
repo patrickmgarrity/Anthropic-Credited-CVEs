@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 591**
+**CVEs: 592**
 
 **GHSAs w/o CVE: 17**
 
@@ -130,6 +130,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-133638](https://www.cve.org/CVERecord?id=CVE-2026-133638) | 2026-11-30 | Apache Software Foundation | Apache Struts | 8.8 |  |  | Adam Korczynski of Ada Logics, for Anthropic |
 | [CVE-2026-133637](https://www.cve.org/CVERecord?id=CVE-2026-133637) | 2026-11-30 | Apache Software Foundation | Apache Struts | 8.8 |  | ✅ | Adam Korczynski of Ada Logics, for Anthropic |
 | [CVE-2026-100019](https://www.cve.org/CVERecord?id=CVE-2026-100019) | 2026-11-30 | Linux | Linux |  |  |  |  |
+| [CVE-2026-132165](https://www.cve.org/CVERecord?id=CVE-2026-132165) | 2026-11-26 | Drupal | Drupal core | 8.1 |  |  | Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-GMRPK0BU \| Tyler Nighswander (tylerni7-ant) SA-CORE-2026-017 (https://www.drupal.org/sa-core-2026-017), installer reinstall -> site takeover / RCE. Exploited in the wild; in CISA KEV 2026-11-24. |
 | [CVE-2026-129394](https://www.cve.org/CVERecord?id=CVE-2026-129394) | 2026-11-24 | Joomla! Project | Joomla! CMS | 7.0 |  |  | Aria Akhavan \| Ada Logics in collaboration with Anthropic |
 | [CVE-2026-129381](https://www.cve.org/CVERecord?id=CVE-2026-129381) | 2026-11-24 | Joomla! Project | Joomla! CMS | 7.4 |  |  | Ada Logics in collaboration with Anthropic |
 | [CVE-2026-129380](https://www.cve.org/CVERecord?id=CVE-2026-129380) | 2026-11-24 | Joomla! Project | Joomla! CMS | 8.2 |  |  | Aria Akhavan \| thb2601 \| Ada Logics in collaboration with Anthropic \| VulnCheck for Alex Williams (Pellera Technologies) |
