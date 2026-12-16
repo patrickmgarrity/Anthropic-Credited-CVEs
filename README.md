@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 592**
+**CVEs: 593**
 
 **GHSAs w/o CVE: 17**
 
@@ -58,6 +58,7 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | Ledger | vcKEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [CVE-2026-136450](https://www.cve.org/CVERecord?id=CVE-2026-136450) | 2026-12-15 | Apache Software Foundation | Apache Tomcat |  |  |  | Calif.io in collaboration with Anthropic |
 | [CVE-2026-150608](https://www.cve.org/CVERecord?id=CVE-2026-150608) | 2026-12-12 | nvm-sh | nvm | 7.1 |  |  | Anthropic's OSS Scanner, as vulnerability ANT-2026-QQHSENI8 \| Jordan Harband (https://github.com/ljharb) |
 | [CVE-2026-150607](https://www.cve.org/CVERecord?id=CVE-2026-150607) | 2026-12-12 | nvm-sh | nvm | 1.8 |  |  | Anthropic's OSS Scanner, as vulnerability ANT-2026-B4Q5F9JP \| Jordan Harband (https://github.com/ljharb) |
 | [CVE-2026-150605](https://www.cve.org/CVERecord?id=CVE-2026-150605) | 2026-12-12 | nvm-sh | nvm | 4.4 |  |  | Anthropic's OSS Scanner, as vulnerability ANT-2026-EXZRTATX \| Jordan Harband (https://github.com/ljharb) |
@@ -69,8 +70,8 @@ This project is maintained on a best effort basis.
 | [CVE-2026-140264](https://www.cve.org/CVERecord?id=CVE-2026-140264) | 2026-12-10 | CISA | Malcolm | 7.5 |  |  | Found by Anthropic using Claude to study the security of open-source software, and validated by Ada Logics. |
 | [CVE-2026-140180](https://www.cve.org/CVERecord?id=CVE-2026-140180) | 2026-12-10 | CISA | Malcolm | 8.1 |  |  | Found by Anthropic using Claude to study the security of open-source software, and validated by Ada Logics. |
 | [CVE-2026-116611](https://www.cve.org/CVERecord?id=CVE-2026-116611) | 2026-12-10 | Red Hat | Red Hat Enterprise Linux 10 | 5.4 |  |  | Upstream acknowledges Ada Logics (Ada Logics) and Claude (Anthropic) as the original reporters. |
-| [CVE-2026-97050](https://www.cve.org/CVERecord?id=CVE-2026-97050) | 2026-12-10 | Go standard library | encoding/json |  |  |  | Anthropic and Ada Logics |
-| [CVE-2026-97048](https://www.cve.org/CVERecord?id=CVE-2026-97048) | 2026-12-10 | Go standard library | mime/multipart |  |  |  | Anthropic and Ada Logics |
+| [CVE-2026-97050](https://www.cve.org/CVERecord?id=CVE-2026-97050) | 2026-12-10 | Go standard library | encoding/json | 7.5 |  |  | Anthropic and Ada Logics |
+| [CVE-2026-97048](https://www.cve.org/CVERecord?id=CVE-2026-97048) | 2026-12-10 | Go standard library | mime/multipart | 7.5 |  |  | Anthropic and Ada Logics |
 | [CVE-2026-144283](https://www.cve.org/CVERecord?id=CVE-2026-144283) | 2026-12-09 | nodejs | node | 5.9 |  |  | Chris Rohlf in collaboration with Claude and Anthropic Research \| ShogunPanda \| aduh95 |
 | [CVE-2026-133557](https://www.cve.org/CVERecord?id=CVE-2026-133557) | 2026-12-09 | NLnet Labs | Unbound | 9.3 |  |  | Ben Morris (Anthropic) \| huhpn (Independent Security Researcher) \| OpenAI Security Research |
 | [CVE-2026-110801](https://www.cve.org/CVERecord?id=CVE-2026-110801) | 2026-12-09 | github.com | zitadel/zitadel | 9.1 |  |  | @Ibonok (reporter) \| @livio-a (remediation_reviewer) \| @IAM-marco (coordinator) \| @AdamKorcz (reporter) |
@@ -130,7 +131,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-133638](https://www.cve.org/CVERecord?id=CVE-2026-133638) | 2026-11-30 | Apache Software Foundation | Apache Struts | 8.8 |  |  | Adam Korczynski of Ada Logics, for Anthropic |
 | [CVE-2026-133637](https://www.cve.org/CVERecord?id=CVE-2026-133637) | 2026-11-30 | Apache Software Foundation | Apache Struts | 8.8 |  | ✅ | Adam Korczynski of Ada Logics, for Anthropic |
 | [CVE-2026-100019](https://www.cve.org/CVERecord?id=CVE-2026-100019) | 2026-11-30 | Linux | Linux |  |  |  |  |
-| [CVE-2026-132165](https://www.cve.org/CVERecord?id=CVE-2026-132165) | 2026-11-26 | Drupal | Drupal core | 8.1 |  |  | Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-GMRPK0BU \| Tyler Nighswander (tylerni7-ant) SA-CORE-2026-017 (https://www.drupal.org/sa-core-2026-017), installer reinstall -> site takeover / RCE. Exploited in the wild; in CISA KEV 2026-11-24. |
+| [CVE-2026-132165](https://www.cve.org/CVERecord?id=CVE-2026-132165) | 2026-11-26 | Drupal | Drupal core | 8.1 |  | ✅ | Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-GMRPK0BU \| Tyler Nighswander (tylerni7-ant) SA-CORE-2026-017 (https://www.drupal.org/sa-core-2026-017), installer reinstall -> site takeover / RCE. Exploited in the wild; in CISA KEV 2026-11-24. |
 | [CVE-2026-129394](https://www.cve.org/CVERecord?id=CVE-2026-129394) | 2026-11-24 | Joomla! Project | Joomla! CMS | 7.0 |  |  | Aria Akhavan \| Ada Logics in collaboration with Anthropic |
 | [CVE-2026-129381](https://www.cve.org/CVERecord?id=CVE-2026-129381) | 2026-11-24 | Joomla! Project | Joomla! CMS | 7.4 |  |  | Ada Logics in collaboration with Anthropic |
 | [CVE-2026-129380](https://www.cve.org/CVERecord?id=CVE-2026-129380) | 2026-11-24 | Joomla! Project | Joomla! CMS | 8.2 |  |  | Aria Akhavan \| thb2601 \| Ada Logics in collaboration with Anthropic \| VulnCheck for Alex Williams (Pellera Technologies) |
@@ -338,7 +339,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-92222](https://www.cve.org/CVERecord?id=CVE-2026-92222) | 2026-09-29 | Joomla! Project | Joomla! CMS | 8.9 |  |  | Aria Akhavan \| Calif.io in collaboration with Anthropic |
 | [CVE-2026-90915](https://www.cve.org/CVERecord?id=CVE-2026-90915) | 2026-09-29 | Joomla! Project | Joomla! CMS | 7.0 |  |  | Aria Akhavan \| Calif.io in collaboration with Anthropic |
 | [CVE-2026-19204](https://www.cve.org/CVERecord?id=CVE-2026-19204) | 2026-09-28 | jetty | jetty.project | 8.7 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-Y9CTVKPP) |  | Anthropic |
-| [GHSA-44h9-v855-6rj3](https://red.anthropic.com/2026/cvd/findings/ANT-2026-573F8CSS) | 2026-09-28 | cesnet | libyang |  | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-573F8CSS) |  | Anthropic |
+| [GHSA-44h9-v855-6rj3](https://github.com/CESNET/libyang/security/advisories/GHSA-44h9-v855-6rj3) | 2026-09-28 | cesnet | libyang |  | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-573F8CSS) |  | Anthropic |
 | [CVE-2026-94419](https://www.cve.org/CVERecord?id=CVE-2026-94419) | 2026-09-27 | wolfSSL | wolfSSL | 2.3 |  |  | Anthropic OSS program |
 | [CVE-2026-94418](https://www.cve.org/CVERecord?id=CVE-2026-94418) | 2026-09-27 | wolfSSL | wolfSSL | 2.3 |  |  | Anthropic OSS program |
 | [CVE-2026-94417](https://www.cve.org/CVERecord?id=CVE-2026-94417) | 2026-09-27 | wolfSSL | wolfSSL | 2.3 |  |  | Anthropic OSS program |
@@ -409,7 +410,7 @@ This project is maintained on a best effort basis.
 | [GHSA-mrvp-58gg-8x22](https://red.anthropic.com/2026/cvd/findings/ANT-2026-YQ12XT7Y) | 2026-08-17 |  | openbabel |  | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-YQ12XT7Y) |  | Anthropic |
 | [GHSA-rr47-5jvp-646v](https://red.anthropic.com/2026/cvd/findings/ANT-2026-YZAKBHEW) | 2026-08-17 | facebook | hermes |  | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-YZAKBHEW) |  | Anthropic |
 | [GHSA-vc62-m939-7mqr](https://red.anthropic.com/2026/cvd/findings/ANT-2026-8HYRCFKW) | 2026-08-17 |  | duckdb |  | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-8HYRCFKW) |  | Anthropic |
-| [GHSA-wfx7-g85r-q6vw](https://red.anthropic.com/2026/cvd/findings/ANT-2026-RVPC18B1) | 2026-08-17 | libgit2 | libgit2 |  | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-RVPC18B1) |  | Anthropic |
+| [GHSA-wfx7-g85r-q6vw](https://github.com/libgit2/libgit2/security/advisories/GHSA-wfx7-g85r-q6vw) | 2026-08-17 | libgit2 | libgit2 |  | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-RVPC18B1) |  | Anthropic |
 | [CVE-2026-13002](https://www.cve.org/CVERecord?id=CVE-2026-13002) | 2026-08-14 | Red Hat | Red Hat Enterprise Linux 10 | 4.4 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-QRYCJNAP) |  | Red Hat would like to thank Lennart Espe for reporting this issue. |
 | [CVE-2026-58435](https://www.cve.org/CVERecord?id=CVE-2026-58435) | 2026-08-13 | Gitea | Gitea Open Source Git Server | 5.4 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-VN61PHA0) |  | adrian-doyensec |
 | [CVE-2026-19694](https://www.cve.org/CVERecord?id=CVE-2026-19694) | 2026-08-13 | Wireshark Foundation | Wireshark | 4.7 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-EKGJXN5A) |  | Claude and Ada Logics |

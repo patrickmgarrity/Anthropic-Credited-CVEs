@@ -1,3 +1,15 @@
+- cve: CVE-2026-136450
+  ghsa: null
+  date: '2026-12-15'
+  vendor: Apache Software Foundation
+  product: Apache Tomcat
+  cvss: null
+  credit: Calif.io in collaboration with Anthropic
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-136450
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-150608
   ghsa: null
   date: '2026-12-12'
@@ -149,7 +161,7 @@
   date: '2026-12-10'
   vendor: Go standard library
   product: encoding/json
-  cvss: null
+  cvss: 7.5
   credit: Anthropic and Ada Logics
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-97050
@@ -161,7 +173,7 @@
   date: '2026-12-10'
   vendor: Go standard library
   product: mime/multipart
-  cvss: null
+  cvss: 7.5
   credit: Anthropic and Ada Logics
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-97048
@@ -896,6 +908,8 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-132165
   ghsa_link: null
+  vulncheck_kev: true
+  kev_date_added: '2026-11-21'
   notes: >-
     SA-CORE-2026-017 (https://www.drupal.org/sa-core-2026-017), installer reinstall -> site takeover /
     RCE. Exploited in the wild; in CISA KEV 2026-11-24.
@@ -1947,7 +1961,8 @@
   credit: Anthropic
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-54914
-  ghsa_link: null
+  ghsa_link: >-
+    https://github.com/wasm-micro-runtime/wasm-micro-runtime/security/advisories/GHSA-wj3p-xhqm-pffc
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-P7DSVPH6
   notes: null
   auto_discovered: true
@@ -3552,7 +3567,7 @@
   credit: Anthropic
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-19204
-  ghsa_link: null
+  ghsa_link: https://github.com/jetty/jetty.project/security/advisories/GHSA-85fq-fc5f-7j7g
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-Y9CTVKPP
   notes: null
   auto_discovered: true
@@ -3565,7 +3580,7 @@
   credit: Anthropic
   status: published
   cve_link: null
-  ghsa_link: null
+  ghsa_link: https://github.com/CESNET/libyang/security/advisories/GHSA-44h9-v855-6rj3
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-573F8CSS
   notes: null
   auto_discovered: true
@@ -4161,7 +4176,7 @@
   credit: Anthropic
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-45752
-  ghsa_link: null
+  ghsa_link: https://github.com/OISF/suricata/security/advisories/GHSA-qmc9-vqq2-8mv3
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-61Y3NTY3
   notes: null
   auto_discovered: true
@@ -4174,7 +4189,7 @@
   credit: Anthropic
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-45751
-  ghsa_link: null
+  ghsa_link: https://github.com/OISF/suricata/security/advisories/GHSA-59q6-j4w8-8pjx
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-WCSVRYAX
   notes: null
   auto_discovered: true
@@ -4314,7 +4329,7 @@
   credit: Anthropic
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-63652
-  ghsa_link: null
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-9g22-w2gr-vcmp
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-ZPF40VKS
   notes: null
   auto_discovered: true
@@ -4327,7 +4342,7 @@
   credit: Anthropic
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-63633
-  ghsa_link: null
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-72j9-356v-88xq
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-EWM7B5QP
   notes: null
   auto_discovered: true
@@ -4482,7 +4497,7 @@
   credit: Anthropic
   status: published
   cve_link: null
-  ghsa_link: null
+  ghsa_link: https://github.com/libgit2/libgit2/security/advisories/GHSA-wfx7-g85r-q6vw
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-RVPC18B1
   notes: null
   auto_discovered: true
@@ -4635,12 +4650,12 @@
   credit: Anthropic
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-73242
-  ghsa_link: null
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-vv64-95pc-vj9v
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-S1E4Y69J
   notes: null
   auto_discovered: true
 - cve: CVE-2026-73241
-  ghsa: null
+  ghsa: GHSA-rqgv-grx4-xm6x
   date: '2026-08-11'
   vendor: FreeRDP
   product: FreeRDP
@@ -4648,7 +4663,7 @@
   credit: Anthropic
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-73241
-  ghsa_link: null
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-rqgv-grx4-xm6x
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-TVG98XT0
   notes: null
   auto_discovered: true
@@ -5034,7 +5049,7 @@
   credit: DavidKorczynski
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-68579
-  ghsa_link: null
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-m37j-jcr2-8gcc
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-D5W3VWPN
   notes: null
   auto_discovered: true
@@ -5113,7 +5128,7 @@
   credit: Anthropic
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-55084
-  ghsa_link: null
+  ghsa_link: https://github.com/dhis2/dhis2-core/security/advisories/GHSA-pwmg-mvjw-4m23
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-FW0V6SAJ
   notes: null
   auto_discovered: true
@@ -5126,7 +5141,7 @@
   credit: DavidKorczynski
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-64624
-  ghsa_link: null
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-rq8f-9xjh-pr3m
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-TAV704VS
   notes: null
   auto_discovered: true
@@ -5139,7 +5154,7 @@
   credit: DavidKorczynski
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-64621
-  ghsa_link: null
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-f27x-frr8-j9hc
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-XQVPKKPB
   notes: null
   auto_discovered: true
@@ -5152,7 +5167,7 @@
   credit: DavidKorczynski
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-64620
-  ghsa_link: null
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-pjqx-v446-x7fc
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-K9VH6KBR
   notes: null
   auto_discovered: true
@@ -5165,7 +5180,7 @@
   credit: Anthropic
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-35590
-  ghsa_link: null
+  ghsa_link: https://github.com/libvips/libvips/security/advisories/GHSA-jmwm-wc68-mhwm
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-JBKARRJ7
   notes: null
   auto_discovered: true
@@ -5818,7 +5833,7 @@
     [Anthropic Advisory](https://red.anthropic.com/2026/cvd/findings/ANT-2026-P2DWB2SK)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-46349
-  ghsa_link: null
+  ghsa_link: https://github.com/mastodon/mastodon/security/advisories/GHSA-chgx-jx3p-rf73
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-P2DWB2SK
   notes: NOT IN CVE TABLE
   auto_discovered: false
@@ -5832,7 +5847,7 @@
     [Anthropic Advisory](https://red.anthropic.com/2026/cvd/findings/ANT-2026-6DSMTXZ8)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-46348
-  ghsa_link: null
+  ghsa_link: https://github.com/mastodon/mastodon/security/advisories/GHSA-crr4-7rm4-8gpw
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-6DSMTXZ8
   notes: NOT IN CVE TABLE
   auto_discovered: false
@@ -6293,7 +6308,7 @@
     [Anthropic Advisory](https://red.anthropic.com/2026/cvd/findings/ANT-2026-H97FY6C8)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-45700
-  ghsa_link: null
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-mvpx-xj7r-3p3r
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-HN9XZXJ9
   notes: NOT IN CVE TABLE
   auto_discovered: false
@@ -6320,7 +6335,7 @@
     [Anthropic Advisory](https://red.anthropic.com/2026/cvd/findings/ANT-2026-H97FY6C8)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-44420
-  ghsa_link: null
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-mpxh-8fq3-x8mh
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-H97FY6C8
   notes: NOT IN CVE TABLE
   auto_discovered: false
@@ -7194,7 +7209,7 @@
   credit: Nicholas Carlini with Claude, Anthropic
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-34580
-  ghsa_link: null
+  ghsa_link: https://github.com/randombit/botan/security/advisories/GHSA-v782-6fq4-q827
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-2FETJP49
   notes: null
   auto_discovered: false
@@ -7221,7 +7236,8 @@
     We thank Anthropic for reporting this concern to the AWS Vulnerability Disclosure Program.
   status: published
   cve_link: https://aws.amazon.com/security/security-bulletins/2026-015-aws/
-  ghsa_link: null
+  ghsa_link: >-
+    https://github.com/firecracker-microvm/firecracker/security/advisories/GHSA-776c-mpj7-jm3r
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-PQ3CNCCK
   notes: null
   auto_discovered: false
@@ -7435,7 +7451,7 @@
   credit: Anthropic
   status: reserved
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-61627
-  ghsa_link: null
+  ghsa_link: https://github.com/libass/libass/security/advisories/GHSA-pjjp-65r7-ppgm
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-9WB9SMM6
   notes: null
   auto_discovered: true
