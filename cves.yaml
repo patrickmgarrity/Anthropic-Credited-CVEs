@@ -1,3 +1,17 @@
+- cve: CVE-2026-154165
+  ghsa: null
+  date: '2026-12-16'
+  vendor: libexpat
+  product: libexpat
+  cvss: 8.8
+  credit: >-
+    Bartłomiej Dmitruk of Striga.ai | Thai Duong of Calif.io in collaboration with Anthropic | Ion Tereshenko
+    | Myagmartseren (team Kheshig) | Sebastian Pipping
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-154165
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-153407
   ghsa: null
   date: '2026-12-16'
@@ -7,6 +21,42 @@
   credit: Anthropic OSS Scanner | Nicolas Grekas
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-153407
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-152734
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/ux-live-component
+  cvss: 2.3
+  credit: Anthropic OSS Scanner | Nicolas Grekas
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-152734
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-152733
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/ux-live-component
+  cvss: 2.3
+  credit: Anthropic OSS Scanner | Hugo Alliaume
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-152733
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-152732
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/ux-icons
+  cvss: 5.3
+  credit: Anthropic OSS Scanner | Nicolas Grekas
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-152732
   ghsa_link: null
   notes: null
   auto_discovered: true
