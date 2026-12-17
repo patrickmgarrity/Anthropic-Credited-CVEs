@@ -1,3 +1,27 @@
+- cve: CVE-2026-152726
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/ux-cloudinary-image
+  cvss: 2.3
+  credit: Anthropic OSS Scanner | Nicolas Grekas
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-152726
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-152718
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/ux-toolkit
+  cvss: 1.8
+  credit: Anthropic OSS Scanner | Nicolas Grekas
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-152718
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-146979
   ghsa: null
   date: '2026-12-16'
