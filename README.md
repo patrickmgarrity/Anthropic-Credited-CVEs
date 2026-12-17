@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 620**
+**CVEs: 621**
 
 **GHSAs w/o CVE: 17**
 
@@ -80,6 +80,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-145686](https://www.cve.org/CVERecord?id=CVE-2026-145686) | 2026-12-16 | n/a | PgBouncer | 7.5 |  |  | Thanks to the Anthropic OSS program for finding and reporting this problem. |
 | [CVE-2026-145684](https://www.cve.org/CVERecord?id=CVE-2026-145684) | 2026-12-16 | n/a | PgBouncer | 8.4 |  |  | Thanks to the Anthropic OSS program for finding and reporting this problem. |
 | [CVE-2026-145683](https://www.cve.org/CVERecord?id=CVE-2026-145683) | 2026-12-16 | n/a | PgBouncer | 9.9 |  |  | Thanks to the Anthropic OSS program for finding and reporting this problem. |
+| [CVE-2026-145682](https://www.cve.org/CVERecord?id=CVE-2026-145682) | 2026-12-16 | n/a | PgBouncer | 8.8 |  |  | Thanks to the Anthropic OSS program for finding and reporting this problem. |
 | [CVE-2026-142569](https://www.cve.org/CVERecord?id=CVE-2026-142569) | 2026-12-16 | Xen | Xen |  |  |  | This issue was discovered by an automated scan run by AMD.  It was subsequently reported by Anthropic's OSS-Scanner service. |
 | [CVE-2026-142568](https://www.cve.org/CVERecord?id=CVE-2026-142568) | 2026-12-16 | Xen | Xen |  |  |  | This issue was discovered by an automated scan run by AMD.  It was subsequently reported by Anthropic's OSS-Scanner service. |
 | [CVE-2026-142567](https://www.cve.org/CVERecord?id=CVE-2026-142567) | 2026-12-16 | Xen | Xen |  |  |  | This issue was discovered by an automated scan run by AMD.  It was subsequently reported by Anthropic's OSS-Scanner service. |
