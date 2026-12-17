@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 629**
+**CVEs: 630**
 
 **GHSAs w/o CVE: 17**
 
@@ -63,6 +63,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-152734](https://www.cve.org/CVERecord?id=CVE-2026-152734) | 2026-12-16 | Symfony | symfony/ux-live-component | 2.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
 | [CVE-2026-152733](https://www.cve.org/CVERecord?id=CVE-2026-152733) | 2026-12-16 | Symfony | symfony/ux-live-component | 2.3 |  |  | Anthropic OSS Scanner \| Hugo Alliaume |
 | [CVE-2026-152732](https://www.cve.org/CVERecord?id=CVE-2026-152732) | 2026-12-16 | Symfony | symfony/ux-icons | 5.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
+| [CVE-2026-152731](https://www.cve.org/CVERecord?id=CVE-2026-152731) | 2026-12-16 | Symfony | symfony/ux-icons | 5.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
 | [CVE-2026-152726](https://www.cve.org/CVERecord?id=CVE-2026-152726) | 2026-12-16 | Symfony | symfony/ux-cloudinary-image | 2.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
 | [CVE-2026-152725](https://www.cve.org/CVERecord?id=CVE-2026-152725) | 2026-12-16 | Symfony | symfony/ux-upload | 2.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
 | [CVE-2026-152724](https://www.cve.org/CVERecord?id=CVE-2026-152724) | 2026-12-16 | Symfony | symfony/ux-upload | 2.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
