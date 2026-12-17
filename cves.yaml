@@ -166,6 +166,21 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-142569
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Xen
+  product: Xen
+  cvss: null
+  credit: >-
+    This issue was discovered by an automated scan run by AMD.  It was
+
+    subsequently reported by Anthropic's OSS-Scanner service.
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-142569
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-136450
   ghsa: null
   date: '2026-12-15'
