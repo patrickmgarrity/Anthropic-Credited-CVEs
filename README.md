@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 612**
+**CVEs: 613**
 
 **GHSAs w/o CVE: 17**
 
@@ -77,6 +77,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-142569](https://www.cve.org/CVERecord?id=CVE-2026-142569) | 2026-12-16 | Xen | Xen |  |  |  | This issue was discovered by an automated scan run by AMD.  It was subsequently reported by Anthropic's OSS-Scanner service. |
 | [CVE-2026-142567](https://www.cve.org/CVERecord?id=CVE-2026-142567) | 2026-12-16 | Xen | Xen |  |  |  | This issue was discovered by an automated scan run by AMD.  It was subsequently reported by Anthropic's OSS-Scanner service. |
 | [CVE-2026-142566](https://www.cve.org/CVERecord?id=CVE-2026-142566) | 2026-12-16 | Xen | Xen |  |  |  | This issue was discovered by an automated scan run by AMD.  It was subsequently reported by Anthropic's OSS-Scanner service. |
+| [CVE-2026-142565](https://www.cve.org/CVERecord?id=CVE-2026-142565) | 2026-12-16 | Xen | Xen |  |  |  | This issue was discovered by an automated scan run by AMD.  It was subsequently reported by Anthropic's OSS-Scanner service. |
 | [CVE-2026-136450](https://www.cve.org/CVERecord?id=CVE-2026-136450) | 2026-12-15 | Apache Software Foundation | Apache Tomcat | 7.5 |  |  | Calif.io in collaboration with Anthropic |
 | [CVE-2026-150608](https://www.cve.org/CVERecord?id=CVE-2026-150608) | 2026-12-12 | nvm-sh | nvm | 7.1 |  |  | Anthropic's OSS Scanner, as vulnerability ANT-2026-QQHSENI8 \| Jordan Harband (https://github.com/ljharb) |
 | [CVE-2026-150607](https://www.cve.org/CVERecord?id=CVE-2026-150607) | 2026-12-12 | nvm-sh | nvm | 1.8 |  |  | Anthropic's OSS Scanner, as vulnerability ANT-2026-B4Q5F9JP \| Jordan Harband (https://github.com/ljharb) |
