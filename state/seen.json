@@ -1,7 +1,7 @@
 {
   "ghsa_retry_ids": [],
   "last_fetch_timestamp": "2026-12-15T23:03:02.586Z",
-  "last_ghsa_modified": "2026-12-16T15:32:46Z",
+  "last_ghsa_modified": "2026-12-16T23:08:06Z",
   "seen_cve_ids": [
     "CVE-2019-12384",
     "CVE-2025-37947",
