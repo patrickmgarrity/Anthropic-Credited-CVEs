@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 616**
+**CVEs: 618**
 
 **GHSAs w/o CVE: 17**
 
@@ -72,12 +72,14 @@ This project is maintained on a best effort basis.
 | [CVE-2026-152709](https://www.cve.org/CVERecord?id=CVE-2026-152709) | 2026-12-16 | Symfony | symfony/ux-live-component | 6.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
 | [CVE-2026-152708](https://www.cve.org/CVERecord?id=CVE-2026-152708) | 2026-12-16 | Symfony | symfony/ux-live-component | 2.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
 | [CVE-2026-152707](https://www.cve.org/CVERecord?id=CVE-2026-152707) | 2026-12-16 | Symfony | symfony/ux-autocomplete | 6.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
+| [CVE-2026-151746](https://www.cve.org/CVERecord?id=CVE-2026-151746) | 2026-12-16 | Symfony | symfony/json-path | 6.3 |  |  | Anthropic OSS Scanner \| Alexandre Daubois |
 | [CVE-2026-146979](https://www.cve.org/CVERecord?id=CVE-2026-146979) | 2026-12-16 | Symfony | symfony/html-sanitizer | 2.3 |  |  | Anthropic OSS Scanner \| Hugo Alliaume \| Nicolas Grekas |
 | [CVE-2026-145687](https://www.cve.org/CVERecord?id=CVE-2026-145687) | 2026-12-16 | n/a | PgBouncer | 5.9 |  |  | Thanks to the Anthropic OSS program for finding and reporting this problem. |
 | [CVE-2026-145686](https://www.cve.org/CVERecord?id=CVE-2026-145686) | 2026-12-16 | n/a | PgBouncer | 7.5 |  |  | Thanks to the Anthropic OSS program for finding and reporting this problem. |
 | [CVE-2026-145684](https://www.cve.org/CVERecord?id=CVE-2026-145684) | 2026-12-16 | n/a | PgBouncer | 8.4 |  |  | Thanks to the Anthropic OSS program for finding and reporting this problem. |
 | [CVE-2026-145683](https://www.cve.org/CVERecord?id=CVE-2026-145683) | 2026-12-16 | n/a | PgBouncer | 9.9 |  |  | Thanks to the Anthropic OSS program for finding and reporting this problem. |
 | [CVE-2026-142569](https://www.cve.org/CVERecord?id=CVE-2026-142569) | 2026-12-16 | Xen | Xen |  |  |  | This issue was discovered by an automated scan run by AMD.  It was subsequently reported by Anthropic's OSS-Scanner service. |
+| [CVE-2026-142568](https://www.cve.org/CVERecord?id=CVE-2026-142568) | 2026-12-16 | Xen | Xen |  |  |  | This issue was discovered by an automated scan run by AMD.  It was subsequently reported by Anthropic's OSS-Scanner service. |
 | [CVE-2026-142567](https://www.cve.org/CVERecord?id=CVE-2026-142567) | 2026-12-16 | Xen | Xen |  |  |  | This issue was discovered by an automated scan run by AMD.  It was subsequently reported by Anthropic's OSS-Scanner service. |
 | [CVE-2026-142566](https://www.cve.org/CVERecord?id=CVE-2026-142566) | 2026-12-16 | Xen | Xen |  |  |  | This issue was discovered by an automated scan run by AMD.  It was subsequently reported by Anthropic's OSS-Scanner service. |
 | [CVE-2026-142565](https://www.cve.org/CVERecord?id=CVE-2026-142565) | 2026-12-16 | Xen | Xen |  |  |  | This issue was discovered by an automated scan run by AMD.  It was subsequently reported by Anthropic's OSS-Scanner service. |
