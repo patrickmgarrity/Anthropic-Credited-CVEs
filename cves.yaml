@@ -720,6 +720,150 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-149625
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/http-client
+  cvss: 6.3
+  credit: Anthropic OSS Scanner | Simon André | graystack
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-149625
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-149624
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/http-client
+  cvss: 6.3
+  credit: Anthropic OSS Scanner | Simon André
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-149624
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-149623
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/http-kernel
+  cvss: 6.3
+  credit: Anthropic OSS Scanner | Johannes Wachter
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-149623
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-149622
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/http-foundation
+  cvss: 6.3
+  credit: Anthropic OSS Scanner | Mathias Arlaud
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-149622
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-149621
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/framework-bundle
+  cvss: 2.3
+  credit: Anthropic OSS Scanner | Tugdual Saunier
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-149621
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-149620
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/routing
+  cvss: 6.3
+  credit: Anthropic OSS Scanner | Tugdual Saunier
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-149620
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-149619
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/routing
+  cvss: 6.3
+  credit: Anthropic OSS Scanner | Tugdual Saunier
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-149619
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-149618
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/http-kernel
+  cvss: 6.3
+  credit: Anthropic OSS Scanner | Johannes Wachter
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-149618
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-149617
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/http-kernel
+  cvss: 8.2
+  credit: Anthropic OSS Scanner | Johannes Wachter | Nicolas Grekas
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-149617
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-149616
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/form
+  cvss: 2.1
+  credit: Anthropic OSS Scanner | Mathias Arlaud
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-149616
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-149615
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/serializer
+  cvss: 6.3
+  credit: Anthropic OSS Scanner | Mathias Arlaud
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-149615
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-149614
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/serializer
+  cvss: 8.2
+  credit: Anthropic OSS Scanner | Mathias Arlaud
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-149614
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-149613
   ghsa: null
   date: '2026-12-16'
@@ -729,6 +873,114 @@
   credit: Anthropic OSS Scanner | Mathias Arlaud
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-149613
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-149612
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/security-bundle
+  cvss: 6.3
+  credit: Anthropic OSS Scanner | Mathieu Santostefano
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-149612
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-149611
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/serializer
+  cvss: 8.2
+  credit: Anthropic OSS Scanner | Simon André
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-149611
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-149610
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/mailer
+  cvss: 6.3
+  credit: Anthropic OSS Scanner | Hugo Alliaume
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-149610
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-149609
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/serializer
+  cvss: 8.7
+  credit: Anthropic OSS Scanner | Simon André
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-149609
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-149608
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/mime
+  cvss: 2.3
+  credit: Anthropic OSS Scanner | Hugo Alliaume
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-149608
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-149607
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/mime
+  cvss: 6.3
+  credit: Anthropic OSS Scanner | Hugo Alliaume
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-149607
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-149606
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/mime
+  cvss: 8.2
+  credit: Anthropic OSS Scanner | Hugo Alliaume
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-149606
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-149605
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/mime
+  cvss: 8.2
+  credit: Anthropic OSS Scanner | Hugo Alliaume
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-149605
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-149604
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/mime
+  cvss: 8.2
+  credit: Anthropic OSS Scanner | Hugo Alliaume
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-149604
   ghsa_link: null
   notes: null
   auto_discovered: true

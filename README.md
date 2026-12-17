@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 669**
+**CVEs: 690**
 
 **GHSAs w/o CVE: 17**
 
@@ -118,7 +118,28 @@ This project is maintained on a best effort basis.
 | [CVE-2026-149628](https://www.cve.org/CVERecord?id=CVE-2026-149628) | 2026-12-16 | Symfony | symfony/http-kernel | 8.3 |  |  | Anthropic OSS Scanner \| Johannes Wachter \| Danh Phan |
 | [CVE-2026-149627](https://www.cve.org/CVERecord?id=CVE-2026-149627) | 2026-12-16 | Symfony | symfony/security-core | 2.1 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
 | [CVE-2026-149626](https://www.cve.org/CVERecord?id=CVE-2026-149626) | 2026-12-16 | Symfony | symfony/http-client | 2.3 |  |  | Anthropic OSS Scanner \| Simon André |
+| [CVE-2026-149625](https://www.cve.org/CVERecord?id=CVE-2026-149625) | 2026-12-16 | Symfony | symfony/http-client | 6.3 |  |  | Anthropic OSS Scanner \| Simon André \| graystack |
+| [CVE-2026-149624](https://www.cve.org/CVERecord?id=CVE-2026-149624) | 2026-12-16 | Symfony | symfony/http-client | 6.3 |  |  | Anthropic OSS Scanner \| Simon André |
+| [CVE-2026-149623](https://www.cve.org/CVERecord?id=CVE-2026-149623) | 2026-12-16 | Symfony | symfony/http-kernel | 6.3 |  |  | Anthropic OSS Scanner \| Johannes Wachter |
+| [CVE-2026-149622](https://www.cve.org/CVERecord?id=CVE-2026-149622) | 2026-12-16 | Symfony | symfony/http-foundation | 6.3 |  |  | Anthropic OSS Scanner \| Mathias Arlaud |
+| [CVE-2026-149621](https://www.cve.org/CVERecord?id=CVE-2026-149621) | 2026-12-16 | Symfony | symfony/framework-bundle | 2.3 |  |  | Anthropic OSS Scanner \| Tugdual Saunier |
+| [CVE-2026-149620](https://www.cve.org/CVERecord?id=CVE-2026-149620) | 2026-12-16 | Symfony | symfony/routing | 6.3 |  |  | Anthropic OSS Scanner \| Tugdual Saunier |
+| [CVE-2026-149619](https://www.cve.org/CVERecord?id=CVE-2026-149619) | 2026-12-16 | Symfony | symfony/routing | 6.3 |  |  | Anthropic OSS Scanner \| Tugdual Saunier |
+| [CVE-2026-149618](https://www.cve.org/CVERecord?id=CVE-2026-149618) | 2026-12-16 | Symfony | symfony/http-kernel | 6.3 |  |  | Anthropic OSS Scanner \| Johannes Wachter |
+| [CVE-2026-149617](https://www.cve.org/CVERecord?id=CVE-2026-149617) | 2026-12-16 | Symfony | symfony/http-kernel | 8.2 |  |  | Anthropic OSS Scanner \| Johannes Wachter \| Nicolas Grekas |
+| [CVE-2026-149616](https://www.cve.org/CVERecord?id=CVE-2026-149616) | 2026-12-16 | Symfony | symfony/form | 2.1 |  |  | Anthropic OSS Scanner \| Mathias Arlaud |
+| [CVE-2026-149615](https://www.cve.org/CVERecord?id=CVE-2026-149615) | 2026-12-16 | Symfony | symfony/serializer | 6.3 |  |  | Anthropic OSS Scanner \| Mathias Arlaud |
+| [CVE-2026-149614](https://www.cve.org/CVERecord?id=CVE-2026-149614) | 2026-12-16 | Symfony | symfony/serializer | 8.2 |  |  | Anthropic OSS Scanner \| Mathias Arlaud |
 | [CVE-2026-149613](https://www.cve.org/CVERecord?id=CVE-2026-149613) | 2026-12-16 | Symfony | symfony/serializer | 8.4 |  |  | Anthropic OSS Scanner \| Mathias Arlaud |
+| [CVE-2026-149612](https://www.cve.org/CVERecord?id=CVE-2026-149612) | 2026-12-16 | Symfony | symfony/security-bundle | 6.3 |  |  | Anthropic OSS Scanner \| Mathieu Santostefano |
+| [CVE-2026-149611](https://www.cve.org/CVERecord?id=CVE-2026-149611) | 2026-12-16 | Symfony | symfony/serializer | 8.2 |  |  | Anthropic OSS Scanner \| Simon André |
+| [CVE-2026-149610](https://www.cve.org/CVERecord?id=CVE-2026-149610) | 2026-12-16 | Symfony | symfony/mailer | 6.3 |  |  | Anthropic OSS Scanner \| Hugo Alliaume |
+| [CVE-2026-149609](https://www.cve.org/CVERecord?id=CVE-2026-149609) | 2026-12-16 | Symfony | symfony/serializer | 8.7 |  |  | Anthropic OSS Scanner \| Simon André |
+| [CVE-2026-149608](https://www.cve.org/CVERecord?id=CVE-2026-149608) | 2026-12-16 | Symfony | symfony/mime | 2.3 |  |  | Anthropic OSS Scanner \| Hugo Alliaume |
+| [CVE-2026-149607](https://www.cve.org/CVERecord?id=CVE-2026-149607) | 2026-12-16 | Symfony | symfony/mime | 6.3 |  |  | Anthropic OSS Scanner \| Hugo Alliaume |
+| [CVE-2026-149606](https://www.cve.org/CVERecord?id=CVE-2026-149606) | 2026-12-16 | Symfony | symfony/mime | 8.2 |  |  | Anthropic OSS Scanner \| Hugo Alliaume |
+| [CVE-2026-149605](https://www.cve.org/CVERecord?id=CVE-2026-149605) | 2026-12-16 | Symfony | symfony/mime | 8.2 |  |  | Anthropic OSS Scanner \| Hugo Alliaume |
+| [CVE-2026-149604](https://www.cve.org/CVERecord?id=CVE-2026-149604) | 2026-12-16 | Symfony | symfony/mime | 8.2 |  |  | Anthropic OSS Scanner \| Hugo Alliaume |
 | [CVE-2026-149603](https://www.cve.org/CVERecord?id=CVE-2026-149603) | 2026-12-16 | Symfony | symfony/http-foundation | 8.2 |  |  | Anthropic OSS Scanner \| Hristijan Manasijev \| Nicolas Grekas |
 | [CVE-2026-146979](https://www.cve.org/CVERecord?id=CVE-2026-146979) | 2026-12-16 | Symfony | symfony/html-sanitizer | 2.3 |  |  | Anthropic OSS Scanner \| Hugo Alliaume \| Nicolas Grekas |
 | [CVE-2026-145687](https://www.cve.org/CVERecord?id=CVE-2026-145687) | 2026-12-16 | n/a | PgBouncer | 5.9 |  |  | Thanks to the Anthropic OSS program for finding and reporting this problem. |
