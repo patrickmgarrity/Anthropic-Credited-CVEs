@@ -360,6 +360,18 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-149646
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/http-kernel
+  cvss: 5.9
+  credit: Anthropic OSS Scanner | Johannes Wachter
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-149646
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-149613
   ghsa: null
   date: '2026-12-16'
