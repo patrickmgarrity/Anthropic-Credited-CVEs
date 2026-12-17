@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 601**
+**CVEs: 604**
 
 **GHSAs w/o CVE: 17**
 
@@ -66,6 +66,9 @@ This project is maintained on a best effort basis.
 | [CVE-2026-152718](https://www.cve.org/CVERecord?id=CVE-2026-152718) | 2026-12-16 | Symfony | symfony/ux-toolkit | 1.8 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
 | [CVE-2026-146979](https://www.cve.org/CVERecord?id=CVE-2026-146979) | 2026-12-16 | Symfony | symfony/html-sanitizer | 2.3 |  |  | Anthropic OSS Scanner \| Hugo Alliaume \| Nicolas Grekas |
 | [CVE-2026-145687](https://www.cve.org/CVERecord?id=CVE-2026-145687) | 2026-12-16 | n/a | PgBouncer | 5.9 |  |  | Thanks to the Anthropic OSS program for finding and reporting this problem. |
+| [CVE-2026-145686](https://www.cve.org/CVERecord?id=CVE-2026-145686) | 2026-12-16 | n/a | PgBouncer | 7.5 |  |  | Thanks to the Anthropic OSS program for finding and reporting this problem. |
+| [CVE-2026-145684](https://www.cve.org/CVERecord?id=CVE-2026-145684) | 2026-12-16 | n/a | PgBouncer | 8.4 |  |  | Thanks to the Anthropic OSS program for finding and reporting this problem. |
+| [CVE-2026-145683](https://www.cve.org/CVERecord?id=CVE-2026-145683) | 2026-12-16 | n/a | PgBouncer | 9.9 |  |  | Thanks to the Anthropic OSS program for finding and reporting this problem. |
 | [CVE-2026-136450](https://www.cve.org/CVERecord?id=CVE-2026-136450) | 2026-12-15 | Apache Software Foundation | Apache Tomcat | 7.5 |  |  | Calif.io in collaboration with Anthropic |
 | [CVE-2026-150608](https://www.cve.org/CVERecord?id=CVE-2026-150608) | 2026-12-12 | nvm-sh | nvm | 7.1 |  |  | Anthropic's OSS Scanner, as vulnerability ANT-2026-QQHSENI8 \| Jordan Harband (https://github.com/ljharb) |
 | [CVE-2026-150607](https://www.cve.org/CVERecord?id=CVE-2026-150607) | 2026-12-12 | nvm-sh | nvm | 1.8 |  |  | Anthropic's OSS Scanner, as vulnerability ANT-2026-B4Q5F9JP \| Jordan Harband (https://github.com/ljharb) |
