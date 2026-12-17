@@ -58,6 +58,18 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-152719
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/ux-autocomplete
+  cvss: 2.3
+  credit: Anthropic OSS Scanner | Nicolas Grekas
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-152719
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-152718
   ghsa: null
   date: '2026-12-16'
@@ -67,6 +79,30 @@
   credit: Anthropic OSS Scanner | Nicolas Grekas
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-152718
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-152714
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/ux-cropperjs
+  cvss: 6.9
+  credit: Anthropic OSS Scanner | Nicolas Grekas
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-152714
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-152707
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/ux-autocomplete
+  cvss: 6.3
+  credit: Anthropic OSS Scanner | Nicolas Grekas
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-152707
   ghsa_link: null
   notes: null
   auto_discovered: true

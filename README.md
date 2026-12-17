@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 604**
+**CVEs: 607**
 
 **GHSAs w/o CVE: 17**
 
@@ -63,7 +63,10 @@ This project is maintained on a best effort basis.
 | [CVE-2026-152724](https://www.cve.org/CVERecord?id=CVE-2026-152724) | 2026-12-16 | Symfony | symfony/ux-upload | 2.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
 | [CVE-2026-152723](https://www.cve.org/CVERecord?id=CVE-2026-152723) | 2026-12-16 | Symfony | symfony/ux-upload | 7.2 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
 | [CVE-2026-152722](https://www.cve.org/CVERecord?id=CVE-2026-152722) | 2026-12-16 | Symfony | symfony/ux-live-component | 2.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
+| [CVE-2026-152719](https://www.cve.org/CVERecord?id=CVE-2026-152719) | 2026-12-16 | Symfony | symfony/ux-autocomplete | 2.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
 | [CVE-2026-152718](https://www.cve.org/CVERecord?id=CVE-2026-152718) | 2026-12-16 | Symfony | symfony/ux-toolkit | 1.8 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
+| [CVE-2026-152714](https://www.cve.org/CVERecord?id=CVE-2026-152714) | 2026-12-16 | Symfony | symfony/ux-cropperjs | 6.9 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
+| [CVE-2026-152707](https://www.cve.org/CVERecord?id=CVE-2026-152707) | 2026-12-16 | Symfony | symfony/ux-autocomplete | 6.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
 | [CVE-2026-146979](https://www.cve.org/CVERecord?id=CVE-2026-146979) | 2026-12-16 | Symfony | symfony/html-sanitizer | 2.3 |  |  | Anthropic OSS Scanner \| Hugo Alliaume \| Nicolas Grekas |
 | [CVE-2026-145687](https://www.cve.org/CVERecord?id=CVE-2026-145687) | 2026-12-16 | n/a | PgBouncer | 5.9 |  |  | Thanks to the Anthropic OSS program for finding and reporting this problem. |
 | [CVE-2026-145686](https://www.cve.org/CVERecord?id=CVE-2026-145686) | 2026-12-16 | n/a | PgBouncer | 7.5 |  |  | Thanks to the Anthropic OSS program for finding and reporting this problem. |
