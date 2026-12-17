@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 644**
+**CVEs: 669**
 
 **GHSAs w/o CVE: 17**
 
@@ -89,10 +89,35 @@ This project is maintained on a best effort basis.
 | [CVE-2026-151744](https://www.cve.org/CVERecord?id=CVE-2026-151744) | 2026-12-16 | Symfony | symfony/validator | 8.2 |  |  | Anthropic OSS Scanner \| Oliver Schwietering \| Christian Flothmann |
 | [CVE-2026-151743](https://www.cve.org/CVERecord?id=CVE-2026-151743) | 2026-12-16 | Symfony | symfony/http-kernel | 2.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
 | [CVE-2026-151742](https://www.cve.org/CVERecord?id=CVE-2026-151742) | 2026-12-16 | Symfony | symfony/security-core | 6.3 |  |  | Anthropic OSS Scanner \| Mathieu Santostefano |
+| [CVE-2026-151739](https://www.cve.org/CVERecord?id=CVE-2026-151739) | 2026-12-16 | Symfony | symfony/security-http | 2.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
+| [CVE-2026-151736](https://www.cve.org/CVERecord?id=CVE-2026-151736) | 2026-12-16 | Symfony | symfony/html-sanitizer | 8.7 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
+| [CVE-2026-151735](https://www.cve.org/CVERecord?id=CVE-2026-151735) | 2026-12-16 | Symfony | symfony/smsense-notifier | 2.3 |  |  | Anthropic OSS Scanner \| Yonatan Levi (Orca Security) \| Hugo Alliaume |
+| [CVE-2026-151734](https://www.cve.org/CVERecord?id=CVE-2026-151734) | 2026-12-16 | Symfony | symfony/form | 6.3 |  |  | Anthropic OSS Scanner \| Mathias Arlaud |
+| [CVE-2026-151733](https://www.cve.org/CVERecord?id=CVE-2026-151733) | 2026-12-16 | Symfony | symfony/mailer | 2.3 |  |  | Anthropic OSS Scanner \| Hugo Alliaume |
+| [CVE-2026-151732](https://www.cve.org/CVERecord?id=CVE-2026-151732) | 2026-12-16 | Symfony | symfony/html-sanitizer | 2.1 |  |  | Anthropic OSS Scanner \| Hugo Alliaume |
+| [CVE-2026-151731](https://www.cve.org/CVERecord?id=CVE-2026-151731) | 2026-12-16 | Symfony | symfony/html-sanitizer | 2.3 |  |  | Anthropic OSS Scanner \| Hugo Alliaume |
+| [CVE-2026-151730](https://www.cve.org/CVERecord?id=CVE-2026-151730) | 2026-12-16 | Symfony | symfony/json-path | 6.3 |  |  | Anthropic OSS Scanner \| Alexandre Daubois |
 | [CVE-2026-151729](https://www.cve.org/CVERecord?id=CVE-2026-151729) | 2026-12-16 | Symfony | symfony/json-path | 6.3 |  |  | Anthropic OSS Scanner \| Alexandre Daubois |
+| [CVE-2026-151725](https://www.cve.org/CVERecord?id=CVE-2026-151725) | 2026-12-16 | Symfony | symfony/serializer | 8.2 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
+| [CVE-2026-151724](https://www.cve.org/CVERecord?id=CVE-2026-151724) | 2026-12-16 | Symfony | symfony/dom-crawler | 2.3 |  |  | Anthropic OSS Scanner \| Mathias Arlaud |
+| [CVE-2026-151723](https://www.cve.org/CVERecord?id=CVE-2026-151723) | 2026-12-16 | Symfony | symfony/browser-kit | 8.2 |  |  | Anthropic OSS Scanner \| Alexandre Daubois |
+| [CVE-2026-150097](https://www.cve.org/CVERecord?id=CVE-2026-150097) | 2026-12-16 | Symfony | symfony/http-kernel | 6.3 |  |  | Anthropic OSS Scanner \| Johannes Wachter |
+| [CVE-2026-149652](https://www.cve.org/CVERecord?id=CVE-2026-149652) | 2026-12-16 | Symfony | symfony/http-client | 6.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
 | [CVE-2026-149651](https://www.cve.org/CVERecord?id=CVE-2026-149651) | 2026-12-16 | Symfony | symfony/http-client | 6.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
+| [CVE-2026-149650](https://www.cve.org/CVERecord?id=CVE-2026-149650) | 2026-12-16 | Symfony | symfony/security-bundle | 5.9 |  |  | Anthropic OSS Scanner \| Johannes Wachter |
+| [CVE-2026-149648](https://www.cve.org/CVERecord?id=CVE-2026-149648) | 2026-12-16 | Symfony | symfony/psr-http-message-bridge | 6.3 |  |  | Anthropic OSS Scanner \| Mathias Arlaud |
+| [CVE-2026-149647](https://www.cve.org/CVERecord?id=CVE-2026-149647) | 2026-12-16 | Symfony | symfony/psr-http-message-bridge | 9.2 |  |  | Anthropic OSS Scanner \| Mathias Arlaud |
 | [CVE-2026-149646](https://www.cve.org/CVERecord?id=CVE-2026-149646) | 2026-12-16 | Symfony | symfony/http-kernel | 5.9 |  |  | Anthropic OSS Scanner \| Johannes Wachter |
+| [CVE-2026-149645](https://www.cve.org/CVERecord?id=CVE-2026-149645) | 2026-12-16 | Symfony | symfony/html-sanitizer | 2.3 |  |  | Anthropic OSS Scanner \| Hugo Alliaume |
+| [CVE-2026-149636](https://www.cve.org/CVERecord?id=CVE-2026-149636) | 2026-12-16 | Symfony | symfony/serializer | 6.3 |  |  | Anthropic OSS Scanner \| Johannes Wachter \| Mathias Arlaud \| Nicolas Grekas |
+| [CVE-2026-149634](https://www.cve.org/CVERecord?id=CVE-2026-149634) | 2026-12-16 | Symfony | symfony/http-client | 6.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
+| [CVE-2026-149633](https://www.cve.org/CVERecord?id=CVE-2026-149633) | 2026-12-16 | Symfony | symfony/expression-language | 8.2 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
+| [CVE-2026-149632](https://www.cve.org/CVERecord?id=CVE-2026-149632) | 2026-12-16 | Symfony | symfony/security-http | 7.6 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
+| [CVE-2026-149630](https://www.cve.org/CVERecord?id=CVE-2026-149630) | 2026-12-16 | Symfony | symfony/error-handler | 6.3 |  |  | Anthropic OSS Scanner \| Johannes Wachter |
+| [CVE-2026-149629](https://www.cve.org/CVERecord?id=CVE-2026-149629) | 2026-12-16 | Symfony | symfony/security-http | 5.9 |  |  | Anthropic OSS Scanner \| Johannes Wachter |
 | [CVE-2026-149628](https://www.cve.org/CVERecord?id=CVE-2026-149628) | 2026-12-16 | Symfony | symfony/http-kernel | 8.3 |  |  | Anthropic OSS Scanner \| Johannes Wachter \| Danh Phan |
+| [CVE-2026-149627](https://www.cve.org/CVERecord?id=CVE-2026-149627) | 2026-12-16 | Symfony | symfony/security-core | 2.1 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
+| [CVE-2026-149626](https://www.cve.org/CVERecord?id=CVE-2026-149626) | 2026-12-16 | Symfony | symfony/http-client | 2.3 |  |  | Anthropic OSS Scanner \| Simon André |
 | [CVE-2026-149613](https://www.cve.org/CVERecord?id=CVE-2026-149613) | 2026-12-16 | Symfony | symfony/serializer | 8.4 |  |  | Anthropic OSS Scanner \| Mathias Arlaud |
 | [CVE-2026-149603](https://www.cve.org/CVERecord?id=CVE-2026-149603) | 2026-12-16 | Symfony | symfony/http-foundation | 8.2 |  |  | Anthropic OSS Scanner \| Hristijan Manasijev \| Nicolas Grekas |
 | [CVE-2026-146979](https://www.cve.org/CVERecord?id=CVE-2026-146979) | 2026-12-16 | Symfony | symfony/html-sanitizer | 2.3 |  |  | Anthropic OSS Scanner \| Hugo Alliaume \| Nicolas Grekas |
