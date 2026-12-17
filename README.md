@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 598**
+**CVEs: 599**
 
 **GHSAs w/o CVE: 17**
 
@@ -59,6 +59,7 @@ This project is maintained on a best effort basis.
 | CVE | Date | Vendor | Product | CVSS | Ledger | vcKEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [CVE-2026-152726](https://www.cve.org/CVERecord?id=CVE-2026-152726) | 2026-12-16 | Symfony | symfony/ux-cloudinary-image | 2.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
+| [CVE-2026-152725](https://www.cve.org/CVERecord?id=CVE-2026-152725) | 2026-12-16 | Symfony | symfony/ux-upload | 2.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
 | [CVE-2026-152724](https://www.cve.org/CVERecord?id=CVE-2026-152724) | 2026-12-16 | Symfony | symfony/ux-upload | 2.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
 | [CVE-2026-152718](https://www.cve.org/CVERecord?id=CVE-2026-152718) | 2026-12-16 | Symfony | symfony/ux-toolkit | 1.8 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
 | [CVE-2026-146979](https://www.cve.org/CVERecord?id=CVE-2026-146979) | 2026-12-16 | Symfony | symfony/html-sanitizer | 2.3 |  |  | Anthropic OSS Scanner \| Hugo Alliaume \| Nicolas Grekas |
