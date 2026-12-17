@@ -216,6 +216,18 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-152716
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/ux-turbo
+  cvss: 2.3
+  credit: Anthropic OSS Scanner | Nicolas Grekas
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-152716
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-152714
   ghsa: null
   date: '2026-12-16'
