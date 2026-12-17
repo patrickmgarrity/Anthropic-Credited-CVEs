@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 593**
+**CVEs: 594**
 
 **GHSAs w/o CVE: 17**
 
@@ -58,7 +58,8 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | Ledger | vcKEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [CVE-2026-136450](https://www.cve.org/CVERecord?id=CVE-2026-136450) | 2026-12-15 | Apache Software Foundation | Apache Tomcat |  |  |  | Calif.io in collaboration with Anthropic |
+| [CVE-2026-145687](https://www.cve.org/CVERecord?id=CVE-2026-145687) | 2026-12-16 | n/a | PgBouncer | 5.9 |  |  | Thanks to the Anthropic OSS program for finding and reporting this problem. |
+| [CVE-2026-136450](https://www.cve.org/CVERecord?id=CVE-2026-136450) | 2026-12-15 | Apache Software Foundation | Apache Tomcat | 7.5 |  |  | Calif.io in collaboration with Anthropic |
 | [CVE-2026-150608](https://www.cve.org/CVERecord?id=CVE-2026-150608) | 2026-12-12 | nvm-sh | nvm | 7.1 |  |  | Anthropic's OSS Scanner, as vulnerability ANT-2026-QQHSENI8 \| Jordan Harband (https://github.com/ljharb) |
 | [CVE-2026-150607](https://www.cve.org/CVERecord?id=CVE-2026-150607) | 2026-12-12 | nvm-sh | nvm | 1.8 |  |  | Anthropic's OSS Scanner, as vulnerability ANT-2026-B4Q5F9JP \| Jordan Harband (https://github.com/ljharb) |
 | [CVE-2026-150605](https://www.cve.org/CVERecord?id=CVE-2026-150605) | 2026-12-12 | nvm-sh | nvm | 4.4 |  |  | Anthropic's OSS Scanner, as vulnerability ANT-2026-EXZRTATX \| Jordan Harband (https://github.com/ljharb) |

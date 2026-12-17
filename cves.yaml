@@ -1,9 +1,21 @@
+- cve: CVE-2026-145687
+  ghsa: null
+  date: '2026-12-16'
+  vendor: n/a
+  product: PgBouncer
+  cvss: 5.9
+  credit: Thanks to the Anthropic OSS program for finding and reporting this problem.
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-145687
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-136450
   ghsa: null
   date: '2026-12-15'
   vendor: Apache Software Foundation
   product: Apache Tomcat
-  cvss: null
+  cvss: 7.5
   credit: Calif.io in collaboration with Anthropic
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-136450
