@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 640**
+**CVEs: 642**
 
 **GHSAs w/o CVE: 17**
 
@@ -86,7 +86,9 @@ This project is maintained on a best effort basis.
 | [CVE-2026-152707](https://www.cve.org/CVERecord?id=CVE-2026-152707) | 2026-12-16 | Symfony | symfony/ux-autocomplete | 6.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
 | [CVE-2026-151746](https://www.cve.org/CVERecord?id=CVE-2026-151746) | 2026-12-16 | Symfony | symfony/json-path | 6.3 |  |  | Anthropic OSS Scanner \| Alexandre Daubois |
 | [CVE-2026-151745](https://www.cve.org/CVERecord?id=CVE-2026-151745) | 2026-12-16 | Symfony | symfony/http-client | 2.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
+| [CVE-2026-151744](https://www.cve.org/CVERecord?id=CVE-2026-151744) | 2026-12-16 | Symfony | symfony/validator | 8.2 |  |  | Anthropic OSS Scanner \| Oliver Schwietering \| Christian Flothmann |
 | [CVE-2026-151743](https://www.cve.org/CVERecord?id=CVE-2026-151743) | 2026-12-16 | Symfony | symfony/http-kernel | 2.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
+| [CVE-2026-151742](https://www.cve.org/CVERecord?id=CVE-2026-151742) | 2026-12-16 | Symfony | symfony/security-core | 6.3 |  |  | Anthropic OSS Scanner \| Mathieu Santostefano |
 | [CVE-2026-151729](https://www.cve.org/CVERecord?id=CVE-2026-151729) | 2026-12-16 | Symfony | symfony/json-path | 6.3 |  |  | Anthropic OSS Scanner \| Alexandre Daubois |
 | [CVE-2026-149651](https://www.cve.org/CVERecord?id=CVE-2026-149651) | 2026-12-16 | Symfony | symfony/http-client | 6.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
 | [CVE-2026-149646](https://www.cve.org/CVERecord?id=CVE-2026-149646) | 2026-12-16 | Symfony | symfony/http-kernel | 5.9 |  |  | Anthropic OSS Scanner \| Johannes Wachter |

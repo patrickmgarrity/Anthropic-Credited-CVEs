@@ -336,6 +336,18 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-151744
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/validator
+  cvss: 8.2
+  credit: Anthropic OSS Scanner | Oliver Schwietering | Christian Flothmann
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-151744
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-151743
   ghsa: null
   date: '2026-12-16'
@@ -345,6 +357,18 @@
   credit: Anthropic OSS Scanner | Nicolas Grekas
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-151743
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-151742
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/security-core
+  cvss: 6.3
+  credit: Anthropic OSS Scanner | Mathieu Santostefano
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-151742
   ghsa_link: null
   notes: null
   auto_discovered: true
