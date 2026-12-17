@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 642**
+**CVEs: 644**
 
 **GHSAs w/o CVE: 17**
 
@@ -92,7 +92,9 @@ This project is maintained on a best effort basis.
 | [CVE-2026-151729](https://www.cve.org/CVERecord?id=CVE-2026-151729) | 2026-12-16 | Symfony | symfony/json-path | 6.3 |  |  | Anthropic OSS Scanner \| Alexandre Daubois |
 | [CVE-2026-149651](https://www.cve.org/CVERecord?id=CVE-2026-149651) | 2026-12-16 | Symfony | symfony/http-client | 6.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
 | [CVE-2026-149646](https://www.cve.org/CVERecord?id=CVE-2026-149646) | 2026-12-16 | Symfony | symfony/http-kernel | 5.9 |  |  | Anthropic OSS Scanner \| Johannes Wachter |
+| [CVE-2026-149628](https://www.cve.org/CVERecord?id=CVE-2026-149628) | 2026-12-16 | Symfony | symfony/http-kernel | 8.3 |  |  | Anthropic OSS Scanner \| Johannes Wachter \| Danh Phan |
 | [CVE-2026-149613](https://www.cve.org/CVERecord?id=CVE-2026-149613) | 2026-12-16 | Symfony | symfony/serializer | 8.4 |  |  | Anthropic OSS Scanner \| Mathias Arlaud |
+| [CVE-2026-149603](https://www.cve.org/CVERecord?id=CVE-2026-149603) | 2026-12-16 | Symfony | symfony/http-foundation | 8.2 |  |  | Anthropic OSS Scanner \| Hristijan Manasijev \| Nicolas Grekas |
 | [CVE-2026-146979](https://www.cve.org/CVERecord?id=CVE-2026-146979) | 2026-12-16 | Symfony | symfony/html-sanitizer | 2.3 |  |  | Anthropic OSS Scanner \| Hugo Alliaume \| Nicolas Grekas |
 | [CVE-2026-145687](https://www.cve.org/CVERecord?id=CVE-2026-145687) | 2026-12-16 | n/a | PgBouncer | 5.9 |  |  | Thanks to the Anthropic OSS program for finding and reporting this problem. |
 | [CVE-2026-145686](https://www.cve.org/CVERecord?id=CVE-2026-145686) | 2026-12-16 | n/a | PgBouncer | 7.5 |  |  | Thanks to the Anthropic OSS program for finding and reporting this problem. |

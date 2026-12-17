@@ -408,6 +408,18 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-149628
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/http-kernel
+  cvss: 8.3
+  credit: Anthropic OSS Scanner | Johannes Wachter | Danh Phan
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-149628
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-149613
   ghsa: null
   date: '2026-12-16'
@@ -417,6 +429,18 @@
   credit: Anthropic OSS Scanner | Mathias Arlaud
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-149613
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-149603
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/http-foundation
+  cvss: 8.2
+  credit: Anthropic OSS Scanner | Hristijan Manasijev | Nicolas Grekas
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-149603
   ghsa_link: null
   notes: null
   auto_discovered: true
