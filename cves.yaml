@@ -360,6 +360,18 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-149651
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Symfony
+  product: symfony/http-client
+  cvss: 6.3
+  credit: Anthropic OSS Scanner | Nicolas Grekas
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-149651
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-149646
   ghsa: null
   date: '2026-12-16'
