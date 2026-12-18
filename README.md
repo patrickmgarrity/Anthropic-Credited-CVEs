@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 691**
+**CVEs: 692**
 
 **GHSAs w/o CVE: 17**
 
@@ -59,6 +59,7 @@ This project is maintained on a best effort basis.
 | CVE | Date | Vendor | Product | CVSS | Ledger | vcKEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [CVE-2026-152654](https://www.cve.org/CVERecord?id=CVE-2026-152654) | 2026-12-17 | SonicWall | SMA1000 |  |  |  | Vlad Stolyarov, Defense Threats at Anthropic |
+| [CVE-2026-143945](https://www.cve.org/CVERecord?id=CVE-2026-143945) | 2026-12-17 | nodejs | node | 9.8 |  |  | Tyler Nighswander in collaboration with Claude and Anthropic Research \| RafaelGSS \| anonrig \| legendecas \| marco-ippolito \| mcollina \| richardlau \| ruyadorno \| UlisesGascon \| aduh95 |
 | [CVE-2026-154165](https://www.cve.org/CVERecord?id=CVE-2026-154165) | 2026-12-16 | libexpat | libexpat | 8.8 |  |  | Bartłomiej Dmitruk of Striga.ai \| Thai Duong of Calif.io in collaboration with Anthropic \| Ion Tereshenko \| Myagmartseren (team Kheshig) \| Sebastian Pipping |
 | [CVE-2026-153407](https://www.cve.org/CVERecord?id=CVE-2026-153407) | 2026-12-16 | Symfony | symfony/ux-live-component | 6.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
 | [CVE-2026-152734](https://www.cve.org/CVERecord?id=CVE-2026-152734) | 2026-12-16 | Symfony | symfony/ux-live-component | 2.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
