@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 697**
+**CVEs: 710**
 
 **GHSAs w/o CVE: 17**
 
@@ -59,6 +59,19 @@ This project is maintained on a best effort basis.
 | CVE | Date | Vendor | Product | CVSS | Ledger | vcKEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [CVE-2026-155686](https://www.cve.org/CVERecord?id=CVE-2026-155686) | 2026-12-18 | MISP | misp-modules | 5.3 |  |  | Alexandre Dulaunoy \| GitHub Security Lab Taskflow Agent \| "Bas Alberts" anticomputer @github |
+| [CVE-2026-155046](https://www.cve.org/CVERecord?id=CVE-2026-155046) | 2026-12-18 |  |  |  |  |  | Anthropic's OSS Scanner |
+| [CVE-2026-155045](https://www.cve.org/CVERecord?id=CVE-2026-155045) | 2026-12-18 |  |  |  |  |  | Anthropic's OSS Scanner |
+| [CVE-2026-155044](https://www.cve.org/CVERecord?id=CVE-2026-155044) | 2026-12-18 |  |  |  |  |  | Anthropic's OSS Scanner |
+| [CVE-2026-155043](https://www.cve.org/CVERecord?id=CVE-2026-155043) | 2026-12-18 |  |  |  |  |  | Anthropic's OSS Scanner |
+| [CVE-2026-155042](https://www.cve.org/CVERecord?id=CVE-2026-155042) | 2026-12-18 |  |  |  |  |  | Anthropic's OSS Scanner |
+| [CVE-2026-155041](https://www.cve.org/CVERecord?id=CVE-2026-155041) | 2026-12-18 |  |  |  |  |  | Anthropic's OSS Scanner |
+| [CVE-2026-155040](https://www.cve.org/CVERecord?id=CVE-2026-155040) | 2026-12-18 |  |  |  |  |  | Anthropic's OSS Scanner |
+| [CVE-2026-155039](https://www.cve.org/CVERecord?id=CVE-2026-155039) | 2026-12-18 |  |  |  |  |  | Anthropic's OSS Scanner |
+| [CVE-2026-155037](https://www.cve.org/CVERecord?id=CVE-2026-155037) | 2026-12-18 |  |  |  |  |  | Anthropic's OSS Scanner |
+| [CVE-2026-155036](https://www.cve.org/CVERecord?id=CVE-2026-155036) | 2026-12-18 |  |  |  |  |  | Anthropic's OSS Scanner |
+| [CVE-2026-155035](https://www.cve.org/CVERecord?id=CVE-2026-155035) | 2026-12-18 |  |  |  |  |  | Anthropic's OSS Scanner |
+| [CVE-2026-155034](https://www.cve.org/CVERecord?id=CVE-2026-155034) | 2026-12-18 |  |  |  |  |  | Anthropic's OSS Scanner |
+| [CVE-2026-154210](https://www.cve.org/CVERecord?id=CVE-2026-154210) | 2026-12-18 | Sibionics | SIBIONICS GS3 | 8.7 |  |  | Mohamed Ouad (Doyensec) |
 | [CVE-2026-101932](https://www.cve.org/CVERecord?id=CVE-2026-101932) | 2026-12-18 | The Document Foundation | LibreOffice | 5.4 |  |  | Claude, found by Anthropic using agents to study the security of open-source projects \| Ada Logics, validating and reporting \| Caolán McNamara of Collabora Productivity |
 | [CVE-2026-101931](https://www.cve.org/CVERecord?id=CVE-2026-101931) | 2026-12-18 | The Document Foundation | LibreOffice | 7.3 |  |  | Claude, found by Anthropic using agents to study the security of open-source projects \| Ada Logics, validating and reporting \| Werner S. Teunissen (wSite Technology) \| Michael Stahl of Collabora Productivity \| Stephan Bergmann of Collabora Productivity |
 | [CVE-2026-152654](https://www.cve.org/CVERecord?id=CVE-2026-152654) | 2026-12-17 | SonicWall | SMA1000 |  |  | ✅ | Vlad Stolyarov, Defense Threats at Anthropic |

@@ -11,6 +11,162 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-155046
+  ghsa: null
+  date: '2026-12-18'
+  vendor: ''
+  product: ''
+  cvss: null
+  credit: Anthropic's OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155046
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-155045
+  ghsa: null
+  date: '2026-12-18'
+  vendor: ''
+  product: ''
+  cvss: null
+  credit: Anthropic's OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155045
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-155044
+  ghsa: null
+  date: '2026-12-18'
+  vendor: ''
+  product: ''
+  cvss: null
+  credit: Anthropic's OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155044
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-155043
+  ghsa: null
+  date: '2026-12-18'
+  vendor: ''
+  product: ''
+  cvss: null
+  credit: Anthropic's OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155043
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-155042
+  ghsa: null
+  date: '2026-12-18'
+  vendor: ''
+  product: ''
+  cvss: null
+  credit: Anthropic's OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155042
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-155041
+  ghsa: null
+  date: '2026-12-18'
+  vendor: ''
+  product: ''
+  cvss: null
+  credit: Anthropic's OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155041
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-155040
+  ghsa: null
+  date: '2026-12-18'
+  vendor: ''
+  product: ''
+  cvss: null
+  credit: Anthropic's OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155040
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-155039
+  ghsa: null
+  date: '2026-12-18'
+  vendor: ''
+  product: ''
+  cvss: null
+  credit: Anthropic's OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155039
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-155037
+  ghsa: null
+  date: '2026-12-18'
+  vendor: ''
+  product: ''
+  cvss: null
+  credit: Anthropic's OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155037
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-155036
+  ghsa: null
+  date: '2026-12-18'
+  vendor: ''
+  product: ''
+  cvss: null
+  credit: Anthropic's OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155036
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-155035
+  ghsa: null
+  date: '2026-12-18'
+  vendor: ''
+  product: ''
+  cvss: null
+  credit: Anthropic's OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155035
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-155034
+  ghsa: null
+  date: '2026-12-18'
+  vendor: ''
+  product: ''
+  cvss: null
+  credit: Anthropic's OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155034
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-154210
+  ghsa: null
+  date: '2026-12-18'
+  vendor: Sibionics
+  product: SIBIONICS GS3
+  cvss: 8.7
+  credit: Mohamed Ouad (Doyensec)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-154210
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-101932
   ghsa: null
   date: '2026-12-18'
