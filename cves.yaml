@@ -1,3 +1,45 @@
+- cve: CVE-2026-155686
+  ghsa: null
+  date: '2026-12-18'
+  vendor: MISP
+  product: misp-modules
+  cvss: 5.3
+  credit: >-
+    Alexandre Dulaunoy | GitHub Security Lab Taskflow Agent | "Bas Alberts" anticomputer @github
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155686
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-101932
+  ghsa: null
+  date: '2026-12-18'
+  vendor: The Document Foundation
+  product: LibreOffice
+  cvss: 5.4
+  credit: >-
+    Claude, found by Anthropic using agents to study the security of open-source projects | Ada Logics,
+    validating and reporting | Caolán McNamara of Collabora Productivity
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-101932
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-101931
+  ghsa: null
+  date: '2026-12-18'
+  vendor: The Document Foundation
+  product: LibreOffice
+  cvss: 7.3
+  credit: >-
+    Claude, found by Anthropic using agents to study the security of open-source projects | Ada Logics,
+    validating and reporting | Werner S. Teunissen (wSite Technology) | Michael Stahl of Collabora Productivity
+    | Stephan Bergmann of Collabora Productivity
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-101931
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-152654
   ghsa: null
   date: '2026-12-17'
@@ -8,6 +50,8 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-152654
   ghsa_link: null
+  vulncheck_kev: true
+  kev_date_added: '2026-12-17'
   notes: null
   auto_discovered: true
 - cve: CVE-2026-143945
@@ -44,13 +88,15 @@
   date: '2026-12-16'
   vendor: Drupal
   product: Drupal core
-  cvss: null
+  cvss: 5.3
   credit: >-
     Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-A0G3R7C7, ANT-2026-5W3IZJDE, and
     ANT-2026-6Q59KHDW.
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-154269
   ghsa_link: null
+  vulncheck_kev: true
+  kev_date_added: '2026-12-16'
   notes: >-
     SA-CORE-2026-020 (https://www.drupal.org/sa-core-2026-020), JSON:API module information disclosure
     (insufficient access checks on restricted data). Drupal risk: Critical 17/25. Exploited in the wild
@@ -1167,7 +1213,7 @@
   date: '2026-12-16'
   vendor: Xen
   product: Xen
-  cvss: null
+  cvss: 7.5
   credit: >-
     This issue was discovered by an automated scan run by AMD.  It was
 
@@ -1182,7 +1228,7 @@
   date: '2026-12-16'
   vendor: Xen
   product: Xen
-  cvss: null
+  cvss: 7.5
   credit: >-
     This issue was discovered by an automated scan run by AMD.  It was
 
@@ -1197,7 +1243,7 @@
   date: '2026-12-16'
   vendor: Xen
   product: Xen
-  cvss: null
+  cvss: 7.5
   credit: >-
     This issue was discovered by an automated scan run by AMD.  It was
 

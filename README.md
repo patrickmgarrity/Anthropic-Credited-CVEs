@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 694**
+**CVEs: 697**
 
 **GHSAs w/o CVE: 17**
 
@@ -58,10 +58,13 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | Ledger | vcKEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [CVE-2026-152654](https://www.cve.org/CVERecord?id=CVE-2026-152654) | 2026-12-17 | SonicWall | SMA1000 |  |  |  | Vlad Stolyarov, Defense Threats at Anthropic |
+| [CVE-2026-155686](https://www.cve.org/CVERecord?id=CVE-2026-155686) | 2026-12-18 | MISP | misp-modules | 5.3 |  |  | Alexandre Dulaunoy \| GitHub Security Lab Taskflow Agent \| "Bas Alberts" anticomputer @github |
+| [CVE-2026-101932](https://www.cve.org/CVERecord?id=CVE-2026-101932) | 2026-12-18 | The Document Foundation | LibreOffice | 5.4 |  |  | Claude, found by Anthropic using agents to study the security of open-source projects \| Ada Logics, validating and reporting \| Caolán McNamara of Collabora Productivity |
+| [CVE-2026-101931](https://www.cve.org/CVERecord?id=CVE-2026-101931) | 2026-12-18 | The Document Foundation | LibreOffice | 7.3 |  |  | Claude, found by Anthropic using agents to study the security of open-source projects \| Ada Logics, validating and reporting \| Werner S. Teunissen (wSite Technology) \| Michael Stahl of Collabora Productivity \| Stephan Bergmann of Collabora Productivity |
+| [CVE-2026-152654](https://www.cve.org/CVERecord?id=CVE-2026-152654) | 2026-12-17 | SonicWall | SMA1000 |  |  | ✅ | Vlad Stolyarov, Defense Threats at Anthropic |
 | [CVE-2026-143945](https://www.cve.org/CVERecord?id=CVE-2026-143945) | 2026-12-17 | nodejs | node | 9.8 |  |  | Tyler Nighswander in collaboration with Claude and Anthropic Research \| RafaelGSS \| anonrig \| legendecas \| marco-ippolito \| mcollina \| richardlau \| ruyadorno \| UlisesGascon \| aduh95 |
 | [CVE-2026-128988](https://www.cve.org/CVERecord?id=CVE-2026-128988) | 2026-12-17 | PHP Group | PHP | 9.2 |  |  | Kangjun Heo \| Manuel Fernandez \| haoxiang Yan \| Adam Korcz (Ada Logics / Anthropic) \| Artem Ukrainskiy \| Nithissh \| Leizhen Zhang \| DshtAnger \| Kushal Khemka \| Akira \| Jakub Zelenka \| Jakub Zelenka \| Arnaud Le Blanc \| Ilia Alshanetsky |
-| [CVE-2026-154269](https://www.cve.org/CVERecord?id=CVE-2026-154269) | 2026-12-16 | Drupal | Drupal core |  |  |  | Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-A0G3R7C7, ANT-2026-5W3IZJDE, and ANT-2026-6Q59KHDW. SA-CORE-2026-020 (https://www.drupal.org/sa-core-2026-020), JSON:API module information disclosure (insufficient access checks on restricted data). Drupal risk: Critical 17/25. Exploited in the wild per advisory. Affected: <10.6.24, >=11.0.0 <11.4.15, >=11.5.0 <11.5.1, >=12.0.0 <12.0.1. |
+| [CVE-2026-154269](https://www.cve.org/CVERecord?id=CVE-2026-154269) | 2026-12-16 | Drupal | Drupal core | 5.3 |  | ✅ | Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-A0G3R7C7, ANT-2026-5W3IZJDE, and ANT-2026-6Q59KHDW. SA-CORE-2026-020 (https://www.drupal.org/sa-core-2026-020), JSON:API module information disclosure (insufficient access checks on restricted data). Drupal risk: Critical 17/25. Exploited in the wild per advisory. Affected: <10.6.24, >=11.0.0 <11.4.15, >=11.5.0 <11.5.1, >=12.0.0 <12.0.1. |
 | [CVE-2026-154165](https://www.cve.org/CVERecord?id=CVE-2026-154165) | 2026-12-16 | libexpat | libexpat | 8.8 |  |  | Bartłomiej Dmitruk of Striga.ai \| Thai Duong of Calif.io in collaboration with Anthropic \| Ion Tereshenko \| Myagmartseren (team Kheshig) \| Sebastian Pipping |
 | [CVE-2026-153407](https://www.cve.org/CVERecord?id=CVE-2026-153407) | 2026-12-16 | Symfony | symfony/ux-live-component | 6.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
 | [CVE-2026-152734](https://www.cve.org/CVERecord?id=CVE-2026-152734) | 2026-12-16 | Symfony | symfony/ux-live-component | 2.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
@@ -154,9 +157,9 @@ This project is maintained on a best effort basis.
 | [CVE-2026-145681](https://www.cve.org/CVERecord?id=CVE-2026-145681) | 2026-12-16 | n/a | PgBouncer | 8.5 |  |  | Thanks to the Anthropic OSS program for finding and reporting this problem. |
 | [CVE-2026-145680](https://www.cve.org/CVERecord?id=CVE-2026-145680) | 2026-12-16 | n/a | PgBouncer | 9.8 |  |  | Thanks to the Anthropic OSS program for finding and reporting this problem. |
 | [CVE-2026-145679](https://www.cve.org/CVERecord?id=CVE-2026-145679) | 2026-12-16 | n/a | PgBouncer | 9.8 |  |  | Thanks to the Anthropic OSS program for finding and reporting this problem. |
-| [CVE-2026-142569](https://www.cve.org/CVERecord?id=CVE-2026-142569) | 2026-12-16 | Xen | Xen |  |  |  | This issue was discovered by an automated scan run by AMD.  It was subsequently reported by Anthropic's OSS-Scanner service. |
-| [CVE-2026-142568](https://www.cve.org/CVERecord?id=CVE-2026-142568) | 2026-12-16 | Xen | Xen |  |  |  | This issue was discovered by an automated scan run by AMD.  It was subsequently reported by Anthropic's OSS-Scanner service. |
-| [CVE-2026-142567](https://www.cve.org/CVERecord?id=CVE-2026-142567) | 2026-12-16 | Xen | Xen |  |  |  | This issue was discovered by an automated scan run by AMD.  It was subsequently reported by Anthropic's OSS-Scanner service. |
+| [CVE-2026-142569](https://www.cve.org/CVERecord?id=CVE-2026-142569) | 2026-12-16 | Xen | Xen | 7.5 |  |  | This issue was discovered by an automated scan run by AMD.  It was subsequently reported by Anthropic's OSS-Scanner service. |
+| [CVE-2026-142568](https://www.cve.org/CVERecord?id=CVE-2026-142568) | 2026-12-16 | Xen | Xen | 7.5 |  |  | This issue was discovered by an automated scan run by AMD.  It was subsequently reported by Anthropic's OSS-Scanner service. |
+| [CVE-2026-142567](https://www.cve.org/CVERecord?id=CVE-2026-142567) | 2026-12-16 | Xen | Xen | 7.5 |  |  | This issue was discovered by an automated scan run by AMD.  It was subsequently reported by Anthropic's OSS-Scanner service. |
 | [CVE-2026-142566](https://www.cve.org/CVERecord?id=CVE-2026-142566) | 2026-12-16 | Xen | Xen | 7.5 |  |  | This issue was discovered by an automated scan run by AMD.  It was subsequently reported by Anthropic's OSS-Scanner service. |
 | [CVE-2026-142565](https://www.cve.org/CVERecord?id=CVE-2026-142565) | 2026-12-16 | Xen | Xen | 9.1 |  |  | This issue was discovered by an automated scan run by AMD.  It was subsequently reported by Anthropic's OSS-Scanner service. |
 | [CVE-2026-136450](https://www.cve.org/CVERecord?id=CVE-2026-136450) | 2026-12-15 | Apache Software Foundation | Apache Tomcat | 7.5 |  |  | Calif.io in collaboration with Anthropic |
