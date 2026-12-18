@@ -1,3 +1,15 @@
+- cve: CVE-2026-152654
+  ghsa: null
+  date: '2026-12-17'
+  vendor: SonicWall
+  product: SMA1000
+  cvss: null
+  credit: Vlad Stolyarov, Defense Threats at Anthropic
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-152654
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-154165
   ghsa: null
   date: '2026-12-16'
@@ -1154,7 +1166,7 @@
   date: '2026-12-16'
   vendor: Xen
   product: Xen
-  cvss: null
+  cvss: 7.5
   credit: >-
     This issue was discovered by an automated scan run by AMD.  It was
 
@@ -1169,7 +1181,7 @@
   date: '2026-12-16'
   vendor: Xen
   product: Xen
-  cvss: null
+  cvss: 9.1
   credit: >-
     This issue was discovered by an automated scan run by AMD.  It was
 
@@ -4086,6 +4098,8 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-98432
   ghsa_link: null
+  vulncheck_kev: true
+  kev_date_added: '2026-12-17'
   notes: null
   auto_discovered: false
 - cve: CVE-2026-94603

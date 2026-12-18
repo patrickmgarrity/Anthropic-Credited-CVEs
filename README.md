@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 690**
+**CVEs: 691**
 
 **GHSAs w/o CVE: 17**
 
@@ -58,6 +58,7 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | Ledger | vcKEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [CVE-2026-152654](https://www.cve.org/CVERecord?id=CVE-2026-152654) | 2026-12-17 | SonicWall | SMA1000 |  |  |  | Vlad Stolyarov, Defense Threats at Anthropic |
 | [CVE-2026-154165](https://www.cve.org/CVERecord?id=CVE-2026-154165) | 2026-12-16 | libexpat | libexpat | 8.8 |  |  | Bartłomiej Dmitruk of Striga.ai \| Thai Duong of Calif.io in collaboration with Anthropic \| Ion Tereshenko \| Myagmartseren (team Kheshig) \| Sebastian Pipping |
 | [CVE-2026-153407](https://www.cve.org/CVERecord?id=CVE-2026-153407) | 2026-12-16 | Symfony | symfony/ux-live-component | 6.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
 | [CVE-2026-152734](https://www.cve.org/CVERecord?id=CVE-2026-152734) | 2026-12-16 | Symfony | symfony/ux-live-component | 2.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
@@ -153,8 +154,8 @@ This project is maintained on a best effort basis.
 | [CVE-2026-142569](https://www.cve.org/CVERecord?id=CVE-2026-142569) | 2026-12-16 | Xen | Xen |  |  |  | This issue was discovered by an automated scan run by AMD.  It was subsequently reported by Anthropic's OSS-Scanner service. |
 | [CVE-2026-142568](https://www.cve.org/CVERecord?id=CVE-2026-142568) | 2026-12-16 | Xen | Xen |  |  |  | This issue was discovered by an automated scan run by AMD.  It was subsequently reported by Anthropic's OSS-Scanner service. |
 | [CVE-2026-142567](https://www.cve.org/CVERecord?id=CVE-2026-142567) | 2026-12-16 | Xen | Xen |  |  |  | This issue was discovered by an automated scan run by AMD.  It was subsequently reported by Anthropic's OSS-Scanner service. |
-| [CVE-2026-142566](https://www.cve.org/CVERecord?id=CVE-2026-142566) | 2026-12-16 | Xen | Xen |  |  |  | This issue was discovered by an automated scan run by AMD.  It was subsequently reported by Anthropic's OSS-Scanner service. |
-| [CVE-2026-142565](https://www.cve.org/CVERecord?id=CVE-2026-142565) | 2026-12-16 | Xen | Xen |  |  |  | This issue was discovered by an automated scan run by AMD.  It was subsequently reported by Anthropic's OSS-Scanner service. |
+| [CVE-2026-142566](https://www.cve.org/CVERecord?id=CVE-2026-142566) | 2026-12-16 | Xen | Xen | 7.5 |  |  | This issue was discovered by an automated scan run by AMD.  It was subsequently reported by Anthropic's OSS-Scanner service. |
+| [CVE-2026-142565](https://www.cve.org/CVERecord?id=CVE-2026-142565) | 2026-12-16 | Xen | Xen | 9.1 |  |  | This issue was discovered by an automated scan run by AMD.  It was subsequently reported by Anthropic's OSS-Scanner service. |
 | [CVE-2026-136450](https://www.cve.org/CVERecord?id=CVE-2026-136450) | 2026-12-15 | Apache Software Foundation | Apache Tomcat | 7.5 |  |  | Calif.io in collaboration with Anthropic |
 | [CVE-2026-150608](https://www.cve.org/CVERecord?id=CVE-2026-150608) | 2026-12-12 | nvm-sh | nvm | 7.1 |  |  | Anthropic's OSS Scanner, as vulnerability ANT-2026-QQHSENI8 \| Jordan Harband (https://github.com/ljharb) |
 | [CVE-2026-150607](https://www.cve.org/CVERecord?id=CVE-2026-150607) | 2026-12-12 | nvm-sh | nvm | 1.8 |  |  | Anthropic's OSS Scanner, as vulnerability ANT-2026-B4Q5F9JP \| Jordan Harband (https://github.com/ljharb) |
@@ -384,7 +385,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-109588](https://www.cve.org/CVERecord?id=CVE-2026-109588) | 2026-10-16 | FreeRTOS | FreeRTOS-Kernel | 8.8 |  |  | Ada Logics Ltd \| Anthropic |
 | [CVE-2026-109587](https://www.cve.org/CVERecord?id=CVE-2026-109587) | 2026-10-16 | FreeRTOS | FreeRTOS-Kernel | 8.8 |  |  | Ada Logics Ltd \| Anthropic |
 | [CVE-2026-18799](https://www.cve.org/CVERecord?id=CVE-2026-18799) | 2026-10-16 | Mattermost | Mattermost | 4.3 |  |  | Claude and Ada Logics |
-| [CVE-2026-98432](https://www.cve.org/CVERecord?id=CVE-2026-98432) | 2026-10-15 | Linux | Linux | 9.8 |  |  | Reported-by: Xinyang Ge <xinyang@anthropic.com> |
+| [CVE-2026-98432](https://www.cve.org/CVERecord?id=CVE-2026-98432) | 2026-10-15 | Linux | Linux | 9.8 |  | ✅ | Reported-by: Xinyang Ge <xinyang@anthropic.com> |
 | [CVE-2026-94603](https://www.cve.org/CVERecord?id=CVE-2026-94603) | 2026-10-15 | go.podman.io | podman/v6 | 10.0 |  |  | @nazeeh111 (analyst) \| @zuhairhalawa (analyst) |
 | [CVE-2026-97629](https://www.cve.org/CVERecord?id=CVE-2026-97629) | 2026-10-14 | F5 | NGINX Plus | 6.5 |  |  | F5 acknowledges PhiNode Labs, Gyejin Lee (QED Audit), Liviu-Alexandru Bud & Marc Luchian, Anthropic & Ada Logics, and Vivek Parikh of Zero-Day Research Labs for bringing this issue to our attention and following the highest standards of coordinated disclosure. |
 | [CVE-2026-92392](https://www.cve.org/CVERecord?id=CVE-2026-92392) | 2026-10-14 | curl | curl | 8.1 |  |  | Luna with Claude \| Anthropic \| Stefan Eissing |
