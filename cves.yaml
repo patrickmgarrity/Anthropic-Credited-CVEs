@@ -2867,6 +2867,34 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: null
+  ghsa: GHSA-rv8v-p9hj-m22f
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-rv8v-p9hj-m22f
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-0MSECGOS, seen on GitHub: https://github.com/tox-dev/turbohtml/issues/2760
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vmpg-j965-p82x
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-vmpg-j965-p82x
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-YK4DXXY3, seen on GitHub: https://github.com/tox-dev/turbohtml/issues/2821
+  auto_discovered: true
 - cve: CVE-2026-120221
   ghsa: null
   date: '2026-11-13'

@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 710**
 
-**GHSAs w/o CVE: 17**
+**GHSAs w/o CVE: 19**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -288,6 +288,8 @@ This project is maintained on a best effort basis.
 | [CVE-2026-97894](https://www.cve.org/CVERecord?id=CVE-2026-97894) | 2026-11-16 | The Document Foundation | LibreOffice | 5.4 |  |  | Claude, found by Anthropic using agents to study the security of open-source projects \| Ada Logics, validating and reporting \| Caolán McNamara of Collabora Productivity |
 | [CVE-2026-97892](https://www.cve.org/CVERecord?id=CVE-2026-97892) | 2026-11-16 | The Document Foundation | LibreOffice | 5.4 |  |  | Claude, found by Anthropic using agents to study the security of open-source projects \| Ada Logics, validating and reporting \| Caolán McNamara of Collabora Productivity |
 | [CVE-2026-84443](https://www.cve.org/CVERecord?id=CVE-2026-84443) | 2026-11-16 | The Document Foundation | LibreOffice | 8.5 |  |  | Claude, found by Anthropic using agents to study the security of open-source projects \| Ada Logics, validating and reporting \| Thomas Rinsma and Edoardo Geraci from Codean Labs \| Caolán McNamara of Collabora Productivity |
+| [GHSA-rv8v-p9hj-m22f](https://github.com/tox-dev/turbohtml/security/advisories/GHSA-rv8v-p9hj-m22f) | 2026-11-16 | pip | turbohtml |  |  |  | Anthropic finding ANT-2026-0MSECGOS, seen on GitHub: https://github.com/tox-dev/turbohtml/issues/2760 |
+| [GHSA-vmpg-j965-p82x](https://github.com/tox-dev/turbohtml/security/advisories/GHSA-vmpg-j965-p82x) | 2026-11-16 | pip | turbohtml |  |  |  | Anthropic finding ANT-2026-YK4DXXY3, seen on GitHub: https://github.com/tox-dev/turbohtml/issues/2821 |
 | [CVE-2026-120221](https://www.cve.org/CVERecord?id=CVE-2026-120221) | 2026-11-13 | frrouting | frrouting | 8.2 |  |  | Nageswara Soma <nsoma@cisco.com> (not reported as security issue) \| Anthropic OSS-scanner (re-report, ANT-2026-X4QI9LP4) |
 | [CVE-2026-128067](https://www.cve.org/CVERecord?id=CVE-2026-128067) | 2026-11-12 | pip | Pillow | 8.4 |  |  | @carlini (reporter) |
 | [CVE-2026-128066](https://www.cve.org/CVERecord?id=CVE-2026-128066) | 2026-11-12 | pip | Pillow | 8.7 |  |  | @LittlehamsterXu (reporter) \| @toporone (reporter) |
