@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 710**
+**CVEs: 713**
 
 **GHSAs w/o CVE: 19**
 
@@ -58,6 +58,9 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | Ledger | vcKEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [CVE-2026-124335](https://www.cve.org/CVERecord?id=CVE-2026-124335) | 2026-12-19 | curl | curl |  |  |  | Anthropic's OSS Scanner \| Viktor Szakats \| Jay Satiro |
+| [CVE-2026-124334](https://www.cve.org/CVERecord?id=CVE-2026-124334) | 2026-12-19 | curl | curl |  |  |  | Anthropic's OSS Scanner \| Stefan Eissing |
+| [CVE-2026-124332](https://www.cve.org/CVERecord?id=CVE-2026-124332) | 2026-12-19 | curl | curl |  |  |  | Anthropic OSS Scanner \| Jay Satiro |
 | [CVE-2026-155686](https://www.cve.org/CVERecord?id=CVE-2026-155686) | 2026-12-18 | MISP | misp-modules | 5.3 |  |  | Alexandre Dulaunoy \| GitHub Security Lab Taskflow Agent \| "Bas Alberts" anticomputer @github |
 | [CVE-2026-155046](https://www.cve.org/CVERecord?id=CVE-2026-155046) | 2026-12-18 |  |  |  |  |  | Anthropic's OSS Scanner |
 | [CVE-2026-155045](https://www.cve.org/CVERecord?id=CVE-2026-155045) | 2026-12-18 |  |  |  |  |  | Anthropic's OSS Scanner |
