@@ -1487,6 +1487,356 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: null
+  ghsa: GHSA-4cvg-pv76-wg37
+  date: '2026-12-14'
+  vendor: pip
+  product: pipdeptree
+  cvss: 2.5
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-4cvg-pv76-wg37
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-3XPM5260, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/988
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4gc3-pw2h-mp6v
+  date: '2026-12-14'
+  vendor: pip
+  product: tox
+  cvss: 2.6
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-4gc3-pw2h-mp6v
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-VW7QEX5J, seen on GitHub: https://github.com/tox-dev/tox/pull/4744
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4qx9-mgjw-vxq3
+  date: '2026-12-14'
+  vendor: pip
+  product: pipdeptree
+  cvss: 2.5
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-4qx9-mgjw-vxq3
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-F9GKI88N, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/993
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-554j-xj8m-765r
+  date: '2026-12-14'
+  vendor: pip
+  product: tox
+  cvss: 2.2
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-554j-xj8m-765r
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-M26EUXLW, seen on GitHub: https://github.com/tox-dev/tox/pull/4731
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5qcg-6pgp-m848
+  date: '2026-12-14'
+  vendor: pip
+  product: tox
+  cvss: 2.6
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-5qcg-6pgp-m848
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-FJ5J0PS2, seen on GitHub: https://github.com/tox-dev/tox/pull/4743
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-777j-f5p7-gmcr
+  date: '2026-12-14'
+  vendor: pip
+  product: tox
+  cvss: 3.6
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-777j-f5p7-gmcr
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-4Z37I30B, seen on GitHub: https://github.com/tox-dev/tox/pull/4745
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7f98-mw5g-8v2x
+  date: '2026-12-14'
+  vendor: pip
+  product: pipdeptree
+  cvss: 2.5
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-7f98-mw5g-8v2x
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-FHQ4UO6Y, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/995
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-93j9-x5f2-wvwv
+  date: '2026-12-14'
+  vendor: pip
+  product: tox
+  cvss: 2.6
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-93j9-x5f2-wvwv
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-TLE4ZTPA, seen on GitHub: https://github.com/tox-dev/tox/pull/4733
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9w6f-fhxf-6fmj
+  date: '2026-12-14'
+  vendor: pip
+  product: tox
+  cvss: 2.6
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-9w6f-fhxf-6fmj
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-OL2PZ6FL, seen on GitHub: https://github.com/tox-dev/tox/pull/4740
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-cq97-vc9p-w6v6
+  date: '2026-12-14'
+  vendor: pip
+  product: pipdeptree
+  cvss: 2.5
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-cq97-vc9p-w6v6
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-P2ZP26PX, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/999
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fjxm-3v4q-mrc4
+  date: '2026-12-14'
+  vendor: pip
+  product: pipdeptree
+  cvss: 3.3
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-fjxm-3v4q-mrc4
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-71WPHILP, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/992
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g63x-w47w-cjvc
+  date: '2026-12-14'
+  vendor: pip
+  product: pipdeptree
+  cvss: 2.5
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-g63x-w47w-cjvc
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-MOBAXTTW, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/997
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hq95-5vj2-3696
+  date: '2026-12-14'
+  vendor: pip
+  product: tox
+  cvss: 2.2
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-hq95-5vj2-3696
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-WTHA1AVB, seen on GitHub: https://github.com/tox-dev/tox/pull/4737
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hrr5-j85x-fjfm
+  date: '2026-12-14'
+  vendor: pip
+  product: pipdeptree
+  cvss: 3.1
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-hrr5-j85x-fjfm
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-UTWRZSFO, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/998
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j2m9-v782-2rm8
+  date: '2026-12-14'
+  vendor: pip
+  product: pipdeptree
+  cvss: 2.5
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-j2m9-v782-2rm8
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-88YFEV6K, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/994
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j8c3-2xqv-cwqp
+  date: '2026-12-14'
+  vendor: pip
+  product: tox
+  cvss: 6.0
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-j8c3-2xqv-cwqp
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-G057WQ8D, seen on GitHub: https://github.com/tox-dev/tox/pull/4729
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j8fp-82qv-37vx
+  date: '2026-12-14'
+  vendor: pip
+  product: pipdeptree
+  cvss: 3.3
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-j8fp-82qv-37vx
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-7GPTK3OK, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/990
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mvfm-5gjj-r5c8
+  date: '2026-12-14'
+  vendor: pip
+  product: tox
+  cvss: 2.2
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-mvfm-5gjj-r5c8
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-PLFKG4LT, seen on GitHub: https://github.com/tox-dev/tox/pull/4734
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p2p6-c6fj-75q5
+  date: '2026-12-14'
+  vendor: pip
+  product: tox
+  cvss: 2.5
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-p2p6-c6fj-75q5
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-H567PLUS, seen on GitHub: https://github.com/tox-dev/tox/pull/4742
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-q968-v99w-727x
+  date: '2026-12-14'
+  vendor: pip
+  product: tox
+  cvss: 6.3
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-q968-v99w-727x
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-H3VKOPV0, seen on GitHub: https://github.com/tox-dev/tox/pull/4736
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qfqh-7fv5-76pp
+  date: '2026-12-14'
+  vendor: pip
+  product: pipdeptree
+  cvss: 2.5
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-qfqh-7fv5-76pp
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-KVKLN4FI, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/996
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r26m-gvq5-52fc
+  date: '2026-12-14'
+  vendor: pip
+  product: tox
+  cvss: 2.6
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-r26m-gvq5-52fc
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-QQPLMG5T, seen on GitHub: https://github.com/tox-dev/tox/pull/4739
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vf8r-x2gm-5639
+  date: '2026-12-14'
+  vendor: pip
+  product: tox
+  cvss: 2.2
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-vf8r-x2gm-5639
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-HBI3IMHZ, seen on GitHub: https://github.com/tox-dev/tox/pull/4732
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vp38-hmc2-rv5x
+  date: '2026-12-14'
+  vendor: pip
+  product: tox
+  cvss: 2.6
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-vp38-hmc2-rv5x
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-8WEMP8V5, seen on GitHub: https://github.com/tox-dev/tox/pull/4730
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xr87-55p9-83gf
+  date: '2026-12-14'
+  vendor: pip
+  product: tox
+  cvss: 2.2
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-xr87-55p9-83gf
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-RK021ATI, seen on GitHub: https://github.com/tox-dev/tox/pull/4735
+  auto_discovered: true
 - cve: CVE-2026-150608
   ghsa: null
   date: '2026-12-12'
@@ -1592,6 +1942,20 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-144380
+  ghsa: GHSA-57mj-2m8m-5rrq
+  date: '2026-12-10'
+  vendor: pip
+  product: filelock
+  cvss: 3.3
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-144380
+  ghsa_link: https://github.com/tox-dev/filelock/security/advisories/GHSA-57mj-2m8m-5rrq
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-1P9AKHNH, seen on GitHub: https://github.com/tox-dev/filelock/pull/1032
+  auto_discovered: true
 - cve: CVE-2026-140264
   ghsa: null
   date: '2026-12-10'
@@ -1656,6 +2020,34 @@
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-97048
   ghsa_link: null
   notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6c98-5j4p-f69x
+  date: '2026-12-10'
+  vendor: pip
+  product: virtualenv
+  cvss: 3.1
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-6c98-5j4p-f69x
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-AEJDURNH, seen on GitHub: https://github.com/pypa/virtualenv/pull/3783
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-q8x5-5vj8-hpr9
+  date: '2026-12-10'
+  vendor: pip
+  product: virtualenv
+  cvss: 6.7
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-q8x5-5vj8-hpr9
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-ZMOCG7SF, seen on GitHub: https://github.com/pypa/virtualenv/pull/3784
   auto_discovered: true
 - cve: CVE-2026-144283
   ghsa: null
@@ -1757,6 +2149,118 @@
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-123978
   ghsa_link: null
   notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2rq5-v439-p4f2
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 7.5
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-2rq5-v439-p4f2
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-LO5PBMND, seen on GitHub: https://github.com/pypa/pipx/issues/2556
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2w5v-cqm2-3hmm
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 7.5
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-2w5v-cqm2-3hmm
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-BB4C6TYQ, seen on GitHub: https://github.com/pypa/pipx/issues/2536
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5q8v-gqv3-jvf5
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 7.5
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-5q8v-gqv3-jvf5
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-K8AB2UTF, seen on GitHub: https://github.com/pypa/pipx/pull/2678
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7f7w-j9gm-m7mv
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 4.2
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-7f7w-j9gm-m7mv
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-HIJXJQJ2, seen on GitHub: https://github.com/pypa/pipx/issues/2579
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8jxm-p99r-p32v
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 7.5
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-8jxm-p99r-p32v
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-OS790GQD, seen on GitHub: https://github.com/pypa/pipx/pull/2625
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fcmq-63m7-32mr
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 7.5
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-fcmq-63m7-32mr
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-44FRANWL, seen on GitHub: https://github.com/pypa/pipx/issues/2566
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fqqf-4r42-34pg
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 7.5
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-fqqf-4r42-34pg
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-CXIV3W7D, seen on GitHub: https://github.com/pypa/pipx/issues/2538
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fw3x-j9fp-fpgv
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 7.5
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-fw3x-j9fp-fpgv
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-K1KOGJGV, seen on GitHub: https://github.com/pypa/pipx/issues/2599
   auto_discovered: true
 - cve: CVE-2026-144404
   ghsa: GHSA-qhq2-c99f-cqjv
@@ -2312,6 +2816,622 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: null
+  ghsa: GHSA-25fg-rr6h-j853
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 2.6
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-25fg-rr6h-j853
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-CJO3IQIA, seen on GitHub: https://github.com/tox-dev/tox/pull/4507
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-32wg-pmq5-f6ph
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 7.5
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-32wg-pmq5-f6ph
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-O1EY9D7O, seen on GitHub: https://github.com/tox-dev/tox/pull/4516
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-446j-jw4w-g49p
+  date: '2026-12-01'
+  vendor: pip
+  product: pipdeptree
+  cvss: 3.3
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-446j-jw4w-g49p
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-Y5ZWWE5E, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/931
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-46m6-vxc8-x459
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 6.3
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-46m6-vxc8-x459
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-NBO1372V, seen on GitHub: https://github.com/tox-dev/tox/pull/4525
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4ch2-rc75-f96w
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 6.0
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-4ch2-rc75-f96w
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-F735Q3PH, seen on GitHub: https://github.com/tox-dev/tox/pull/4489
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5r79-84x3-f5fq
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 2.2
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-5r79-84x3-f5fq
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-AGD0GZEK, seen on GitHub: https://github.com/tox-dev/tox/pull/4505
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-652r-w8g3-hqqx
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 2.6
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-652r-w8g3-hqqx
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-DOT605OZ, seen on GitHub: https://github.com/tox-dev/tox/pull/4524
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-69m7-r7gx-5f4f
+  date: '2026-12-01'
+  vendor: pip
+  product: pipdeptree
+  cvss: 3.3
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-69m7-r7gx-5f4f
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-DU6SLTZS, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/928
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7f9v-qph2-3pfw
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 2.6
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-7f9v-qph2-3pfw
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-OO3BHH9E, seen on GitHub: https://github.com/tox-dev/tox/pull/4498
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8g3g-cp8x-2xf2
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 4.8
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-8g3g-cp8x-2xf2
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-S4BSKPAU, seen on GitHub: https://github.com/tox-dev/tox/pull/4521
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8g74-rh92-9g2f
+  date: '2026-12-01'
+  vendor: pip
+  product: pipdeptree
+  cvss: 3.6
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-8g74-rh92-9g2f
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-V1NOTZG4, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/926
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-92rh-4qvm-r7q5
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 6.7
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-92rh-4qvm-r7q5
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-Z5OB1SPA, seen on GitHub: https://github.com/tox-dev/tox/pull/4504
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-94cx-46r6-fg4m
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 5.0
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-94cx-46r6-fg4m
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-QORU8D01, seen on GitHub: https://github.com/tox-dev/tox/pull/4499
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-973j-cr58-r5j4
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 3.3
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-973j-cr58-r5j4
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-T1O8ILQ9, seen on GitHub: https://github.com/tox-dev/tox/pull/4510
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9f32-7248-w2cv
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 2.6
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-9f32-7248-w2cv
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-G3QS96QS, seen on GitHub: https://github.com/tox-dev/tox/pull/4500
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fr8f-x54h-mj7x
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 2.2
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-fr8f-x54h-mj7x
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-0HQQH8IF, seen on GitHub: https://github.com/tox-dev/tox/pull/4488
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-ghmw-qr3r-4gf7
+  date: '2026-12-01'
+  vendor: pip
+  product: pipdeptree
+  cvss: 7.1
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-ghmw-qr3r-4gf7
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-0L409YKS, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/924
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gr9c-rr2h-w55h
+  date: '2026-12-01'
+  vendor: pip
+  product: pipdeptree
+  cvss: 6.7
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-gr9c-rr2h-w55h
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-J87U1ZWC, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/922
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-h3gv-qq8x-xvmx
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 3.3
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-h3gv-qq8x-xvmx
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-CO80BGUP, seen on GitHub: https://github.com/tox-dev/tox/pull/4494
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hq5q-qhh5-xrhm
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 2.5
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-hq5q-qhh5-xrhm
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-7S866FFY, seen on GitHub: https://github.com/tox-dev/tox/pull/4503
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hrj9-4287-r44r
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 2.6
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-hrj9-4287-r44r
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-4TIG8RB7, seen on GitHub: https://github.com/tox-dev/tox/pull/4509
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jcwr-g3j5-w7jc
+  date: '2026-12-01'
+  vendor: pip
+  product: pipdeptree
+  cvss: 3.1
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-jcwr-g3j5-w7jc
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-S1ES3AMG, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/929
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jj6v-45f9-r696
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 6.7
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-jj6v-45f9-r696
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-0OLAPE80, seen on GitHub: https://github.com/tox-dev/tox/pull/4523
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jm68-4p79-vjpq
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 2.6
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-jm68-4p79-vjpq
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-ZW6DDVG8, seen on GitHub: https://github.com/tox-dev/tox/pull/4520
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jvqj-vmh8-rh5h
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 6.3
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-jvqj-vmh8-rh5h
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-N8OEZZXF, seen on GitHub: https://github.com/tox-dev/tox/pull/4519
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p792-5wh6-qq5c
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 3.3
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-p792-5wh6-qq5c
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-1JVTOJUQ, seen on GitHub: https://github.com/tox-dev/tox/pull/4496
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pgh2-qvrp-q4fh
+  date: '2026-12-01'
+  vendor: pip
+  product: pipdeptree
+  cvss: 4.7
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-pgh2-qvrp-q4fh
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-AR1TN1L1, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/925
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pjfj-p8g9-hh9q
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 2.2
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-pjfj-p8g9-hh9q
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-IGSI4CEK, seen on GitHub: https://github.com/tox-dev/tox/pull/4513
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pwcj-3vgc-5j8f
+  date: '2026-12-01'
+  vendor: pip
+  product: pipdeptree
+  cvss: 6.7
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-pwcj-3vgc-5j8f
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-1HUVEFTO, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/923
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qf3j-8vgg-2rrg
+  date: '2026-12-01'
+  vendor: pip
+  product: pipdeptree
+  cvss: 3.3
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-qf3j-8vgg-2rrg
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-PVQJ6U0S, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/930
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qmw7-263r-wf3g
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 6.0
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-qmw7-263r-wf3g
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-5BOG427D, seen on GitHub: https://github.com/tox-dev/tox/pull/4522
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qpvr-c299-fj87
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 5.7
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-qpvr-c299-fj87
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-1MRG3L4R, seen on GitHub: https://github.com/tox-dev/tox/pull/4511
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qvr7-gm47-pc48
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 3.3
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-qvr7-gm47-pc48
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-HJIG5TFO, seen on GitHub: https://github.com/tox-dev/tox/pull/4502
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r896-w2xg-246c
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 6.0
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-r896-w2xg-246c
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-VAEC1Y54, seen on GitHub: https://github.com/tox-dev/tox/pull/4490
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rpq3-qxcr-j53q
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 2.6
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-rpq3-qxcr-j53q
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-P40XQLAR, seen on GitHub: https://github.com/tox-dev/tox/pull/4508
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rvc4-v86f-44w7
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 2.6
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-rvc4-v86f-44w7
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-Y85EGI8P, seen on GitHub: https://github.com/tox-dev/tox/pull/4497
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rx4r-9qj4-rx5v
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 3.1
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-rx4r-9qj4-rx5v
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-Y53PTA2Q, seen on GitHub: https://github.com/tox-dev/tox/pull/4506
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-v2f9-v2c6-c3v8
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 3.3
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-v2f9-v2c6-c3v8
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-F53YALEA, seen on GitHub: https://github.com/tox-dev/tox/pull/4501
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vpjv-2446-c897
+  date: '2026-12-01'
+  vendor: pip
+  product: pipdeptree
+  cvss: 2.5
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-vpjv-2446-c897
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-R2JSRPFR, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/933
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-w693-j59x-jf7r
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 6.7
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-w693-j59x-jf7r
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-HDURO7Q5, seen on GitHub: https://github.com/tox-dev/tox/pull/4526
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wc76-w97r-gmvm
+  date: '2026-12-01'
+  vendor: pip
+  product: pipdeptree
+  cvss: 3.3
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-wc76-w97r-gmvm
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-0URP2MPX, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/932
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-ww48-327h-hvj8
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 2.5
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-ww48-327h-hvj8
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-Z57QES2X, seen on GitHub: https://github.com/tox-dev/tox/pull/4495
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x5cf-5q6w-j9mr
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 7.1
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-x5cf-5q6w-j9mr
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-Z0S0IVVE, seen on GitHub: https://github.com/tox-dev/tox/pull/4512
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xxc6-7758-898f
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 2.6
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-xxc6-7758-898f
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-NWIUD8K7, seen on GitHub: https://github.com/tox-dev/tox/pull/4515
+  auto_discovered: true
 - cve: CVE-2026-139219
   ghsa: null
   date: '2026-11-30'
@@ -2373,6 +3493,81 @@
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-100019
   ghsa_link: null
   notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8xfx-59qx-v726
+  date: '2026-11-30'
+  vendor: pip
+  product: python-discovery
+  cvss: 6.7
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/tox-dev/python-discovery/security/advisories/GHSA-8xfx-59qx-v726
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-X5XPI5K4, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/293
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-h9w6-mqh5-5pg8
+  date: '2026-11-30'
+  vendor: pip
+  product: python-discovery
+  cvss: 2.2
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/tox-dev/python-discovery/security/advisories/GHSA-h9w6-mqh5-5pg8
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-2XCH1H5T, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/292
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p8w7-c877-2j45
+  date: '2026-11-30'
+  vendor: pip
+  product: python-discovery
+  cvss: 2.2
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/tox-dev/python-discovery/security/advisories/GHSA-p8w7-c877-2j45
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-B0M9PD96, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/286
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pp4f-hrw7-q6w3
+  date: '2026-11-30'
+  vendor: pip
+  product: python-discovery
+  cvss: 6.7
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/tox-dev/python-discovery/security/advisories/GHSA-pp4f-hrw7-q6w3
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-794CGR4Y, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/290
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-w39f-pqpv-9599
+  date: '2026-11-30'
+  vendor: pip
+  product: python-discovery
+  cvss: 6.7
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/tox-dev/python-discovery/security/advisories/GHSA-w39f-pqpv-9599
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-NS23L1D8, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/287
   auto_discovered: true
 - cve: CVE-2026-132165
   ghsa: null
@@ -2583,6 +3778,22 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-107784
+  ghsa: null
+  date: '2026-11-23'
+  vendor: Python Software Foundation
+  product: CPython
+  cvss: 6.3
+  credit: >-
+    Girish Konda (https://github.com/girishkvs) | Stan Ulbrych (https://github.com/StanFromIreland) |
+    Gregory P. Smith (https://github.com/gpshead) | Ethan Furman (https://github.com/ethanfurman)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-107784
+  ghsa_link: null
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-RSL1F4AT, seen on GitHub: https://github.com/python/cpython/pull/161359
+  auto_discovered: true
 - cve: CVE-2026-86312
   ghsa: null
   date: '2026-11-23'
@@ -2607,6 +3818,426 @@
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-134311
   ghsa_link: null
   notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4hfx-g64v-g926
+  date: '2026-11-21'
+  vendor: pip
+  product: virtualenv
+  cvss: 6.7
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-4hfx-g64v-g926
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-KZ4TAPY9, seen on GitHub: https://github.com/pypa/virtualenv/pull/3678
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4r23-j47m-fxqr
+  date: '2026-11-21'
+  vendor: pip
+  product: virtualenv
+  cvss: 6.7
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-4r23-j47m-fxqr
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-U1GPYG3E, seen on GitHub: https://github.com/pypa/virtualenv/pull/3742
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7gcp-3594-fh5q
+  date: '2026-11-21'
+  vendor: pip
+  product: virtualenv
+  cvss: 6.7
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-7gcp-3594-fh5q
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-3YPDYV5C, seen on GitHub: https://github.com/pypa/virtualenv/pull/3699
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9j8m-4gfw-64r6
+  date: '2026-11-21'
+  vendor: pip
+  product: virtualenv
+  cvss: 2.2
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-9j8m-4gfw-64r6
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-ZCX2TNKX, seen on GitHub: https://github.com/pypa/virtualenv/pull/3697
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-c2cw-mjv9-hrvq
+  date: '2026-11-21'
+  vendor: pip
+  product: virtualenv
+  cvss: 6.7
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-c2cw-mjv9-hrvq
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-Y91OJFTQ, seen on GitHub: https://github.com/pypa/virtualenv/pull/3743
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fj4g-j5mv-5xhv
+  date: '2026-11-21'
+  vendor: pip
+  product: virtualenv
+  cvss: 4.2
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-fj4g-j5mv-5xhv
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-I2PV3YKR, seen on GitHub: https://github.com/pypa/virtualenv/pull/3652
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gm75-4285-phgw
+  date: '2026-11-21'
+  vendor: pip
+  product: virtualenv
+  cvss: 6.0
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-gm75-4285-phgw
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-QZDZJBPR, seen on GitHub: https://github.com/pypa/virtualenv/pull/3657
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-grjx-787q-vfqc
+  date: '2026-11-21'
+  vendor: pip
+  product: virtualenv
+  cvss: 3.3
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-grjx-787q-vfqc
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-2GO0UBL7, seen on GitHub: https://github.com/pypa/virtualenv/pull/3742
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gw7r-2pmr-jqmp
+  date: '2026-11-21'
+  vendor: github.com
+  product: glauth/glauth/v2
+  cvss: null
+  credit: '@thaidn (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/glauth/glauth/security/advisories/GHSA-gw7r-2pmr-jqmp
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-SD08VJX3
+  notes: >-
+    Anthropic finding ANT-2026-SD08VJX3, seen on GitHub: https://github.com/glauth/glauth/pull/502
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-h9q4-wgv4-6jq4
+  date: '2026-11-21'
+  vendor: pip
+  product: virtualenv
+  cvss: 3.3
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-h9q4-wgv4-6jq4
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-174OWDGY, seen on GitHub: https://github.com/pypa/virtualenv/pull/3743
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hr4p-6hpm-2fgc
+  date: '2026-11-21'
+  vendor: pip
+  product: virtualenv
+  cvss: 2.2
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-hr4p-6hpm-2fgc
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-TVB4PZHI, seen on GitHub: https://github.com/pypa/virtualenv/pull/3710
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jrpf-w3gj-g38x
+  date: '2026-11-21'
+  vendor: pip
+  product: virtualenv
+  cvss: 3.3
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-jrpf-w3gj-g38x
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-3HKDKHBU, seen on GitHub: https://github.com/pypa/virtualenv/pull/3734
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mj4j-r8wr-34m4
+  date: '2026-11-21'
+  vendor: pip
+  product: virtualenv
+  cvss: 3.3
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-mj4j-r8wr-34m4
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-T5GAWQOU, seen on GitHub: https://github.com/pypa/virtualenv/pull/3740
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mpf5-qw9m-mvwm
+  date: '2026-11-21'
+  vendor: pip
+  product: virtualenv
+  cvss: 2.2
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-mpf5-qw9m-mvwm
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-MKJR7DE8, seen on GitHub: https://github.com/pypa/virtualenv/pull/3702
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mxvm-5w8w-p7pw
+  date: '2026-11-21'
+  vendor: pip
+  product: virtualenv
+  cvss: 3.6
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-mxvm-5w8w-p7pw
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-ZC2P1M2R, seen on GitHub: https://github.com/pypa/virtualenv/pull/3737
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pm52-r82m-vfj6
+  date: '2026-11-21'
+  vendor: pip
+  product: virtualenv
+  cvss: 6.7
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-pm52-r82m-vfj6
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-UHHQBFLJ, seen on GitHub: https://github.com/pypa/virtualenv/pull/3687
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rh2h-69fp-q55v
+  date: '2026-11-21'
+  vendor: pip
+  product: virtualenv
+  cvss: 7.0
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-rh2h-69fp-q55v
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-IW0NZ7IC, seen on GitHub: https://github.com/pypa/virtualenv/pull/3716
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rq56-gqmj-pggp
+  date: '2026-11-21'
+  vendor: pip
+  product: virtualenv
+  cvss: 3.3
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-rq56-gqmj-pggp
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-R0P6K4W4, seen on GitHub: https://github.com/pypa/virtualenv/pull/3716
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vg73-7844-8q8g
+  date: '2026-11-21'
+  vendor: pip
+  product: virtualenv
+  cvss: 3.3
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-vg73-7844-8q8g
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-2DOJ5V6M, seen on GitHub: https://github.com/pypa/virtualenv/pull/3699
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vmhf-2rcw-c624
+  date: '2026-11-21'
+  vendor: pip
+  product: virtualenv
+  cvss: 4.5
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-vmhf-2rcw-c624
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-0QH3KBIN, seen on GitHub: https://github.com/pypa/virtualenv/pull/3699
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4p3q-7xqp-44p3
+  date: '2026-11-20'
+  vendor: pip
+  product: platformdirs
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/platformdirs/security/advisories/GHSA-4p3q-7xqp-44p3
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-BWXQR07D, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/740
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-78qq-84qg-968h
+  date: '2026-11-20'
+  vendor: pip
+  product: platformdirs
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/platformdirs/security/advisories/GHSA-78qq-84qg-968h
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-QRHV95GF, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/736
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-ggmg-qh8f-3rmp
+  date: '2026-11-20'
+  vendor: pip
+  product: platformdirs
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/platformdirs/security/advisories/GHSA-ggmg-qh8f-3rmp
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-39B4W1ZP, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/742
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hmrg-wv52-6x3p
+  date: '2026-11-20'
+  vendor: pip
+  product: platformdirs
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/platformdirs/security/advisories/GHSA-hmrg-wv52-6x3p
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-V3F4E9KD, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/733
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j8g5-qxg4-73h9
+  date: '2026-11-20'
+  vendor: pip
+  product: platformdirs
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/platformdirs/security/advisories/GHSA-j8g5-qxg4-73h9
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-1P64WKPE, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/735
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jx8q-xj7h-79h3
+  date: '2026-11-20'
+  vendor: pip
+  product: platformdirs
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/platformdirs/security/advisories/GHSA-jx8q-xj7h-79h3
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-03MGT4MY, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/737
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-m55w-f6r6-9w9r
+  date: '2026-11-20'
+  vendor: pip
+  product: platformdirs
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/platformdirs/security/advisories/GHSA-m55w-f6r6-9w9r
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-D44L0U0D, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/734
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mwcv-237q-3874
+  date: '2026-11-20'
+  vendor: pip
+  product: platformdirs
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/platformdirs/security/advisories/GHSA-mwcv-237q-3874
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-A717AWYP, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/739
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pcvr-9h68-jv86
+  date: '2026-11-20'
+  vendor: pip
+  product: platformdirs
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/platformdirs/security/advisories/GHSA-pcvr-9h68-jv86
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-JZUN6M3K, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/741
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r546-q72c-xvmc
+  date: '2026-11-20'
+  vendor: pip
+  product: platformdirs
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/platformdirs/security/advisories/GHSA-r546-q72c-xvmc
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-45XOWMVV, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/738
   auto_discovered: true
 - cve: CVE-2026-133245
   ghsa: null
@@ -2686,6 +4317,48 @@
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-H4RM2RMD
   notes: null
   auto_discovered: true
+- cve: null
+  ghsa: GHSA-fv5q-88h2-r825
+  date: '2026-11-19'
+  vendor: pip
+  product: pytest-env
+  cvss: 2.6
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pytest-dev/pytest-env/security/advisories/GHSA-fv5q-88h2-r825
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-359WQ8C1, seen on GitHub: https://github.com/pytest-dev/pytest-env/pull/353
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qp92-6qfc-m3qp
+  date: '2026-11-19'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-qp92-6qfc-m3qp
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-D44OIDDZ, seen on GitHub: https://github.com/cdxgen/cdxgen/pull/4881
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wjv6-g8fv-jpx8
+  date: '2026-11-19'
+  vendor: pip
+  product: pytest-env
+  cvss: 2.6
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pytest-dev/pytest-env/security/advisories/GHSA-wjv6-g8fv-jpx8
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-3ZPMZ8RN, seen on GitHub: https://github.com/pytest-dev/pytest-env/pull/354
+  auto_discovered: true
 - cve: CVE-2026-121482
   ghsa: null
   date: '2026-11-18'
@@ -2733,6 +4406,20 @@
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-129510
   ghsa_link: null
   notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-68gv-pm6q-2prp
+  date: '2026-11-17'
+  vendor: pip
+  product: pytest-env
+  cvss: 2.6
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pytest-dev/pytest-env/security/advisories/GHSA-68gv-pm6q-2prp
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-5FWSIIT0, seen on GitHub: https://github.com/pytest-dev/pytest-env/pull/335
   auto_discovered: true
 - cve: CVE-2026-128072
   ghsa: GHSA-x2wv-5868-p7v2
@@ -2944,6 +4631,20 @@
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-120221
   ghsa_link: null
   notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-w6h8-55ch-5h4h
+  date: '2026-11-13'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: 4.3
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-w6h8-55ch-5h4h
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-05EAXBFD, seen on GitHub: https://github.com/cdxgen/cdxgen/issues/4789
   auto_discovered: true
 - cve: CVE-2026-128067
   ghsa: GHSA-xcvg-w56q-r89m
@@ -3273,6 +4974,21 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: null
+  ghsa: GHSA-mmhh-p37m-v88f
+  date: '2026-11-12'
+  vendor: pip
+  product: social-auth-app-django
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/python-social-auth/social-app-django/security/advisories/GHSA-mmhh-p37m-v88f
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-FL8Q9RKM, seen on GitHub: https://github.com/python-social-auth/social-docs/pull/621
+  auto_discovered: true
 - cve: CVE-2026-123875
   ghsa: null
   date: '2026-11-11'
@@ -3428,6 +5144,21 @@
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-119610
   ghsa_link: null
   notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7hp7-mg7x-hww4
+  date: '2026-11-08'
+  vendor: web-token
+  product: jwt-library
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/web-token/jwt-framework/security/advisories/GHSA-7hp7-mg7x-hww4
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-GVIDATLB, seen on GitHub: https://github.com/web-token/jwt-framework/issues/774
   auto_discovered: true
 - cve: CVE-2026-107124
   ghsa: null
@@ -3682,6 +5413,215 @@
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-8FZYKRTH
   notes: null
   auto_discovered: true
+- cve: null
+  ghsa: GHSA-2jmw-r89g-9cgw
+  date: '2026-11-03'
+  vendor: pip
+  product: python-discovery
+  cvss: 6.7
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/tox-dev/python-discovery/security/advisories/GHSA-2jmw-r89g-9cgw
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-T96K7JXU, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/206
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4g3x-jm5r-x4qp
+  date: '2026-11-03'
+  vendor: pip
+  product: python-discovery
+  cvss: 6.7
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/tox-dev/python-discovery/security/advisories/GHSA-4g3x-jm5r-x4qp
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-YKKUJR8L, seen on GitHub: https://github.com/tox-dev/python-discovery/issues/202
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6f2v-wgxq-cjgm
+  date: '2026-11-03'
+  vendor: pip
+  product: python-discovery
+  cvss: 6.7
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/tox-dev/python-discovery/security/advisories/GHSA-6f2v-wgxq-cjgm
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-CM0QSLVR, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/210
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-828q-59cf-rgp5
+  date: '2026-11-03'
+  vendor: pip
+  product: python-discovery
+  cvss: 7.0
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/tox-dev/python-discovery/security/advisories/GHSA-828q-59cf-rgp5
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-XQVCZ8E5, seen on GitHub: https://github.com/tox-dev/python-discovery/issues/200
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-82vc-9vh8-c844
+  date: '2026-11-03'
+  vendor: pip
+  product: python-discovery
+  cvss: 6.7
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/tox-dev/python-discovery/security/advisories/GHSA-82vc-9vh8-c844
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-LHUOM9M1, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/213
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8qjg-m544-m2r9
+  date: '2026-11-03'
+  vendor: pip
+  product: python-discovery
+  cvss: 6.7
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/tox-dev/python-discovery/security/advisories/GHSA-8qjg-m544-m2r9
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-TKSZQ34K, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/205
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-c9vx-gr9v-mw7f
+  date: '2026-11-03'
+  vendor: pip
+  product: python-discovery
+  cvss: 2.5
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/tox-dev/python-discovery/security/advisories/GHSA-c9vx-gr9v-mw7f
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-HK25S1M7, seen on GitHub: https://github.com/tox-dev/python-discovery/issues/194
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fhwm-j4g4-mgcj
+  date: '2026-11-03'
+  vendor: pip
+  product: python-discovery
+  cvss: 4.4
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/tox-dev/python-discovery/security/advisories/GHSA-fhwm-j4g4-mgcj
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-0JRI1J0P, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/211
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fp4v-735f-2cpw
+  date: '2026-11-03'
+  vendor: pip
+  product: python-discovery
+  cvss: 4.4
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/tox-dev/python-discovery/security/advisories/GHSA-fp4v-735f-2cpw
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-VGW4GWQT, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/214
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gcrp-r23f-7vc6
+  date: '2026-11-03'
+  vendor: pip
+  product: python-discovery
+  cvss: 6.7
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/tox-dev/python-discovery/security/advisories/GHSA-gcrp-r23f-7vc6
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-KHIWVYIK, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/208
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gh83-4x8h-mw58
+  date: '2026-11-03'
+  vendor: pip
+  product: python-discovery
+  cvss: 6.7
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/tox-dev/python-discovery/security/advisories/GHSA-gh83-4x8h-mw58
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-NWCJ24KD, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/212
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jc2v-76fw-vpp4
+  date: '2026-11-03'
+  vendor: pip
+  product: python-discovery
+  cvss: 6.7
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/tox-dev/python-discovery/security/advisories/GHSA-jc2v-76fw-vpp4
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-24EEPSBF, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/207
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jpqf-qh96-2pqf
+  date: '2026-11-03'
+  vendor: pip
+  product: pipx
+  cvss: 6.7
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-jpqf-qh96-2pqf
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-WP5C9ZJ4, seen on GitHub: https://github.com/pypa/pipx/pull/2408
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-m7cj-pw75-p87f
+  date: '2026-11-03'
+  vendor: pip
+  product: python-discovery
+  cvss: 4.4
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/tox-dev/python-discovery/security/advisories/GHSA-m7cj-pw75-p87f
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-WXCONOWU, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/209
+  auto_discovered: true
 - cve: CVE-2026-111959
   ghsa: null
   date: '2026-11-02'
@@ -3730,6 +5670,384 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: null
+  ghsa: GHSA-293p-w6m3-2v9w
+  date: '2026-10-31'
+  vendor: pip
+  product: tox
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-293p-w6m3-2v9w
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-NACYFCFQ, seen on GitHub: https://github.com/tox-dev/tox/pull/4274
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2j7f-mhcv-597g
+  date: '2026-10-31'
+  vendor: pip
+  product: tox
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-2j7f-mhcv-597g
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-5H60TTGC, seen on GitHub: https://github.com/tox-dev/tox/pull/4297
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2qgx-92g9-pq5q
+  date: '2026-10-31'
+  vendor: pip
+  product: tox
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-2qgx-92g9-pq5q
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-XJHQS1ML, seen on GitHub: https://github.com/tox-dev/tox/pull/4272
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5jgm-g6gm-3vmh
+  date: '2026-10-31'
+  vendor: pip
+  product: tox
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-5jgm-g6gm-3vmh
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-M3GRDGDD, seen on GitHub: https://github.com/tox-dev/tox/pull/4295
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7f7x-fhfv-qmxf
+  date: '2026-10-31'
+  vendor: pip
+  product: tox
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-7f7x-fhfv-qmxf
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-BY55A26Z, seen on GitHub: https://github.com/tox-dev/tox/pull/4284
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7w36-9f6w-xwf3
+  date: '2026-10-31'
+  vendor: pip
+  product: tox
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-7w36-9f6w-xwf3
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-VTD521Y3, seen on GitHub: https://github.com/tox-dev/tox/pull/4268
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8fvh-mrv4-2vmc
+  date: '2026-10-31'
+  vendor: pip
+  product: tox
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-8fvh-mrv4-2vmc
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-1NSRI6NU, seen on GitHub: https://github.com/tox-dev/tox/pull/4289
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8qrx-m565-6866
+  date: '2026-10-31'
+  vendor: pip
+  product: tox
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-8qrx-m565-6866
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-JI840B1P, seen on GitHub: https://github.com/tox-dev/tox/pull/4276
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8r7r-3hxx-9362
+  date: '2026-10-31'
+  vendor: pip
+  product: tox
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-8r7r-3hxx-9362
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-0XX9ARST, seen on GitHub: https://github.com/tox-dev/tox/pull/4283
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8v3m-2q48-jqgm
+  date: '2026-10-31'
+  vendor: pip
+  product: tox
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-8v3m-2q48-jqgm
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-E07E3WEY, seen on GitHub: https://github.com/tox-dev/tox/pull/4290
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9729-73pg-qgcw
+  date: '2026-10-31'
+  vendor: pip
+  product: tox
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-9729-73pg-qgcw
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-BTGRA21M, seen on GitHub: https://github.com/tox-dev/tox/pull/4281
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fc4w-j364-mrcg
+  date: '2026-10-31'
+  vendor: pip
+  product: tox
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-fc4w-j364-mrcg
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-J1B54ZKJ, seen on GitHub: https://github.com/tox-dev/tox/pull/4296
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gw7r-p3h7-jw38
+  date: '2026-10-31'
+  vendor: pip
+  product: tox
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-gw7r-p3h7-jw38
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-GSBFOUOS, seen on GitHub: https://github.com/tox-dev/tox/pull/4288
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j5pj-mf94-8h42
+  date: '2026-10-31'
+  vendor: pip
+  product: tox
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-j5pj-mf94-8h42
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-G9GXXTYN, seen on GitHub: https://github.com/tox-dev/tox/pull/4286
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-m2m6-2fw4-vpm2
+  date: '2026-10-31'
+  vendor: pip
+  product: tox
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-m2m6-2fw4-vpm2
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-L86CEC6H, seen on GitHub: https://github.com/tox-dev/tox/pull/4285
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mjp6-jfrp-mw63
+  date: '2026-10-31'
+  vendor: pip
+  product: tox
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-mjp6-jfrp-mw63
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-6VRW72LA, seen on GitHub: https://github.com/tox-dev/tox/pull/4273
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mr49-xmjx-fv6w
+  date: '2026-10-31'
+  vendor: pip
+  product: tox
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-mr49-xmjx-fv6w
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-T286I4M0, seen on GitHub: https://github.com/tox-dev/tox/pull/4277
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p46q-v223-x95x
+  date: '2026-10-31'
+  vendor: pip
+  product: tox
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-p46q-v223-x95x
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-T17665XI, seen on GitHub: https://github.com/tox-dev/tox/pull/4260
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pc9c-g49j-w35r
+  date: '2026-10-31'
+  vendor: pip
+  product: tox
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-pc9c-g49j-w35r
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-3YC8837B, seen on GitHub: https://github.com/tox-dev/tox/pull/4266
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-q3f3-gxqq-rc76
+  date: '2026-10-31'
+  vendor: pip
+  product: tox
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-q3f3-gxqq-rc76
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-4SQTH0JG, seen on GitHub: https://github.com/tox-dev/tox/pull/4262
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r863-vr4m-5g4r
+  date: '2026-10-31'
+  vendor: pip
+  product: tox
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-r863-vr4m-5g4r
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-9621TZ2U, seen on GitHub: https://github.com/tox-dev/tox/pull/4265
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rhvq-r76m-xmm6
+  date: '2026-10-31'
+  vendor: pip
+  product: tox
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-rhvq-r76m-xmm6
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-RBHNAX74, seen on GitHub: https://github.com/tox-dev/tox/pull/4280
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rm87-mj27-m2q2
+  date: '2026-10-31'
+  vendor: pip
+  product: tox
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-rm87-mj27-m2q2
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-NQF62HBY, seen on GitHub: https://github.com/tox-dev/tox/pull/4305
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rwp2-qcv5-83f8
+  date: '2026-10-31'
+  vendor: pip
+  product: tox
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-rwp2-qcv5-83f8
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-GWQ8RBX8, seen on GitHub: https://github.com/tox-dev/tox/pull/4294
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rxj7-gg7g-p94h
+  date: '2026-10-31'
+  vendor: pip
+  product: tox
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-rxj7-gg7g-p94h
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-L4LYQNXT, seen on GitHub: https://github.com/tox-dev/tox/pull/4261
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x3mf-p8wj-698g
+  date: '2026-10-31'
+  vendor: pip
+  product: tox
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-x3mf-p8wj-698g
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-8G5VGAL6, seen on GitHub: https://github.com/tox-dev/tox/pull/4292
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x4p5-qwgx-4v9x
+  date: '2026-10-31'
+  vendor: pip
+  product: tox
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-x4p5-qwgx-4v9x
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-NXLEM0Q7, seen on GitHub: https://github.com/tox-dev/tox/pull/4271
+  auto_discovered: true
 - cve: CVE-2026-119378
   ghsa: null
   date: '2026-10-30'
@@ -3753,6 +6071,566 @@
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-118782
   ghsa_link: https://github.com/advisories/GHSA-jc66-7q78-782g
   notes: null
+  auto_discovered: true
+- cve: CVE-2026-111437
+  ghsa: null
+  date: '2026-10-29'
+  vendor: cookiecutter
+  product: cookiecutter-django
+  cvss: null
+  credit: ''
+  status: reserved
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-111437
+  ghsa_link: null
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-H81LRF3W, seen on GitHub: https://github.com/cookiecutter/cookiecutter-django/pull/7018
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-36c6-ghc8-7r85
+  date: '2026-10-29'
+  vendor: pip
+  product: pipdeptree
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-36c6-ghc8-7r85
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-XYJTX7TF, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/782
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-42xh-2xjj-jxvf
+  date: '2026-10-29'
+  vendor: pip
+  product: pipdeptree
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-42xh-2xjj-jxvf
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-CMROQDYA, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/787
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-475f-3983-rp27
+  date: '2026-10-29'
+  vendor: pip
+  product: pipx
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-475f-3983-rp27
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-Y8DNWZ8Q, seen on GitHub: https://github.com/pypa/pipx/pull/2224
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-48mm-2gch-8864
+  date: '2026-10-29'
+  vendor: pip
+  product: pipdeptree
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-48mm-2gch-8864
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-QXGTF9C3, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/789
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-635m-p4p2-jj5c
+  date: '2026-10-29'
+  vendor: pip
+  product: pipdeptree
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-635m-p4p2-jj5c
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-S2F9R024, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/784
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-79wq-5wpg-vm42
+  date: '2026-10-29'
+  vendor: pip
+  product: pipx
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-79wq-5wpg-vm42
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-GPDEK73X, seen on GitHub: https://github.com/pypa/pipx/pull/2233
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-85gp-587m-89xq
+  date: '2026-10-29'
+  vendor: pip
+  product: pipdeptree
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-85gp-587m-89xq
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-T790SGWG, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/780
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-89f5-9wg8-2676
+  date: '2026-10-29'
+  vendor: pip
+  product: pipx
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-89f5-9wg8-2676
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-0ZHYKR54, seen on GitHub: https://github.com/pypa/pipx/pull/2238
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8v28-9xq4-xx33
+  date: '2026-10-29'
+  vendor: pip
+  product: pipx
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-8v28-9xq4-xx33
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-DTI8TA1Y, seen on GitHub: https://github.com/pypa/pipx/pull/2219
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-96f5-fc7f-xpw3
+  date: '2026-10-29'
+  vendor: pip
+  product: pipdeptree
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-96f5-fc7f-xpw3
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-E31G6BCE, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/799
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-c8g9-33jf-43wm
+  date: '2026-10-29'
+  vendor: pip
+  product: pipx
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-c8g9-33jf-43wm
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-IG9JORII, seen on GitHub: https://github.com/pypa/pipx/pull/2237
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-ch5w-jq9g-fjw8
+  date: '2026-10-29'
+  vendor: pip
+  product: pipx
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-ch5w-jq9g-fjw8
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-8HALM8Y0, seen on GitHub: https://github.com/pypa/pipx/pull/2221
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-ffpw-ffhx-f7pv
+  date: '2026-10-29'
+  vendor: pip
+  product: pipdeptree
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-ffpw-ffhx-f7pv
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-SKASQS3B, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/781
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-grq3-49f2-55w5
+  date: '2026-10-29'
+  vendor: pip
+  product: pipx
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-grq3-49f2-55w5
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-FAYJOIBW, seen on GitHub: https://github.com/pypa/pipx/pull/2230
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gxq2-3hp6-fwc7
+  date: '2026-10-29'
+  vendor: pip
+  product: pipx
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-gxq2-3hp6-fwc7
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-W9H31GBR, seen on GitHub: https://github.com/pypa/pipx/pull/2250
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-h4m9-9cxv-7mwx
+  date: '2026-10-29'
+  vendor: pip
+  product: pipx
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-h4m9-9cxv-7mwx
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-9SSMEQ2C, seen on GitHub: https://github.com/pypa/pipx/pull/2227
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-h62m-56w7-cvjw
+  date: '2026-10-29'
+  vendor: pip
+  product: pipdeptree
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-h62m-56w7-cvjw
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-42ODTBQ3, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/783
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-h7hc-pv3w-c5v6
+  date: '2026-10-29'
+  vendor: pip
+  product: pipdeptree
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-h7hc-pv3w-c5v6
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-S68201JG, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/794
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hvcw-wchh-vqc3
+  date: '2026-10-29'
+  vendor: pip
+  product: pipdeptree
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-hvcw-wchh-vqc3
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-J47OJIH8, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/778
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j327-mq4m-f8jr
+  date: '2026-10-29'
+  vendor: pip
+  product: pipdeptree
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-j327-mq4m-f8jr
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-WZOUH741, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/777
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j3hg-6fjp-45vc
+  date: '2026-10-29'
+  vendor: pip
+  product: pipx
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-j3hg-6fjp-45vc
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-OAHW5JGL, seen on GitHub: https://github.com/pypa/pipx/pull/2240
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j88j-g3p6-jw4w
+  date: '2026-10-29'
+  vendor: pip
+  product: pipx
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-j88j-g3p6-jw4w
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-2ZQU3TRY, seen on GitHub: https://github.com/pypa/pipx/pull/2245
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jrf7-vc84-c846
+  date: '2026-10-29'
+  vendor: pip
+  product: pipdeptree
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-jrf7-vc84-c846
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-HQAXYMSS, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/790
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-m4mf-ccj8-m7p8
+  date: '2026-10-29'
+  vendor: pip
+  product: pipdeptree
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-m4mf-ccj8-m7p8
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-NKL8GC4H, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/798
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mg9x-776j-967v
+  date: '2026-10-29'
+  vendor: pip
+  product: pipdeptree
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-mg9x-776j-967v
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-IXCN29JL, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/785
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mhqj-gmj9-328c
+  date: '2026-10-29'
+  vendor: pip
+  product: pipx
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-mhqj-gmj9-328c
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-5V6ZS3CB, seen on GitHub: https://github.com/pypa/pipx/pull/2242
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p7m9-38f5-gq6c
+  date: '2026-10-29'
+  vendor: pip
+  product: pipx
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-p7m9-38f5-gq6c
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-U13GY6J0, seen on GitHub: https://github.com/pypa/pipx/pull/2246
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-phmq-p6x5-387q
+  date: '2026-10-29'
+  vendor: pip
+  product: pipdeptree
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-phmq-p6x5-387q
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-XEWEWJUU, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/791
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pmc5-p5xg-3jhw
+  date: '2026-10-29'
+  vendor: pip
+  product: pipdeptree
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-pmc5-p5xg-3jhw
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-UCQV6GRY, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/796
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-px36-2c6r-3664
+  date: '2026-10-29'
+  vendor: pip
+  product: pipx
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-px36-2c6r-3664
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-KLITYWLG, seen on GitHub: https://github.com/pypa/pipx/pull/2243
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qcmv-976v-m7mv
+  date: '2026-10-29'
+  vendor: pip
+  product: pipdeptree
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-qcmv-976v-m7mv
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-P9EAR3B1, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/786
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qp84-w85q-7v8q
+  date: '2026-10-29'
+  vendor: pip
+  product: pipx
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-qp84-w85q-7v8q
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-HNBDZMUW, seen on GitHub: https://github.com/pypa/pipx/pull/2235
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qpqv-75wr-3hmw
+  date: '2026-10-29'
+  vendor: pip
+  product: pipdeptree
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-qpqv-75wr-3hmw
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-M46QS0Z9, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/775
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r6vj-3j3c-wp28
+  date: '2026-10-29'
+  vendor: pip
+  product: pipdeptree
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-r6vj-3j3c-wp28
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-WMI6WFGR, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/788
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rp6q-c7v8-fr6q
+  date: '2026-10-29'
+  vendor: pip
+  product: pipx
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-rp6q-c7v8-fr6q
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-QKQWS7KD, seen on GitHub: https://github.com/pypa/pipx/pull/2231
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-v2p2-vqwv-mm6g
+  date: '2026-10-29'
+  vendor: pip
+  product: pipdeptree
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-v2p2-vqwv-mm6g
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-040B4QIJ, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/793
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vc94-fwwr-3h3p
+  date: '2026-10-29'
+  vendor: pip
+  product: pipdeptree
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-vc94-fwwr-3h3p
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-TCIYGK7C, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/776
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wgv7-rg8w-7xp9
+  date: '2026-10-29'
+  vendor: pip
+  product: pipdeptree
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-wgv7-rg8w-7xp9
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-L4O54KIR, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/797
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xhqr-j9g5-6pq4
+  date: '2026-10-29'
+  vendor: pip
+  product: pipx
+  cvss: null
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-xhqr-j9g5-6pq4
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-6WOMZZ1B, seen on GitHub: https://github.com/pypa/pipx/pull/2226
   auto_discovered: true
 - cve: CVE-2026-112941
   ghsa: GHSA-wfhq-q4j2-c37m
@@ -3900,6 +6778,90 @@
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112375
   ghsa_link: null
   notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2gh9-8m4r-2xwh
+  date: '2026-10-28'
+  vendor: pip
+  product: platformdirs
+  cvss: 3.3
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/platformdirs/security/advisories/GHSA-2gh9-8m4r-2xwh
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-Q9YUWBOT, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/669
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5pjc-393q-rwmf
+  date: '2026-10-28'
+  vendor: pip
+  product: platformdirs
+  cvss: 2.2
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/platformdirs/security/advisories/GHSA-5pjc-393q-rwmf
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-LU7QYVBX, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/662
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9w45-w2cj-r5hx
+  date: '2026-10-28'
+  vendor: pip
+  product: platformdirs
+  cvss: 3.3
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/platformdirs/security/advisories/GHSA-9w45-w2cj-r5hx
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-NXIVZ0HL, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/665
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jmm4-8x35-q6fq
+  date: '2026-10-28'
+  vendor: pip
+  product: platformdirs
+  cvss: 3.3
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/platformdirs/security/advisories/GHSA-jmm4-8x35-q6fq
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-UJJM5OMU, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/668
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mmf6-974m-4f43
+  date: '2026-10-28'
+  vendor: pip
+  product: platformdirs
+  cvss: 3.3
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/platformdirs/security/advisories/GHSA-mmf6-974m-4f43
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-PUDJWK96, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/667
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rjcv-6975-fwqp
+  date: '2026-10-28'
+  vendor: pip
+  product: platformdirs
+  cvss: 2.5
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/platformdirs/security/advisories/GHSA-rjcv-6975-fwqp
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-L3YYHYGD, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/670
   auto_discovered: true
 - cve: CVE-2026-77172
   ghsa: null
@@ -7446,6 +10408,20 @@
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-QQ2P9M9V
   notes: null
   auto_discovered: true
+- cve: null
+  ghsa: GHSA-jc38-x7x8-2xc8
+  date: '2026-06-18'
+  vendor: web-token
+  product: jwt-library
+  cvss: null
+  credit: '@Papadope (reporter) | @hostep (analyst) | @samuelwei (analyst)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/advisories/GHSA-jc38-x7x8-2xc8
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-YGYNZW0J, seen on GitHub: https://github.com/web-token/jwt-framework/pull/794
+  auto_discovered: true
 - cve: CVE-2026-56326
   ghsa: GHSA-c9cv-mq2m-ppp3
   date: '2026-06-16'
@@ -8402,6 +11378,20 @@
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-GSPVGEYA
   notes: null
   auto_discovered: false
+- cve: CVE-2026-35374
+  ghsa: null
+  date: '2026-04-22'
+  vendor: Uutils
+  product: coreutils
+  cvss: 6.3
+  credit: Zellic
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-35374
+  ghsa_link: null
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-7JTISWCY, seen on GitHub: https://github.com/uutils/coreutils/issues/15821
+  auto_discovered: true
 - cve: CVE-2026-29198
   ghsa: null
   date: '2026-04-22'
@@ -8976,6 +11966,20 @@
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-ZQ8AY22X
   notes: null
   auto_discovered: false
+- cve: CVE-2026-1965
+  ghsa: null
+  date: '2026-03-11'
+  vendor: curl
+  product: curl
+  cvss: 6.5
+  credit: Zhicheng Chen | Daniel Stenberg
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-1965
+  ghsa_link: null
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-QVHJIKKY, seen on GitHub: https://github.com/curl/curl/issues/23833
+  auto_discovered: true
 - cve: CVE-2026-28208
   ghsa: GHSA-j273-m5qq-6825
   date: '2026-02-26'
