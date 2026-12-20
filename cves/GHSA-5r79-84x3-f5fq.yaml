@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-5r79-84x3-f5fq
+date: '2026-12-01'
+vendor: pip
+product: tox
+cvss: 2.2
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-5r79-84x3-f5fq
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-AGD0GZEK, seen on GitHub: https://github.com/tox-dev/tox/pull/4505
+auto_discovered: true
