@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-qcmv-976v-m7mv
+date: '2026-10-29'
+vendor: pip
+product: pipdeptree
+cvss: null
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-qcmv-976v-m7mv
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-P9EAR3B1, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/786
+auto_discovered: true
