@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-6f2v-wgxq-cjgm
+date: '2026-11-03'
+vendor: pip
+product: python-discovery
+cvss: 6.7
+credit: ''
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/tox-dev/python-discovery/security/advisories/GHSA-6f2v-wgxq-cjgm
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-CM0QSLVR, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/210
+auto_discovered: true
