@@ -32,6 +32,7 @@ permissions:
   contents: write       # push candidate branches
   pull-requests: write  # open candidate PRs
   issues: write         # close old [ant-github] issues
+  actions: write        # trigger render-readme after auto-merging
 
 jobs:
   scan:
@@ -68,7 +69,7 @@ jobs:
             echo "::warning::ANT_SEARCH_TOKEN secret not set; searching with GITHUB_TOKEN returns far fewer results"
           fi
           python -u .github/scripts/report_ant_github.py \
-            --since "$since" --prs $create --out "$RUNNER_TEMP/ant_report"
+            --since "$since" --prs --automerge $create --out "$RUNNER_TEMP/ant_report"
 
       - name: Upload report
         if: always()

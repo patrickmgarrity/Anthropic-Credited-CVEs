@@ -422,6 +422,42 @@ def open_candidate_pr(c: dict) -> bool:
         reset_to_base(base)
 
 
+def automerge_ant_prs(create: bool) -> int:
+    """Squash-merge every open auto-ant/* PR whose title carries an ANT-2026 id.
+
+    Covers PRs opened this run and any backlog. Each PR adds a single
+    cves/<id>.yaml, so they merge independently. Returns the number merged.
+    """
+    res = subprocess.run(
+        ["gh", "pr", "list", "--repo", OWN_REPO, "--state", "open", "--limit", "500",
+         "--json", "number,title,headRefName"], capture_output=True, text=True)
+    if res.returncode != 0:
+        print(f"  gh pr list failed: {res.stderr.strip()}", file=sys.stderr)
+        return 0
+    prs = [p for p in json.loads(res.stdout)
+           if p["headRefName"].startswith("auto-ant/") and ANT_RE.search(p["title"])]
+    merged = 0
+    for p in sorted(prs, key=lambda p: p["number"]):
+        if not create:
+            print(f"  [dry run] would merge #{p['number']}: {p['title']}")
+            continue
+        r = subprocess.run(["gh", "pr", "merge", str(p["number"]), "--repo", OWN_REPO,
+                            "--squash", "--delete-branch"], capture_output=True, text=True)
+        if r.returncode == 0:
+            merged += 1
+            print(f"  merged #{p['number']}: {p['title']}")
+        else:
+            print(f"  merge failed #{p['number']}: {r.stderr.strip()}", file=sys.stderr)
+    if merged:
+        # Merges made with the workflow's GITHUB_TOKEN don't fire push-triggered
+        # workflows, so kick the README/cves.yaml render explicitly.
+        r = subprocess.run(["gh", "workflow", "run", "render-readme.yml", "--repo", OWN_REPO],
+                           capture_output=True, text=True)
+        print("  triggered render-readme" if r.returncode == 0
+              else f"  render-readme trigger failed: {r.stderr.strip()}")
+    return merged
+
+
 def close_stale_issues(items: list[dict], token: str, create: bool) -> None:
     """Close open [ant-github] issues (the old issue-based flow) once their
     CVE/GHSA has a record or a candidate PR."""
@@ -462,6 +498,9 @@ def main() -> int:
     ap.add_argument("--create", action="store_true",
                     help="with --prs: actually open the PRs (needs gh, git push access, "
                          "and a clean working tree)")
+    ap.add_argument("--automerge", action="store_true",
+                    help="with --prs: squash-merge every open auto-ant/* PR with an "
+                         "ANT-2026 id in its title (new and backlog); dry run without --create")
     ap.add_argument("--reuse", action="store_true",
                     help="skip searching; rebuild the report from <out>/hits.json")
     args = ap.parse_args()
@@ -644,6 +683,9 @@ def main() -> int:
         for note in skipped:
             print(f"  can't record yet: {note}")
         print(f"  {len(cands)} candidate(s), {opened} PR(s) opened, {len(skipped)} not recordable yet")
+        if args.automerge:
+            print("\nAuto-merging ANT-2026 PRs:")
+            automerge_ant_prs(args.create)
         print("\nOld [ant-github] issues:")
         close_stale_issues(items, token, args.create)
 
