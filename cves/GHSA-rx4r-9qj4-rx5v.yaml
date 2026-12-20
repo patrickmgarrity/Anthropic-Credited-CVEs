@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-rx4r-9qj4-rx5v
+date: '2026-12-01'
+vendor: pip
+product: tox
+cvss: 3.1
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-rx4r-9qj4-rx5v
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-Y53PTA2Q, seen on GitHub: https://github.com/tox-dev/tox/pull/4506
+auto_discovered: true
