@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-x3mf-p8wj-698g
+date: '2026-10-31'
+vendor: pip
+product: tox
+cvss: null
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-x3mf-p8wj-698g
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-8G5VGAL6, seen on GitHub: https://github.com/tox-dev/tox/pull/4292
+auto_discovered: true
