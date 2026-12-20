@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-ffpw-ffhx-f7pv
+date: '2026-10-29'
+vendor: pip
+product: pipdeptree
+cvss: null
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-ffpw-ffhx-f7pv
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-SKASQS3B, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/781
+auto_discovered: true
