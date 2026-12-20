@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-c9vx-gr9v-mw7f
+date: '2026-11-03'
+vendor: pip
+product: python-discovery
+cvss: 2.5
+credit: ''
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/tox-dev/python-discovery/security/advisories/GHSA-c9vx-gr9v-mw7f
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-HK25S1M7, seen on GitHub: https://github.com/tox-dev/python-discovery/issues/194
+auto_discovered: true
