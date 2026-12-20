@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-pp4f-hrw7-q6w3
+date: '2026-11-30'
+vendor: pip
+product: python-discovery
+cvss: 6.7
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/tox-dev/python-discovery/security/advisories/GHSA-pp4f-hrw7-q6w3
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-794CGR4Y, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/290
+auto_discovered: true
