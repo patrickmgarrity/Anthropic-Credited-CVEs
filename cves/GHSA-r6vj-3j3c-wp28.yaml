@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-r6vj-3j3c-wp28
+date: '2026-10-29'
+vendor: pip
+product: pipdeptree
+cvss: null
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-r6vj-3j3c-wp28
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-WMI6WFGR, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/788
+auto_discovered: true
