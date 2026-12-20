@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-48mm-2gch-8864
+date: '2026-10-29'
+vendor: pip
+product: pipdeptree
+cvss: null
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-48mm-2gch-8864
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-QXGTF9C3, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/789
+auto_discovered: true
