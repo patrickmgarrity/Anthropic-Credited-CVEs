@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-m55w-f6r6-9w9r
+date: '2026-11-20'
+vendor: pip
+product: platformdirs
+cvss: null
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/platformdirs/security/advisories/GHSA-m55w-f6r6-9w9r
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-D44L0U0D, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/734
+auto_discovered: true
