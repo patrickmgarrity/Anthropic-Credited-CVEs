@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-pjfj-p8g9-hh9q
+date: '2026-12-01'
+vendor: pip
+product: tox
+cvss: 2.2
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-pjfj-p8g9-hh9q
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-IGSI4CEK, seen on GitHub: https://github.com/tox-dev/tox/pull/4513
+auto_discovered: true
