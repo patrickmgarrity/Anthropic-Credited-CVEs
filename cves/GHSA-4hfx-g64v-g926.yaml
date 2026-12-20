@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-4hfx-g64v-g926
+date: '2026-11-21'
+vendor: pip
+product: virtualenv
+cvss: 6.7
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-4hfx-g64v-g926
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-KZ4TAPY9, seen on GitHub: https://github.com/pypa/virtualenv/pull/3678
+auto_discovered: true
