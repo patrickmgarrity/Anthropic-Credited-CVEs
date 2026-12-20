@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-82vc-9vh8-c844
+date: '2026-11-03'
+vendor: pip
+product: python-discovery
+cvss: 6.7
+credit: ''
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/tox-dev/python-discovery/security/advisories/GHSA-82vc-9vh8-c844
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-LHUOM9M1, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/213
+auto_discovered: true
