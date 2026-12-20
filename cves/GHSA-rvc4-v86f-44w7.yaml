@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-rvc4-v86f-44w7
+date: '2026-12-01'
+vendor: pip
+product: tox
+cvss: 2.6
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-rvc4-v86f-44w7
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-Y85EGI8P, seen on GitHub: https://github.com/tox-dev/tox/pull/4497
+auto_discovered: true
