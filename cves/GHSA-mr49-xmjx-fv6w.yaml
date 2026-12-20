@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-mr49-xmjx-fv6w
+date: '2026-10-31'
+vendor: pip
+product: tox
+cvss: null
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-mr49-xmjx-fv6w
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-T286I4M0, seen on GitHub: https://github.com/tox-dev/tox/pull/4277
+auto_discovered: true
