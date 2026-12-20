@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-92rh-4qvm-r7q5
+date: '2026-12-01'
+vendor: pip
+product: tox
+cvss: 6.7
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-92rh-4qvm-r7q5
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-Z5OB1SPA, seen on GitHub: https://github.com/tox-dev/tox/pull/4504
+auto_discovered: true
