@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-8xfx-59qx-v726
+date: '2026-11-30'
+vendor: pip
+product: python-discovery
+cvss: 6.7
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/tox-dev/python-discovery/security/advisories/GHSA-8xfx-59qx-v726
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-X5XPI5K4, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/293
+auto_discovered: true
