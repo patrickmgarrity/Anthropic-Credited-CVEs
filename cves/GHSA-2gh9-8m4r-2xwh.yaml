@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-2gh9-8m4r-2xwh
+date: '2026-10-28'
+vendor: pip
+product: platformdirs
+cvss: 3.3
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/platformdirs/security/advisories/GHSA-2gh9-8m4r-2xwh
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-Q9YUWBOT, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/669
+auto_discovered: true
