@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-rjcv-6975-fwqp
+date: '2026-10-28'
+vendor: pip
+product: platformdirs
+cvss: 2.5
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/platformdirs/security/advisories/GHSA-rjcv-6975-fwqp
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-L3YYHYGD, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/670
+auto_discovered: true
