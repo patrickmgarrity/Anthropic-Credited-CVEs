@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-4qx9-mgjw-vxq3
+date: '2026-12-14'
+vendor: pip
+product: pipdeptree
+cvss: 2.5
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-4qx9-mgjw-vxq3
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-F9GKI88N, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/993
+auto_discovered: true
