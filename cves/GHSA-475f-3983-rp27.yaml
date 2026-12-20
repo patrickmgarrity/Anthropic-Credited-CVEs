@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-475f-3983-rp27
+date: '2026-10-29'
+vendor: pip
+product: pipx
+cvss: null
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-475f-3983-rp27
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-Y8DNWZ8Q, seen on GitHub: https://github.com/pypa/pipx/pull/2224
+auto_discovered: true
