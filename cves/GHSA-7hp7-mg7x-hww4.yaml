@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-7hp7-mg7x-hww4
+date: '2026-11-08'
+vendor: web-token
+product: jwt-library
+cvss: null
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/web-token/jwt-framework/security/advisories/GHSA-7hp7-mg7x-hww4
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-GVIDATLB, seen on GitHub: https://github.com/web-token/jwt-framework/issues/774
+auto_discovered: true
