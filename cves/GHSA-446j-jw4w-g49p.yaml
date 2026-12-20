@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-446j-jw4w-g49p
+date: '2026-12-01'
+vendor: pip
+product: pipdeptree
+cvss: 3.3
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-446j-jw4w-g49p
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-Y5ZWWE5E, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/931
+auto_discovered: true
