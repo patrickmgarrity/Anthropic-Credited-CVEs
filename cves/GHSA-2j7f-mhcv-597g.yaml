@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-2j7f-mhcv-597g
+date: '2026-10-31'
+vendor: pip
+product: tox
+cvss: null
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-2j7f-mhcv-597g
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-5H60TTGC, seen on GitHub: https://github.com/tox-dev/tox/pull/4297
+auto_discovered: true
