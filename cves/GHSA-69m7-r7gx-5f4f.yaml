@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-69m7-r7gx-5f4f
+date: '2026-12-01'
+vendor: pip
+product: pipdeptree
+cvss: 3.3
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-69m7-r7gx-5f4f
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-DU6SLTZS, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/928
+auto_discovered: true
