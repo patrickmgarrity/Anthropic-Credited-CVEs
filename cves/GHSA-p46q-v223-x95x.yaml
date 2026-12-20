@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-p46q-v223-x95x
+date: '2026-10-31'
+vendor: pip
+product: tox
+cvss: null
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-p46q-v223-x95x
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-T17665XI, seen on GitHub: https://github.com/tox-dev/tox/pull/4260
+auto_discovered: true
