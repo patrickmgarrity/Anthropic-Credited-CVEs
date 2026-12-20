@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-h62m-56w7-cvjw
+date: '2026-10-29'
+vendor: pip
+product: pipdeptree
+cvss: null
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-h62m-56w7-cvjw
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-42ODTBQ3, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/783
+auto_discovered: true
