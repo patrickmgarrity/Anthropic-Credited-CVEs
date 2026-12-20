@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-94cx-46r6-fg4m
+date: '2026-12-01'
+vendor: pip
+product: tox
+cvss: 5.0
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-94cx-46r6-fg4m
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-QORU8D01, seen on GitHub: https://github.com/tox-dev/tox/pull/4499
+auto_discovered: true
