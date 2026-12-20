@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-gr9c-rr2h-w55h
+date: '2026-12-01'
+vendor: pip
+product: pipdeptree
+cvss: 6.7
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-gr9c-rr2h-w55h
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-J87U1ZWC, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/922
+auto_discovered: true
