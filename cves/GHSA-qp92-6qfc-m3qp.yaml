@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-qp92-6qfc-m3qp
+date: '2026-11-19'
+vendor: '@cdxgen'
+product: cdxgen
+cvss: null
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-qp92-6qfc-m3qp
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-D44OIDDZ, seen on GitHub: https://github.com/cdxgen/cdxgen/pull/4881
+auto_discovered: true
