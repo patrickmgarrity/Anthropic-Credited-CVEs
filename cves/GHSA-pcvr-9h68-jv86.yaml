@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-pcvr-9h68-jv86
+date: '2026-11-20'
+vendor: pip
+product: platformdirs
+cvss: null
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/platformdirs/security/advisories/GHSA-pcvr-9h68-jv86
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-JZUN6M3K, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/741
+auto_discovered: true
