@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-v2p2-vqwv-mm6g
+date: '2026-10-29'
+vendor: pip
+product: pipdeptree
+cvss: null
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-v2p2-vqwv-mm6g
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-040B4QIJ, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/793
+auto_discovered: true
