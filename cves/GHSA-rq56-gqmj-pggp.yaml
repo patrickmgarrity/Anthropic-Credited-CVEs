@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-rq56-gqmj-pggp
+date: '2026-11-21'
+vendor: pip
+product: virtualenv
+cvss: 3.3
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-rq56-gqmj-pggp
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-R0P6K4W4, seen on GitHub: https://github.com/pypa/virtualenv/pull/3716
+auto_discovered: true
