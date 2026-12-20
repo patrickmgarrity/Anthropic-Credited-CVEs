@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-jmm4-8x35-q6fq
+date: '2026-10-28'
+vendor: pip
+product: platformdirs
+cvss: 3.3
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/platformdirs/security/advisories/GHSA-jmm4-8x35-q6fq
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-UJJM5OMU, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/668
+auto_discovered: true
