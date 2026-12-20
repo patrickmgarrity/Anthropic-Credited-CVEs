@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-78qq-84qg-968h
+date: '2026-11-20'
+vendor: pip
+product: platformdirs
+cvss: null
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/platformdirs/security/advisories/GHSA-78qq-84qg-968h
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-QRHV95GF, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/736
+auto_discovered: true
