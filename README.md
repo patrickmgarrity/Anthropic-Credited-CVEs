@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 718**
+**CVEs: 732**
 
 **GHSAs w/o CVE: 227**
 
@@ -56,9 +56,23 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | Ledger | vcKEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [CVE-2026-156416](https://www.cve.org/CVERecord?id=CVE-2026-156416) | 2026-12-20 | FFmpeg | FFmpeg | 7.3 |  |  | Joshua Rogers (AISLE Research), Anthropic's OSS Scanner \| Michael Niedermayer |
+| [CVE-2026-156415](https://www.cve.org/CVERecord?id=CVE-2026-156415) | 2026-12-20 | FFmpeg | FFmpeg | 6.8 |  |  | Joshua Rogers (AISLE Research), Anthropic's OSS Scanner \| Michael Niedermayer |
+| [CVE-2026-156414](https://www.cve.org/CVERecord?id=CVE-2026-156414) | 2026-12-20 | FFmpeg | FFmpeg | 8.5 |  |  | Joshua Rogers (AISLE Research), Anthropic's OSS Scanner \| Michael Niedermayer |
+| [CVE-2026-156413](https://www.cve.org/CVERecord?id=CVE-2026-156413) | 2026-12-20 | FFmpeg | FFmpeg | 6.9 |  |  | Joshua Rogers (AISLE Research), Anthropic's OSS Scanner \| Michael Niedermayer |
+| [CVE-2026-156412](https://www.cve.org/CVERecord?id=CVE-2026-156412) | 2026-12-20 | FFmpeg | FFmpeg | 6.9 |  |  | Joshua Rogers (AISLE Research), Anthropic's OSS Scanner \| Michael Niedermayer |
+| [CVE-2026-156411](https://www.cve.org/CVERecord?id=CVE-2026-156411) | 2026-12-20 | FFmpeg | FFmpeg | 5.8 |  |  | Joshua Rogers (AISLE Research), Anthropic's OSS Scanner \| Michael Niedermayer |
+| [CVE-2026-156407](https://www.cve.org/CVERecord?id=CVE-2026-156407) | 2026-12-20 | FFmpeg | FFmpeg | 6.9 |  |  | Joshua Rogers (AISLE Research), Anthropic's OSS Scanner \| Michael Niedermayer |
+| [CVE-2026-154344](https://www.cve.org/CVERecord?id=CVE-2026-154344) | 2026-12-19 | wolfSSL | wolfSSL | 2.3 |  |  | Anthropic OSS Scanner (finding ANT-2026-99DUO6FL) |
+| [CVE-2026-154341](https://www.cve.org/CVERecord?id=CVE-2026-154341) | 2026-12-19 | wolfSSL | wolfSSL | 6.3 |  |  | Anthropic OSS Scanner (finding ANT-2026-MPN4R7ZT) |
+| [CVE-2026-154324](https://www.cve.org/CVERecord?id=CVE-2026-154324) | 2026-12-19 | wolfSSL | wolfSSL | 6.0 |  |  | Anthropic OSS Scanner (finding ANT-2026-ST27MLWN) |
+| [CVE-2026-151872](https://www.cve.org/CVERecord?id=CVE-2026-151872) | 2026-12-19 | wolfSSL | wolfSSL | 2.3 |  |  | Anthropic OSS scanner |
+| [CVE-2026-150192](https://www.cve.org/CVERecord?id=CVE-2026-150192) | 2026-12-19 | wolfSSL | wolfSSL | 8.3 |  |  | Anthropic oss-scanner |
+| [CVE-2026-150191](https://www.cve.org/CVERecord?id=CVE-2026-150191) | 2026-12-19 | wolfSSL | wolfSSL | 8.3 |  |  | Anthropic oss-scanner |
 | [CVE-2026-124335](https://www.cve.org/CVERecord?id=CVE-2026-124335) | 2026-12-19 | curl | curl |  |  |  | Anthropic's OSS Scanner \| Viktor Szakats \| Jay Satiro |
 | [CVE-2026-124334](https://www.cve.org/CVERecord?id=CVE-2026-124334) | 2026-12-19 | curl | curl |  |  |  | Anthropic's OSS Scanner \| Stefan Eissing |
 | [CVE-2026-124332](https://www.cve.org/CVERecord?id=CVE-2026-124332) | 2026-12-19 | curl | curl |  |  |  | Anthropic OSS Scanner \| Jay Satiro |
+| [CVE-2026-121726](https://www.cve.org/CVERecord?id=CVE-2026-121726) | 2026-12-19 | wolfSSL Inc. | wolfSSL | 3.7 |  |  | Anthropic OSS program \| Jeroen Robben |
 | [CVE-2026-155686](https://www.cve.org/CVERecord?id=CVE-2026-155686) | 2026-12-18 | MISP | misp-modules | 5.3 |  |  | Alexandre Dulaunoy \| GitHub Security Lab Taskflow Agent \| "Bas Alberts" anticomputer @github |
 | [CVE-2026-155046](https://www.cve.org/CVERecord?id=CVE-2026-155046) | 2026-12-18 |  |  |  |  |  | Anthropic's OSS Scanner |
 | [CVE-2026-155045](https://www.cve.org/CVERecord?id=CVE-2026-155045) | 2026-12-18 |  |  |  |  |  | Anthropic's OSS Scanner |
