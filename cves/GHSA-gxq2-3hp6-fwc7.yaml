@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-gxq2-3hp6-fwc7
+date: '2026-10-29'
+vendor: pip
+product: pipx
+cvss: null
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-gxq2-3hp6-fwc7
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-W9H31GBR, seen on GitHub: https://github.com/pypa/pipx/pull/2250
+auto_discovered: true
