@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-r546-q72c-xvmc
+date: '2026-11-20'
+vendor: pip
+product: platformdirs
+cvss: null
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/platformdirs/security/advisories/GHSA-r546-q72c-xvmc
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-45XOWMVV, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/738
+auto_discovered: true
