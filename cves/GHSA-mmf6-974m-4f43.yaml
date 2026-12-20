@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-mmf6-974m-4f43
+date: '2026-10-28'
+vendor: pip
+product: platformdirs
+cvss: 3.3
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/platformdirs/security/advisories/GHSA-mmf6-974m-4f43
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-PUDJWK96, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/667
+auto_discovered: true
