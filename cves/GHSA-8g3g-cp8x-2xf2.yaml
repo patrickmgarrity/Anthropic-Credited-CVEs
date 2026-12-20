@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-8g3g-cp8x-2xf2
+date: '2026-12-01'
+vendor: pip
+product: tox
+cvss: 4.8
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-8g3g-cp8x-2xf2
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-S4BSKPAU, seen on GitHub: https://github.com/tox-dev/tox/pull/4521
+auto_discovered: true
