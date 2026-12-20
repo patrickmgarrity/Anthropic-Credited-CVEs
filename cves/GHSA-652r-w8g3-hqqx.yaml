@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-652r-w8g3-hqqx
+date: '2026-12-01'
+vendor: pip
+product: tox
+cvss: 2.6
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-652r-w8g3-hqqx
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-DOT605OZ, seen on GitHub: https://github.com/tox-dev/tox/pull/4524
+auto_discovered: true
