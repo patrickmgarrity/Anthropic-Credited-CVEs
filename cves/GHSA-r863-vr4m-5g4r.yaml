@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-r863-vr4m-5g4r
+date: '2026-10-31'
+vendor: pip
+product: tox
+cvss: null
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-r863-vr4m-5g4r
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-9621TZ2U, seen on GitHub: https://github.com/tox-dev/tox/pull/4265
+auto_discovered: true
