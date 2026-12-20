@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-jc38-x7x8-2xc8
+date: '2026-06-18'
+vendor: web-token
+product: jwt-library
+cvss: null
+credit: '@Papadope (reporter) | @hostep (analyst) | @samuelwei (analyst)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/advisories/GHSA-jc38-x7x8-2xc8
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-YGYNZW0J, seen on GitHub: https://github.com/web-token/jwt-framework/pull/794
+auto_discovered: true
