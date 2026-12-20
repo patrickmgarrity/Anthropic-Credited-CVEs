@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-fjxm-3v4q-mrc4
+date: '2026-12-14'
+vendor: pip
+product: pipdeptree
+cvss: 3.3
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-fjxm-3v4q-mrc4
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-71WPHILP, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/992
+auto_discovered: true
