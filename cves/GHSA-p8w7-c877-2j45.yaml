@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-p8w7-c877-2j45
+date: '2026-11-30'
+vendor: pip
+product: python-discovery
+cvss: 2.2
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/tox-dev/python-discovery/security/advisories/GHSA-p8w7-c877-2j45
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-B0M9PD96, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/286
+auto_discovered: true
