@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-w6h8-55ch-5h4h
+date: '2026-11-13'
+vendor: '@cdxgen'
+product: cdxgen
+cvss: 4.3
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-w6h8-55ch-5h4h
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-05EAXBFD, seen on GitHub: https://github.com/cdxgen/cdxgen/issues/4789
+auto_discovered: true
