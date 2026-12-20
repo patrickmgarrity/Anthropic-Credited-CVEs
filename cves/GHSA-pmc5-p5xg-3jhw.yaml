@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-pmc5-p5xg-3jhw
+date: '2026-10-29'
+vendor: pip
+product: pipdeptree
+cvss: null
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-pmc5-p5xg-3jhw
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-UCQV6GRY, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/796
+auto_discovered: true
