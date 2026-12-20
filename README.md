@@ -9,8 +9,6 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **Advisories w/o GHSA/CVE: 120**
 
-**Findings Withdrawn by Anthropic: 0**
-
 ## Distributions
 
 <table>
