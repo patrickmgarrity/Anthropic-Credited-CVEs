@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-ch5w-jq9g-fjw8
+date: '2026-10-29'
+vendor: pip
+product: pipx
+cvss: null
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-ch5w-jq9g-fjw8
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-8HALM8Y0, seen on GitHub: https://github.com/pypa/pipx/pull/2221
+auto_discovered: true
