@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-rpq3-qxcr-j53q
+date: '2026-12-01'
+vendor: pip
+product: tox
+cvss: 2.6
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-rpq3-qxcr-j53q
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-P40XQLAR, seen on GitHub: https://github.com/tox-dev/tox/pull/4508
+auto_discovered: true
