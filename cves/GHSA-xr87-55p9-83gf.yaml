@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-xr87-55p9-83gf
+date: '2026-12-14'
+vendor: pip
+product: tox
+cvss: 2.2
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-xr87-55p9-83gf
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-RK021ATI, seen on GitHub: https://github.com/tox-dev/tox/pull/4735
+auto_discovered: true
