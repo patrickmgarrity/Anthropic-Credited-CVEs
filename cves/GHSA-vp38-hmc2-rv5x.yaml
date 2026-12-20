@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-vp38-hmc2-rv5x
+date: '2026-12-14'
+vendor: pip
+product: tox
+cvss: 2.6
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-vp38-hmc2-rv5x
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-8WEMP8V5, seen on GitHub: https://github.com/tox-dev/tox/pull/4730
+auto_discovered: true
