@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-ggmg-qh8f-3rmp
+date: '2026-11-20'
+vendor: pip
+product: platformdirs
+cvss: null
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/platformdirs/security/advisories/GHSA-ggmg-qh8f-3rmp
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-39B4W1ZP, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/742
+auto_discovered: true
