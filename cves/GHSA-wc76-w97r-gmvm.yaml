@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-wc76-w97r-gmvm
+date: '2026-12-01'
+vendor: pip
+product: pipdeptree
+cvss: 3.3
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-wc76-w97r-gmvm
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-0URP2MPX, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/932
+auto_discovered: true
