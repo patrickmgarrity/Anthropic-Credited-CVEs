@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-fhwm-j4g4-mgcj
+date: '2026-11-03'
+vendor: pip
+product: python-discovery
+cvss: 4.4
+credit: ''
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/tox-dev/python-discovery/security/advisories/GHSA-fhwm-j4g4-mgcj
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-0JRI1J0P, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/211
+auto_discovered: true
