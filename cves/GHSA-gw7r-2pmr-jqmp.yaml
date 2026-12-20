@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-gw7r-2pmr-jqmp
+date: '2026-11-21'
+vendor: github.com
+product: glauth/glauth/v2
+cvss: null
+credit: '@thaidn (reporter)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/glauth/glauth/security/advisories/GHSA-gw7r-2pmr-jqmp
+ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-SD08VJX3
+notes: >-
+  Anthropic finding ANT-2026-SD08VJX3, seen on GitHub: https://github.com/glauth/glauth/pull/502
+auto_discovered: true
