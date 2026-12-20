@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-8qjg-m544-m2r9
+date: '2026-11-03'
+vendor: pip
+product: python-discovery
+cvss: 6.7
+credit: ''
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/tox-dev/python-discovery/security/advisories/GHSA-8qjg-m544-m2r9
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-TKSZQ34K, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/205
+auto_discovered: true
