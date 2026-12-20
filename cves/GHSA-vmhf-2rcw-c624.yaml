@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-vmhf-2rcw-c624
+date: '2026-11-21'
+vendor: pip
+product: virtualenv
+cvss: 4.5
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-vmhf-2rcw-c624
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-0QH3KBIN, seen on GitHub: https://github.com/pypa/virtualenv/pull/3699
+auto_discovered: true
