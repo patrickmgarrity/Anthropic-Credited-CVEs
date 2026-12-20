@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-5pjc-393q-rwmf
+date: '2026-10-28'
+vendor: pip
+product: platformdirs
+cvss: 2.2
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/platformdirs/security/advisories/GHSA-5pjc-393q-rwmf
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-LU7QYVBX, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/662
+auto_discovered: true
