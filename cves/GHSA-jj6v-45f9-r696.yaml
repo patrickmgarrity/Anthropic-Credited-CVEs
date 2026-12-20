@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-jj6v-45f9-r696
+date: '2026-12-01'
+vendor: pip
+product: tox
+cvss: 6.7
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-jj6v-45f9-r696
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-0OLAPE80, seen on GitHub: https://github.com/tox-dev/tox/pull/4523
+auto_discovered: true
