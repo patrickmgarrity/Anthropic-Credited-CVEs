@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-vc94-fwwr-3h3p
+date: '2026-10-29'
+vendor: pip
+product: pipdeptree
+cvss: null
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-vc94-fwwr-3h3p
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-TCIYGK7C, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/776
+auto_discovered: true
