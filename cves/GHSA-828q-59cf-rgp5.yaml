@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-828q-59cf-rgp5
+date: '2026-11-03'
+vendor: pip
+product: python-discovery
+cvss: 7.0
+credit: ''
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/tox-dev/python-discovery/security/advisories/GHSA-828q-59cf-rgp5
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-XQVCZ8E5, seen on GitHub: https://github.com/tox-dev/python-discovery/issues/200
+auto_discovered: true
