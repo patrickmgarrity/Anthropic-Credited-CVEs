@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-qpqv-75wr-3hmw
+date: '2026-10-29'
+vendor: pip
+product: pipdeptree
+cvss: null
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-qpqv-75wr-3hmw
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-M46QS0Z9, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/775
+auto_discovered: true
