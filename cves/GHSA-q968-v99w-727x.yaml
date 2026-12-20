@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-q968-v99w-727x
+date: '2026-12-14'
+vendor: pip
+product: tox
+cvss: 6.3
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-q968-v99w-727x
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-H3VKOPV0, seen on GitHub: https://github.com/tox-dev/tox/pull/4736
+auto_discovered: true
