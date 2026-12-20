@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-fv5q-88h2-r825
+date: '2026-11-19'
+vendor: pip
+product: pytest-env
+cvss: 2.6
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/pytest-dev/pytest-env/security/advisories/GHSA-fv5q-88h2-r825
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-359WQ8C1, seen on GitHub: https://github.com/pytest-dev/pytest-env/pull/353
+auto_discovered: true
