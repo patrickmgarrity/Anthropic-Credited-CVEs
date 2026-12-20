@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-pgh2-qvrp-q4fh
+date: '2026-12-01'
+vendor: pip
+product: pipdeptree
+cvss: 4.7
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-pgh2-qvrp-q4fh
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-AR1TN1L1, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/925
+auto_discovered: true
