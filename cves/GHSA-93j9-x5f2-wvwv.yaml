@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-93j9-x5f2-wvwv
+date: '2026-12-14'
+vendor: pip
+product: tox
+cvss: 2.6
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-93j9-x5f2-wvwv
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-TLE4ZTPA, seen on GitHub: https://github.com/tox-dev/tox/pull/4733
+auto_discovered: true
