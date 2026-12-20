@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-hmrg-wv52-6x3p
+date: '2026-11-20'
+vendor: pip
+product: platformdirs
+cvss: null
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/platformdirs/security/advisories/GHSA-hmrg-wv52-6x3p
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-V3F4E9KD, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/733
+auto_discovered: true
