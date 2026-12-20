@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-79wq-5wpg-vm42
+date: '2026-10-29'
+vendor: pip
+product: pipx
+cvss: null
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-79wq-5wpg-vm42
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-GPDEK73X, seen on GitHub: https://github.com/pypa/pipx/pull/2233
+auto_discovered: true
