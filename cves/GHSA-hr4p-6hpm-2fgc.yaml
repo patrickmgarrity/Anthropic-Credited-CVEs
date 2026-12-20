@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-hr4p-6hpm-2fgc
+date: '2026-11-21'
+vendor: pip
+product: virtualenv
+cvss: 2.2
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-hr4p-6hpm-2fgc
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-TVB4PZHI, seen on GitHub: https://github.com/pypa/virtualenv/pull/3710
+auto_discovered: true
