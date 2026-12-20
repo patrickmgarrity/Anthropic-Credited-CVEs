@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-p2p6-c6fj-75q5
+date: '2026-12-14'
+vendor: pip
+product: tox
+cvss: 2.5
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-p2p6-c6fj-75q5
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-H567PLUS, seen on GitHub: https://github.com/tox-dev/tox/pull/4742
+auto_discovered: true
