@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-m7cj-pw75-p87f
+date: '2026-11-03'
+vendor: pip
+product: python-discovery
+cvss: 4.4
+credit: ''
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/tox-dev/python-discovery/security/advisories/GHSA-m7cj-pw75-p87f
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-WXCONOWU, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/209
+auto_discovered: true
