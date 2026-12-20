@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-wjv6-g8fv-jpx8
+date: '2026-11-19'
+vendor: pip
+product: pytest-env
+cvss: 2.6
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/pytest-dev/pytest-env/security/advisories/GHSA-wjv6-g8fv-jpx8
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-3ZPMZ8RN, seen on GitHub: https://github.com/pytest-dev/pytest-env/pull/354
+auto_discovered: true
