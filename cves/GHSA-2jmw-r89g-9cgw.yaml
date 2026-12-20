@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-2jmw-r89g-9cgw
+date: '2026-11-03'
+vendor: pip
+product: python-discovery
+cvss: 6.7
+credit: ''
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/tox-dev/python-discovery/security/advisories/GHSA-2jmw-r89g-9cgw
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-T96K7JXU, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/206
+auto_discovered: true
