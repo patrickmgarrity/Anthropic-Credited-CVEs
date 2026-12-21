@@ -400,12 +400,31 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-154269
+  ghsa: null
+  date: '2026-12-17'
+  vendor: Drupal
+  product: Drupal core
+  cvss: 5.3
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-A0G3R7C7, ANT-2026-5W3IZJDE, and
+    ANT-2026-6Q59KHDW.
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-154269
+  ghsa_link: null
+  vulncheck_kev: true
+  kev_date_added: '2026-12-16'
+  notes: >-
+    SA-CORE-2026-020 (https://www.drupal.org/sa-core-2026-020), JSON:API module information disclosure
+    (insufficient access checks on restricted data). Drupal risk: Critical 17/25. Exploited in the wild
+    per advisory. Affected: <10.6.24, >=11.0.0 <11.4.15, >=11.5.0 <11.5.1, >=12.0.0 <12.0.1.
+  auto_discovered: false
 - cve: CVE-2026-152654
   ghsa: null
   date: '2026-12-17'
   vendor: SonicWall
   product: SMA1000
-  cvss: null
+  cvss: 9.8
   credit: Vlad Stolyarov, Defense Threats at Anthropic
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-152654
@@ -443,25 +462,6 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
-- cve: CVE-2026-154269
-  ghsa: null
-  date: '2026-12-16'
-  vendor: Drupal
-  product: Drupal core
-  cvss: 5.3
-  credit: >-
-    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-A0G3R7C7, ANT-2026-5W3IZJDE, and
-    ANT-2026-6Q59KHDW.
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-154269
-  ghsa_link: null
-  vulncheck_kev: true
-  kev_date_added: '2026-12-16'
-  notes: >-
-    SA-CORE-2026-020 (https://www.drupal.org/sa-core-2026-020), JSON:API module information disclosure
-    (insufficient access checks on restricted data). Drupal risk: Critical 17/25. Exploited in the wild
-    per advisory. Affected: <10.6.24, >=11.0.0 <11.4.15, >=11.5.0 <11.5.1, >=12.0.0 <12.0.1.
-  auto_discovered: false
 - cve: CVE-2026-154165
   ghsa: null
   date: '2026-12-16'
@@ -2245,7 +2245,7 @@
   auto_discovered: true
 - cve: CVE-2026-110801
   ghsa: GHSA-738m-7888-jfv8
-  date: '2026-12-09'
+  date: '2026-12-08'
   vendor: github.com
   product: zitadel/zitadel
   cvss: 9.1
@@ -2258,7 +2258,7 @@
   auto_discovered: true
 - cve: CVE-2026-110796
   ghsa: GHSA-45f2-5q3r-xgg6
-  date: '2026-12-09'
+  date: '2026-12-08'
   vendor: github.com
   product: zitadel/zitadel
   cvss: 9.3
@@ -2432,7 +2432,7 @@
   auto_discovered: true
 - cve: CVE-2026-144404
   ghsa: GHSA-qhq2-c99f-cqjv
-  date: '2026-12-04'
+  date: '2026-12-03'
   vendor: pip
   product: filelock
   cvss: 3.3
@@ -2444,7 +2444,7 @@
   auto_discovered: true
 - cve: CVE-2026-144403
   ghsa: GHSA-6w8w-m5rc-xhvp
-  date: '2026-12-04'
+  date: '2026-12-03'
   vendor: pip
   product: filelock
   cvss: 2.5
@@ -2456,7 +2456,7 @@
   auto_discovered: true
 - cve: CVE-2026-144395
   ghsa: GHSA-22wc-j8c9-7gxg
-  date: '2026-12-04'
+  date: '2026-12-03'
   vendor: pip
   product: filelock
   cvss: 4.4
@@ -2468,7 +2468,7 @@
   auto_discovered: true
 - cve: CVE-2026-144394
   ghsa: GHSA-fff3-xpx8-wvvv
-  date: '2026-12-04'
+  date: '2026-12-03'
   vendor: pip
   product: filelock
   cvss: 2.2
@@ -2480,7 +2480,7 @@
   auto_discovered: true
 - cve: CVE-2026-144393
   ghsa: GHSA-jw9g-h6rh-jp8v
-  date: '2026-12-04'
+  date: '2026-12-03'
   vendor: pip
   product: filelock
   cvss: 2.5
@@ -2492,7 +2492,7 @@
   auto_discovered: true
 - cve: CVE-2026-144392
   ghsa: GHSA-f37p-fqrx-f498
-  date: '2026-12-04'
+  date: '2026-12-03'
   vendor: pip
   product: filelock
   cvss: 3.3
@@ -2504,7 +2504,7 @@
   auto_discovered: true
 - cve: CVE-2026-144391
   ghsa: GHSA-q5j8-xrw5-8mhf
-  date: '2026-12-04'
+  date: '2026-12-03'
   vendor: pip
   product: filelock
   cvss: 3.6
@@ -2516,7 +2516,7 @@
   auto_discovered: true
 - cve: CVE-2026-144389
   ghsa: GHSA-6hxh-7x44-pwfg
-  date: '2026-12-04'
+  date: '2026-12-03'
   vendor: pip
   product: filelock
   cvss: 2.5
@@ -2528,7 +2528,7 @@
   auto_discovered: true
 - cve: CVE-2026-144388
   ghsa: GHSA-8f2v-28m2-26xx
-  date: '2026-12-04'
+  date: '2026-12-03'
   vendor: pip
   product: filelock
   cvss: 2.5
@@ -2540,7 +2540,7 @@
   auto_discovered: true
 - cve: CVE-2026-144387
   ghsa: GHSA-j77v-qg7h-37qr
-  date: '2026-12-04'
+  date: '2026-12-03'
   vendor: pip
   product: filelock
   cvss: 3.3
@@ -2552,7 +2552,7 @@
   auto_discovered: true
 - cve: CVE-2026-144386
   ghsa: GHSA-x3f4-g3q6-f985
-  date: '2026-12-04'
+  date: '2026-12-03'
   vendor: pip
   product: filelock
   cvss: 2.5
@@ -2564,7 +2564,7 @@
   auto_discovered: true
 - cve: CVE-2026-144385
   ghsa: GHSA-vggp-mrgc-7g8j
-  date: '2026-12-04'
+  date: '2026-12-03'
   vendor: pip
   product: filelock
   cvss: 3.6
@@ -2576,7 +2576,7 @@
   auto_discovered: true
 - cve: CVE-2026-144384
   ghsa: GHSA-h4mc-mqxc-5vrm
-  date: '2026-12-04'
+  date: '2026-12-03'
   vendor: pip
   product: filelock
   cvss: 2.5
@@ -2588,7 +2588,7 @@
   auto_discovered: true
 - cve: CVE-2026-144383
   ghsa: GHSA-8gxc-gmm5-cjc4
-  date: '2026-12-04'
+  date: '2026-12-03'
   vendor: pip
   product: filelock
   cvss: 3.6
@@ -2600,7 +2600,7 @@
   auto_discovered: true
 - cve: CVE-2026-144382
   ghsa: GHSA-7mx6-8qvh-pvc4
-  date: '2026-12-04'
+  date: '2026-12-03'
   vendor: pip
   product: filelock
   cvss: 3.6
@@ -2612,7 +2612,7 @@
   auto_discovered: true
 - cve: CVE-2026-144381
   ghsa: GHSA-gqj6-5294-r46r
-  date: '2026-12-04'
+  date: '2026-12-03'
   vendor: pip
   product: filelock
   cvss: 3.6
@@ -2624,7 +2624,7 @@
   auto_discovered: true
 - cve: CVE-2026-144353
   ghsa: GHSA-hjx8-83j4-9x3q
-  date: '2026-12-04'
+  date: '2026-12-03'
   vendor: pip
   product: filelock
   cvss: 3.3
@@ -2636,7 +2636,7 @@
   auto_discovered: true
 - cve: CVE-2026-144352
   ghsa: GHSA-v72p-9mx4-gh3c
-  date: '2026-12-04'
+  date: '2026-12-03'
   vendor: pip
   product: filelock
   cvss: 3.6
@@ -2648,7 +2648,7 @@
   auto_discovered: true
 - cve: CVE-2026-144351
   ghsa: GHSA-69rv-9gxw-r2jh
-  date: '2026-12-04'
+  date: '2026-12-03'
   vendor: pip
   product: filelock
   cvss: 3.6
@@ -2660,7 +2660,7 @@
   auto_discovered: true
 - cve: CVE-2026-144350
   ghsa: GHSA-gvhc-qmqx-22pq
-  date: '2026-12-04'
+  date: '2026-12-03'
   vendor: pip
   product: filelock
   cvss: 3.6
@@ -2672,7 +2672,7 @@
   auto_discovered: true
 - cve: CVE-2026-144341
   ghsa: GHSA-x9cq-qqfm-8972
-  date: '2026-12-04'
+  date: '2026-12-03'
   vendor: pip
   product: filelock
   cvss: 2.5
@@ -2684,7 +2684,7 @@
   auto_discovered: true
 - cve: CVE-2026-144340
   ghsa: GHSA-c7vg-7rqj-fjhq
-  date: '2026-12-04'
+  date: '2026-12-03'
   vendor: pip
   product: filelock
   cvss: 4.7
@@ -2696,7 +2696,7 @@
   auto_discovered: true
 - cve: CVE-2026-144339
   ghsa: GHSA-57mc-wxv7-332q
-  date: '2026-12-04'
+  date: '2026-12-03'
   vendor: pip
   product: filelock
   cvss: 2.5
@@ -2708,7 +2708,7 @@
   auto_discovered: true
 - cve: CVE-2026-144338
   ghsa: GHSA-5qxg-3g64-7g62
-  date: '2026-12-04'
+  date: '2026-12-03'
   vendor: pip
   product: filelock
   cvss: 3.3
@@ -2720,7 +2720,7 @@
   auto_discovered: true
 - cve: CVE-2026-144336
   ghsa: GHSA-qg3h-xpfc-449f
-  date: '2026-12-04'
+  date: '2026-12-03'
   vendor: pip
   product: filelock
   cvss: 3.3
@@ -2732,7 +2732,7 @@
   auto_discovered: true
 - cve: CVE-2026-144335
   ghsa: GHSA-cx2x-xp53-fq3w
-  date: '2026-12-04'
+  date: '2026-12-03'
   vendor: pip
   product: filelock
   cvss: 4.7
@@ -2744,7 +2744,7 @@
   auto_discovered: true
 - cve: CVE-2026-144334
   ghsa: GHSA-fmp2-7mgr-gp5h
-  date: '2026-12-04'
+  date: '2026-12-03'
   vendor: pip
   product: filelock
   cvss: 4.7
@@ -2756,7 +2756,7 @@
   auto_discovered: true
 - cve: CVE-2026-144333
   ghsa: GHSA-f65c-c2qh-wf3m
-  date: '2026-12-04'
+  date: '2026-12-03'
   vendor: pip
   product: filelock
   cvss: 3.3
@@ -2764,30 +2764,6 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-144333
   ghsa_link: https://github.com/advisories/GHSA-f65c-c2qh-wf3m
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-135390
-  ghsa: GHSA-cqhp-ggp7-58qj
-  date: '2026-12-03'
-  vendor: github.com
-  product: pion/dtls/v2
-  cvss: 7.4
-  credit: '@JoTurk (remediation_developer)'
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-135390
-  ghsa_link: https://github.com/advisories/GHSA-cqhp-ggp7-58qj
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-135389
-  ghsa: GHSA-hhpj-h56m-9f2p
-  date: '2026-12-03'
-  vendor: github.com
-  product: pion/dtls/v2
-  cvss: 9.1
-  credit: '@JoTurk (remediation_developer)'
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-135389
-  ghsa_link: https://github.com/advisories/GHSA-hhpj-h56m-9f2p
   notes: null
   auto_discovered: true
 - cve: CVE-2026-115490
@@ -2800,42 +2776,6 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-115490
   ghsa_link: null
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-135393
-  ghsa: GHSA-qpgj-64qg-5m4r
-  date: '2026-12-02'
-  vendor: github.com
-  product: pion/dtls
-  cvss: 6.9
-  credit: '@JoTurk (remediation_developer)'
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-135393
-  ghsa_link: https://github.com/advisories/GHSA-qpgj-64qg-5m4r
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-135392
-  ghsa: GHSA-jm57-r6vj-mwg9
-  date: '2026-12-02'
-  vendor: github.com
-  product: pion/dtls/v3
-  cvss: 8.7
-  credit: '@JoTurk (remediation_developer)'
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-135392
-  ghsa_link: https://github.com/advisories/GHSA-jm57-r6vj-mwg9
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-135391
-  ghsa: GHSA-jp25-wc3w-p9xp
-  date: '2026-12-02'
-  vendor: github.com
-  product: pion/dtls/v3
-  cvss: 6.9
-  credit: '@JoTurk (remediation_developer)'
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-135391
-  ghsa_link: https://github.com/advisories/GHSA-jp25-wc3w-p9xp
   notes: null
   auto_discovered: true
 - cve: CVE-2026-141294
@@ -3612,18 +3552,6 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
-- cve: CVE-2026-135388
-  ghsa: GHSA-7c2r-jhm9-43vf
-  date: '2026-11-30'
-  vendor: github.com
-  product: pion/dtls/v3
-  cvss: 9.1
-  credit: '@JoTurk (remediation_developer)'
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-135388
-  ghsa_link: https://github.com/advisories/GHSA-7c2r-jhm9-43vf
-  notes: null
-  auto_discovered: true
 - cve: CVE-2026-133638
   ghsa: null
   date: '2026-11-30'
@@ -3754,6 +3682,78 @@
     SA-CORE-2026-017 (https://www.drupal.org/sa-core-2026-017), installer reinstall -> site takeover /
     RCE. Exploited in the wild; in CISA KEV 2026-11-24.
   auto_discovered: false
+- cve: CVE-2026-135393
+  ghsa: GHSA-qpgj-64qg-5m4r
+  date: '2026-11-24'
+  vendor: github.com
+  product: pion/dtls
+  cvss: 6.9
+  credit: '@JoTurk (remediation_developer)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-135393
+  ghsa_link: https://github.com/advisories/GHSA-qpgj-64qg-5m4r
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-135392
+  ghsa: GHSA-jm57-r6vj-mwg9
+  date: '2026-11-24'
+  vendor: github.com
+  product: pion/dtls/v3
+  cvss: 8.7
+  credit: '@JoTurk (remediation_developer)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-135392
+  ghsa_link: https://github.com/advisories/GHSA-jm57-r6vj-mwg9
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-135391
+  ghsa: GHSA-jp25-wc3w-p9xp
+  date: '2026-11-24'
+  vendor: github.com
+  product: pion/dtls/v3
+  cvss: 6.9
+  credit: '@JoTurk (remediation_developer)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-135391
+  ghsa_link: https://github.com/advisories/GHSA-jp25-wc3w-p9xp
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-135390
+  ghsa: GHSA-cqhp-ggp7-58qj
+  date: '2026-11-24'
+  vendor: github.com
+  product: pion/dtls/v2
+  cvss: 7.4
+  credit: '@JoTurk (remediation_developer)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-135390
+  ghsa_link: https://github.com/advisories/GHSA-cqhp-ggp7-58qj
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-135389
+  ghsa: GHSA-hhpj-h56m-9f2p
+  date: '2026-11-24'
+  vendor: github.com
+  product: pion/dtls/v2
+  cvss: 9.1
+  credit: '@JoTurk (remediation_developer)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-135389
+  ghsa_link: https://github.com/advisories/GHSA-hhpj-h56m-9f2p
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-135388
+  ghsa: GHSA-7c2r-jhm9-43vf
+  date: '2026-11-24'
+  vendor: github.com
+  product: pion/dtls/v3
+  cvss: 9.1
+  credit: '@JoTurk (remediation_developer)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-135388
+  ghsa_link: https://github.com/advisories/GHSA-7c2r-jhm9-43vf
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-129394
   ghsa: null
   date: '2026-11-24'
@@ -3826,20 +3826,6 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-127300
   ghsa_link: null
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-59726
-  ghsa: GHSA-c4hm-4h84-2cf3
-  date: '2026-11-24'
-  vendor: npm
-  product: ruflo
-  cvss: 10.0
-  credit: '@ruvnet (coordinator)'
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-59726
-  ghsa_link: https://github.com/advisories/GHSA-c4hm-4h84-2cf3
-  vulncheck_kev: true
-  kev_date_added: '2026-12-05'
   notes: null
   auto_discovered: true
 - cve: CVE-2026-134847
@@ -4589,18 +4575,6 @@
   notes: >-
     Anthropic finding ANT-2026-5FWSIIT0, seen on GitHub: https://github.com/pytest-dev/pytest-env/pull/335
   auto_discovered: true
-- cve: CVE-2026-128072
-  ghsa: GHSA-x2wv-5868-p7v2
-  date: '2026-11-16'
-  vendor: '@nuxt'
-  product: webpack-builder
-  cvss: 3.1
-  credit: ''
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-128072
-  ghsa_link: https://github.com/advisories/GHSA-x2wv-5868-p7v2
-  notes: null
-  auto_discovered: true
 - cve: CVE-2026-106535
   ghsa: null
   date: '2026-11-16'
@@ -4786,6 +4760,18 @@
   notes: >-
     Anthropic finding ANT-2026-YK4DXXY3, seen on GitHub: https://github.com/tox-dev/turbohtml/issues/2821
   auto_discovered: true
+- cve: CVE-2026-128072
+  ghsa: GHSA-x2wv-5868-p7v2
+  date: '2026-11-13'
+  vendor: '@nuxt'
+  product: webpack-builder
+  cvss: 3.1
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-128072
+  ghsa_link: https://github.com/advisories/GHSA-x2wv-5868-p7v2
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-120221
   ghsa: null
   date: '2026-11-13'
@@ -4836,42 +4822,6 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-128066
   ghsa_link: https://github.com/advisories/GHSA-wqgw-9xfh-qf2g
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-126079
-  ghsa: GHSA-2p2f-4rq4-gjwc
-  date: '2026-11-12'
-  vendor: rubygems
-  product: actionview
-  cvss: 6.1
-  credit: ''
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-126079
-  ghsa_link: https://github.com/advisories/GHSA-2p2f-4rq4-gjwc
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-126078
-  ghsa: GHSA-v6rj-xm57-3p59
-  date: '2026-11-12'
-  vendor: rubygems
-  product: actionview
-  cvss: 6.1
-  credit: ''
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-126078
-  ghsa_link: https://github.com/advisories/GHSA-v6rj-xm57-3p59
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-126072
-  ghsa: GHSA-rwvh-fw6r-pwvp
-  date: '2026-11-12'
-  vendor: rubygems
-  product: actionpack
-  cvss: 5.9
-  credit: ''
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-126072
-  ghsa_link: https://github.com/advisories/GHSA-rwvh-fw6r-pwvp
   notes: null
   auto_discovered: true
 - cve: CVE-2026-120154
@@ -5252,6 +5202,30 @@
   ghsa_link: https://github.com/advisories/GHSA-8474-xrp6-wh69
   notes: null
   auto_discovered: true
+- cve: CVE-2026-126079
+  ghsa: GHSA-2p2f-4rq4-gjwc
+  date: '2026-11-10'
+  vendor: rubygems
+  product: actionview
+  cvss: 6.1
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-126079
+  ghsa_link: https://github.com/advisories/GHSA-2p2f-4rq4-gjwc
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-126078
+  ghsa: GHSA-v6rj-xm57-3p59
+  date: '2026-11-10'
+  vendor: rubygems
+  product: actionview
+  cvss: 6.1
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-126078
+  ghsa_link: https://github.com/advisories/GHSA-v6rj-xm57-3p59
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-126074
   ghsa: GHSA-p2pm-g2h6-7j5j
   date: '2026-11-10'
@@ -5274,6 +5248,18 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-126073
   ghsa_link: https://github.com/advisories/GHSA-r9jg-fmfx-2gv6
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-126072
+  ghsa: GHSA-rwvh-fw6r-pwvp
+  date: '2026-11-10'
+  vendor: rubygems
+  product: actionpack
+  cvss: 5.9
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-126072
+  ghsa_link: https://github.com/advisories/GHSA-rwvh-fw6r-pwvp
   notes: null
   auto_discovered: true
 - cve: CVE-2026-126071
@@ -5354,20 +5340,6 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-76181
   ghsa_link: null
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-54914
-  ghsa: GHSA-wj3p-xhqm-pffc
-  date: '2026-11-05'
-  vendor: bytecodealliance
-  product: wasm-micro-runtime
-  cvss: 8.3
-  credit: Anthropic
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-54914
-  ghsa_link: >-
-    https://github.com/wasm-micro-runtime/wasm-micro-runtime/security/advisories/GHSA-wj3p-xhqm-pffc
-  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-P7DSVPH6
   notes: null
   auto_discovered: true
 - cve: CVE-2026-121751
@@ -6230,7 +6202,7 @@
   auto_discovered: true
 - cve: CVE-2026-118782
   ghsa: GHSA-jc66-7q78-782g
-  date: '2026-10-30'
+  date: '2026-10-29'
   vendor: npm
   product: node-forge
   cvss: 7.5
@@ -6800,30 +6772,6 @@
   notes: >-
     Anthropic finding ANT-2026-6WOMZZ1B, seen on GitHub: https://github.com/pypa/pipx/pull/2226
   auto_discovered: true
-- cve: CVE-2026-112941
-  ghsa: GHSA-wfhq-q4j2-c37m
-  date: '2026-10-28'
-  vendor: pip
-  product: filelock
-  cvss: 3.3
-  credit: ''
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112941
-  ghsa_link: https://github.com/advisories/GHSA-wfhq-q4j2-c37m
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-112939
-  ghsa: GHSA-rfpc-qcw5-3pc4
-  date: '2026-10-28'
-  vendor: pip
-  product: filelock
-  cvss: 4.7
-  credit: ''
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112939
-  ghsa_link: https://github.com/advisories/GHSA-rfpc-qcw5-3pc4
-  notes: null
-  auto_discovered: true
 - cve: CVE-2026-112938
   ghsa: GHSA-m462-7rxw-wvpg
   date: '2026-10-28'
@@ -6836,66 +6784,6 @@
   ghsa_link: https://github.com/advisories/GHSA-m462-7rxw-wvpg
   notes: null
   auto_discovered: true
-- cve: CVE-2026-112935
-  ghsa: GHSA-fq56-3cx3-fjxp
-  date: '2026-10-28'
-  vendor: pip
-  product: filelock
-  cvss: 4.7
-  credit: ''
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112935
-  ghsa_link: https://github.com/advisories/GHSA-fq56-3cx3-fjxp
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-112934
-  ghsa: GHSA-fj95-fr6c-h845
-  date: '2026-10-28'
-  vendor: pip
-  product: filelock
-  cvss: 6.1
-  credit: ''
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112934
-  ghsa_link: https://github.com/advisories/GHSA-fj95-fr6c-h845
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-112915
-  ghsa: GHSA-cwqr-hh33-gh44
-  date: '2026-10-28'
-  vendor: pip
-  product: filelock
-  cvss: 5.5
-  credit: ''
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112915
-  ghsa_link: https://github.com/advisories/GHSA-cwqr-hh33-gh44
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-112912
-  ghsa: GHSA-9j6q-wvj5-jgjg
-  date: '2026-10-28'
-  vendor: pip
-  product: filelock
-  cvss: 2.5
-  credit: ''
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112912
-  ghsa_link: https://github.com/advisories/GHSA-9j6q-wvj5-jgjg
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-112911
-  ghsa: GHSA-9c4x-gm8v-wgc4
-  date: '2026-10-28'
-  vendor: pip
-  product: filelock
-  cvss: 6.3
-  credit: ''
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112911
-  ghsa_link: https://github.com/advisories/GHSA-9c4x-gm8v-wgc4
-  notes: null
-  auto_discovered: true
 - cve: CVE-2026-112910
   ghsa: GHSA-8mx5-7m5m-r77g
   date: '2026-10-28'
@@ -6906,18 +6794,6 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112910
   ghsa_link: https://github.com/advisories/GHSA-8mx5-7m5m-r77g
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-112909
-  ghsa: GHSA-69hj-f68j-2879
-  date: '2026-10-28'
-  vendor: pip
-  product: filelock
-  cvss: 6.1
-  credit: ''
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112909
-  ghsa_link: https://github.com/advisories/GHSA-69hj-f68j-2879
   notes: null
   auto_discovered: true
 - cve: CVE-2026-112908
@@ -7043,6 +6919,19 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-57191
+  ghsa: GHSA-4cjj-wvwf-rfjq
+  date: '2026-10-27'
+  vendor: asterisk
+  product: asterisk
+  cvss: null
+  credit: Anthropic
+  status: reserved
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-57191
+  ghsa_link: null
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-HFGGE6HR
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-115933
   ghsa: null
   date: '2026-10-24'
@@ -7079,138 +6968,6 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
-- cve: CVE-2026-113723
-  ghsa: GHSA-6w3r-xr62-4xcp
-  date: '2026-10-23'
-  vendor: pip
-  product: virtualenv
-  cvss: 7.1
-  credit: ''
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-113723
-  ghsa_link: https://github.com/advisories/GHSA-6w3r-xr62-4xcp
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-113720
-  ghsa: GHSA-fc2g-4w5p-6whm
-  date: '2026-10-23'
-  vendor: pip
-  product: virtualenv
-  cvss: 4.4
-  credit: ''
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-113720
-  ghsa_link: https://github.com/advisories/GHSA-fc2g-4w5p-6whm
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-113719
-  ghsa: GHSA-hhxq-47xx-j5xx
-  date: '2026-10-23'
-  vendor: pip
-  product: virtualenv
-  cvss: 4.5
-  credit: ''
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-113719
-  ghsa_link: https://github.com/advisories/GHSA-hhxq-47xx-j5xx
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-113718
-  ghsa: GHSA-394h-qwmc-48pf
-  date: '2026-10-23'
-  vendor: pip
-  product: virtualenv
-  cvss: 7.1
-  credit: ''
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-113718
-  ghsa_link: https://github.com/advisories/GHSA-394h-qwmc-48pf
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-113717
-  ghsa: GHSA-cx28-75q4-x26q
-  date: '2026-10-23'
-  vendor: pip
-  product: virtualenv
-  cvss: 2.3
-  credit: ''
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-113717
-  ghsa_link: https://github.com/advisories/GHSA-cx28-75q4-x26q
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-113715
-  ghsa: GHSA-qmx5-4p3x-wvqf
-  date: '2026-10-23'
-  vendor: pip
-  product: virtualenv
-  cvss: 2.0
-  credit: ''
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-113715
-  ghsa_link: https://github.com/advisories/GHSA-qmx5-4p3x-wvqf
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-113714
-  ghsa: GHSA-494p-63j8-28p3
-  date: '2026-10-23'
-  vendor: pip
-  product: virtualenv
-  cvss: 2.3
-  credit: ''
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-113714
-  ghsa_link: https://github.com/advisories/GHSA-494p-63j8-28p3
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-113713
-  ghsa: GHSA-4f8h-vr72-p32c
-  date: '2026-10-23'
-  vendor: pip
-  product: virtualenv
-  cvss: 4.4
-  credit: ''
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-113713
-  ghsa_link: https://github.com/advisories/GHSA-4f8h-vr72-p32c
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-112940
-  ghsa: GHSA-v4x8-3wr5-3wq8
-  date: '2026-10-23'
-  vendor: pip
-  product: filelock
-  cvss: 7.1
-  credit: ''
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112940
-  ghsa_link: https://github.com/advisories/GHSA-v4x8-3wr5-3wq8
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-112937
-  ghsa: GHSA-jqc4-5cvw-7w85
-  date: '2026-10-23'
-  vendor: pip
-  product: filelock
-  cvss: 6.1
-  credit: ''
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112937
-  ghsa_link: https://github.com/advisories/GHSA-jqc4-5cvw-7w85
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-112914
-  ghsa: GHSA-crv4-6mhj-j5jh
-  date: '2026-10-23'
-  vendor: pip
-  product: filelock
-  cvss: 5.3
-  credit: ''
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112914
-  ghsa_link: https://github.com/advisories/GHSA-crv4-6mhj-j5jh
-  notes: null
-  auto_discovered: true
 - cve: CVE-2026-112913
   ghsa: GHSA-9vhv-jxww-xfm5
   date: '2026-10-23'
@@ -7221,30 +6978,6 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112913
   ghsa_link: https://github.com/advisories/GHSA-9vhv-jxww-xfm5
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-112906
-  ghsa: GHSA-2g95-wg33-c5x2
-  date: '2026-10-23'
-  vendor: pip
-  product: filelock
-  cvss: 4.7
-  credit: ''
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112906
-  ghsa_link: https://github.com/advisories/GHSA-2g95-wg33-c5x2
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-113721
-  ghsa: GHSA-558c-9hv2-4prj
-  date: '2026-10-22'
-  vendor: pip
-  product: virtualenv
-  cvss: 4.5
-  credit: ''
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-113721
-  ghsa_link: https://github.com/advisories/GHSA-558c-9hv2-4prj
   notes: null
   auto_discovered: true
 - cve: CVE-2026-97631
@@ -7259,66 +6992,6 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
-- cve: CVE-2026-96778
-  ghsa: GHSA-g7cr-3p24-7wf7
-  date: '2026-10-22'
-  vendor: pip
-  product: Pillow
-  cvss: 7.7
-  credit: '@carlini (reporter)'
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-96778
-  ghsa_link: https://github.com/advisories/GHSA-g7cr-3p24-7wf7
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-113725
-  ghsa: GHSA-vxj4-q4g9-crj7
-  date: '2026-10-21'
-  vendor: pip
-  product: virtualenv
-  cvss: 7.8
-  credit: '@gaborbernat (remediation_developer)'
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-113725
-  ghsa_link: https://github.com/advisories/GHSA-vxj4-q4g9-crj7
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-113724
-  ghsa: GHSA-43mp-35q3-x3fq
-  date: '2026-10-21'
-  vendor: pip
-  product: virtualenv
-  cvss: 4.5
-  credit: ''
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-113724
-  ghsa_link: https://github.com/advisories/GHSA-43mp-35q3-x3fq
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-113722
-  ghsa: GHSA-c978-59m8-c77v
-  date: '2026-10-21'
-  vendor: pip
-  product: virtualenv
-  cvss: 7.8
-  credit: ''
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-113722
-  ghsa_link: https://github.com/advisories/GHSA-c978-59m8-c77v
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-113716
-  ghsa: GHSA-cw65-gx24-rc82
-  date: '2026-10-21'
-  vendor: pip
-  product: virtualenv
-  cvss: 4.5
-  credit: ''
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-113716
-  ghsa_link: https://github.com/advisories/GHSA-cw65-gx24-rc82
-  notes: null
-  auto_discovered: true
 - cve: CVE-2026-112902
   ghsa: GHSA-xvh5-g6gv-559v
   date: '2026-10-21'
@@ -7331,65 +7004,316 @@
   ghsa_link: https://github.com/advisories/GHSA-xvh5-g6gv-559v
   notes: null
   auto_discovered: true
-- cve: CVE-2026-112393
-  ghsa: GHSA-332p-7hrc-92wf
+- cve: CVE-2026-96778
+  ghsa: GHSA-g7cr-3p24-7wf7
   date: '2026-10-21'
   vendor: pip
   product: Pillow
-  cvss: 9.2
-  credit: '@carlini (reporter) | @Tomer-PL (reporter)'
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112393
-  ghsa_link: https://github.com/advisories/GHSA-332p-7hrc-92wf
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-112897
-  ghsa: GHSA-q45j-58j2-45rg
-  date: '2026-10-20'
-  vendor: pip
-  product: Pillow
-  cvss: 8.7
+  cvss: 7.7
   credit: '@carlini (reporter)'
   status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112897
-  ghsa_link: https://github.com/advisories/GHSA-q45j-58j2-45rg
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-96778
+  ghsa_link: https://github.com/advisories/GHSA-g7cr-3p24-7wf7
   notes: null
   auto_discovered: true
-- cve: CVE-2026-112404
-  ghsa: GHSA-c6hw-5grf-ff96
+- cve: CVE-2026-113725
+  ghsa: GHSA-vxj4-q4g9-crj7
   date: '2026-10-20'
   vendor: pip
-  product: Pillow
-  cvss: 8.8
-  credit: '@carlini (reporter) | @Kadd01 (reporter) | @bryans3c (reporter)'
+  product: virtualenv
+  cvss: 7.8
+  credit: '@gaborbernat (remediation_developer)'
   status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112404
-  ghsa_link: https://github.com/advisories/GHSA-c6hw-5grf-ff96
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-113725
+  ghsa_link: https://github.com/advisories/GHSA-vxj4-q4g9-crj7
   notes: null
   auto_discovered: true
-- cve: CVE-2026-112403
-  ghsa: GHSA-8g5g-8vmr-9782
+- cve: CVE-2026-113724
+  ghsa: GHSA-43mp-35q3-x3fq
   date: '2026-10-20'
   vendor: pip
-  product: Pillow
-  cvss: 9.2
-  credit: '@DavidKorczynski (reporter)'
+  product: virtualenv
+  cvss: 4.5
+  credit: ''
   status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112403
-  ghsa_link: https://github.com/advisories/GHSA-8g5g-8vmr-9782
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-113724
+  ghsa_link: https://github.com/advisories/GHSA-43mp-35q3-x3fq
   notes: null
   auto_discovered: true
-- cve: CVE-2026-112395
-  ghsa: GHSA-462x-pgg6-55fp
+- cve: CVE-2026-113723
+  ghsa: GHSA-6w3r-xr62-4xcp
   date: '2026-10-20'
   vendor: pip
-  product: pillow
-  cvss: 6.5
-  credit: >-
-    @DavidKorczynski (reporter) | @radarhere (remediation_developer) | @hugovk (remediation_reviewer)
+  product: virtualenv
+  cvss: 7.1
+  credit: ''
   status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112395
-  ghsa_link: https://github.com/advisories/GHSA-462x-pgg6-55fp
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-113723
+  ghsa_link: https://github.com/advisories/GHSA-6w3r-xr62-4xcp
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-113722
+  ghsa: GHSA-c978-59m8-c77v
+  date: '2026-10-20'
+  vendor: pip
+  product: virtualenv
+  cvss: 7.8
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-113722
+  ghsa_link: https://github.com/advisories/GHSA-c978-59m8-c77v
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-113721
+  ghsa: GHSA-558c-9hv2-4prj
+  date: '2026-10-20'
+  vendor: pip
+  product: virtualenv
+  cvss: 4.5
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-113721
+  ghsa_link: https://github.com/advisories/GHSA-558c-9hv2-4prj
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-113720
+  ghsa: GHSA-fc2g-4w5p-6whm
+  date: '2026-10-20'
+  vendor: pip
+  product: virtualenv
+  cvss: 4.4
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-113720
+  ghsa_link: https://github.com/advisories/GHSA-fc2g-4w5p-6whm
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-113719
+  ghsa: GHSA-hhxq-47xx-j5xx
+  date: '2026-10-20'
+  vendor: pip
+  product: virtualenv
+  cvss: 4.5
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-113719
+  ghsa_link: https://github.com/advisories/GHSA-hhxq-47xx-j5xx
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-113718
+  ghsa: GHSA-394h-qwmc-48pf
+  date: '2026-10-20'
+  vendor: pip
+  product: virtualenv
+  cvss: 7.1
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-113718
+  ghsa_link: https://github.com/advisories/GHSA-394h-qwmc-48pf
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-113717
+  ghsa: GHSA-cx28-75q4-x26q
+  date: '2026-10-20'
+  vendor: pip
+  product: virtualenv
+  cvss: 2.3
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-113717
+  ghsa_link: https://github.com/advisories/GHSA-cx28-75q4-x26q
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-113716
+  ghsa: GHSA-cw65-gx24-rc82
+  date: '2026-10-20'
+  vendor: pip
+  product: virtualenv
+  cvss: 4.5
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-113716
+  ghsa_link: https://github.com/advisories/GHSA-cw65-gx24-rc82
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-113715
+  ghsa: GHSA-qmx5-4p3x-wvqf
+  date: '2026-10-20'
+  vendor: pip
+  product: virtualenv
+  cvss: 2.0
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-113715
+  ghsa_link: https://github.com/advisories/GHSA-qmx5-4p3x-wvqf
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-113714
+  ghsa: GHSA-494p-63j8-28p3
+  date: '2026-10-20'
+  vendor: pip
+  product: virtualenv
+  cvss: 2.3
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-113714
+  ghsa_link: https://github.com/advisories/GHSA-494p-63j8-28p3
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-113713
+  ghsa: GHSA-4f8h-vr72-p32c
+  date: '2026-10-20'
+  vendor: pip
+  product: virtualenv
+  cvss: 4.4
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-113713
+  ghsa_link: https://github.com/advisories/GHSA-4f8h-vr72-p32c
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-112941
+  ghsa: GHSA-wfhq-q4j2-c37m
+  date: '2026-10-20'
+  vendor: pip
+  product: filelock
+  cvss: 3.3
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112941
+  ghsa_link: https://github.com/advisories/GHSA-wfhq-q4j2-c37m
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-112940
+  ghsa: GHSA-v4x8-3wr5-3wq8
+  date: '2026-10-20'
+  vendor: pip
+  product: filelock
+  cvss: 7.1
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112940
+  ghsa_link: https://github.com/advisories/GHSA-v4x8-3wr5-3wq8
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-112939
+  ghsa: GHSA-rfpc-qcw5-3pc4
+  date: '2026-10-20'
+  vendor: pip
+  product: filelock
+  cvss: 4.7
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112939
+  ghsa_link: https://github.com/advisories/GHSA-rfpc-qcw5-3pc4
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-112937
+  ghsa: GHSA-jqc4-5cvw-7w85
+  date: '2026-10-20'
+  vendor: pip
+  product: filelock
+  cvss: 6.1
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112937
+  ghsa_link: https://github.com/advisories/GHSA-jqc4-5cvw-7w85
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-112935
+  ghsa: GHSA-fq56-3cx3-fjxp
+  date: '2026-10-20'
+  vendor: pip
+  product: filelock
+  cvss: 4.7
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112935
+  ghsa_link: https://github.com/advisories/GHSA-fq56-3cx3-fjxp
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-112934
+  ghsa: GHSA-fj95-fr6c-h845
+  date: '2026-10-20'
+  vendor: pip
+  product: filelock
+  cvss: 6.1
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112934
+  ghsa_link: https://github.com/advisories/GHSA-fj95-fr6c-h845
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-112915
+  ghsa: GHSA-cwqr-hh33-gh44
+  date: '2026-10-20'
+  vendor: pip
+  product: filelock
+  cvss: 5.5
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112915
+  ghsa_link: https://github.com/advisories/GHSA-cwqr-hh33-gh44
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-112914
+  ghsa: GHSA-crv4-6mhj-j5jh
+  date: '2026-10-20'
+  vendor: pip
+  product: filelock
+  cvss: 5.3
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112914
+  ghsa_link: https://github.com/advisories/GHSA-crv4-6mhj-j5jh
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-112912
+  ghsa: GHSA-9j6q-wvj5-jgjg
+  date: '2026-10-20'
+  vendor: pip
+  product: filelock
+  cvss: 2.5
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112912
+  ghsa_link: https://github.com/advisories/GHSA-9j6q-wvj5-jgjg
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-112911
+  ghsa: GHSA-9c4x-gm8v-wgc4
+  date: '2026-10-20'
+  vendor: pip
+  product: filelock
+  cvss: 6.3
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112911
+  ghsa_link: https://github.com/advisories/GHSA-9c4x-gm8v-wgc4
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-112909
+  ghsa: GHSA-69hj-f68j-2879
+  date: '2026-10-20'
+  vendor: pip
+  product: filelock
+  cvss: 6.1
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112909
+  ghsa_link: https://github.com/advisories/GHSA-69hj-f68j-2879
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-112906
+  ghsa: GHSA-2g95-wg33-c5x2
+  date: '2026-10-20'
+  vendor: pip
+  product: filelock
+  cvss: 4.7
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112906
+  ghsa_link: https://github.com/advisories/GHSA-2g95-wg33-c5x2
   notes: null
   auto_discovered: true
 - cve: CVE-2026-107928
@@ -7402,6 +7326,67 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-107928
   ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-112897
+  ghsa: GHSA-q45j-58j2-45rg
+  date: '2026-10-19'
+  vendor: pip
+  product: Pillow
+  cvss: 8.7
+  credit: '@carlini (reporter)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112897
+  ghsa_link: https://github.com/advisories/GHSA-q45j-58j2-45rg
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-112404
+  ghsa: GHSA-c6hw-5grf-ff96
+  date: '2026-10-19'
+  vendor: pip
+  product: Pillow
+  cvss: 8.8
+  credit: '@carlini (reporter) | @Kadd01 (reporter) | @bryans3c (reporter)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112404
+  ghsa_link: https://github.com/advisories/GHSA-c6hw-5grf-ff96
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-112403
+  ghsa: GHSA-8g5g-8vmr-9782
+  date: '2026-10-19'
+  vendor: pip
+  product: Pillow
+  cvss: 9.2
+  credit: '@DavidKorczynski (reporter)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112403
+  ghsa_link: https://github.com/advisories/GHSA-8g5g-8vmr-9782
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-112395
+  ghsa: GHSA-462x-pgg6-55fp
+  date: '2026-10-19'
+  vendor: pip
+  product: pillow
+  cvss: 6.5
+  credit: >-
+    @DavidKorczynski (reporter) | @radarhere (remediation_developer) | @hugovk (remediation_reviewer)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112395
+  ghsa_link: https://github.com/advisories/GHSA-462x-pgg6-55fp
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-112393
+  ghsa: GHSA-332p-7hrc-92wf
+  date: '2026-10-19'
+  vendor: pip
+  product: Pillow
+  cvss: 9.2
+  credit: '@carlini (reporter) | @Tomer-PL (reporter)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112393
+  ghsa_link: https://github.com/advisories/GHSA-332p-7hrc-92wf
   notes: null
   auto_discovered: true
 - cve: CVE-2026-98628
@@ -7544,18 +7529,6 @@
   kev_date_added: '2026-12-17'
   notes: null
   auto_discovered: false
-- cve: CVE-2026-94603
-  ghsa: GHSA-2cvf-wqm6-wr9g
-  date: '2026-10-15'
-  vendor: go.podman.io
-  product: podman/v6
-  cvss: 10.0
-  credit: '@nazeeh111 (analyst) | @zuhairhalawa (analyst)'
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-94603
-  ghsa_link: https://github.com/advisories/GHSA-2cvf-wqm6-wr9g
-  notes: null
-  auto_discovered: true
 - cve: CVE-2026-97629
   ghsa: null
   date: '2026-10-14'
@@ -7679,6 +7652,18 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-86561
   ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-94603
+  ghsa: GHSA-2cvf-wqm6-wr9g
+  date: '2026-10-13'
+  vendor: go.podman.io
+  product: podman/v6
+  cvss: 10.0
+  credit: '@nazeeh111 (analyst) | @zuhairhalawa (analyst)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-94603
+  ghsa_link: https://github.com/advisories/GHSA-2cvf-wqm6-wr9g
   notes: null
   auto_discovered: true
 - cve: CVE-2026-77207
@@ -8193,32 +8178,6 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-90915
   ghsa_link: null
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-19204
-  ghsa: GHSA-85fq-fc5f-7j7g
-  date: '2026-09-28'
-  vendor: jetty
-  product: jetty.project
-  cvss: 8.7
-  credit: Anthropic
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-19204
-  ghsa_link: https://github.com/jetty/jetty.project/security/advisories/GHSA-85fq-fc5f-7j7g
-  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-Y9CTVKPP
-  notes: null
-  auto_discovered: true
-- cve: null
-  ghsa: GHSA-44h9-v855-6rj3
-  date: '2026-09-28'
-  vendor: cesnet
-  product: libyang
-  cvss: null
-  credit: Anthropic
-  status: published
-  cve_link: null
-  ghsa_link: https://github.com/CESNET/libyang/security/advisories/GHSA-44h9-v855-6rj3
-  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-573F8CSS
   notes: null
   auto_discovered: true
 - cve: CVE-2026-94419
@@ -8804,32 +8763,6 @@
   ghsa_link: null
   notes: null
   auto_discovered: false
-- cve: CVE-2026-45752
-  ghsa: GHSA-qmc9-vqq2-8mv3
-  date: '2026-09-10'
-  vendor: OISF
-  product: suricata
-  cvss: 5.9
-  credit: Anthropic
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-45752
-  ghsa_link: https://github.com/OISF/suricata/security/advisories/GHSA-qmc9-vqq2-8mv3
-  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-61Y3NTY3
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-45751
-  ghsa: GHSA-59q6-j4w8-8pjx
-  date: '2026-09-10'
-  vendor: OISF
-  product: suricata
-  cvss: 5.9
-  credit: Anthropic
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-45751
-  ghsa_link: https://github.com/OISF/suricata/security/advisories/GHSA-59q6-j4w8-8pjx
-  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-WCSVRYAX
-  notes: null
-  auto_discovered: true
 - cve: CVE-2026-79678
   ghsa: null
   date: '2026-09-07'
@@ -8841,6 +8774,19 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-79678
   ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-19204
+  ghsa: GHSA-85fq-fc5f-7j7g
+  date: '2026-09-07'
+  vendor: jetty
+  product: jetty.project
+  cvss: 8.7
+  credit: Anthropic
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-19204
+  ghsa_link: https://github.com/jetty/jetty.project/security/advisories/GHSA-85fq-fc5f-7j7g
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-Y9CTVKPP
   notes: null
   auto_discovered: true
 - cve: CVE-2026-18453
@@ -8955,32 +8901,6 @@
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-76888
   ghsa_link: null
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-05VXN1Y6
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-63652
-  ghsa: GHSA-9g22-w2gr-vcmp
-  date: '2026-08-19'
-  vendor: FreeRDP
-  product: FreeRDP
-  cvss: 7.1
-  credit: Anthropic
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-63652
-  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-9g22-w2gr-vcmp
-  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-ZPF40VKS
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-63633
-  ghsa: GHSA-72j9-356v-88xq
-  date: '2026-08-19'
-  vendor: FreeRDP
-  product: FreeRDP
-  cvss: 7.7
-  credit: Anthropic
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-63633
-  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-72j9-356v-88xq
-  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-EWM7B5QP
   notes: null
   auto_discovered: true
 - cve: null
@@ -9125,19 +9045,6 @@
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-8HYRCFKW
   notes: null
   auto_discovered: true
-- cve: null
-  ghsa: GHSA-wfx7-g85r-q6vw
-  date: '2026-08-17'
-  vendor: libgit2
-  product: libgit2
-  cvss: null
-  credit: Anthropic
-  status: published
-  cve_link: null
-  ghsa_link: https://github.com/libgit2/libgit2/security/advisories/GHSA-wfx7-g85r-q6vw
-  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-RVPC18B1
-  notes: null
-  auto_discovered: true
 - cve: CVE-2026-13002
   ghsa: null
   date: '2026-08-14'
@@ -9149,19 +9056,6 @@
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-13002
   ghsa_link: null
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-QRYCJNAP
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-58435
-  ghsa: GHSA-rh79-75qm-gwjr
-  date: '2026-08-13'
-  vendor: Gitea
-  product: Gitea Open Source Git Server
-  cvss: 5.4
-  credit: adrian-doyensec
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-58435
-  ghsa_link: https://github.com/advisories/GHSA-rh79-75qm-gwjr
-  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-VN61PHA0
   notes: null
   auto_discovered: true
 - cve: CVE-2026-19694
@@ -9276,32 +9170,6 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-18663
   ghsa_link: null
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-73242
-  ghsa: GHSA-vv64-95pc-vj9v
-  date: '2026-08-11'
-  vendor: FreeRDP
-  product: FreeRDP
-  cvss: 8.3
-  credit: Anthropic
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-73242
-  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-vv64-95pc-vj9v
-  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-S1E4Y69J
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-73241
-  ghsa: GHSA-rqgv-grx4-xm6x
-  date: '2026-08-11'
-  vendor: FreeRDP
-  product: FreeRDP
-  cvss: 8.3
-  credit: Anthropic
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-73241
-  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-rqgv-grx4-xm6x
-  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-TVG98XT0
   notes: null
   auto_discovered: true
 - cve: CVE-2026-72746
@@ -9677,19 +9545,6 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
-- cve: CVE-2026-68579
-  ghsa: GHSA-m37j-jcr2-8gcc
-  date: '2026-08-02'
-  vendor: FreeRDP
-  product: FreeRDP
-  cvss: 8.7
-  credit: DavidKorczynski
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-68579
-  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-m37j-jcr2-8gcc
-  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-D5W3VWPN
-  notes: null
-  auto_discovered: true
 - cve: CVE-2026-65423
   ghsa: null
   date: '2026-07-30'
@@ -9731,6 +9586,32 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-73242
+  ghsa: GHSA-vv64-95pc-vj9v
+  date: '2026-07-26'
+  vendor: FreeRDP
+  product: FreeRDP
+  cvss: 8.3
+  credit: Anthropic
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-73242
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-vv64-95pc-vj9v
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-S1E4Y69J
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-73241
+  ghsa: GHSA-rqgv-grx4-xm6x
+  date: '2026-07-26'
+  vendor: FreeRDP
+  product: FreeRDP
+  cvss: 8.3
+  credit: Anthropic
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-73241
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-rqgv-grx4-xm6x
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-TVG98XT0
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-73499
   ghsa: GHSA-xg4h-6gfc-h4m8
   date: '2026-07-24'
@@ -9756,69 +9637,30 @@
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-Q5A1RHS0
   notes: null
   auto_discovered: true
-- cve: CVE-2026-55084
-  ghsa: GHSA-pwmg-mvjw-4m23
+- cve: CVE-2026-58435
+  ghsa: GHSA-rh79-75qm-gwjr
   date: '2026-07-21'
-  vendor: dhis2
-  product: dhis2-core
-  cvss: 8.8
-  credit: Anthropic
+  vendor: Gitea
+  product: Gitea Open Source Git Server
+  cvss: 5.4
+  credit: adrian-doyensec
   status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-55084
-  ghsa_link: https://github.com/dhis2/dhis2-core/security/advisories/GHSA-pwmg-mvjw-4m23
-  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-FW0V6SAJ
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-58435
+  ghsa_link: https://github.com/advisories/GHSA-rh79-75qm-gwjr
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-VN61PHA0
   notes: null
   auto_discovered: true
-- cve: CVE-2026-64624
-  ghsa: GHSA-rq8f-9xjh-pr3m
+- cve: CVE-2026-68579
+  ghsa: GHSA-m37j-jcr2-8gcc
   date: '2026-07-20'
   vendor: FreeRDP
   product: FreeRDP
-  cvss: 8.5
+  cvss: 8.7
   credit: DavidKorczynski
   status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-64624
-  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-rq8f-9xjh-pr3m
-  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-TAV704VS
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-64621
-  ghsa: GHSA-f27x-frr8-j9hc
-  date: '2026-07-20'
-  vendor: FreeRDP
-  product: FreeRDP
-  cvss: 9.3
-  credit: DavidKorczynski
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-64621
-  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-f27x-frr8-j9hc
-  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-XQVPKKPB
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-64620
-  ghsa: GHSA-pjqx-v446-x7fc
-  date: '2026-07-20'
-  vendor: FreeRDP
-  product: FreeRDP
-  cvss: 9.3
-  credit: DavidKorczynski
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-64620
-  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-pjqx-v446-x7fc
-  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-K9VH6KBR
-  notes: null
-  auto_discovered: true
-- cve: CVE-2026-35590
-  ghsa: GHSA-jmwm-wc68-mhwm
-  date: '2026-07-20'
-  vendor: libvips
-  product: libvips
-  cvss: 6.8
-  credit: Anthropic
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-35590
-  ghsa_link: https://github.com/libvips/libvips/security/advisories/GHSA-jmwm-wc68-mhwm
-  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-JBKARRJ7
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-68579
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-m37j-jcr2-8gcc
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-D5W3VWPN
   notes: null
   auto_discovered: true
 - cve: CVE-2026-64015
@@ -9833,45 +9675,44 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
-- cve: CVE-2026-46639
-  ghsa: GHSA-mm6w-gr99-p3jj
-  date: '2026-07-14'
-  vendor: twigphp
-  product: Twig
-  cvss: 7.1
-  credit: >-
-    Twig would like to thank Anvil Secure in collaboration with Claude and Anthropic Research for reporting
-    and fixing the issue.
+- cve: null
+  ghsa: GHSA-wfx7-g85r-q6vw
+  date: '2026-07-18'
+  vendor: libgit2
+  product: libgit2
+  cvss: null
+  credit: Anthropic
   status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-46639
-  ghsa_link: https://github.com/advisories/GHSA-mm6w-gr99-p3jj
-  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-203E7E95
+  cve_link: null
+  ghsa_link: https://github.com/libgit2/libgit2/security/advisories/GHSA-wfx7-g85r-q6vw
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-RVPC18B1
   notes: null
-  auto_discovered: false
-- cve: CVE-2026-46633
-  ghsa: GHSA-7p85-w9px-jpjp
-  date: '2026-07-14'
-  vendor: twigphp
-  product: Twig
-  cvss: 8.7
-  credit: >-
-    Twig would like to thank Anvil Secure in collaboration with Claude and Anthropic Research for reporting
-    and fixing the issue.
+  auto_discovered: true
+- cve: CVE-2026-35590
+  ghsa: GHSA-jmwm-wc68-mhwm
+  date: '2026-07-17'
+  vendor: libvips
+  product: libvips
+  cvss: 6.8
+  credit: Anthropic
   status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-46633
-  ghsa_link: https://github.com/advisories/GHSA-7p85-w9px-jpjp
-  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-J3EVXWDY
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-35590
+  ghsa_link: https://github.com/libvips/libvips/security/advisories/GHSA-jmwm-wc68-mhwm
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-JBKARRJ7
   notes: null
-- cve: CVE-2026-45067
-  ghsa: GHSA-qpmx-3rfj-7rhv
-  date: '2026-07-14'
-  vendor: symfony
-  product: symfony
-  cvss: 6.3
-  credit: ''
+  auto_discovered: true
+- cve: CVE-2026-54914
+  ghsa: GHSA-wj3p-xhqm-pffc
+  date: '2026-07-16'
+  vendor: bytecodealliance
+  product: wasm-micro-runtime
+  cvss: 8.3
+  credit: Anthropic
   status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-45067
-  ghsa_link: https://github.com/advisories/GHSA-qpmx-3rfj-7rhv
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-54914
+  ghsa_link: >-
+    https://github.com/wasm-micro-runtime/wasm-micro-runtime/security/advisories/GHSA-wj3p-xhqm-pffc
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-P7DSVPH6
   notes: null
   auto_discovered: true
 - cve: CVE-2026-61505
@@ -9954,6 +9795,20 @@
   kev_date_added: '2026-10-01'
   notes: null
   auto_discovered: true
+- cve: CVE-2026-59726
+  ghsa: GHSA-c4hm-4h84-2cf3
+  date: '2026-07-09'
+  vendor: npm
+  product: ruflo
+  cvss: 10.0
+  credit: '@ruvnet (coordinator)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-59726
+  ghsa_link: https://github.com/advisories/GHSA-c4hm-4h84-2cf3
+  vulncheck_kev: true
+  kev_date_added: '2026-12-05'
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-15170
   ghsa: GHSA-hfrj-29vh-pcf2
   date: '2026-07-08'
@@ -10005,31 +9860,71 @@
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-Y5M37QY4
   notes: null
   auto_discovered: true
-- cve: CVE-2026-46354
-  ghsa: GHSA-6x44-w3xg-hqqf
-  date: '2026-07-07'
-  vendor: coder
-  product: coder
-  cvss: 9.1
-  credit: >-
-    We'd like to thank Ben Tran of calif.io and Anthropic’s Security Team (ANT-2026-22445) for independently
-    disclosing this issue!
+- cve: CVE-2026-64624
+  ghsa: GHSA-rq8f-9xjh-pr3m
+  date: '2026-07-06'
+  vendor: FreeRDP
+  product: FreeRDP
+  cvss: 8.5
+  credit: DavidKorczynski
   status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-46354
-  ghsa_link: https://github.com/advisories/GHSA-6x44-w3xg-hqqf
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-64624
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-rq8f-9xjh-pr3m
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-TAV704VS
   notes: null
-- cve: CVE-2026-45796
-  ghsa: GHSA-686c-7vgv-v3fx
-  date: '2026-07-07'
-  vendor: coder
-  product: coder
-  cvss: 6.5
-  credit: >-
-    We'd like to thank Ben Tran of calif.io and Anthropic's Security Team (ANT-2026-22447) for independently
-    disclosing this issue!
+  auto_discovered: true
+- cve: CVE-2026-64621
+  ghsa: GHSA-f27x-frr8-j9hc
+  date: '2026-07-06'
+  vendor: FreeRDP
+  product: FreeRDP
+  cvss: 9.3
+  credit: DavidKorczynski
   status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-45796
-  ghsa_link: https://github.com/advisories/GHSA-686c-7vgv-v3fx
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-64621
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-f27x-frr8-j9hc
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-XQVPKKPB
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-64620
+  ghsa: GHSA-pjqx-v446-x7fc
+  date: '2026-07-06'
+  vendor: FreeRDP
+  product: FreeRDP
+  cvss: 9.3
+  credit: DavidKorczynski
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-64620
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-pjqx-v446-x7fc
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-K9VH6KBR
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-63652
+  ghsa: GHSA-9g22-w2gr-vcmp
+  date: '2026-07-06'
+  vendor: FreeRDP
+  product: FreeRDP
+  cvss: 7.1
+  credit: Anthropic
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-63652
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-9g22-w2gr-vcmp
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-ZPF40VKS
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-63633
+  ghsa: GHSA-72j9-356v-88xq
+  date: '2026-07-06'
+  vendor: FreeRDP
+  product: FreeRDP
+  cvss: 7.7
+  credit: Anthropic
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-63633
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-72j9-356v-88xq
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-EWM7B5QP
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-55438
   ghsa: GHSA-5wg6-jmq2-53pw
   date: '2026-07-06'
@@ -10246,17 +10141,17 @@
   ghsa_link: https://github.com/advisories/GHSA-649p-mmhf-85c7
   notes: null
   auto_discovered: true
-- cve: CVE-2026-41579
-  ghsa: GHSA-xjvp-4fhw-gc47
-  date: '2026-07-01'
-  vendor: opencontainers
-  product: runc
-  cvss: 3.3
+- cve: null
+  ghsa: GHSA-44h9-v855-6rj3
+  date: '2026-07-02'
+  vendor: cesnet
+  product: libyang
+  cvss: null
   credit: Anthropic
   status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-41579
-  ghsa_link: https://github.com/advisories/GHSA-xjvp-4fhw-gc47
-  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-N6TD9MF6
+  cve_link: null
+  ghsa_link: https://github.com/CESNET/libyang/security/advisories/GHSA-44h9-v855-6rj3
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-573F8CSS
   notes: null
   auto_discovered: true
 - cve: CVE-2026-20215
@@ -10460,34 +10355,32 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
-- cve: CVE-2026-46349
-  ghsa: GHSA-chgx-jx3p-rf73
+- cve: CVE-2026-61627
+  ghsa: GHSA-pjjp-65r7-ppgm
   date: '2026-06-24'
-  vendor: mastodon
-  product: mastodon
-  cvss: 5.3
-  credit: >-
-    [Anthropic Advisory](https://red.anthropic.com/2026/cvd/findings/ANT-2026-P2DWB2SK)
+  vendor: libass
+  product: libass
+  cvss: null
+  credit: Anthropic
+  status: reserved
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-61627
+  ghsa_link: https://github.com/libass/libass/security/advisories/GHSA-pjjp-65r7-ppgm
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-9WB9SMM6
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-41579
+  ghsa: GHSA-xjvp-4fhw-gc47
+  date: '2026-06-22'
+  vendor: opencontainers
+  product: runc
+  cvss: 3.3
+  credit: Anthropic
   status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-46349
-  ghsa_link: https://github.com/mastodon/mastodon/security/advisories/GHSA-chgx-jx3p-rf73
-  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-P2DWB2SK
-  notes: NOT IN CVE TABLE
-  auto_discovered: false
-- cve: CVE-2026-46348
-  ghsa: GHSA-crr4-7rm4-8gpw
-  date: '2026-06-24'
-  vendor: mastodon
-  product: mastodon
-  cvss: 8.7
-  credit: >-
-    [Anthropic Advisory](https://red.anthropic.com/2026/cvd/findings/ANT-2026-6DSMTXZ8)
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-46348
-  ghsa_link: https://github.com/mastodon/mastodon/security/advisories/GHSA-crr4-7rm4-8gpw
-  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-6DSMTXZ8
-  notes: NOT IN CVE TABLE
-  auto_discovered: false
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-41579
+  ghsa_link: https://github.com/advisories/GHSA-xjvp-4fhw-gc47
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-N6TD9MF6
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-56132
   ghsa: GHSA-425r-vwq2-26qv
   date: '2026-06-19'
@@ -10626,18 +10519,6 @@
   ghsa_link: https://github.com/advisories/GHSA-534h-c3cw-v3h9
   notes: null
   auto_discovered: true
-- cve: CVE-2026-53721
-  ghsa: GHSA-mm7m-92g8-7m47
-  date: '2026-06-16'
-  vendor: npm
-  product: nuxt
-  cvss: 8.8
-  credit: ''
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-53721
-  ghsa_link: https://github.com/advisories/GHSA-mm7m-92g8-7m47
-  notes: null
-  auto_discovered: true
 - cve: CVE-2026-48929
   ghsa: null
   date: '2026-06-16'
@@ -10747,6 +10628,31 @@
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-6039
   ghsa_link: null
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-8FZYKRTH
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-53721
+  ghsa: GHSA-mm7m-92g8-7m47
+  date: '2026-06-12'
+  vendor: npm
+  product: nuxt
+  cvss: 8.8
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-53721
+  ghsa_link: https://github.com/advisories/GHSA-mm7m-92g8-7m47
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-55084
+  ghsa: GHSA-pwmg-mvjw-4m23
+  date: '2026-06-11'
+  vendor: dhis2
+  product: dhis2-core
+  cvss: 8.8
+  credit: Anthropic
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-55084
+  ghsa_link: https://github.com/dhis2/dhis2-core/security/advisories/GHSA-pwmg-mvjw-4m23
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-FW0V6SAJ
   notes: null
   auto_discovered: true
 - cve: CVE-2026-45447
@@ -10923,6 +10829,32 @@
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-KC1Y51NF
   notes: null
   auto_discovered: true
+- cve: CVE-2026-45752
+  ghsa: GHSA-qmc9-vqq2-8mv3
+  date: '2026-06-02'
+  vendor: OISF
+  product: suricata
+  cvss: 5.9
+  credit: Anthropic
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-45752
+  ghsa_link: https://github.com/OISF/suricata/security/advisories/GHSA-qmc9-vqq2-8mv3
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-61Y3NTY3
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-45751
+  ghsa: GHSA-59q6-j4w8-8pjx
+  date: '2026-06-02'
+  vendor: OISF
+  product: suricata
+  cvss: 5.9
+  credit: Anthropic
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-45751
+  ghsa_link: https://github.com/OISF/suricata/security/advisories/GHSA-59q6-j4w8-8pjx
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-WCSVRYAX
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-47429
   ghsa: GHSA-5xrq-8626-4rwp
   date: '2026-06-01'
@@ -10949,20 +10881,6 @@
   ghsa_link: https://github.com/advisories/GHSA-vg22-4gmj-prxw
   notes: null
   auto_discovered: true
-- cve: CVE-2026-45700
-  ghsa: GHSA-mvpx-xj7r-3p3r
-  date: '2026-05-29'
-  vendor: FreeRDP
-  product: FreeRDP
-  cvss: 7.7
-  credit: >-
-    [Anthropic Advisory](https://red.anthropic.com/2026/cvd/findings/ANT-2026-H97FY6C8)
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-45700
-  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-mvpx-xj7r-3p3r
-  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-HN9XZXJ9
-  notes: NOT IN CVE TABLE
-  auto_discovered: false
 - cve: CVE-2026-44421
   ghsa: null
   date: '2026-05-29'
@@ -10976,20 +10894,6 @@
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-RXYVE4DZ
   notes: null
   auto_discovered: true
-- cve: CVE-2026-44420
-  ghsa: GHSA-mpxh-8fq3-x8mh
-  date: '2026-05-29'
-  vendor: FreeRDP
-  product: FreeRDP
-  cvss: 8.8
-  credit: >-
-    [Anthropic Advisory](https://red.anthropic.com/2026/cvd/findings/ANT-2026-H97FY6C8)
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-44420
-  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-mpxh-8fq3-x8mh
-  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-H97FY6C8
-  notes: NOT IN CVE TABLE
-  auto_discovered: false
 - cve: CVE-2026-40528
   ghsa: null
   date: '2026-05-29'
@@ -11097,6 +11001,18 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-45068
   ghsa_link: https://github.com/advisories/GHSA-xx3c-qf5g-hc39
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-45067
+  ghsa: GHSA-qpmx-3rfj-7rhv
+  date: '2026-05-27'
+  vendor: symfony
+  product: symfony
+  cvss: 6.3
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-45067
+  ghsa_link: https://github.com/advisories/GHSA-qpmx-3rfj-7rhv
   notes: null
   auto_discovered: true
 - cve: CVE-2026-45066
@@ -11239,6 +11155,21 @@
   ghsa_link: https://github.com/advisories/GHSA-45vw-wh46-2vx8
   notes: null
   auto_discovered: true
+- cve: CVE-2026-46639
+  ghsa: GHSA-mm6w-gr99-p3jj
+  date: '2026-05-21'
+  vendor: twigphp
+  product: Twig
+  cvss: 7.1
+  credit: >-
+    Twig would like to thank Anvil Secure in collaboration with Claude and Anthropic Research for reporting
+    and fixing the issue.
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-46639
+  ghsa_link: https://github.com/advisories/GHSA-mm6w-gr99-p3jj
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-203E7E95
+  notes: null
+  auto_discovered: false
 - cve: CVE-2026-46638
   ghsa: GHSA-7fxw-r6jv-74c8
   date: '2026-05-21'
@@ -11287,6 +11218,20 @@
   ghsa_link: https://github.com/advisories/GHSA-24x9-r6q4-q93w
   notes: null
   auto_discovered: true
+- cve: CVE-2026-46633
+  ghsa: GHSA-7p85-w9px-jpjp
+  date: '2026-05-21'
+  vendor: twigphp
+  product: Twig
+  cvss: 8.7
+  credit: >-
+    Twig would like to thank Anvil Secure in collaboration with Claude and Anthropic Research for reporting
+    and fixing the issue.
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-46633
+  ghsa_link: https://github.com/advisories/GHSA-7p85-w9px-jpjp
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-J3EVXWDY
+  notes: null
 - cve: CVE-2026-46629
   ghsa: GHSA-35wc-cvqg-78fp
   date: '2026-05-21'
@@ -11299,19 +11244,59 @@
   ghsa_link: https://github.com/advisories/GHSA-35wc-cvqg-78fp
   notes: null
   auto_discovered: true
-- cve: CVE-2026-44212
-  ghsa: GHSA-w9f3-qc75-qgx9
-  date: '2026-05-14'
-  vendor: PrestaShop
-  product: PrestaShop
-  cvss: 7.8
+- cve: CVE-2026-46349
+  ghsa: GHSA-chgx-jx3p-rf73
+  date: '2026-05-20'
+  vendor: mastodon
+  product: mastodon
+  cvss: 5.3
   credit: >-
-    Reported by Savio at Doyensec (anthropic@doyensec.com) in collaboration with Anthropic Research.
+    [Anthropic Advisory](https://red.anthropic.com/2026/cvd/findings/ANT-2026-P2DWB2SK)
   status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-44212
-  ghsa_link: https://github.com/advisories/GHSA-w9f3-qc75-qgx9
-  notes: null
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-46349
+  ghsa_link: https://github.com/mastodon/mastodon/security/advisories/GHSA-chgx-jx3p-rf73
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-P2DWB2SK
+  notes: NOT IN CVE TABLE
   auto_discovered: false
+- cve: CVE-2026-46348
+  ghsa: GHSA-crr4-7rm4-8gpw
+  date: '2026-05-20'
+  vendor: mastodon
+  product: mastodon
+  cvss: 8.7
+  credit: >-
+    [Anthropic Advisory](https://red.anthropic.com/2026/cvd/findings/ANT-2026-6DSMTXZ8)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-46348
+  ghsa_link: https://github.com/mastodon/mastodon/security/advisories/GHSA-crr4-7rm4-8gpw
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-6DSMTXZ8
+  notes: NOT IN CVE TABLE
+  auto_discovered: false
+- cve: CVE-2026-46354
+  ghsa: GHSA-6x44-w3xg-hqqf
+  date: '2026-05-19'
+  vendor: coder
+  product: coder
+  cvss: 9.1
+  credit: >-
+    We'd like to thank Ben Tran of calif.io and Anthropic’s Security Team (ANT-2026-22445) for independently
+    disclosing this issue!
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-46354
+  ghsa_link: https://github.com/advisories/GHSA-6x44-w3xg-hqqf
+  notes: null
+- cve: CVE-2026-45796
+  ghsa: GHSA-686c-7vgv-v3fx
+  date: '2026-05-19'
+  vendor: coder
+  product: coder
+  cvss: 6.5
+  credit: >-
+    We'd like to thank Ben Tran of calif.io and Anthropic's Security Team (ANT-2026-22447) for independently
+    disclosing this issue!
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-45796
+  ghsa_link: https://github.com/advisories/GHSA-686c-7vgv-v3fx
 - cve: CVE-2026-6479
   ghsa: GHSA-hwfh-mh4f-m67f
   date: '2026-05-14'
@@ -11327,19 +11312,33 @@
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-CJQWKW82
   notes: null
   auto_discovered: false
-- cve: CVE-2026-44471
-  ghsa: GHSA-f89h-2fjh-2r9q
-  date: '2026-05-13'
-  vendor: gitoxide
-  product: gitoxide
-  cvss: 7.8
+- cve: CVE-2026-45700
+  ghsa: GHSA-mvpx-xj7r-3p3r
+  date: '2026-05-12'
+  vendor: FreeRDP
+  product: FreeRDP
+  cvss: 7.7
   credit: >-
-    This vulnerability was found by AI (specifically, Claude Mythos) as part of Project Glasswing. I have
-    verified this and most of this advisory has been written by my probably-inferior human brain.
+    [Anthropic Advisory](https://red.anthropic.com/2026/cvd/findings/ANT-2026-H97FY6C8)
   status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-44471
-  ghsa_link: https://github.com/advisories/GHSA-f89h-2fjh-2r9q
-  notes: null
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-45700
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-mvpx-xj7r-3p3r
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-HN9XZXJ9
+  notes: NOT IN CVE TABLE
+  auto_discovered: false
+- cve: CVE-2026-44420
+  ghsa: GHSA-mpxh-8fq3-x8mh
+  date: '2026-05-12'
+  vendor: FreeRDP
+  product: FreeRDP
+  cvss: 8.8
+  credit: >-
+    [Anthropic Advisory](https://red.anthropic.com/2026/cvd/findings/ANT-2026-H97FY6C8)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-44420
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-mpxh-8fq3-x8mh
+  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-H97FY6C8
+  notes: NOT IN CVE TABLE
   auto_discovered: false
 - cve: CVE-2026-40403
   ghsa: null
@@ -11407,19 +11406,6 @@
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-CN7KX43N
   notes: null
   auto_discovered: false
-- cve: CVE-2026-42600
-  ghsa: GHSA-xh8f-g2qw-gcm7
-  date: '2026-05-11'
-  vendor: minio
-  product: minio
-  cvss: 6.9
-  credit: >-
-    [Anthropic Advisory ](https://red.anthropic.com/2026/cvd/findings/ANT-2026-BRQZSDGZ)
-  status: published
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-42600
-  ghsa_link: https://github.com/advisories/GHSA-xh8f-g2qw-gcm7
-  notes: NOT IN CVE TABLE
-  auto_discovered: false
 - cve: CVE-2026-28952
   ghsa: null
   date: '2026-05-11'
@@ -11470,6 +11456,33 @@
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-QRYCJNAP
   notes: null
   auto_discovered: true
+- cve: CVE-2026-44212
+  ghsa: GHSA-w9f3-qc75-qgx9
+  date: '2026-05-08'
+  vendor: PrestaShop
+  product: PrestaShop
+  cvss: 7.8
+  credit: >-
+    Reported by Savio at Doyensec (anthropic@doyensec.com) in collaboration with Anthropic Research.
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-44212
+  ghsa_link: https://github.com/advisories/GHSA-w9f3-qc75-qgx9
+  notes: null
+  auto_discovered: false
+- cve: CVE-2026-44471
+  ghsa: GHSA-f89h-2fjh-2r9q
+  date: '2026-05-07'
+  vendor: gitoxide
+  product: gitoxide
+  cvss: 7.8
+  credit: >-
+    This vulnerability was found by AI (specifically, Claude Mythos) as part of Project Glasswing. I have
+    verified this and most of this advisory has been written by my probably-inferior human brain.
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-44471
+  ghsa_link: https://github.com/advisories/GHSA-f89h-2fjh-2r9q
+  notes: null
+  auto_discovered: false
 - cve: CVE-2026-44248
   ghsa: GHSA-jfg9-48mv-9qgx
   date: '2026-05-07'
@@ -11507,6 +11520,19 @@
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-CM0TCREP
   notes: null
   auto_discovered: true
+- cve: CVE-2026-42600
+  ghsa: GHSA-xh8f-g2qw-gcm7
+  date: '2026-05-05'
+  vendor: minio
+  product: minio
+  cvss: 6.9
+  credit: >-
+    [Anthropic Advisory ](https://red.anthropic.com/2026/cvd/findings/ANT-2026-BRQZSDGZ)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-42600
+  ghsa_link: https://github.com/advisories/GHSA-xh8f-g2qw-gcm7
+  notes: NOT IN CVE TABLE
+  auto_discovered: false
 - cve: CVE-2026-40685
   ghsa: null
   date: '2026-04-30'
@@ -11706,19 +11732,6 @@
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-EBDTPNVH
   notes: null
   auto_discovered: false
-- cve: CVE-2026-57191
-  ghsa: GHSA-4cjj-wvwf-rfjq
-  date: '2026-04-10'
-  vendor: asterisk
-  product: asterisk
-  cvss: null
-  credit: Anthropic
-  status: reserved
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-57191
-  ghsa_link: null
-  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-HFGGE6HR
-  notes: null
-  auto_discovered: true
 - cve: CVE-2026-5501
   ghsa: GHSA-hg75-4cmp-f367
   date: '2026-04-10'
@@ -11972,7 +11985,7 @@
   auto_discovered: true
 - cve: CVE-2026-33721
   ghsa: GHSA-cv4m-mr84-fgjp
-  date: '2026-03-26'
+  date: '2026-03-27'
   vendor: MapServer
   product: MapServer
   cvss: 5.3
@@ -12107,19 +12120,6 @@
   ghsa_link: null
   notes: null
   auto_discovered: false
-- cve: CVE-2026-61627
-  ghsa: GHSA-pjjp-65r7-ppgm
-  date: '2026-03-20'
-  vendor: libass
-  product: libass
-  cvss: null
-  credit: Anthropic
-  status: reserved
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-61627
-  ghsa_link: https://github.com/libass/libass/security/advisories/GHSA-pjjp-65r7-ppgm
-  ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-9WB9SMM6
-  notes: null
-  auto_discovered: true
 - cve: CVE-2026-32267
   ghsa: GHSA-cc7p-2j3x-x7xf
   date: '2026-03-16'
@@ -12471,7 +12471,7 @@
   auto_discovered: false
 - cve: CVE-2026-26980
   ghsa: GHSA-w52v-v783-gw97
-  date: '2026-02-19'
+  date: '2026-02-18'
   vendor: Ghost
   product: Ghost
   cvss: 9.4
