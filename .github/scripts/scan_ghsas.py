@@ -50,6 +50,7 @@ from scan_cves import (  # noqa: E402
     write_cve_entry,
 )
 import yaml  # noqa: E402
+from public_dates import cve_published, earliest, public_date  # noqa: E402
 
 ADVISORIES_LIST_URL = "https://api.github.com/advisories"
 ADVISORY_URL = "https://api.github.com/advisories/{ghsa_id}"
@@ -235,9 +236,10 @@ def extract_ghsa_summary(advisory: dict) -> dict:
     ghsa_id = advisory.get("ghsa_id", "UNKNOWN")
     cve_id = advisory.get("cve_id")
 
-    # Date: published_at is the GHSA publish date (close enough to vuln date)
+    # Date: first public disclosure = earliest of the GHSA's published_at and,
+    # when it has a CVE, the CVE record's datePublished (see public_dates.py).
     published_at = advisory.get("published_at") or ""
-    date_only = published_at[:10] if published_at else None
+    date_only = earliest(published_at, cve_published(cve_id))
 
     # CVSS: prefer the structured score; fall back to severity tier mapping
     cvss = None
@@ -479,6 +481,11 @@ def compute_enrichments(current: dict, fresh: dict) -> dict:
             continue
         if current.get(k) in (None, "", []):
             updates[k] = fresh[k]
+    # The date is the first public disclosure: an earlier GHSA moves it back.
+    if fresh.get("date") and current.get("date"):
+        first = earliest(current["date"], fresh["date"])
+        if first != str(current["date"])[:10]:
+            updates["date"] = first
     return updates
 
 
@@ -597,6 +604,8 @@ def create_assignment_pr(repo: str, ghsa_id: str, cve_id: str,
         old_path = cve_file_path(entry_ident(target))  # was GHSA-named
         target["cve"] = cve_id
         target["cve_link"] = f"https://www.cve.org/CVERecord?id={cve_id}"
+        target["date"] = public_date(
+            cve_id, known=(advisory.get("published_at"),)) or target.get("date")
         new_path = write_cve_entry(target)  # now CVE-named
         if old_path != new_path and old_path.exists():
             run(["git", "rm", "-q", str(old_path)], check=False)

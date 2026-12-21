@@ -1,6 +1,6 @@
 cve: null
 ghsa: GHSA-wfx7-g85r-q6vw
-date: '2026-08-17'
+date: '2026-07-18'
 vendor: libgit2
 product: libgit2
 cvss: null

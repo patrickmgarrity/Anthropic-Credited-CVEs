@@ -67,6 +67,7 @@ from scan_cves import (  # noqa: E402
 )
 from recheck_reserved import fetch_record  # noqa: E402  (MITRE cveawg lookup)
 from scan_ghsas import fetch_repo_advisory  # noqa: E402  (repo-only advisories)
+from public_dates import earliest, ghsa_published, public_advisory, public_date  # noqa: E402
 
 LEDGER_JSON_URL = "https://red.anthropic.com/2026/cvd/data/ledger.json"
 STATS_PATH = Path("state/ledger_stats.json")
@@ -138,6 +139,7 @@ def stub_from_ledger(cve_id: str, row: dict) -> dict:
     return {
         "cve": cve_id,
         "ghsa": None,
+        # Placeholder until the CVE publishes (recheck_reserved.py replaces it).
         "date": row.get("discovered_on") or row.get("committed_at"),
         "vendor": vendor,
         "product": product,
@@ -172,6 +174,17 @@ def build_new_entry(cve_id: str, ant_id: str, row: dict) -> dict:
             entry["credit"] = "Anthropic"
     else:
         entry = stub_from_ledger(cve_id, row)
+    # First public disclosure: a GHSA of the finding may predate the CVE (or be
+    # the only public record while the CVE is reserved). The ledger stub date
+    # is a placeholder and only survives when nothing is public yet.
+    # Only GHSAs for this CVE (or with no CVE yet): a finding with several
+    # CVEs can list a sibling's GHSA, whose date says nothing about this one.
+    advs = [public_advisory(g) for g in row.get("ghsa_ids") or []]
+    ghsa_first = earliest(*(ghsa_published(None, advisory=a) for a in advs
+                            if a and a.get("cve_id") in (None, cve_id)))
+    if ghsa_first:
+        entry["date"] = (earliest(entry.get("date"), ghsa_first)
+                         if record is not None else ghsa_first)
     entry["ledger_link"] = ledger_link_for(ant_id)
     return normalize(entry)
 
@@ -256,6 +269,8 @@ def upgrade_ghsa_entry(cve_id: str, row: dict) -> bool:
             continue
         entry["cve"] = cve_id
         entry["cve_link"] = f"https://www.cve.org/CVERecord?id={cve_id}"
+        entry["date"] = (public_date(cve_id, ghsa_id, entry.get("ghsa_link"))
+                         or entry.get("date"))
         write_cve_entry(normalize(entry))
         old_path.unlink()
         print(f"  ^ upgraded {ghsa_id} -> {cve_id}")
@@ -269,6 +284,7 @@ def ghsa_only_entry(ghsa_id: str, ant_id: str, row: dict,
     data when GitHub has it; otherwise ledger data alone."""
     vendor, product = _split_project(row.get("project", ""))
     cvss = None
+    # Ledger dates are a placeholder only, for an advisory that isn't public.
     date = row.get("revealed_at") or row.get("patched_at") or row.get("committed_at")
     if advisory:
         score = (advisory.get("cvss") or {}).get("score")

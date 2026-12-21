@@ -231,6 +231,13 @@ def main() -> int:
             continue
 
         fresh = extract_summary(record)
+        # A reserved entry's date is only a placeholder (ledger / first
+        # GitHub mention). Replace it with the first public disclosure date:
+        # the CVE's, or the entry's GHSA if that was published earlier.
+        if entry.get("ghsa"):
+            from public_dates import earliest, ghsa_published
+            fresh["date"] = earliest(
+                fresh.get("date"), ghsa_published(entry["ghsa"], entry.get("ghsa_link")))
         updates = diff_updates(entry, fresh)
         if not updates:
             print(f"  {cve_id}: published but no field changes detected")
