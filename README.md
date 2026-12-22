@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 732**
+**CVEs: 733**
 
 **GHSAs w/o CVE: 227**
 
@@ -56,6 +56,7 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | Ledger | vcKEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [CVE-2026-120664](https://www.cve.org/CVERecord?id=CVE-2026-120664) | 2026-12-22 | OpenSSL Projects | OpenSSL Library | 7.5 |  |  | Anthropic's OSS Scanner. \| Bob Beck |
 | [CVE-2026-156416](https://www.cve.org/CVERecord?id=CVE-2026-156416) | 2026-12-20 | FFmpeg | FFmpeg | 7.3 |  |  | Joshua Rogers (AISLE Research), Anthropic's OSS Scanner \| Michael Niedermayer |
 | [CVE-2026-156415](https://www.cve.org/CVERecord?id=CVE-2026-156415) | 2026-12-20 | FFmpeg | FFmpeg | 6.8 |  |  | Joshua Rogers (AISLE Research), Anthropic's OSS Scanner \| Michael Niedermayer |
 | [CVE-2026-156414](https://www.cve.org/CVERecord?id=CVE-2026-156414) | 2026-12-20 | FFmpeg | FFmpeg | 8.5 |  |  | Joshua Rogers (AISLE Research), Anthropic's OSS Scanner \| Michael Niedermayer |
@@ -69,23 +70,23 @@ This project is maintained on a best effort basis.
 | [CVE-2026-151872](https://www.cve.org/CVERecord?id=CVE-2026-151872) | 2026-12-19 | wolfSSL | wolfSSL | 2.3 |  |  | Anthropic OSS scanner |
 | [CVE-2026-150192](https://www.cve.org/CVERecord?id=CVE-2026-150192) | 2026-12-19 | wolfSSL | wolfSSL | 8.3 |  |  | Anthropic oss-scanner |
 | [CVE-2026-150191](https://www.cve.org/CVERecord?id=CVE-2026-150191) | 2026-12-19 | wolfSSL | wolfSSL | 8.3 |  |  | Anthropic oss-scanner |
-| [CVE-2026-124335](https://www.cve.org/CVERecord?id=CVE-2026-124335) | 2026-12-19 | curl | curl |  |  |  | Anthropic's OSS Scanner \| Viktor Szakats \| Jay Satiro |
-| [CVE-2026-124334](https://www.cve.org/CVERecord?id=CVE-2026-124334) | 2026-12-19 | curl | curl |  |  |  | Anthropic's OSS Scanner \| Stefan Eissing |
-| [CVE-2026-124332](https://www.cve.org/CVERecord?id=CVE-2026-124332) | 2026-12-19 | curl | curl |  |  |  | Anthropic OSS Scanner \| Jay Satiro |
+| [CVE-2026-124335](https://www.cve.org/CVERecord?id=CVE-2026-124335) | 2026-12-19 | curl | curl | 7.5 |  |  | Anthropic's OSS Scanner \| Viktor Szakats \| Jay Satiro |
+| [CVE-2026-124334](https://www.cve.org/CVERecord?id=CVE-2026-124334) | 2026-12-19 | curl | curl | 7.5 |  |  | Anthropic's OSS Scanner \| Stefan Eissing |
+| [CVE-2026-124332](https://www.cve.org/CVERecord?id=CVE-2026-124332) | 2026-12-19 | curl | curl | 7.5 |  |  | Anthropic OSS Scanner \| Jay Satiro |
 | [CVE-2026-121726](https://www.cve.org/CVERecord?id=CVE-2026-121726) | 2026-12-19 | wolfSSL Inc. | wolfSSL | 3.7 |  |  | Anthropic OSS program \| Jeroen Robben |
 | [CVE-2026-155686](https://www.cve.org/CVERecord?id=CVE-2026-155686) | 2026-12-18 | MISP | misp-modules | 5.3 |  |  | Alexandre Dulaunoy \| GitHub Security Lab Taskflow Agent \| "Bas Alberts" anticomputer @github |
-| [CVE-2026-155046](https://www.cve.org/CVERecord?id=CVE-2026-155046) | 2026-12-18 |  |  |  |  |  | Anthropic's OSS Scanner |
-| [CVE-2026-155045](https://www.cve.org/CVERecord?id=CVE-2026-155045) | 2026-12-18 |  |  |  |  |  | Anthropic's OSS Scanner |
-| [CVE-2026-155044](https://www.cve.org/CVERecord?id=CVE-2026-155044) | 2026-12-18 |  |  |  |  |  | Anthropic's OSS Scanner |
-| [CVE-2026-155043](https://www.cve.org/CVERecord?id=CVE-2026-155043) | 2026-12-18 |  |  |  |  |  | Anthropic's OSS Scanner |
-| [CVE-2026-155042](https://www.cve.org/CVERecord?id=CVE-2026-155042) | 2026-12-18 |  |  |  |  |  | Anthropic's OSS Scanner |
-| [CVE-2026-155041](https://www.cve.org/CVERecord?id=CVE-2026-155041) | 2026-12-18 |  |  |  |  |  | Anthropic's OSS Scanner |
-| [CVE-2026-155040](https://www.cve.org/CVERecord?id=CVE-2026-155040) | 2026-12-18 |  |  |  |  |  | Anthropic's OSS Scanner |
-| [CVE-2026-155039](https://www.cve.org/CVERecord?id=CVE-2026-155039) | 2026-12-18 |  |  |  |  |  | Anthropic's OSS Scanner |
-| [CVE-2026-155037](https://www.cve.org/CVERecord?id=CVE-2026-155037) | 2026-12-18 |  |  |  |  |  | Anthropic's OSS Scanner |
-| [CVE-2026-155036](https://www.cve.org/CVERecord?id=CVE-2026-155036) | 2026-12-18 |  |  |  |  |  | Anthropic's OSS Scanner |
-| [CVE-2026-155035](https://www.cve.org/CVERecord?id=CVE-2026-155035) | 2026-12-18 |  |  |  |  |  | Anthropic's OSS Scanner |
-| [CVE-2026-155034](https://www.cve.org/CVERecord?id=CVE-2026-155034) | 2026-12-18 |  |  |  |  |  | Anthropic's OSS Scanner |
+| [CVE-2026-155046](https://www.cve.org/CVERecord?id=CVE-2026-155046) | 2026-12-18 |  |  | 9.1 |  |  | Anthropic's OSS Scanner |
+| [CVE-2026-155045](https://www.cve.org/CVERecord?id=CVE-2026-155045) | 2026-12-18 |  |  | 5.4 |  |  | Anthropic's OSS Scanner |
+| [CVE-2026-155044](https://www.cve.org/CVERecord?id=CVE-2026-155044) | 2026-12-18 |  |  | 6.5 |  |  | Anthropic's OSS Scanner |
+| [CVE-2026-155043](https://www.cve.org/CVERecord?id=CVE-2026-155043) | 2026-12-18 |  |  | 7.8 |  |  | Anthropic's OSS Scanner |
+| [CVE-2026-155042](https://www.cve.org/CVERecord?id=CVE-2026-155042) | 2026-12-18 |  |  | 9.8 |  |  | Anthropic's OSS Scanner |
+| [CVE-2026-155041](https://www.cve.org/CVERecord?id=CVE-2026-155041) | 2026-12-18 |  |  | 9.8 |  |  | Anthropic's OSS Scanner |
+| [CVE-2026-155040](https://www.cve.org/CVERecord?id=CVE-2026-155040) | 2026-12-18 |  |  | 9.8 |  |  | Anthropic's OSS Scanner |
+| [CVE-2026-155039](https://www.cve.org/CVERecord?id=CVE-2026-155039) | 2026-12-18 |  |  | 6.1 |  |  | Anthropic's OSS Scanner |
+| [CVE-2026-155037](https://www.cve.org/CVERecord?id=CVE-2026-155037) | 2026-12-18 |  |  | 9.1 |  |  | Anthropic's OSS Scanner |
+| [CVE-2026-155036](https://www.cve.org/CVERecord?id=CVE-2026-155036) | 2026-12-18 |  |  | 9.8 |  |  | Anthropic's OSS Scanner |
+| [CVE-2026-155035](https://www.cve.org/CVERecord?id=CVE-2026-155035) | 2026-12-18 |  |  | 9.8 |  |  | Anthropic's OSS Scanner |
+| [CVE-2026-155034](https://www.cve.org/CVERecord?id=CVE-2026-155034) | 2026-12-18 |  |  | 9.1 |  |  | Anthropic's OSS Scanner |
 | [CVE-2026-154210](https://www.cve.org/CVERecord?id=CVE-2026-154210) | 2026-12-18 | Sibionics | SIBIONICS GS3 | 8.7 |  |  | Mohamed Ouad (Doyensec) |
 | [CVE-2026-101932](https://www.cve.org/CVERecord?id=CVE-2026-101932) | 2026-12-18 | The Document Foundation | LibreOffice | 5.4 |  |  | Claude, found by Anthropic using agents to study the security of open-source projects \| Ada Logics, validating and reporting \| Caolán McNamara of Collabora Productivity |
 | [CVE-2026-101931](https://www.cve.org/CVERecord?id=CVE-2026-101931) | 2026-12-18 | The Document Foundation | LibreOffice | 7.3 |  |  | Claude, found by Anthropic using agents to study the security of open-source projects \| Ada Logics, validating and reporting \| Werner S. Teunissen (wSite Technology) \| Michael Stahl of Collabora Productivity \| Stephan Bergmann of Collabora Productivity |

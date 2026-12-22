@@ -1,3 +1,15 @@
+- cve: CVE-2026-120664
+  ghsa: null
+  date: '2026-12-22'
+  vendor: OpenSSL Projects
+  product: OpenSSL Library
+  cvss: 7.5
+  credit: Anthropic's OSS Scanner. | Bob Beck
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-120664
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-156416
   ghsa: null
   date: '2026-12-20'
@@ -159,7 +171,7 @@
   date: '2026-12-19'
   vendor: curl
   product: curl
-  cvss: null
+  cvss: 7.5
   credit: Anthropic's OSS Scanner | Viktor Szakats | Jay Satiro
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-124335
@@ -171,7 +183,7 @@
   date: '2026-12-19'
   vendor: curl
   product: curl
-  cvss: null
+  cvss: 7.5
   credit: Anthropic's OSS Scanner | Stefan Eissing
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-124334
@@ -183,7 +195,7 @@
   date: '2026-12-19'
   vendor: curl
   product: curl
-  cvss: null
+  cvss: 7.5
   credit: Anthropic OSS Scanner | Jay Satiro
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-124332
@@ -220,7 +232,7 @@
   date: '2026-12-18'
   vendor: ''
   product: ''
-  cvss: null
+  cvss: 9.1
   credit: Anthropic's OSS Scanner
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155046
@@ -232,7 +244,7 @@
   date: '2026-12-18'
   vendor: ''
   product: ''
-  cvss: null
+  cvss: 5.4
   credit: Anthropic's OSS Scanner
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155045
@@ -244,7 +256,7 @@
   date: '2026-12-18'
   vendor: ''
   product: ''
-  cvss: null
+  cvss: 6.5
   credit: Anthropic's OSS Scanner
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155044
@@ -256,7 +268,7 @@
   date: '2026-12-18'
   vendor: ''
   product: ''
-  cvss: null
+  cvss: 7.8
   credit: Anthropic's OSS Scanner
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155043
@@ -268,7 +280,7 @@
   date: '2026-12-18'
   vendor: ''
   product: ''
-  cvss: null
+  cvss: 9.8
   credit: Anthropic's OSS Scanner
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155042
@@ -280,7 +292,7 @@
   date: '2026-12-18'
   vendor: ''
   product: ''
-  cvss: null
+  cvss: 9.8
   credit: Anthropic's OSS Scanner
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155041
@@ -292,7 +304,7 @@
   date: '2026-12-18'
   vendor: ''
   product: ''
-  cvss: null
+  cvss: 9.8
   credit: Anthropic's OSS Scanner
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155040
@@ -304,7 +316,7 @@
   date: '2026-12-18'
   vendor: ''
   product: ''
-  cvss: null
+  cvss: 6.1
   credit: Anthropic's OSS Scanner
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155039
@@ -316,7 +328,7 @@
   date: '2026-12-18'
   vendor: ''
   product: ''
-  cvss: null
+  cvss: 9.1
   credit: Anthropic's OSS Scanner
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155037
@@ -328,7 +340,7 @@
   date: '2026-12-18'
   vendor: ''
   product: ''
-  cvss: null
+  cvss: 9.8
   credit: Anthropic's OSS Scanner
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155036
@@ -340,7 +352,7 @@
   date: '2026-12-18'
   vendor: ''
   product: ''
-  cvss: null
+  cvss: 9.8
   credit: Anthropic's OSS Scanner
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155035
@@ -352,7 +364,7 @@
   date: '2026-12-18'
   vendor: ''
   product: ''
-  cvss: null
+  cvss: 9.1
   credit: Anthropic's OSS Scanner
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155034
