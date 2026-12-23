@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 733**
+**CVEs: 734**
 
 **GHSAs w/o CVE: 227**
 
@@ -56,6 +56,7 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | Ledger | vcKEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [CVE-2026-158239](https://www.cve.org/CVERecord?id=CVE-2026-158239) | 2026-12-22 | HumHub | HumHub | 5.3 |  |  | OrolXamraev \| Anthropic's OSS Scanner \| Lucas Bartholemy |
 | [CVE-2026-120664](https://www.cve.org/CVERecord?id=CVE-2026-120664) | 2026-12-22 | OpenSSL Projects | OpenSSL Library | 7.5 |  |  | Anthropic's OSS Scanner. \| Bob Beck |
 | [CVE-2026-156416](https://www.cve.org/CVERecord?id=CVE-2026-156416) | 2026-12-20 | FFmpeg | FFmpeg | 7.3 |  |  | Joshua Rogers (AISLE Research), Anthropic's OSS Scanner \| Michael Niedermayer |
 | [CVE-2026-156415](https://www.cve.org/CVERecord?id=CVE-2026-156415) | 2026-12-20 | FFmpeg | FFmpeg | 6.8 |  |  | Joshua Rogers (AISLE Research), Anthropic's OSS Scanner \| Michael Niedermayer |
@@ -92,7 +93,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-101931](https://www.cve.org/CVERecord?id=CVE-2026-101931) | 2026-12-18 | The Document Foundation | LibreOffice | 7.3 |  |  | Claude, found by Anthropic using agents to study the security of open-source projects \| Ada Logics, validating and reporting \| Werner S. Teunissen (wSite Technology) \| Michael Stahl of Collabora Productivity \| Stephan Bergmann of Collabora Productivity |
 | [CVE-2026-154269](https://www.cve.org/CVERecord?id=CVE-2026-154269) | 2026-12-17 | Drupal | Drupal core | 5.3 |  | ✅ | Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-A0G3R7C7, ANT-2026-5W3IZJDE, and ANT-2026-6Q59KHDW. SA-CORE-2026-020 (https://www.drupal.org/sa-core-2026-020), JSON:API module information disclosure (insufficient access checks on restricted data). Drupal risk: Critical 17/25. Exploited in the wild per advisory. Affected: <10.6.24, >=11.0.0 <11.4.15, >=11.5.0 <11.5.1, >=12.0.0 <12.0.1. |
 | [CVE-2026-152654](https://www.cve.org/CVERecord?id=CVE-2026-152654) | 2026-12-17 | SonicWall | SMA1000 | 9.8 |  | ✅ | Vlad Stolyarov, Defense Threats at Anthropic |
-| [CVE-2026-143945](https://www.cve.org/CVERecord?id=CVE-2026-143945) | 2026-12-17 | nodejs | node | 9.8 |  |  | Tyler Nighswander in collaboration with Claude and Anthropic Research \| RafaelGSS \| anonrig \| legendecas \| marco-ippolito \| mcollina \| richardlau \| ruyadorno \| UlisesGascon \| aduh95 |
+| [CVE-2026-143945](https://www.cve.org/CVERecord?id=CVE-2026-143945) | 2026-12-17 | nodejs | node | 9.8 |  | ✅ | Tyler Nighswander in collaboration with Claude and Anthropic Research \| RafaelGSS \| anonrig \| legendecas \| marco-ippolito \| mcollina \| richardlau \| ruyadorno \| UlisesGascon \| aduh95 |
 | [CVE-2026-128988](https://www.cve.org/CVERecord?id=CVE-2026-128988) | 2026-12-17 | PHP Group | PHP | 9.2 |  |  | Kangjun Heo \| Manuel Fernandez \| haoxiang Yan \| Adam Korcz (Ada Logics / Anthropic) \| Artem Ukrainskiy \| Nithissh \| Leizhen Zhang \| DshtAnger \| Kushal Khemka \| Akira \| Jakub Zelenka \| Jakub Zelenka \| Arnaud Le Blanc \| Ilia Alshanetsky |
 | [CVE-2026-154165](https://www.cve.org/CVERecord?id=CVE-2026-154165) | 2026-12-16 | libexpat | libexpat | 8.8 |  |  | Bartłomiej Dmitruk of Striga.ai \| Thai Duong of Calif.io in collaboration with Anthropic \| Ion Tereshenko \| Myagmartseren (team Kheshig) \| Sebastian Pipping |
 | [CVE-2026-153407](https://www.cve.org/CVERecord?id=CVE-2026-153407) | 2026-12-16 | Symfony | symfony/ux-live-component | 6.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
