@@ -1,7 +1,7 @@
 {
   "ghsa_retry_ids": [],
   "last_fetch_timestamp": "2026-12-24T08:44:40.090Z",
-  "last_ghsa_modified": "2026-12-23T22:00:03Z",
+  "last_ghsa_modified": "2026-12-24T06:31:32Z",
   "seen_cve_ids": [
     "CVE-2019-12384",
     "CVE-2025-37947",
@@ -908,6 +908,7 @@
     "GHSA-pp33-9ggx-8qj6",
     "GHSA-pq7j-f95f-qfcv",
     "GHSA-pr2w-4gpj-cpq4",
+    "GHSA-px9w-m47h-cp6m",
     "GHSA-q3h7-45m2-gfhp",
     "GHSA-q45j-58j2-45rg",
     "GHSA-q5j8-xrw5-8mhf",
