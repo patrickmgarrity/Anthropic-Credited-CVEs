@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-q3rp-hcjj-58cf
+date: '2026-12-01'
+vendor: pip
+product: tox
+cvss: 6.8
+credit: >-
+  oss-scanner | Reported by `oss-scanner`, identifier ANT-2026-04RXU3DO. | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-q3rp-hcjj-58cf
+notes: Anthropic finding ANT-2026-04RXU3DO, seen in the repository advisory
+auto_discovered: true

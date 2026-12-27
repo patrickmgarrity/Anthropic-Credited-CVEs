@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-cjxv-534p-mvj6
+date: '2026-10-31'
+vendor: pip
+product: tox
+cvss: null
+credit: Anthropic OSS Scanner, ANT-2026-SGVTF7DO.
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-cjxv-534p-mvj6
+notes: Anthropic finding ANT-2026-SGVTF7DO, seen in the repository advisory
+auto_discovered: true

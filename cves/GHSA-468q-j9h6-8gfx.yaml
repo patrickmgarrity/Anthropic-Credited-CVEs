@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-468q-j9h6-8gfx
+date: '2026-12-14'
+vendor: pip
+product: tox
+cvss: 6.3
+credit: >-
+  Anthropic's OSS Scanner, `ANT-2026-DEE3RZH5` (first sent as `ANT-2026-3YC8837B`). | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-468q-j9h6-8gfx
+notes: >-
+  Anthropic finding ANT-2026-3YC8837B, ANT-2026-DEE3RZH5, seen in the repository advisory
+auto_discovered: true
