@@ -8915,6 +8915,18 @@
   notes: Anthropic finding ANT-2026-1E9PAMG3, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-vj32-9gpc-86v6
+  date: '2026-12-06'
+  vendor: filament
+  product: actions
+  cvss: 6.5
+  credit: Discovered by Anthropic | @oss-scanner (reporter) | @danharrin (coordinator)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/filamentphp/filament/security/advisories/GHSA-vj32-9gpc-86v6
+  notes: Anthropic finding ANT-2026-I36RYRFN, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-w356-rhj3-g8pw
   date: '2026-12-06'
   vendor: pip
@@ -11409,6 +11421,120 @@
     Anthropic finding ANT-2026-NS23L1D8, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/287
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-55rq-957v-cqc2
+  date: '2026-11-28'
+  vendor: filament
+  product: filament
+  cvss: 5.3
+  credit: Discovered by Anthropic | @oss-scanner (reporter) | @danharrin (coordinator)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/filamentphp/filament/security/advisories/GHSA-55rq-957v-cqc2
+  notes: Anthropic finding ANT-2026-9Z2QKVW1, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-f8rw-5vfc-g5x5
+  date: '2026-11-28'
+  vendor: filament
+  product: filament
+  cvss: 3.1
+  credit: Discovered by Anthropic | @oss-scanner (reporter) | @danharrin (coordinator)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/filamentphp/filament/security/advisories/GHSA-f8rw-5vfc-g5x5
+  notes: Anthropic finding ANT-2026-LVBS0I7Q, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fmr3-x9wj-2j25
+  date: '2026-11-28'
+  vendor: filament
+  product: actions
+  cvss: 6.1
+  credit: Discovered by Anthropic | @oss-scanner (reporter) | @danharrin (coordinator)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/filamentphp/filament/security/advisories/GHSA-fmr3-x9wj-2j25
+  notes: Anthropic finding ANT-2026-93L8KKAG, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fr8x-76r5-v8vj
+  date: '2026-11-28'
+  vendor: filament
+  product: support
+  cvss: 4.4
+  credit: Discovered by Anthropic | @oss-scanner (reporter) | @danharrin (coordinator)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/filamentphp/filament/security/advisories/GHSA-fr8x-76r5-v8vj
+  notes: Anthropic finding ANT-2026-VUYT44DE, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-h942-2fcp-6xcf
+  date: '2026-11-28'
+  vendor: filament
+  product: forms
+  cvss: 6.5
+  credit: Discovered by Anthropic | @oss-scanner (reporter) | @danharrin (coordinator)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/filamentphp/filament/security/advisories/GHSA-h942-2fcp-6xcf
+  notes: >-
+    Anthropic finding ANT-2026-0XSFU6MX, ANT-2026-OY6FRRTH, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j9c5-cjrv-grm4
+  date: '2026-11-28'
+  vendor: filament
+  product: forms
+  cvss: 7.6
+  credit: Discovered by Anthropic | @oss-scanner (reporter) | @danharrin (coordinator)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/filamentphp/filament/security/advisories/GHSA-j9c5-cjrv-grm4
+  notes: >-
+    Anthropic finding ANT-2026-0HFKW1UP, ANT-2026-9CO2RK2K, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qv43-q4qj-j3gv
+  date: '2026-11-28'
+  vendor: filament
+  product: tables
+  cvss: 4.3
+  credit: Discovered by Anthropic | @oss-scanner (reporter) | @danharrin (coordinator)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/filamentphp/filament/security/advisories/GHSA-qv43-q4qj-j3gv
+  notes: Anthropic finding ANT-2026-2IOK084D, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qvqf-qc49-v7f8
+  date: '2026-11-28'
+  vendor: filament
+  product: actions
+  cvss: 7.1
+  credit: >-
+    Discovered by Anthropic | @oss-scanner (reporter) | @joostgrunwald (reporter) | @danharrin (coordinator)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/filamentphp/filament/security/advisories/GHSA-qvqf-qc49-v7f8
+  notes: >-
+    Anthropic finding ANT-2026-3I0O6773, ANT-2026-D6DZQ4I1, ANT-2026-LL6G7DN5, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qx7h-xx2w-hx75
+  date: '2026-11-28'
+  vendor: filament
+  product: notifications
+  cvss: 5.3
+  credit: Discovered by Anthropic | @oss-scanner (reporter) | @danharrin (coordinator)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/filamentphp/filament/security/advisories/GHSA-qx7h-xx2w-hx75
+  notes: >-
+    Anthropic finding ANT-2026-7WB8H9OW, ANT-2026-EIX6KQN0, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-2c63-crpq-2pr2
   date: '2026-11-27'
   vendor: pip
@@ -12719,6 +12845,30 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-3mm4-j4v5-px8p
+  date: '2026-11-21'
+  vendor: filament
+  product: forms
+  cvss: 7.6
+  credit: Discovered by Anthropic | @oss-scanner (reporter) | @danharrin (coordinator)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/filamentphp/filament/security/advisories/GHSA-3mm4-j4v5-px8p
+  notes: Anthropic finding ANT-2026-B53NOLEA, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-48v4-qfrc-cp5m
+  date: '2026-11-21'
+  vendor: filament
+  product: actions
+  cvss: 6.5
+  credit: Discovered by Anthropic | @oss-scanner (reporter) | @danharrin (coordinator)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/filamentphp/filament/security/advisories/GHSA-48v4-qfrc-cp5m
+  notes: Anthropic finding ANT-2026-X71R9Q2D, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-4hfx-g64v-g926
   date: '2026-11-21'
   vendor: pip
@@ -12829,6 +12979,18 @@
     Anthropic finding ANT-2026-QZDZJBPR, seen on GitHub: https://github.com/pypa/virtualenv/pull/3657
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-gp6w-mvvj-9vxp
+  date: '2026-11-21'
+  vendor: filament
+  product: filament
+  cvss: 8.8
+  credit: Discovered by Anthropic | @oss-scanner (reporter) | @danharrin (coordinator)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/filamentphp/filament/security/advisories/GHSA-gp6w-mvvj-9vxp
+  notes: Anthropic finding ANT-2026-OH6XKAMU, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-grjx-787q-vfqc
   date: '2026-11-21'
   vendor: pip
@@ -12869,6 +13031,18 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-174OWDGY, seen on GitHub: https://github.com/pypa/virtualenv/pull/3743
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hg8c-74fp-56wv
+  date: '2026-11-21'
+  vendor: filament
+  product: actions
+  cvss: 6.5
+  credit: Discovered by Anthropic | @oss-scanner (reporter) | @danharrin (coordinator)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/filamentphp/filament/security/advisories/GHSA-hg8c-74fp-56wv
+  notes: Anthropic finding ANT-2026-874938S2, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-hr4p-6hpm-2fgc
@@ -12939,6 +13113,18 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-ZC2P1M2R, seen on GitHub: https://github.com/pypa/virtualenv/pull/3737
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p7xm-2qqv-j6pp
+  date: '2026-11-21'
+  vendor: filament
+  product: forms
+  cvss: 6.5
+  credit: Discovered by Anthropic | @oss-scanner (reporter) | @danharrin (coordinator)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/filamentphp/filament/security/advisories/GHSA-p7xm-2qqv-j6pp
+  notes: Anthropic finding ANT-2026-PYZG1M68, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-pm52-r82m-vfj6
