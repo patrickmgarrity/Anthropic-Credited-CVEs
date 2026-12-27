@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-f74x-hgwm-2849
+date: '2026-12-04'
+vendor: pip
+product: jupyterlab
+cvss: null
+credit: >-
+  Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-OSZQH6D4. | @Darshan808 (remediation_reviewer)
+  | @krassowski (remediation_developer)
+status: published
+cve_link: null
+ghsa_link: https://github.com/jupyterlab/jupyterlab/security/advisories/GHSA-f74x-hgwm-2849
+notes: >-
+  Anthropic finding ANT-2026-7WI11XU6, ANT-2026-OSZQH6D4, seen in the repository advisory
+auto_discovered: true
