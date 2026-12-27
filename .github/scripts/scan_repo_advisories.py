@@ -22,7 +22,7 @@ How it works
 2. For each repo, list published repository advisories (paginated).
 3. Match with scan_ghsas.advisory_matches() using keywords.yaml (text
    keywords + github_usernames against the structured credits).
-4. New matches (CVE and GHSA not already in cves/, GHSA not in this scanner's
+4. New matches (published on or after MIN_PUBLISHED, CVE and GHSA not already in cves/, GHSA not in this scanner's
    seen list) are grouped by repo: ONE candidate PR per repo, adding one
    cves/<CVE or GHSA>.yaml per advisory. A first backfill therefore opens
    ~one PR per project instead of one per advisory. At most
@@ -77,6 +77,11 @@ STATE_PATH = Path("state/repo_advisories.json")
 REPORT_PATH = Path("repo_advisory_report.json")
 BRANCH_PREFIX = "auto-repo-adv/"
 MAX_PRS_PER_RUN = int(os.environ.get("REPO_ADV_MAX_PRS", "25"))
+# Only advisories published on or after this date. Keywords include long-time
+# collaborators (Doyensec, Calif.io, Ada Logics, Trail of Bits, researchers),
+# so without a floor their pre-Anthropic work (e.g. a 2023 Doyensec XSS)
+# matched too. Same cutoff report_ant_github.py applies to linked CVEs.
+MIN_PUBLISHED = os.environ.get("REPO_ADV_MIN_PUBLISHED", "2026-01-01")
 WORKERS = 6
 GITHUB_REPO_RE = re.compile(r"https?://github\.com/([\w.-]+)/([\w.-]+?)(?:\.git)?/?(?:#.*)?$")
 ANT_ID_RE = re.compile(r"\bANT-2026-[0-9A-Z]{4,10}\b")
@@ -390,6 +395,8 @@ def main() -> int:
         for adv in advs:
             gid = adv.get("ghsa_id") or ""
             if adv.get("withdrawn_at") or gid in seen or gid in handled_elsewhere:
+                continue
+            if (adv.get("published_at") or "")[:10] < MIN_PUBLISHED:
                 continue
             fake = dict(adv, credits=adv.get("credits_detailed") or [])
             matches = advisory_matches(fake, keywords, usernames)
