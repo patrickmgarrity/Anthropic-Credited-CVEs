@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-65g4-c4v4-9rfq
+date: '2026-12-10'
+vendor: rust
+product: zebrad
+cvss: 7.5
+credit: >-
+  OSS scanner | Reported by the OSS scanner (@oss-scanner), finding ANT-2026-EUJTND64, with a reproducer
+  against an unmodified `zebrad` and a proposed fix. | @oss-scanner (reporter) | @mpguerra (coordinator)
+  | @conradoplg (remediation_reviewer)
+status: published
+cve_link: null
+ghsa_link: https://github.com/ZcashFoundation/zebra/security/advisories/GHSA-65g4-c4v4-9rfq
+notes: Anthropic finding ANT-2026-EUJTND64, seen in the repository advisory
+auto_discovered: true

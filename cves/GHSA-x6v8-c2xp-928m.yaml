@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-x6v8-c2xp-928m
+date: '2026-07-03'
+vendor: rust
+product: zebra-rpc
+cvss: 5.3
+credit: >-
+  Reported by the Mythos (Anthropic CVD) audit, via Taylor Hornby (finding 155RKT4Y), with an accurate
+  root-cause analysis and reproduction. | @mpguerra (coordinator) | @defuse (reporter) | @oxarbitrage
+  (remediation_developer) | @upbqdn (remediation_reviewer)
+status: published
+cve_link: null
+ghsa_link: https://github.com/ZcashFoundation/zebra/security/advisories/GHSA-x6v8-c2xp-928m
+notes: null
+auto_discovered: true
