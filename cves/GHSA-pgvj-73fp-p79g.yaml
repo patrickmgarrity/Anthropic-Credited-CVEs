@@ -1,0 +1,16 @@
+cve: null
+ghsa: GHSA-pgvj-73fp-p79g
+date: '2026-12-23'
+vendor: crewjam
+product: saml
+cvss: null
+credit: >-
+  Reported by Anthropic OSS Scanner (ANT-2026-VWJLCCVR, ANT-2026-A8QBPOEI, ANT-2026-YQ1U73HC, ANT-2026-RTWCR5BL,
+  ANT-2026-S17DE4O5, ANT-2026-93HJB02H, ANT-2026-PUIJ870Y, ANT-2026-31XPULSF, ANT-2026-OC4E8R96).
+status: published
+cve_link: null
+ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-pgvj-73fp-p79g
+notes: >-
+  Anthropic finding ANT-2026-31XPULSF, ANT-2026-93HJB02H, ANT-2026-A8QBPOEI, ANT-2026-OC4E8R96, ANT-2026-PUIJ870Y,
+  ANT-2026-RTWCR5BL, ANT-2026-S17DE4O5, ANT-2026-VWJLCCVR, ANT-2026-YQ1U73HC, seen in the repository advisory
+auto_discovered: true

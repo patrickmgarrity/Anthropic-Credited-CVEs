@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-qp33-q34q-hp47
+date: '2026-12-23'
+vendor: crewjam
+product: saml
+cvss: 6.8
+credit: Reported by Anthropic OSS Scanner (ANT-2026-5M2IF3HE).
+status: published
+cve_link: null
+ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-qp33-q34q-hp47
+notes: Anthropic finding ANT-2026-5M2IF3HE, seen in the repository advisory
+auto_discovered: true

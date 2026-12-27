@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-55gh-jh4g-w99w
+date: '2026-12-23'
+vendor: crewjam
+product: saml
+cvss: 7.4
+credit: Reported by Anthropic OSS Scanner (ANT-2026-OUKTKA9Z).
+status: published
+cve_link: null
+ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-55gh-jh4g-w99w
+notes: Anthropic finding ANT-2026-OUKTKA9Z, seen in the repository advisory
+auto_discovered: true
