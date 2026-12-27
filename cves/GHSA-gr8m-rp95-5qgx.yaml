@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-gr8m-rp95-5qgx
+date: '2026-12-04'
+vendor: libffi
+product: libffi
+cvss: null
+credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-gr8m-rp95-5qgx
+notes: Anthropic finding ANT-2026-X1EL3M3F, seen in the repository advisory
+auto_discovered: true

@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-rwpw-56v4-44r3
+date: '2026-11-25'
+vendor: libffi
+product: libffi
+cvss: null
+credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-rwpw-56v4-44r3
+notes: Anthropic finding ANT-2026-HFUPZPUU, seen in the repository advisory
+auto_discovered: true

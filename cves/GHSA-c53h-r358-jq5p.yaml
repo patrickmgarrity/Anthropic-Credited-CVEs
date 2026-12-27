@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-c53h-r358-jq5p
+date: '2026-12-04'
+vendor: libffi
+product: libffi
+cvss: null
+credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-c53h-r358-jq5p
+notes: Anthropic finding ANT-2026-SB9QFHSW, seen in the repository advisory
+auto_discovered: true
