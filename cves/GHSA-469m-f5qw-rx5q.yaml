@@ -1,0 +1,19 @@
+cve: null
+ghsa: GHSA-469m-f5qw-rx5q
+date: '2026-12-18'
+vendor: lxc
+product: incus
+cvss: 8.8
+credit: >-
+  Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-1TO75SH5, ANT-2026-3W0ESUHN, ANT-2026-539S7XB4,
+  ANT-2026-AZEEPZUD, ANT-2026-F1URR4LC, ANT-2026-ICM6EFRA, ANT-2026-K0MEXH4L, ANT-2026-LS38PFM6, ANT-2026-PYK9MGUB,
+  ANT-2026-RI7CYMJU, ANT-2026-RQ1MOATD, ANT-2026-UD05D2AB, ANT-2026-V49CW | @stgraber (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-469m-f5qw-rx5q
+notes: >-
+  Anthropic finding ANT-2026-1TO75SH5, ANT-2026-3W0ESUHN, ANT-2026-539S7XB4, ANT-2026-AZEEPZUD, ANT-2026-F1URR4LC,
+  ANT-2026-ICM6EFRA, ANT-2026-K0MEXH4L, ANT-2026-LS38PFM6, ANT-2026-PYK9MGUB, ANT-2026-RI7CYMJU, ANT-2026-RQ1MOATD,
+  ANT-2026-UD05D2AB, ANT-2026-V49CW9IX, ANT-2026-W8YOGHC4, ANT-2026-X21FN20I, ANT-2026-XHLERH96, ANT-2026-XHY61KF8,
+  ANT-2026-XX9M1LVH, seen in the repository advisory
+auto_discovered: true

@@ -1,0 +1,16 @@
+cve: null
+ghsa: GHSA-qhf5-vw86-j8pf
+date: '2026-12-18'
+vendor: lxc
+product: incus
+cvss: 6.5
+credit: >-
+  Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-2JYT83GK, ANT-2026-FDFSZ089, ANT-2026-FXY33G33,
+  ANT-2026-GSVRF8GG, ANT-2026-R0NYXBXZ. | @stgraber (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-qhf5-vw86-j8pf
+notes: >-
+  Anthropic finding ANT-2026-2JYT83GK, ANT-2026-FDFSZ089, ANT-2026-FXY33G33, ANT-2026-GSVRF8GG, ANT-2026-R0NYXBXZ,
+  seen in the repository advisory
+auto_discovered: true
