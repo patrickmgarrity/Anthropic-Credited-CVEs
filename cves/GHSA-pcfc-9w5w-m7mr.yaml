@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-pcfc-9w5w-m7mr
+date: '2026-12-19'
+vendor: folbricht
+product: routedns
+cvss: 6.3
+credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-JXLLJIM6.
+status: published
+cve_link: null
+ghsa_link: https://github.com/folbricht/routedns/security/advisories/GHSA-pcfc-9w5w-m7mr
+notes: Anthropic finding ANT-2026-JXLLJIM6, seen in the repository advisory
+auto_discovered: true

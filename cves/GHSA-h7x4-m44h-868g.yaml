@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-h7x4-m44h-868g
+date: '2026-12-14'
+vendor: folbricht
+product: routedns
+cvss: 7.5
+credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-RA852JPK.
+status: published
+cve_link: null
+ghsa_link: https://github.com/folbricht/routedns/security/advisories/GHSA-h7x4-m44h-868g
+notes: Anthropic finding ANT-2026-RA852JPK, seen in the repository advisory
+auto_discovered: true

@@ -1,0 +1,16 @@
+cve: null
+ghsa: GHSA-p288-47vj-38rv
+date: '2026-12-16'
+vendor: folbricht
+product: routedns
+cvss: 7.5
+credit: >-
+  Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-CZKBY6F0, ANT-2026-RNE3RMAO, ANT-2026-H0QKD6IY
+  and ANT-2026-TFU71873.
+status: published
+cve_link: null
+ghsa_link: https://github.com/folbricht/routedns/security/advisories/GHSA-p288-47vj-38rv
+notes: >-
+  Anthropic finding ANT-2026-CZKBY6F0, ANT-2026-H0QKD6IY, ANT-2026-RNE3RMAO, ANT-2026-TFU71873, seen in
+  the repository advisory
+auto_discovered: true

@@ -1,0 +1,16 @@
+cve: null
+ghsa: GHSA-mr4h-qvg9-v5q3
+date: '2026-12-18'
+vendor: folbricht
+product: routedns
+cvss: 4.8
+credit: >-
+  Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-VSM1MTA5, ANT-2026-T65CKQ3F, ANT-2026-SJ0ATH9Q,
+  ANT-2026-DI06B2WI, ANT-2026-9TVRRTZ6, ANT-2026-F2ASSN24, ANT-2026-2OHU6GZQ and ANT-2026-58957CDC.
+status: published
+cve_link: null
+ghsa_link: https://github.com/folbricht/routedns/security/advisories/GHSA-mr4h-qvg9-v5q3
+notes: >-
+  Anthropic finding ANT-2026-2OHU6GZQ, ANT-2026-58957CDC, ANT-2026-9TVRRTZ6, ANT-2026-DI06B2WI, ANT-2026-F2ASSN24,
+  ANT-2026-SJ0ATH9Q, ANT-2026-T65CKQ3F, ANT-2026-VSM1MTA5, seen in the repository advisory
+auto_discovered: true

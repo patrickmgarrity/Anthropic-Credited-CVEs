@@ -1,0 +1,16 @@
+cve: null
+ghsa: GHSA-jc27-mrq7-7m99
+date: '2026-12-14'
+vendor: folbricht
+product: routedns
+cvss: 5.9
+credit: >-
+  Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-91YQTERY, ANT-2026-VLQP5OLK, ANT-2026-1CA0TFUU
+  and ANT-2026-8CO80WCO.
+status: published
+cve_link: null
+ghsa_link: https://github.com/folbricht/routedns/security/advisories/GHSA-jc27-mrq7-7m99
+notes: >-
+  Anthropic finding ANT-2026-1CA0TFUU, ANT-2026-8CO80WCO, ANT-2026-91YQTERY, ANT-2026-VLQP5OLK, seen in
+  the repository advisory
+auto_discovered: true

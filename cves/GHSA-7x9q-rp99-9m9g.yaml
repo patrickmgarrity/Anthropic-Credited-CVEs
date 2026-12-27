@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-7x9q-rp99-9m9g
+date: '2026-12-19'
+vendor: folbricht
+product: routedns
+cvss: 4.8
+credit: >-
+  Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-IKD0BV5U, ANT-2026-TME1MIHZ and ANT-2026-IXYYTCP2.
+status: published
+cve_link: null
+ghsa_link: https://github.com/folbricht/routedns/security/advisories/GHSA-7x9q-rp99-9m9g
+notes: >-
+  Anthropic finding ANT-2026-IKD0BV5U, ANT-2026-IXYYTCP2, ANT-2026-TME1MIHZ, seen in the repository advisory
+auto_discovered: true

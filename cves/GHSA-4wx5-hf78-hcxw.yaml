@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-4wx5-hf78-hcxw
+date: '2026-12-15'
+vendor: folbricht
+product: routedns
+cvss: 6.5
+credit: >-
+  Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-WS9BMAKY, ANT-2026-BQFDMP7P and ANT-2026-YYE8M0TA.
+status: published
+cve_link: null
+ghsa_link: https://github.com/folbricht/routedns/security/advisories/GHSA-4wx5-hf78-hcxw
+notes: >-
+  Anthropic finding ANT-2026-BQFDMP7P, ANT-2026-WS9BMAKY, ANT-2026-YYE8M0TA, seen in the repository advisory
+auto_discovered: true
