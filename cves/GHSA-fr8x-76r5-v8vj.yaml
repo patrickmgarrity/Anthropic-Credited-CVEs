@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-fr8x-76r5-v8vj
+date: '2026-11-28'
+vendor: filament
+product: support
+cvss: 4.4
+credit: Discovered by Anthropic | @oss-scanner (reporter) | @danharrin (coordinator)
+status: published
+cve_link: null
+ghsa_link: https://github.com/filamentphp/filament/security/advisories/GHSA-fr8x-76r5-v8vj
+notes: Anthropic finding ANT-2026-VUYT44DE, seen in the repository advisory
+auto_discovered: true

@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-qv43-q4qj-j3gv
+date: '2026-11-28'
+vendor: filament
+product: tables
+cvss: 4.3
+credit: Discovered by Anthropic | @oss-scanner (reporter) | @danharrin (coordinator)
+status: published
+cve_link: null
+ghsa_link: https://github.com/filamentphp/filament/security/advisories/GHSA-qv43-q4qj-j3gv
+notes: Anthropic finding ANT-2026-2IOK084D, seen in the repository advisory
+auto_discovered: true

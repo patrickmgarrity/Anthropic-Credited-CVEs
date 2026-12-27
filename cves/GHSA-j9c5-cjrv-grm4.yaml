@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-j9c5-cjrv-grm4
+date: '2026-11-28'
+vendor: filament
+product: forms
+cvss: 7.6
+credit: Discovered by Anthropic | @oss-scanner (reporter) | @danharrin (coordinator)
+status: published
+cve_link: null
+ghsa_link: https://github.com/filamentphp/filament/security/advisories/GHSA-j9c5-cjrv-grm4
+notes: >-
+  Anthropic finding ANT-2026-0HFKW1UP, ANT-2026-9CO2RK2K, seen in the repository advisory
+auto_discovered: true

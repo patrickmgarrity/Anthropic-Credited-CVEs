@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-gp6w-mvvj-9vxp
+date: '2026-11-21'
+vendor: filament
+product: filament
+cvss: 8.8
+credit: Discovered by Anthropic | @oss-scanner (reporter) | @danharrin (coordinator)
+status: published
+cve_link: null
+ghsa_link: https://github.com/filamentphp/filament/security/advisories/GHSA-gp6w-mvvj-9vxp
+notes: Anthropic finding ANT-2026-OH6XKAMU, seen in the repository advisory
+auto_discovered: true
