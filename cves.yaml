@@ -8748,6 +8748,19 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-5hxc-xjfv-3864
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: null
+  credit: reported by the Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-5hxc-xjfv-3864
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-5jrw-38v3-xj72
   date: '2026-12-16'
   vendor: corazawaf
@@ -9305,6 +9318,19 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-gp2g-v9wg-cxqx
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: null
+  credit: reported by the Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-gp2g-v9wg-cxqx
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-gvqj-wf68-gqjj
   date: '2026-12-16'
   vendor: corazawaf
@@ -9415,6 +9441,19 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-j3gq-33x7-qp3m
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: null
+  credit: reported by the Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-j3gq-33x7-qp3m
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-j6rf-42cg-5962
   date: '2026-12-16'
   vendor: corazawaf
@@ -9496,6 +9535,19 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-m45q-9cg6-r8j8
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-m7cg-7rcm-24p9
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: null
+  credit: reported by the Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-m7cg-7rcm-24p9
   notes: null
   auto_discovered: true
 - cve: null
@@ -9603,6 +9655,19 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-qj99-43mp-5rh4
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: null
+  credit: reported by the Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-qj99-43mp-5rh4
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-qr9h-hc73-gp79
   date: '2026-12-16'
   vendor: gofiber
@@ -9699,6 +9764,19 @@
   cve_link: null
   ghsa_link: https://github.com/gofiber/fiber/security/advisories/GHSA-rf8j-hqpc-jm58
   notes: Anthropic finding ANT-2026-CM2KRM0L, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rg7m-hxq6-3xmr
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: null
+  credit: reported by the Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-rg7m-hxq6-3xmr
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-rpwv-vpxh-fchr
@@ -9874,6 +9952,19 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-wqrv-943h-j5c6
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wvwm-m2hq-x3vx
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: null
+  credit: reported by the Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-wvwm-m2hq-x3vx
   notes: null
   auto_discovered: true
 - cve: null
@@ -18844,6 +18935,19 @@
   notes: >-
     Anthropic finding ANT-2026-4RHI41Q6, ANT-2026-7G6EIW9P, ANT-2026-ARFO5Q1C, ANT-2026-CATDJXOT, ANT-2026-PZIPXKYK,
     ANT-2026-QG71F4IS, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-144236
+  ghsa: GHSA-4965-vg44-xv63
+  date: '2026-11-27'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: null
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-144236
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-4965-vg44-xv63
+  notes: Anthropic finding ANT-2026-ZALIFH8F, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-2c63-crpq-2pr2
