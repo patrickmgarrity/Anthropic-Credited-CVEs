@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 835**
+**CVEs: 836**
 
 **GHSAs w/o CVE: 1857**
 
@@ -151,6 +151,7 @@ This project is maintained on a best effort basis.
 | [GHSA-x8q9-2qvx-w45f](https://github.com/tox-dev/turbohtml/security/advisories/GHSA-x8q9-2qvx-w45f) | 2026-12-25 | pip | turbohtml | 5.3 |  |  | OSS scanner \| OSS scanner, `ANT-2026-W8F8FKIQ`. Anthropic finding ANT-2026-GA00VNHD, ANT-2026-PCR6AYPT, ANT-2026-W8F8FKIQ, seen in the repository advisory |
 | [GHSA-x98c-rpj9-wr92](https://github.com/tox-dev/turbohtml/security/advisories/GHSA-x98c-rpj9-wr92) | 2026-12-25 | pip | turbohtml | 5.3 |  |  | OSS scanner \| OSS scanner, `ANT-2026-K33X13RE`. Anthropic finding ANT-2026-G4PEK502, ANT-2026-K33X13RE, seen in the repository advisory |
 | [GHSA-xmrc-w92h-mq57](https://github.com/tox-dev/turbohtml/security/advisories/GHSA-xmrc-w92h-mq57) | 2026-12-25 | pip | turbohtml | 5.3 |  |  | OSS scanner \| OSS scanner, `ANT-2026-OC1Z4O97`. Anthropic finding ANT-2026-GREQELOD, ANT-2026-OC1Z4O97, seen in the repository advisory |
+| [CVE-2026-159231](https://www.cve.org/CVERecord?id=CVE-2026-159231) | 2026-12-24 | Osmocom | libosmo-sigtran | 8.7 |  |  |  |
 | [GHSA-597j-c234-fgmw](https://github.com/vbpf/prevail/security/advisories/GHSA-597j-c234-fgmw) | 2026-12-24 | vbpf | prevail |  |  |  | Anthropic OSS Scanner \| @inanna-malick (reporter) Anthropic finding ANT-2026-HGX610AD, ANT-2026-U39J9S2I, seen in the repository advisory |
 | [GHSA-7vf4-wqwc-5jfr](https://github.com/moq-dev/web-transport/security/advisories/GHSA-7vf4-wqwc-5jfr) | 2026-12-24 | rust | web-transport-proto |  |  |  | Anthropic finding ANT-2026-W2PPZGPW, seen on GitHub: https://github.com/moq-dev/web-transport/pull/704 |
 | [GHSA-gvm3-m7rw-gpvq](https://github.com/php/frankenphp/security/advisories/GHSA-gvm3-m7rw-gpvq) | 2026-12-24 | dunglas | frankenphp | 3.7 |  |  | Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-MOUAX71S. Anthropic finding ANT-2026-MOUAX71S, seen in the repository advisory |
