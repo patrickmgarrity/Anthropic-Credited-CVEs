@@ -13,6 +13,111 @@
     Anthropic finding ANT-2026-H81LRF3W, seen on GitHub: https://github.com/cookiecutter/cookiecutter-django/pull/7018
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-2q2v-wfj2-59m6
+  date: '2026-12-26'
+  vendor: tableproapp
+  product: TablePro for macOS
+  cvss: null
+  credit: Reported by Anthropic's OSS Scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TableProApp/TablePro/security/advisories/GHSA-2q2v-wfj2-59m6
+  notes: >-
+    Anthropic finding ANT-2026-F95RZ5H7, ANT-2026-I4RR9MDM, ANT-2026-Q76SU00V, ANT-2026-YR7HBITF, ANT-2026-Z7X1HBUA,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3jqq-c46r-gmqf
+  date: '2026-12-26'
+  vendor: tableproapp
+  product: TablePro for macOS
+  cvss: null
+  credit: Reported by Anthropic's OSS Scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TableProApp/TablePro/security/advisories/GHSA-3jqq-c46r-gmqf
+  notes: Anthropic finding ANT-2026-01DKL1GP, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-578q-rf5f-p8jh
+  date: '2026-12-26'
+  vendor: tableproapp
+  product: TablePro for macOS
+  cvss: null
+  credit: Reported by Anthropic's OSS Scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TableProApp/TablePro/security/advisories/GHSA-578q-rf5f-p8jh
+  notes: Anthropic finding ANT-2026-W1SUQC0S, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5f6v-2xg5-xxx3
+  date: '2026-12-26'
+  vendor: tableproapp
+  product: TablePro for macOS
+  cvss: null
+  credit: Reported by Anthropic's OSS Scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TableProApp/TablePro/security/advisories/GHSA-5f6v-2xg5-xxx3
+  notes: >-
+    Anthropic finding ANT-2026-0TSE6R7A, ANT-2026-AGUBTW1Y, ANT-2026-AM9OZA16, ANT-2026-JHFYCZE8, ANT-2026-MWCV0JUR,
+    ANT-2026-NJQFDB66, ANT-2026-Q2C56S74, ANT-2026-ZL84KO9O, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5qx2-rjfh-hqgj
+  date: '2026-12-26'
+  vendor: tableproapp
+  product: TablePro for Linux
+  cvss: null
+  credit: Reported by Anthropic's OSS Scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TableProApp/TablePro/security/advisories/GHSA-5qx2-rjfh-hqgj
+  notes: Anthropic finding ANT-2026-76KM6C2Q, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-63gg-5mxj-v8wc
+  date: '2026-12-26'
+  vendor: tableproapp
+  product: TablePro for macOS
+  cvss: null
+  credit: Reported by Anthropic's OSS Scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TableProApp/TablePro/security/advisories/GHSA-63gg-5mxj-v8wc
+  notes: Anthropic finding ANT-2026-USOBZQQU, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8q6x-h657-2f7w
+  date: '2026-12-26'
+  vendor: tableproapp
+  product: TablePro for macOS
+  cvss: null
+  credit: Reported by Anthropic's OSS Scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TableProApp/TablePro/security/advisories/GHSA-8q6x-h657-2f7w
+  notes: >-
+    Anthropic finding ANT-2026-1N5GE0TC, ANT-2026-2B62OEED, ANT-2026-3SUQEGM1, ANT-2026-490MX2UP, ANT-2026-9U80URBA,
+    ANT-2026-DYHZ0J89, ANT-2026-DZ4DW3NN, ANT-2026-EGOP9JQI, ANT-2026-FTSHOTIB, ANT-2026-O0HVG3OS, ANT-2026-P12WR8O2,
+    ANT-2026-PP8069LJ, ANT-2026-PRVLQSG9, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-928f-q7pv-v9q2
+  date: '2026-12-26'
+  vendor: tableproapp
+  product: TablePro for macOS
+  cvss: null
+  credit: Reported by Anthropic's OSS Scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TableProApp/TablePro/security/advisories/GHSA-928f-q7pv-v9q2
+  notes: >-
+    Anthropic finding ANT-2026-D1RJRX6Q, ANT-2026-LBHHBBTJ, ANT-2026-M0TBLX98, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-234r-vm4j-mg87
   date: '2026-12-25'
   vendor: pip
@@ -20706,6 +20811,35 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-3x6q-h487-r38w
+  date: '2026-11-04'
+  vendor: tableproapp
+  product: TablePro for macOS
+  cvss: null
+  credit: Reported by Anthropic's OSS Scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TableProApp/TablePro/security/advisories/GHSA-3x6q-h487-r38w
+  notes: >-
+    Anthropic finding ANT-2026-7WQZ7IBV, ANT-2026-85FM8CNF, ANT-2026-BO7086MJ, ANT-2026-DXB5GXHF, ANT-2026-RSL7CZQC,
+    ANT-2026-TUTSEW23, ANT-2026-VEO0AP8A, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3xf7-86qj-4546
+  date: '2026-11-04'
+  vendor: tableproapp
+  product: TablePro for macOS
+  cvss: null
+  credit: Reported by Anthropic's OSS Scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TableProApp/TablePro/security/advisories/GHSA-3xf7-86qj-4546
+  notes: >-
+    Anthropic finding ANT-2026-2N5FN7X4, ANT-2026-A6ENWH1O, ANT-2026-AK0DTFEV, ANT-2026-AWAVHFV6, ANT-2026-DRI3Z3MD,
+    ANT-2026-G0F69IT6, ANT-2026-KIUNV39X, ANT-2026-KYD5T4TJ, ANT-2026-LG65P706, ANT-2026-P5IW81B3, ANT-2026-PCUF2R3V,
+    ANT-2026-UHVIMOF0, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-4j42-3cgx-5gc2
   date: '2026-11-04'
   vendor: gopacket
@@ -20745,6 +20879,33 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/gopacket/gopacket/security/advisories/GHSA-67h6-mp9c-5v57
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6g2g-65r6-v5wh
+  date: '2026-11-04'
+  vendor: tableproapp
+  product: TablePro for macOS
+  cvss: null
+  credit: Reported by Anthropic's OSS Scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TableProApp/TablePro/security/advisories/GHSA-6g2g-65r6-v5wh
+  notes: >-
+    Anthropic finding ANT-2026-7ZOVKZ51, ANT-2026-99ROML0B, ANT-2026-BBE2I9WO, ANT-2026-CU4JHHRH, ANT-2026-UL7I6DG7,
+    ANT-2026-VR08MRES, ANT-2026-WQ8Q537D, ANT-2026-Z9SDM4CS, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6p9q-hc7v-cxmx
+  date: '2026-11-04'
+  vendor: tableproapp
+  product: TablePro for macOS
+  cvss: null
+  credit: >-
+    Found by the TablePro maintainers while fixing reports from Anthropic's OSS Scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TableProApp/TablePro/security/advisories/GHSA-6p9q-hc7v-cxmx
   notes: null
   auto_discovered: true
 - cve: null
@@ -20805,6 +20966,21 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-q2hp-vxv3-87fw
+  date: '2026-11-04'
+  vendor: tableproapp
+  product: TablePro for macOS
+  cvss: null
+  credit: Reported by Anthropic's OSS Scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TableProApp/TablePro/security/advisories/GHSA-q2hp-vxv3-87fw
+  notes: >-
+    Anthropic finding ANT-2026-5KOPAMHX, ANT-2026-705659Y9, ANT-2026-BOFEKD3H, ANT-2026-J853ANQ4, ANT-2026-JD546836,
+    ANT-2026-KLCKAZF1, ANT-2026-MZEUUNVW, ANT-2026-OC9Z54DB, ANT-2026-OXU8L4R8, ANT-2026-S36MNI8J, ANT-2026-SB3U95KJ,
+    ANT-2026-WGKMOR3X, ANT-2026-Y5P1PBZU, ANT-2026-ZU4QG50Y, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-q989-84g5-qg72
   date: '2026-11-04'
   vendor: '@nestjs'
@@ -20814,6 +20990,19 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/nestjs/config/security/advisories/GHSA-q989-84g5-qg72
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vg8g-h6xp-6px5
+  date: '2026-11-04'
+  vendor: tableproapp
+  product: TablePro for macOS
+  cvss: null
+  credit: >-
+    Found by the TablePro maintainers while fixing reports from Anthropic's OSS Scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TableProApp/TablePro/security/advisories/GHSA-vg8g-h6xp-6px5
   notes: null
   auto_discovered: true
 - cve: null
@@ -21131,6 +21320,122 @@
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-109140
   ghsa_link: null
   notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-58fh-9ghw-9qwv
+  date: '2026-11-01'
+  vendor: tableproapp
+  product: TablePro for macOS
+  cvss: null
+  credit: Reported by Anthropic's OSS Scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TableProApp/TablePro/security/advisories/GHSA-58fh-9ghw-9qwv
+  notes: >-
+    Anthropic finding ANT-2026-ANTKKVJ8, ANT-2026-JXEUCZFY, ANT-2026-LDFEMPI5, ANT-2026-MQSU9V64, ANT-2026-RU2Q3CD4,
+    ANT-2026-TGUXS7JG, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-94m6-qx4g-cpwg
+  date: '2026-11-01'
+  vendor: tableproapp
+  product: TablePro for macOS
+  cvss: null
+  credit: Reported by Anthropic's OSS Scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TableProApp/TablePro/security/advisories/GHSA-94m6-qx4g-cpwg
+  notes: >-
+    Anthropic finding ANT-2026-1D30XTRS, ANT-2026-2L44V7CH, ANT-2026-3NLPR9WG, ANT-2026-AX94JCED, ANT-2026-BZJK0VNE,
+    ANT-2026-CF3R4T4R, ANT-2026-E9V7ZHHQ, ANT-2026-TWLM1VYZ, ANT-2026-U19XTGQC, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-cr7m-37cv-h5p8
+  date: '2026-11-01'
+  vendor: tableproapp
+  product: TablePro for macOS
+  cvss: null
+  credit: Reported by Anthropic's OSS Scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TableProApp/TablePro/security/advisories/GHSA-cr7m-37cv-h5p8
+  notes: >-
+    Anthropic finding ANT-2026-4FG5RLLG, ANT-2026-8EK0ZEBM, ANT-2026-PY2NB225, ANT-2026-T9DK49U1, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gg4q-84m8-8jhv
+  date: '2026-11-01'
+  vendor: tableproapp
+  product: TablePro for macOS
+  cvss: null
+  credit: Reported by Anthropic's OSS Scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TableProApp/TablePro/security/advisories/GHSA-gg4q-84m8-8jhv
+  notes: >-
+    Anthropic finding ANT-2026-0WQ6GN07, ANT-2026-1KLNA54L, ANT-2026-3CFSRVB9, ANT-2026-5BPFIX62, ANT-2026-5H2DRTGD,
+    ANT-2026-75OXA89M, ANT-2026-76KHXTER, ANT-2026-APRDPOPQ, ANT-2026-BFGN15RH, ANT-2026-ELQB6JC2, ANT-2026-FIK4MMTE,
+    ANT-2026-J1NQZAA4, ANT-2026-NPWEHMEH, ANT-2026-RWV5R6KH, ANT-2026-T03WFSGH, ANT-2026-T2IXRIQZ, ANT-2026-TBK6W4KL,
+    ANT-2026-TU0ACYJI, ANT-2026-VKYFYDT1, ANT-2026-WZ4W0W5V, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hgr8-24vm-5m54
+  date: '2026-11-01'
+  vendor: tableproapp
+  product: TablePro for macOS
+  cvss: null
+  credit: Reported by Anthropic's OSS Scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TableProApp/TablePro/security/advisories/GHSA-hgr8-24vm-5m54
+  notes: >-
+    Anthropic finding ANT-2026-CDER3MTT, ANT-2026-CRPAPF23, ANT-2026-PEGM4H4N, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j2xw-m3p7-3m64
+  date: '2026-11-01'
+  vendor: tableproapp
+  product: TablePro for macOS
+  cvss: null
+  credit: Reported by Anthropic's OSS Scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TableProApp/TablePro/security/advisories/GHSA-j2xw-m3p7-3m64
+  notes: >-
+    Anthropic finding ANT-2026-11I9A28E, ANT-2026-60V4XYJM, ANT-2026-6ES8FYVM, ANT-2026-9RQLLRZ0, ANT-2026-EJ1059QD,
+    ANT-2026-KGP1I8T0, ANT-2026-KSESNBFN, ANT-2026-L54ARVVX, ANT-2026-OP00LFZB, ANT-2026-R0FNK1XO, ANT-2026-YB76IHAI,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jj3q-3mpv-f853
+  date: '2026-11-01'
+  vendor: tableproapp
+  product: TablePro for macOS
+  cvss: null
+  credit: Reported by Anthropic's OSS Scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TableProApp/TablePro/security/advisories/GHSA-jj3q-3mpv-f853
+  notes: >-
+    Anthropic finding ANT-2026-2UHK7GIJ, ANT-2026-5Y9KYO8P, ANT-2026-DG30GWHK, ANT-2026-E10F4UFQ, ANT-2026-FQF996V4,
+    ANT-2026-FU5VB1PP, ANT-2026-FYRJNA7S, ANT-2026-H9C7Q0KW, ANT-2026-HEFECKSO, ANT-2026-MC7TPCY4, ANT-2026-QONLCCKC,
+    ANT-2026-SNCUNAXF, ANT-2026-TQJOQUUH, ANT-2026-UP6KX7ME, ANT-2026-WB2D42AD, ANT-2026-XF5T1EKX, ANT-2026-Z2LIGRW4,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rhxc-5m3h-r5ch
+  date: '2026-11-01'
+  vendor: tableproapp
+  product: TablePro for macOS
+  cvss: null
+  credit: Reported by Anthropic's OSS Scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TableProApp/TablePro/security/advisories/GHSA-rhxc-5m3h-r5ch
+  notes: Anthropic finding ANT-2026-FRDSB33T, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-293p-w6m3-2v9w
