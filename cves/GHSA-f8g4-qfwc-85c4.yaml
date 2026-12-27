@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-f8g4-qfwc-85c4
+date: '2026-12-07'
+vendor: smol-machines
+product: smolvm
+cvss: null
+credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-f8g4-qfwc-85c4
+notes: Anthropic finding ANT-2026-XGA8CHCG, seen in the repository advisory
+auto_discovered: true

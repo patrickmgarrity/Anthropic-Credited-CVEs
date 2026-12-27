@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-4frq-4vcf-p9pf
+date: '2026-12-07'
+vendor: smol-machines
+product: smolvm
+cvss: null
+credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-4frq-4vcf-p9pf
+notes: Anthropic finding ANT-2026-41T1Z9W5, seen in the repository advisory
+auto_discovered: true
