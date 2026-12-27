@@ -34307,6 +34307,19 @@
   ghsa_link: https://github.com/envoyproxy/envoy/security/advisories/GHSA-jjmm-fw8p-crpw
   notes: null
   auto_discovered: true
+- cve: CVE-2026-76839
+  ghsa: GHSA-3jhr-mxmx-38cx
+  date: '2026-08-25'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: >-
+    Discovered by Anthropic | Originally reported by alham-rizvi. | @alham-rizvi (reporter)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-76839
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-3jhr-mxmx-38cx
+  notes: Anthropic finding ANT-2026-MOMABGYX, seen in the repository advisory
+  auto_discovered: true
 - cve: null
   ghsa: GHSA-8fxq-53rx-ph5f
   date: '2026-08-20'
@@ -34663,19 +34676,6 @@
   ghsa_link: null
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-TVG98XT0
   notes: null
-  auto_discovered: true
-- cve: null
-  ghsa: GHSA-3jhr-mxmx-38cx
-  date: '2026-08-10'
-  vendor: getgrav
-  product: grav
-  cvss: null
-  credit: >-
-    Discovered by Anthropic | Originally reported by alham-rizvi. | @alham-rizvi (reporter)
-  status: published
-  cve_link: null
-  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-3jhr-mxmx-38cx
-  notes: Anthropic finding ANT-2026-MOMABGYX, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-32xv-mj27-3qgj

@@ -3,9 +3,9 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 861**
+**CVEs: 862**
 
-**GHSAs w/o CVE: 2025**
+**GHSAs w/o CVE: 2024**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -2649,6 +2649,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-80590](https://www.cve.org/CVERecord?id=CVE-2026-80590) | 2026-08-28 | Linux | Linux | 8.6 |  |  | Signed-off-by: Xinyang Ge <xinyang@anthropic.com> |
 | [CVE-2026-78002](https://www.cve.org/CVERecord?id=CVE-2026-78002) | 2026-08-26 | rsyslog | rsyslog | 7.5 |  |  | Reported by DavidKorczynski. The issue was found by Anthropic using Claude and manually validated by Ada Logics. \| @DavidKorczynski (reporter) |
 | [CVE-2026-73513](https://www.cve.org/CVERecord?id=CVE-2026-73513) | 2026-08-26 | envoy proxy | Envoy | 7.5 |  |  | This issue was reported as part of Project Glasswing \| @adisuissa (analyst) \| @phlax (coordinator) |
+| [CVE-2026-76839](https://www.cve.org/CVERecord?id=CVE-2026-76839) | 2026-08-25 | getgrav | grav |  |  |  | Discovered by Anthropic \| Originally reported by alham-rizvi. \| @alham-rizvi (reporter) Anthropic finding ANT-2026-MOMABGYX, seen in the repository advisory |
 | [GHSA-8fxq-53rx-ph5f](https://github.com/advisories/GHSA-8fxq-53rx-ph5f) | 2026-08-20 | github.com | coder/coder/v2 | 3.7 |  |  |  |
 | [GHSA-h58c-xccx-75m3](https://github.com/advisories/GHSA-h58c-xccx-75m3) | 2026-08-20 | github.com | coder/coder/v2 | 3.4 |  |  |  |
 | [CVE-2026-76891](https://www.cve.org/CVERecord?id=CVE-2026-76891) | 2026-08-19 | Wireshark Foundation | Wireshark | 3.1 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-27KVBTTP) |  | Claude and Ada Logics |
@@ -2677,7 +2678,6 @@ This project is maintained on a best effort basis.
 | [CVE-2026-66376](https://www.cve.org/CVERecord?id=CVE-2026-66376) | 2026-08-12 | jfrog | artifactory | 4.2 |  |  | Ben Morris in collaboration with Claude and Anthropic Research |
 | [CVE-2026-18663](https://www.cve.org/CVERecord?id=CVE-2026-18663) | 2026-08-12 | Red Hat | Red Hat Directory Server 11 | 5.9 |  |  | Red Hat would like to thank Adam Korczynski (Ada Logics), Arthur Chan (Ada Logics), David Korczynski (Ada Logics), and Team (Anthropic) for reporting this issue. |
 | [CVE-2026-72746](https://www.cve.org/CVERecord?id=CVE-2026-72746) | Reserved |  |  |  | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-TVG98XT0) |  | Anthropic |
-| [GHSA-3jhr-mxmx-38cx](https://github.com/getgrav/grav/security/advisories/GHSA-3jhr-mxmx-38cx) | 2026-08-10 | getgrav | grav |  |  |  | Discovered by Anthropic \| Originally reported by alham-rizvi. \| @alham-rizvi (reporter) Anthropic finding ANT-2026-MOMABGYX, seen in the repository advisory |
 | [GHSA-32xv-mj27-3qgj](https://github.com/uutils/coreutils/security/advisories/GHSA-32xv-mj27-3qgj) | 2026-08-07 | rust | uu_rm | 6.0 |  |  | Anthropic Mythos |
 | [GHSA-jvc6-vj8m-5q6h](https://github.com/uutils/coreutils/security/advisories/GHSA-jvc6-vj8m-5q6h) | 2026-08-07 | rust | uu_chmod | 4.4 |  |  | Anthropic Mythos |
 | [GHSA-wf57-9jfx-969p](https://github.com/uutils/coreutils/security/advisories/GHSA-wf57-9jfx-969p) | 2026-08-07 | rust | uucore | 4.4 |  |  | Anthropic Mythos |
