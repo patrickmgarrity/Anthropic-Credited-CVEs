@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-j4wj-cxgv-hhv8
+date: '2026-12-21'
+vendor: corazawaf
+product: coraza
+cvss: 4.0
+credit: OSS Scanner | @fzipi (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-j4wj-cxgv-hhv8
+notes: null
+auto_discovered: true

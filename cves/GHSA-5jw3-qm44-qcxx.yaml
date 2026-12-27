@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-5jw3-qm44-qcxx
+date: '2026-12-16'
+vendor: corazawaf
+product: coraza
+cvss: 5.8
+credit: >-
+  JMak-Security (reporter); yourpwnguy (co-reporter); DogukanK (co-reporter), using Claude. Also found
+  with the Anthropic OSS Scanner (Claude). | @JMak-Security (reporter) | @yourpwnguy (reporter) | @DogukanK
+  (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-5jw3-qm44-qcxx
+notes: Anthropic finding ANT-2026-ED7J31RC, seen in the repository advisory
+auto_discovered: true

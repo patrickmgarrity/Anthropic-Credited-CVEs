@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-w545-p4p4-58r5
+date: '2026-12-16'
+vendor: corazawaf
+product: coraza
+cvss: 5.9
+credit: Found with the Anthropic OSS Scanner (Claude).
+status: published
+cve_link: null
+ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-w545-p4p4-58r5
+notes: null
+auto_discovered: true

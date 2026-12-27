@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-vxff-vvgh-c3c4
+date: '2026-12-16'
+vendor: corazawaf
+product: coraza
+cvss: 5.8
+credit: >-
+  OSS scanner | Found by an automated OSS scanner (scan coraza-20261116-007); no individual reporter to
+  credit.
+status: published
+cve_link: null
+ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-vxff-vvgh-c3c4
+notes: Anthropic finding ANT-2026-BIQGRSRS, seen in the repository advisory
+auto_discovered: true

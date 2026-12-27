@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-r8gj-8pmq-7c8v
+date: '2026-12-16'
+vendor: corazawaf
+product: coraza
+cvss: 5.8
+credit: Found with the Anthropic OSS Scanner (Claude).
+status: published
+cve_link: null
+ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-r8gj-8pmq-7c8v
+notes: null
+auto_discovered: true

@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-jgq8-436j-7rvc
+date: '2026-12-21'
+vendor: corazawaf
+product: coraza
+cvss: 5.3
+credit: >-
+  Anthropic OSS Scanner | Reported by zx (Jace) — GitHub: @manus-use | @fzipi (remediation_developer)
+  | @M4tteoP (remediation_reviewer)
+status: published
+cve_link: null
+ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-jgq8-436j-7rvc
+notes: Anthropic finding ANT-2026-8PB9QFL6, seen in the repository advisory
+auto_discovered: true

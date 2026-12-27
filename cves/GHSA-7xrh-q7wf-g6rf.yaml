@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-7xrh-q7wf-g6rf
+date: '2026-12-16'
+vendor: corazawaf
+product: coraza
+cvss: 5.8
+credit: >-
+  Anthropic OSS Scanner | M4tteoP (reporter), using Claude Code with Claude Opus 5.5 | @M4tteoP (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-7xrh-q7wf-g6rf
+notes: Anthropic finding ANT-2026-RGLJHV0S, seen in the repository advisory
+auto_discovered: true
