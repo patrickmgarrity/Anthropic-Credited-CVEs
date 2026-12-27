@@ -71,22 +71,22 @@
   <rect x="667.4" y="268.9" width="53.2" height="11.3" fill="#f57c00" stroke="#ffffff" stroke-width="1"/>
   <rect x="667.4" y="262.4" width="53.2" height="6.5" fill="#f9c80e" stroke="#ffffff" stroke-width="1"/>
   <rect x="667.4" y="259.6" width="53.2" height="2.8" fill="#2e7d32" stroke="#ffffff" stroke-width="1"/>
-  <rect x="667.4" y="239.4" width="53.2" height="20.2" fill="#9e9e9e" stroke="#ffffff" stroke-width="1"/>
-  <text x="694.0" y="233.4" font-size="12" font-weight="600" text-anchor="middle" fill="#24292f">215</text>
+  <rect x="667.4" y="239.2" width="53.2" height="20.4" fill="#9e9e9e" stroke="#ffffff" stroke-width="1"/>
+  <text x="694.0" y="233.2" font-size="12" font-weight="600" text-anchor="middle" fill="#24292f">216</text>
   <text x="694.0" y="300" font-size="12" text-anchor="middle" fill="#24292f">Oct</text>
   <rect x="743.4" y="280.4" width="53.2" height="1.6" fill="#d32f2f" stroke="#ffffff" stroke-width="1"/>
-  <rect x="743.4" y="263.0" width="53.2" height="17.4" fill="#f57c00" stroke="#ffffff" stroke-width="1"/>
-  <rect x="743.4" y="247.0" width="53.2" height="16.0" fill="#f9c80e" stroke="#ffffff" stroke-width="1"/>
-  <rect x="743.4" y="241.2" width="53.2" height="5.7" fill="#2e7d32" stroke="#ffffff" stroke-width="1"/>
-  <rect x="743.4" y="190.5" width="53.2" height="50.7" fill="#9e9e9e" stroke="#ffffff" stroke-width="1"/>
-  <text x="770.0" y="184.5" font-size="12" font-weight="600" text-anchor="middle" fill="#24292f">462</text>
+  <rect x="743.4" y="262.6" width="53.2" height="17.8" fill="#f57c00" stroke="#ffffff" stroke-width="1"/>
+  <rect x="743.4" y="246.4" width="53.2" height="16.2" fill="#f9c80e" stroke="#ffffff" stroke-width="1"/>
+  <rect x="743.4" y="240.6" width="53.2" height="5.7" fill="#2e7d32" stroke="#ffffff" stroke-width="1"/>
+  <rect x="743.4" y="189.9" width="53.2" height="50.7" fill="#9e9e9e" stroke="#ffffff" stroke-width="1"/>
+  <text x="770.0" y="183.9" font-size="12" font-weight="600" text-anchor="middle" fill="#24292f">465</text>
   <text x="770.0" y="300" font-size="12" text-anchor="middle" fill="#24292f">Nov</text>
   <rect x="819.4" y="277.4" width="53.2" height="4.6" fill="#d32f2f" fill-opacity="0.5" stroke="#ffffff" stroke-width="1"/>
-  <rect x="819.4" y="245.6" width="53.2" height="31.9" fill="#f57c00" fill-opacity="0.5" stroke="#ffffff" stroke-width="1"/>
-  <rect x="819.4" y="198.2" width="53.2" height="47.3" fill="#f9c80e" fill-opacity="0.5" stroke="#ffffff" stroke-width="1"/>
-  <rect x="819.4" y="169.1" width="53.2" height="29.1" fill="#2e7d32" fill-opacity="0.5" stroke="#ffffff" stroke-width="1"/>
-  <rect x="819.4" y="104.2" width="53.2" height="64.9" fill="#9e9e9e" fill-opacity="0.5" stroke="#ffffff" stroke-width="1"/>
-  <text x="846.0" y="98.2" font-size="12" font-weight="600" text-anchor="middle" fill="#24292f">898*</text>
+  <rect x="819.4" y="245.0" width="53.2" height="32.5" fill="#f57c00" fill-opacity="0.5" stroke="#ffffff" stroke-width="1"/>
+  <rect x="819.4" y="197.7" width="53.2" height="47.3" fill="#f9c80e" fill-opacity="0.5" stroke="#ffffff" stroke-width="1"/>
+  <rect x="819.4" y="168.5" width="53.2" height="29.1" fill="#2e7d32" fill-opacity="0.5" stroke="#ffffff" stroke-width="1"/>
+  <rect x="819.4" y="103.6" width="53.2" height="64.9" fill="#9e9e9e" fill-opacity="0.5" stroke="#ffffff" stroke-width="1"/>
+  <text x="846.0" y="97.6" font-size="12" font-weight="600" text-anchor="middle" fill="#24292f">901*</text>
   <text x="846.0" y="300" font-size="12" text-anchor="middle" fill="#24292f">Dec</text>
-  <text x="450.0" y="330" font-size="12" text-anchor="middle" fill="#57606a">1920 vulnerabilities by month of publication, by CVSS severity · * current month to date</text>
+  <text x="450.0" y="330" font-size="12" text-anchor="middle" fill="#57606a">1927 vulnerabilities by month of publication, by CVSS severity · * current month to date</text>
 </svg>

@@ -6063,6 +6063,18 @@
     seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-4pm5-f6g8-q9rq
+  date: '2026-12-16'
+  vendor: gofiber
+  product: schema
+  cvss: 7.5
+  credit: Reported by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/schema/security/advisories/GHSA-4pm5-f6g8-q9rq
+  notes: Anthropic finding ANT-2026-SDTBP2G2, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-4v99-5345-g5qc
   date: '2026-12-16'
   vendor: gofiber
@@ -6087,6 +6099,18 @@
   ghsa_link: https://github.com/gofiber/fiber/security/advisories/GHSA-5325-v4fm-h9xx
   notes: >-
     Anthropic finding ANT-2026-6FDAM4PK, ANT-2026-K4F9OSDN, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-83m5-chq7-j4v5
+  date: '2026-12-16'
+  vendor: gofiber
+  product: schema
+  cvss: 7.5
+  credit: Reported by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/schema/security/advisories/GHSA-83m5-chq7-j4v5
+  notes: Anthropic finding ANT-2026-IZJXPVLB, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-857r-97qm-x473
@@ -6210,6 +6234,18 @@
   cve_link: null
   ghsa_link: https://github.com/gofiber/fiber/security/advisories/GHSA-rf8j-hqpc-jm58
   notes: Anthropic finding ANT-2026-CM2KRM0L, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-v6wc-9vmg-mv2f
+  date: '2026-12-16'
+  vendor: gofiber
+  product: schema
+  cvss: 7.5
+  credit: Reported by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/schema/security/advisories/GHSA-v6wc-9vmg-mv2f
+  notes: Anthropic finding ANT-2026-ZK4M7C6C, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-w933-27p2-cg68
@@ -13717,6 +13753,18 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-2gf7-pq49-93p2
+  date: '2026-11-19'
+  vendor: rust
+  product: iroh-relay
+  cvss: 7.5
+  credit: Found by Anthropic's OSS Scanner (finding ANT-2026-5NEABCX1).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/n0-computer/iroh/security/advisories/GHSA-2gf7-pq49-93p2
+  notes: Anthropic finding ANT-2026-5NEABCX1, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-34m4-m9fh-gqp5
   date: '2026-11-19'
   vendor: ruby
@@ -13751,6 +13799,18 @@
   cve_link: null
   ghsa_link: https://github.com/ruby/ruby/security/advisories/GHSA-7x2q-68qv-6p8x
   notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9cgq-f6jg-g7w6
+  date: '2026-11-19'
+  vendor: rust
+  product: iroh
+  cvss: 5.3
+  credit: Found by Anthropic's OSS Scanner (finding ANT-2026-VLPHAYRL).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/n0-computer/iroh/security/advisories/GHSA-9cgq-f6jg-g7w6
+  notes: Anthropic finding ANT-2026-VLPHAYRL, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-9wx3-2gr4-jp45
@@ -13803,6 +13863,18 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-D44OIDDZ, seen on GitHub: https://github.com/cdxgen/cdxgen/pull/4881
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rqw2-29g8-jwxw
+  date: '2026-11-19'
+  vendor: rust
+  product: iroh-relay
+  cvss: 7.5
+  credit: Found by Anthropic's OSS Scanner (finding ANT-2026-IET59ARW).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/n0-computer/iroh/security/advisories/GHSA-rqw2-29g8-jwxw
+  notes: Anthropic finding ANT-2026-IET59ARW, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-wjv6-g8fv-jpx8
@@ -18371,6 +18443,18 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-CMROQDYA, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/787
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-43hx-4j66-v486
+  date: '2026-10-29'
+  vendor: jdx
+  product: mise
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jdx/mise/security/advisories/GHSA-43hx-4j66-v486
+  notes: Anthropic finding ANT-2026-H0F941P3, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-475f-3983-rp27
