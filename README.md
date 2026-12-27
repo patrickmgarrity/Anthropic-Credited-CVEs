@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 740**
+**CVEs: 742**
 
 **GHSAs w/o CVE: 728**
 
@@ -924,6 +924,8 @@ This project is maintained on a best effort basis.
 | [CVE-2026-116311](https://www.cve.org/CVERecord?id=CVE-2026-116311) | 2026-11-12 | n/a | PostgreSQL | 5.4 |  |  | The PostgreSQL project thanks Zsolt Parragi and Anthropic OSS program for reporting this problem. |
 | [CVE-2026-116308](https://www.cve.org/CVERecord?id=CVE-2026-116308) | 2026-11-12 | n/a | PostgreSQL | 4.3 |  |  | The PostgreSQL project thanks Anthropic OSS program for reporting this problem. |
 | [CVE-2026-116303](https://www.cve.org/CVERecord?id=CVE-2026-116303) | 2026-11-12 | n/a | PostgreSQL | 3.1 |  |  | The PostgreSQL project thanks Filip Janus and Anthropic OSS program for reporting this problem. |
+| [CVE-2026-115521](https://www.cve.org/CVERecord?id=CVE-2026-115521) | 2026-11-12 | containers | crun | 5.5 |  |  | Giuseppe Scrivano (@giuseppe) submitted crun to [Anthropic's OSS Scanner](https://github.com/anthropics/oss-scanner), which found the issue. \| @kolyshkin (coordinator) |
+| [CVE-2026-115520](https://www.cve.org/CVERecord?id=CVE-2026-115520) | 2026-11-12 | containers | crun | 7.9 |  |  | Giuseppe Scrivano (@giuseppe) submitted crun to [Anthropic's OSS Scanner](https://github.com/anthropics/oss-scanner), which found the issue. The root cause is in CRIU, while runc and crun now refuse such mount keys, so they are protected even with an unpatched CRIU. \| @kolyshkin (coordinator) |
 | [CVE-2026-6460](https://www.cve.org/CVERecord?id=CVE-2026-6460) | 2026-11-12 | n/a | PostgreSQL | 8.8 |  |  | The PostgreSQL project thanks Andrew Gierth, Alexander Lakhin, Francesco Verardi, Hcamael, Tomer Fichman, OpenAI Security Research Team, Mehmet Ince @mdisec, Bryan Green, Sumedh Pathak, Nicholas Carlini, Sergey Shinderuk, Yuxiao Guo, Nikhil Sontakke, Stephan Lipp, and Daniel Bakker for reporting this problem. |
 | [GHSA-mmhh-p37m-v88f](https://github.com/python-social-auth/social-app-django/security/advisories/GHSA-mmhh-p37m-v88f) | 2026-11-12 | pip | social-auth-app-django |  |  |  | @oss-scanner (reporter) Anthropic finding ANT-2026-FL8Q9RKM, seen on GitHub: https://github.com/python-social-auth/social-docs/pull/621 |
 | [CVE-2026-123875](https://www.cve.org/CVERecord?id=CVE-2026-123875) | 2026-11-11 | nodejs | node | 5.9 |  |  | Chris Rohlf in collaboration with Claude and Anthropic Research \| mcollina \| aduh95 |

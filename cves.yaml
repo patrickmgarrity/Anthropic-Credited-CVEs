@@ -11648,6 +11648,35 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-115521
+  ghsa: GHSA-jj7h-4c3m-j6wf
+  date: '2026-11-12'
+  vendor: containers
+  product: crun
+  cvss: 5.5
+  credit: >-
+    Giuseppe Scrivano (@giuseppe) submitted crun to [Anthropic's OSS Scanner](https://github.com/anthropics/oss-scanner),
+    which found the issue. | @kolyshkin (coordinator)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-115521
+  ghsa_link: https://github.com/containers/crun/security/advisories/GHSA-jj7h-4c3m-j6wf
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-115520
+  ghsa: GHSA-2mxx-58qc-p466
+  date: '2026-11-12'
+  vendor: containers
+  product: crun
+  cvss: 7.9
+  credit: >-
+    Giuseppe Scrivano (@giuseppe) submitted crun to [Anthropic's OSS Scanner](https://github.com/anthropics/oss-scanner),
+    which found the issue. The root cause is in CRIU, while runc and crun now refuse such mount keys,
+    so they are protected even with an unpatched CRIU. | @kolyshkin (coordinator)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-115520
+  ghsa_link: https://github.com/containers/crun/security/advisories/GHSA-2mxx-58qc-p466
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-6460
   ghsa: null
   date: '2026-11-12'
