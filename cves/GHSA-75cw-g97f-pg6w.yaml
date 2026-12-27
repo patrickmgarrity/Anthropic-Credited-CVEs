@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-75cw-g97f-pg6w
+date: '2026-11-26'
+vendor: tesseract-ocr
+product: tesseract
+cvss: null
+credit: Found and reported by the Anthropic OSS Scanner (finding ANT-2026-O91ASSQK).
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/tesseract-ocr/tesseract/security/advisories/GHSA-75cw-g97f-pg6w
+notes: Anthropic finding ANT-2026-O91ASSQK, seen in the repository advisory
+auto_discovered: true

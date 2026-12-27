@@ -1,0 +1,19 @@
+cve: null
+ghsa: GHSA-xwwv-9h8h-xx8h
+date: '2026-11-26'
+vendor: tesseract-ocr
+product: tesseract
+cvss: null
+credit: >-
+  Found and reported by the Anthropic OSS Scanner (findings ANT-2026-ZU9VGAUQ, ANT-2026-Y1QPI9PY, ANT-2026-ULPIXPFB,
+  ANT-2026-ZO1H6CF3, ANT-2026-HP96B99X, ANT-2026-JUF598T4, ANT-2026-ZGZ9JR5R, ANT-2026-B0649ZKP, ANT-2026-Y5LZSKE6,
+  ANT-2026-WXIBTAOL, ANT-2026-HHOWT2RG, ANT-2026-9TBYKYCR, ANT-2026-ZLJCA
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/tesseract-ocr/tesseract/security/advisories/GHSA-xwwv-9h8h-xx8h
+notes: >-
+  Anthropic finding ANT-2026-9TBYKYCR, ANT-2026-B0649ZKP, ANT-2026-HHOWT2RG, ANT-2026-HP96B99X, ANT-2026-JUF598T4,
+  ANT-2026-LDVI7LVQ, ANT-2026-ULPIXPFB, ANT-2026-WXIBTAOL, ANT-2026-Y1QPI9PY, ANT-2026-Y5LZSKE6, ANT-2026-ZGZ9JR5R,
+  ANT-2026-ZLJCABGG, ANT-2026-ZO1H6CF3, ANT-2026-ZU9VGAUQ, seen in the repository advisory
+auto_discovered: true
