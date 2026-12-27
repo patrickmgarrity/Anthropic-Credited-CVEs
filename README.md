@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 738**
+**CVEs: 740**
 
 **GHSAs w/o CVE: 724**
 
@@ -1295,6 +1295,8 @@ This project is maintained on a best effort basis.
 | [CVE-2026-65423](https://www.cve.org/CVERecord?id=CVE-2026-65423) | 2026-07-30 | o6 Automation | open62541 | 8.8 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-PJV7Z0AR) |  | Abhinav Agarwal reported this vulnerability to CISA. \| Asher Davila and Malav Vyas of Palo Alto Networks reported this vulnerability to CISA. |
 | [CVE-2026-63559](https://www.cve.org/CVERecord?id=CVE-2026-63559) | 2026-07-30 | o6 Automation | open62541 | 7.5 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-PJV7Z0AR) |  | Asher Davila and Malav Vyas of Palo Alto Networks reported this vulnerability to CISA. |
 | [CVE-2026-61487](https://www.cve.org/CVERecord?id=CVE-2026-61487) | 2026-07-28 | Apache Software Foundation | Apache ActiveMQ Broker | 6.5 |  |  | Claude and Ada Logics |
+| [CVE-2026-72915](https://www.cve.org/CVERecord?id=CVE-2026-72915) | 2026-07-27 | mastodon | mastodon | 7.5 |  |  | in collaboration with Anthropic \| @arthurscchan (reporter) \| @DavidKorczynski (reporter) \| @AdamKorcz (reporter) |
+| [CVE-2026-72914](https://www.cve.org/CVERecord?id=CVE-2026-72914) | 2026-07-27 | mastodon | mastodon | 7.5 |  |  | in collaboration with Anthropic \| @arthurscchan (reporter) \| @DavidKorczynski (reporter) \| @AdamKorcz (reporter) |
 | [CVE-2026-73242](https://www.cve.org/CVERecord?id=CVE-2026-73242) | 2026-07-26 | FreeRDP | FreeRDP | 8.3 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-S1E4Y69J) |  | Anthropic |
 | [CVE-2026-73241](https://www.cve.org/CVERecord?id=CVE-2026-73241) | 2026-07-26 | FreeRDP | FreeRDP | 8.3 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-TVG98XT0) |  | Anthropic |
 | [CVE-2026-73499](https://www.cve.org/CVERecord?id=CVE-2026-73499) | 2026-07-24 | go.etcd.io | etcd/v3 | 7.1 |  |  | @lobuhi (reporter) \| @AdamKorcz (reporter) |

@@ -16480,6 +16480,34 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-72915
+  ghsa: GHSA-hx34-2pfw-2qfj
+  date: '2026-07-27'
+  vendor: mastodon
+  product: mastodon
+  cvss: 7.5
+  credit: >-
+    in collaboration with Anthropic | @arthurscchan (reporter) | @DavidKorczynski (reporter) | @AdamKorcz
+    (reporter)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-72915
+  ghsa_link: https://github.com/mastodon/mastodon/security/advisories/GHSA-hx34-2pfw-2qfj
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-72914
+  ghsa: GHSA-7jvv-fhmg-wpfw
+  date: '2026-07-27'
+  vendor: mastodon
+  product: mastodon
+  cvss: 7.5
+  credit: >-
+    in collaboration with Anthropic | @arthurscchan (reporter) | @DavidKorczynski (reporter) | @AdamKorcz
+    (reporter)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-72914
+  ghsa_link: https://github.com/mastodon/mastodon/security/advisories/GHSA-7jvv-fhmg-wpfw
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-73242
   ghsa: GHSA-vv64-95pc-vj9v
   date: '2026-07-26'
