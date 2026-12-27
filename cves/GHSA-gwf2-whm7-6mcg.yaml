@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-gwf2-whm7-6mcg
+date: '2026-12-25'
+vendor: pip
+product: turbohtml
+cvss: 7.5
+credit: >-
+  OSS scanner | OSS scanner, `ANT-2026-HQ39R6EA`, `ANT-2026-SCIBFEQQ` and `ANT-2026-RXBF5N14`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-gwf2-whm7-6mcg
+notes: >-
+  Anthropic finding ANT-2026-G4EX0WS8, ANT-2026-HQ39R6EA, ANT-2026-RXBF5N14, ANT-2026-SCIBFEQQ, ANT-2026-TEL669M7,
+  ANT-2026-XJ4M25RX, ANT-2026-ZLTG8T90, seen in the repository advisory
+auto_discovered: true

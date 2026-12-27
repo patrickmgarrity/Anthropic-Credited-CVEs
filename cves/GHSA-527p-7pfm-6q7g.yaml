@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-527p-7pfm-6q7g
+date: '2026-11-16'
+vendor: pip
+product: turbohtml
+cvss: null
+credit: Anthropic OSS Scanner, `ANT-2026-I6PL5N00` (scan `turbohtml-20261112-004`).
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-527p-7pfm-6q7g
+notes: >-
+  Anthropic finding ANT-2026-02ESM0UN, ANT-2026-0DUA2M27, ANT-2026-1FD1OS1A, ANT-2026-1TW2UZTI, ANT-2026-1ZOV9ZY0,
+  ANT-2026-258BMJAM, ANT-2026-9TF2D5H9, ANT-2026-DM2K15Z3, ANT-2026-F9NTNQ7P, ANT-2026-H10OIZMW, ANT-2026-HSMNM0FY,
+  ANT-2026-I6PL5N00, seen in the repository advisory
+auto_discovered: true

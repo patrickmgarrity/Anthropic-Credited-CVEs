@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-hgpp-mp28-237p
+date: '2026-11-16'
+vendor: pip
+product: turbohtml
+cvss: null
+credit: Anthropic OSS Scanner, `ANT-2026-E0PIDQ4K` (scan `turbohtml-20261112-004`).
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-hgpp-mp28-237p
+notes: >-
+  Anthropic finding ANT-2026-3GT9JLYB, ANT-2026-97PTNAH2, ANT-2026-9AK1D4QW, ANT-2026-A331GV1L, ANT-2026-B9WQUHL3,
+  ANT-2026-C71D7FRS, ANT-2026-E0PIDQ4K, seen in the repository advisory
+auto_discovered: true

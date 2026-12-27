@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-hqvf-6x26-88g5
+date: '2026-12-25'
+vendor: pip
+product: turbohtml
+cvss: 7.5
+credit: OSS scanner | OSS scanner, `ANT-2026-Z4KIUOYI`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-hqvf-6x26-88g5
+notes: >-
+  Anthropic finding ANT-2026-AQ5Y1SID, ANT-2026-FZXGYJ4M, ANT-2026-PRPFKS07, ANT-2026-Z4KIUOYI, seen in
+  the repository advisory
+auto_discovered: true

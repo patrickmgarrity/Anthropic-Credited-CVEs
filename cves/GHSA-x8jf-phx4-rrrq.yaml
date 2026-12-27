@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-x8jf-phx4-rrrq
+date: '2026-11-16'
+vendor: pip
+product: turbohtml
+cvss: null
+credit: Anthropic OSS Scanner, `ANT-2026-SX71Y6UC` (scan `turbohtml-20261112-004`).
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-x8jf-phx4-rrrq
+notes: >-
+  Anthropic finding ANT-2026-0JR28F70, ANT-2026-0PKXFHYH, ANT-2026-95MJJ0SQ, ANT-2026-A7RZ7N9U, ANT-2026-BKGIGZ68,
+  ANT-2026-CUZ3HS9J, ANT-2026-EZ9QDCGD, ANT-2026-FYH2O92B, ANT-2026-H0QF7C1I, ANT-2026-IBDOALZF, ANT-2026-MD1KHS3B,
+  ANT-2026-MK9NXDAD, ANT-2026-QD9U0JEI, ANT-2026-SX71Y6UC, seen in the repository advisory
+auto_discovered: true

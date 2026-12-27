@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-x93h-pp84-w89r
+date: '2026-11-16'
+vendor: pip
+product: turbohtml
+cvss: null
+credit: Anthropic OSS Scanner, `ANT-2026-2Q09FCPF` (scan `turbohtml-20261112-004`).
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-x93h-pp84-w89r
+notes: >-
+  Anthropic finding ANT-2026-0N3G872I, ANT-2026-1MRXFKFA, ANT-2026-2B8C5GW4, ANT-2026-2Q09FCPF, ANT-2026-4Z8PLUK6,
+  ANT-2026-ELKOZEHT, ANT-2026-UY8DCIDD, seen in the repository advisory
+auto_discovered: true

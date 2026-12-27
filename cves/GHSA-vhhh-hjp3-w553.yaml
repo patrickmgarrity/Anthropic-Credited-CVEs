@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-vhhh-hjp3-w553
+date: '2026-12-25'
+vendor: pip
+product: turbohtml
+cvss: 5.9
+credit: OSS scanner | OSS scanner, `ANT-2026-ANI0LYFT`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-vhhh-hjp3-w553
+notes: Anthropic finding ANT-2026-ANI0LYFT, seen in the repository advisory
+auto_discovered: true

@@ -1,0 +1,16 @@
+cve: null
+ghsa: GHSA-hq88-w472-8725
+date: '2026-11-16'
+vendor: pip
+product: turbohtml
+cvss: null
+credit: Anthropic OSS Scanner, `ANT-2026-W7SEC7OD` (scan `turbohtml-20261112-004`).
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-hq88-w472-8725
+notes: >-
+  Anthropic finding ANT-2026-11B8JQ5S, ANT-2026-1H55XTBF, ANT-2026-1W5TQ78C, ANT-2026-2DP8L35Y, ANT-2026-3IE18XQQ,
+  ANT-2026-6CDMBYUC, ANT-2026-92KYFF83, ANT-2026-D6B61EBB, ANT-2026-EUY7TJP9, ANT-2026-GIXL2B6R, ANT-2026-S0ANWQA1,
+  ANT-2026-TBMTU9F3, ANT-2026-V0MM6POS, ANT-2026-W7SEC7OD, ANT-2026-X1TKDM9J, ANT-2026-ZN04ULP9, seen
+  in the repository advisory
+auto_discovered: true

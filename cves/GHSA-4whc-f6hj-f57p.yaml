@@ -1,0 +1,17 @@
+cve: null
+ghsa: GHSA-4whc-f6hj-f57p
+date: '2026-11-16'
+vendor: pip
+product: turbohtml
+cvss: null
+credit: Anthropic OSS Scanner, `ANT-2026-IOVVDV6A` (scan `turbohtml-20261112-004`).
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-4whc-f6hj-f57p
+notes: >-
+  Anthropic finding ANT-2026-0N3G872I, ANT-2026-1MRXFKFA, ANT-2026-2B8C5GW4, ANT-2026-2Q09FCPF, ANT-2026-39DW53W0,
+  ANT-2026-39EXKR7V, ANT-2026-3JA6YC5O, ANT-2026-4Z8PLUK6, ANT-2026-6PUFGDS4, ANT-2026-82Z8OGXR, ANT-2026-97PTNAH2,
+  ANT-2026-AD0MKHIJ, ANT-2026-B9WQUHL3, ANT-2026-BOLFUXP1, ANT-2026-C3EN02RT, ANT-2026-D0JM3FQT, ANT-2026-E1S9CSPJ,
+  ANT-2026-E6THA9F4, ANT-2026-EG8J0KGF, ANT-2026-ELKOZEHT, ANT-2026-HOO69PBW, ANT-2026-HSMNM0FY, ANT-2026-IOVVDV6A,
+  ANT-2026-KUNVILSA, ANT-2026-OZ3SAZEG, ANT-2026-RCEHBM4S, ANT-2026-RX96WHHG, seen in the repository advisory
+auto_discovered: true

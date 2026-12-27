@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-2cxv-p72r-x5qg
+date: '2026-12-25'
+vendor: pip
+product: turbohtml
+cvss: 3.7
+credit: OSS scanner | OSS scanner, `ANT-2026-IKTT7YB6`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-2cxv-p72r-x5qg
+notes: >-
+  Anthropic finding ANT-2026-G4EX0WS8, ANT-2026-IKTT7YB6, ANT-2026-JALJJYSK, seen in the repository advisory
+auto_discovered: true

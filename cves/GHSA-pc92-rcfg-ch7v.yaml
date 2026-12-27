@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-pc92-rcfg-ch7v
+date: '2026-11-16'
+vendor: pip
+product: turbohtml
+cvss: null
+credit: Anthropic OSS Scanner, `ANT-2026-PSFOY75T` (scan `turbohtml-20261112-004`).
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-pc92-rcfg-ch7v
+notes: >-
+  Anthropic finding ANT-2026-04W6G575, ANT-2026-1GQSPM6C, ANT-2026-1KZT4T10, ANT-2026-1QVLZQEA, ANT-2026-4XX7DICO,
+  ANT-2026-7B4N4FQG, ANT-2026-7KWPRIEF, ANT-2026-AZZSVK76, ANT-2026-BV50PHWL, ANT-2026-ECXR84SE, ANT-2026-PP1SDOVA,
+  ANT-2026-PSFOY75T, seen in the repository advisory
+auto_discovered: true

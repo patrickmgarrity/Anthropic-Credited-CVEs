@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-8fgq-pqqf-5mhv
+date: '2026-12-25'
+vendor: pip
+product: turbohtml
+cvss: 8.2
+credit: OSS scanner | OSS scanner, `ANT-2026-KPZZDZGR`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-8fgq-pqqf-5mhv
+notes: >-
+  Anthropic finding ANT-2026-KPZZDZGR, ANT-2026-S5HYJ70M, seen in the repository advisory
+auto_discovered: true

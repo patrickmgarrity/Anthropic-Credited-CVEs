@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-r9vw-97r8-wf6g
+date: '2026-12-25'
+vendor: pip
+product: turbohtml
+cvss: 7.5
+credit: OSS scanner | OSS scanner, `ANT-2026-GA00VNHD`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-r9vw-97r8-wf6g
+notes: >-
+  Anthropic finding ANT-2026-2OP1IUY0, ANT-2026-BSIRY0Y5, ANT-2026-COKSYORY, ANT-2026-CU5M8538, ANT-2026-EW19BZ68,
+  ANT-2026-GA00VNHD, ANT-2026-PCR6AYPT, ANT-2026-QZV4MATY, ANT-2026-R52WSJ37, ANT-2026-W8F8FKIQ, seen
+  in the repository advisory
+auto_discovered: true

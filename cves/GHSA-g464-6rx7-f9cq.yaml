@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-g464-6rx7-f9cq
+date: '2026-12-25'
+vendor: pip
+product: turbohtml
+cvss: 7.5
+credit: OSS scanner | OSS scanner, `ANT-2026-G4PEK502`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-g464-6rx7-f9cq
+notes: >-
+  Anthropic finding ANT-2026-08XRPQ74, ANT-2026-G4PEK502, ANT-2026-TGE0NPMB, seen in the repository advisory
+auto_discovered: true

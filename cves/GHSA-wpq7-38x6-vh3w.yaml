@@ -1,0 +1,16 @@
+cve: null
+ghsa: GHSA-wpq7-38x6-vh3w
+date: '2026-11-16'
+vendor: pip
+product: turbohtml
+cvss: null
+credit: Anthropic OSS Scanner, `ANT-2026-OVUDPT9C` (scan `turbohtml-20261112-004`).
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-wpq7-38x6-vh3w
+notes: >-
+  Anthropic finding ANT-2026-0EZBJFCJ, ANT-2026-4SDTP16F, ANT-2026-4UEC5YO5, ANT-2026-6U1JICJG, ANT-2026-7SMS4JD9,
+  ANT-2026-GN5IBQZF, ANT-2026-GTW2DDRK, ANT-2026-IA0G5C54, ANT-2026-L84LTV9Y, ANT-2026-NDA73DH0, ANT-2026-OVUDPT9C,
+  ANT-2026-P6P1M0EA, ANT-2026-QAR2X6B9, ANT-2026-QKPM9M1X, ANT-2026-VHWFTQFJ, ANT-2026-WH880C9B, ANT-2026-Y2R6T0LB,
+  seen in the repository advisory
+auto_discovered: true

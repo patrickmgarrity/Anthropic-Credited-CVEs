@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-g6r9-fvhq-j65p
+date: '2026-11-16'
+vendor: pip
+product: turbohtml
+cvss: null
+credit: Anthropic OSS Scanner, `ANT-2026-1ZOV9ZY0` (scan `turbohtml-20261112-004`).
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-g6r9-fvhq-j65p
+notes: >-
+  Anthropic finding ANT-2026-02ESM0UN, ANT-2026-0DUA2M27, ANT-2026-1FD1OS1A, ANT-2026-1TW2UZTI, ANT-2026-1ZOV9ZY0,
+  ANT-2026-KXO4RZCO, ANT-2026-NTR5UIM5, ANT-2026-QUEMMOAZ, seen in the repository advisory
+auto_discovered: true

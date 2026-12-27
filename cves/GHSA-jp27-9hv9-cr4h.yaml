@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-jp27-9hv9-cr4h
+date: '2026-12-25'
+vendor: pip
+product: turbohtml
+cvss: 7.5
+credit: OSS scanner | OSS scanner, `ANT-2026-9FZ19527`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-jp27-9hv9-cr4h
+notes: >-
+  Anthropic finding ANT-2026-9FZ19527, ANT-2026-F631NIPL, seen in the repository advisory
+auto_discovered: true

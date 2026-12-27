@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-q5fq-p29c-6q7g
+date: '2026-12-25'
+vendor: pip
+product: turbohtml
+cvss: 3.7
+credit: OSS scanner | OSS scanner, `ANT-2026-0138DDP2`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-q5fq-p29c-6q7g
+notes: >-
+  Anthropic finding ANT-2026-0138DDP2, ANT-2026-TNCY2389, ANT-2026-UH12FLUL, seen in the repository advisory
+auto_discovered: true
