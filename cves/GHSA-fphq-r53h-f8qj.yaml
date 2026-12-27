@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-fphq-r53h-f8qj
+date: '2026-11-06'
+vendor: zulip
+product: Zulip server
+cvss: 5.4
+credit: >-
+  This vulnerability was discovered by Ada Logics using Google’s security automation tooling, and later
+  also independently reported by Yves Soete of Blacksight LLC (@yssoe). | @yssoe (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/zulip/zulip/security/advisories/GHSA-fphq-r53h-f8qj
+notes: null
+auto_discovered: true
