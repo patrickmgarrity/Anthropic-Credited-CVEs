@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-wrmc-gmx5-9hhc
+date: '2026-11-09'
+vendor: prestashop
+product: prestashop
+cvss: 8.5
+credit: '@ghostbyt3 (finder) | @D4mianWayne (finder)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/PrestaShop/PrestaShop/security/advisories/GHSA-wrmc-gmx5-9hhc
+notes: null
+auto_discovered: true
