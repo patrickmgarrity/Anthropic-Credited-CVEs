@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-rwc4-xxrg-m9cp
+date: '2026-12-04'
+vendor: stacklok
+product: toolhive
+cvss: 4.3
+credit: >-
+  Found by Anthropic | @oss-scanner (reporter) | @rdimitrov (remediation_developer) | @jhrozek (remediation_reviewer)
+status: published
+cve_link: null
+ghsa_link: https://github.com/stacklok/toolhive/security/advisories/GHSA-rwc4-xxrg-m9cp
+notes: Anthropic finding ANT-2026-WP9HF4CQ, seen in the repository advisory
+auto_discovered: true

@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-v7q7-97w6-v6mc
+date: '2026-12-01'
+vendor: stacklok
+product: toolhive
+cvss: 5.2
+credit: >-
+  OSS scanner | @kemrec (reporter) | @oss-scanner (reporter) | @rdimitrov (remediation_developer) | @ChrisJBurns
+  (remediation_reviewer)
+status: published
+cve_link: null
+ghsa_link: https://github.com/stacklok/toolhive/security/advisories/GHSA-v7q7-97w6-v6mc
+notes: Anthropic finding ANT-2026-12H4HW3Z, seen in the repository advisory
+auto_discovered: true

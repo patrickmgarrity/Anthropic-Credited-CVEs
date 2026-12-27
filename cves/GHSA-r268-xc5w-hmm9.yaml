@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-r268-xc5w-hmm9
+date: '2026-12-14'
+vendor: stacklok
+product: toolhive
+cvss: 5.3
+credit: >-
+  Found by Anthropic | @oss-scanner (reporter) | @rdimitrov (remediation_developer)
+status: published
+cve_link: null
+ghsa_link: https://github.com/stacklok/toolhive/security/advisories/GHSA-r268-xc5w-hmm9
+notes: Anthropic finding ANT-2026-ITNSONQI, seen in the repository advisory
+auto_discovered: true

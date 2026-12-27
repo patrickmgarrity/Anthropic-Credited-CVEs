@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-c845-h686-jqcp
+date: '2026-12-14'
+vendor: stacklok
+product: toolhive
+cvss: 5.9
+credit: >-
+  Found by Anthropic | @oss-scanner (reporter) | @rdimitrov (remediation_developer)
+status: published
+cve_link: null
+ghsa_link: https://github.com/stacklok/toolhive/security/advisories/GHSA-c845-h686-jqcp
+notes: Anthropic finding ANT-2026-V7D5B4GY, seen in the repository advisory
+auto_discovered: true

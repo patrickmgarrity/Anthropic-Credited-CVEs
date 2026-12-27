@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-5rmv-vp45-994h
+date: '2026-12-01'
+vendor: stacklok
+product: toolhive
+cvss: 5.3
+credit: >-
+  Found by Anthropic | @oss-scanner (reporter) | @rdimitrov (remediation_developer) | @ChrisJBurns (remediation_reviewer)
+  | @jhrozek (remediation_reviewer)
+status: published
+cve_link: null
+ghsa_link: https://github.com/stacklok/toolhive/security/advisories/GHSA-5rmv-vp45-994h
+notes: Anthropic finding ANT-2026-BDKP3XNP, seen in the repository advisory
+auto_discovered: true

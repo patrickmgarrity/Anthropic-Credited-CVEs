@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-g3h2-7q8p-c2jv
+date: '2026-12-01'
+vendor: stacklok
+product: toolhive
+cvss: 4.2
+credit: >-
+  Found by Anthropic | @oss-scanner (reporter) | @rdimitrov (remediation_developer) | @ChrisJBurns (remediation_reviewer)
+  | @jhrozek (remediation_reviewer)
+status: published
+cve_link: null
+ghsa_link: https://github.com/stacklok/toolhive/security/advisories/GHSA-g3h2-7q8p-c2jv
+notes: Anthropic finding ANT-2026-L9O8CWBE, seen in the repository advisory
+auto_discovered: true

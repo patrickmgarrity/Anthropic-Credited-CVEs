@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-ph3p-52h9-v9vc
+date: '2026-12-04'
+vendor: stacklok
+product: toolhive
+cvss: 4.3
+credit: >-
+  Found by Anthropic | @oss-scanner (reporter) | @rdimitrov (remediation_developer) | @jhrozek (remediation_reviewer)
+status: published
+cve_link: null
+ghsa_link: https://github.com/stacklok/toolhive/security/advisories/GHSA-ph3p-52h9-v9vc
+notes: Anthropic finding ANT-2026-P4O6SJNX, seen in the repository advisory
+auto_discovered: true

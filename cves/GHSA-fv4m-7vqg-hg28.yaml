@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-fv4m-7vqg-hg28
+date: '2026-12-11'
+vendor: stacklok
+product: toolhive
+cvss: 4.2
+credit: >-
+  Found by Anthropic | @oss-scanner (reporter) | @rdimitrov (remediation_developer)
+status: published
+cve_link: null
+ghsa_link: https://github.com/stacklok/toolhive/security/advisories/GHSA-fv4m-7vqg-hg28
+notes: Anthropic finding ANT-2026-NL43UYUW, seen in the repository advisory
+auto_discovered: true

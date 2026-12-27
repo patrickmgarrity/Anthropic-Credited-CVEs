@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-89h5-vjr4-wf8p
+date: '2026-11-30'
+vendor: stacklok
+product: toolhive
+cvss: 6.5
+credit: >-
+  Found by Anthropic | @oss-scanner (reporter) | @rdimitrov (remediation_developer) | @ChrisJBurns (remediation_reviewer)
+status: published
+cve_link: null
+ghsa_link: https://github.com/stacklok/toolhive/security/advisories/GHSA-89h5-vjr4-wf8p
+notes: Anthropic finding ANT-2026-NXXC42B0, seen in the repository advisory
+auto_discovered: true

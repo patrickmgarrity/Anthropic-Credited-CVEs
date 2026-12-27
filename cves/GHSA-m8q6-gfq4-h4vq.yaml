@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-m8q6-gfq4-h4vq
+date: '2026-12-08'
+vendor: stacklok
+product: toolhive
+cvss: null
+credit: >-
+  @oss-scanner (reporter) | @rdimitrov (remediation_developer) | @jhrozek (remediation_reviewer)
+status: published
+cve_link: null
+ghsa_link: https://github.com/stacklok/toolhive/security/advisories/GHSA-m8q6-gfq4-h4vq
+notes: null
+auto_discovered: true
