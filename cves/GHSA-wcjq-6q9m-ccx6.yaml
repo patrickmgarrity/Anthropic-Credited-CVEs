@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-wcjq-6q9m-ccx6
+date: '2026-12-16'
+vendor: gofiber
+product: fiber
+cvss: 8.1
+credit: Reported by Anthropic
+status: published
+cve_link: null
+ghsa_link: https://github.com/gofiber/fiber/security/advisories/GHSA-wcjq-6q9m-ccx6
+notes: >-
+  Anthropic finding ANT-2026-1FS6QZJ5, ANT-2026-FSB6LDZ5, ANT-2026-J6S0F1QJ, ANT-2026-LERTGXX5, ANT-2026-TVWZ30A9,
+  ANT-2026-W2ISP5B2, seen in the repository advisory
+auto_discovered: true
