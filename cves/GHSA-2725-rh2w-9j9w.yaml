@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-2725-rh2w-9j9w
+date: '2026-11-05'
+vendor: dunglas
+product: frankenphp
+cvss: 4.8
+credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-I4TNNU7U.
+status: published
+cve_link: null
+ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-2725-rh2w-9j9w
+notes: Anthropic finding ANT-2026-I4TNNU7U, seen in the repository advisory
+auto_discovered: true

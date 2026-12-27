@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-j45x-h238-h4xx
+date: '2026-11-05'
+vendor: dunglas
+product: frankenphp
+cvss: 5.3
+credit: >-
+  Reported by @alexandre-daubois. Also discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-SOADHUU9.
+  | @alexandre-daubois (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-j45x-h238-h4xx
+notes: Anthropic finding ANT-2026-SOADHUU9, seen in the repository advisory
+auto_discovered: true

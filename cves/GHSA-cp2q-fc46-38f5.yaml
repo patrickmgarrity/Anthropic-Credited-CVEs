@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-cp2q-fc46-38f5
+date: '2026-11-05'
+vendor: dunglas
+product: frankenphp
+cvss: 3.7
+credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-XRD9JA0Y.
+status: published
+cve_link: null
+ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-cp2q-fc46-38f5
+notes: Anthropic finding ANT-2026-XRD9JA0Y, seen in the repository advisory
+auto_discovered: true

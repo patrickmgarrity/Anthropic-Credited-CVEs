@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-g7pw-whv8-97j7
+date: '2026-11-05'
+vendor: dunglas
+product: frankenphp
+cvss: 4.8
+credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-24JPX8J2.
+status: published
+cve_link: null
+ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-g7pw-whv8-97j7
+notes: Anthropic finding ANT-2026-24JPX8J2, seen in the repository advisory
+auto_discovered: true

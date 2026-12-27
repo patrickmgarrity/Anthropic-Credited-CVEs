@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-m453-c8jm-qhv7
+date: '2026-12-17'
+vendor: dunglas
+product: frankenphp
+cvss: 3.7
+credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-GNQ00H4N.
+status: published
+cve_link: null
+ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-m453-c8jm-qhv7
+notes: Anthropic finding ANT-2026-GNQ00H4N, seen in the repository advisory
+auto_discovered: true
