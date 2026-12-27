@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-wwq3-4wch-rx3h
+date: '2026-11-20'
+vendor: pelican-dev
+product: panel
+cvss: null
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/pelican/panel/security/advisories/GHSA-wwq3-4wch-rx3h
+notes: null
+auto_discovered: true
