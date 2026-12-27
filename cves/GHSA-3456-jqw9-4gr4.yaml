@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-3456-jqw9-4gr4
+date: '2026-12-14'
+vendor: owasp-modsecurity
+product: ModSecurity-nginx
+cvss: 5.8
+credit: >-
+  Reported by the Anthropic OSS Scanner (oss-scanner@anthropic.com). Machine-generated report; triaged
+  by the ModSecurity maintainers.
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/owasp-modsecurity/ModSecurity-nginx/security/advisories/GHSA-3456-jqw9-4gr4
+notes: Anthropic finding ANT-2026-R850QI6T, seen in the repository advisory
+auto_discovered: true

@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-x7j5-xv47-cxxw
+date: '2026-12-14'
+vendor: owasp-modsecurity
+product: ModSecurity-nginx
+cvss: 4.0
+credit: Discovered by Anthropic
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/owasp-modsecurity/ModSecurity-nginx/security/advisories/GHSA-x7j5-xv47-cxxw
+notes: Anthropic finding ANT-2026-F5TH7TYT, seen in the repository advisory
+auto_discovered: true
