@@ -67,12 +67,12 @@
   <rect x="591.4" y="270.5" width="53.2" height="1.6" fill="#9e9e9e" stroke="#ffffff" stroke-width="1"/>
   <text x="618.0" y="264.5" font-size="12" font-weight="600" text-anchor="middle" fill="#24292f">58</text>
   <text x="618.0" y="300" font-size="12" text-anchor="middle" fill="#24292f">Sep</text>
-  <rect x="667.4" y="280.2" width="53.2" height="1.8" fill="#d32f2f" stroke="#ffffff" stroke-width="1"/>
-  <rect x="667.4" y="268.9" width="53.2" height="11.3" fill="#f57c00" stroke="#ffffff" stroke-width="1"/>
-  <rect x="667.4" y="262.4" width="53.2" height="6.5" fill="#f9c80e" stroke="#ffffff" stroke-width="1"/>
-  <rect x="667.4" y="259.6" width="53.2" height="2.8" fill="#2e7d32" stroke="#ffffff" stroke-width="1"/>
-  <rect x="667.4" y="237.8" width="53.2" height="21.8" fill="#9e9e9e" stroke="#ffffff" stroke-width="1"/>
-  <text x="694.0" y="231.8" font-size="12" font-weight="600" text-anchor="middle" fill="#24292f">223</text>
+  <rect x="667.4" y="280.0" width="53.2" height="2.0" fill="#d32f2f" stroke="#ffffff" stroke-width="1"/>
+  <rect x="667.4" y="268.1" width="53.2" height="11.9" fill="#f57c00" stroke="#ffffff" stroke-width="1"/>
+  <rect x="667.4" y="260.4" width="53.2" height="7.7" fill="#f9c80e" stroke="#ffffff" stroke-width="1"/>
+  <rect x="667.4" y="257.6" width="53.2" height="2.8" fill="#2e7d32" stroke="#ffffff" stroke-width="1"/>
+  <rect x="667.4" y="235.9" width="53.2" height="21.8" fill="#9e9e9e" stroke="#ffffff" stroke-width="1"/>
+  <text x="694.0" y="229.9" font-size="12" font-weight="600" text-anchor="middle" fill="#24292f">233</text>
   <text x="694.0" y="300" font-size="12" text-anchor="middle" fill="#24292f">Oct</text>
   <rect x="743.4" y="280.4" width="53.2" height="1.6" fill="#d32f2f" stroke="#ffffff" stroke-width="1"/>
   <rect x="743.4" y="262.2" width="53.2" height="18.2" fill="#f57c00" stroke="#ffffff" stroke-width="1"/>
@@ -88,5 +88,5 @@
   <rect x="819.4" y="98.5" width="53.2" height="67.5" fill="#9e9e9e" fill-opacity="0.5" stroke="#ffffff" stroke-width="1"/>
   <text x="846.0" y="92.5" font-size="12" font-weight="600" text-anchor="middle" fill="#24292f">927*</text>
   <text x="846.0" y="300" font-size="12" text-anchor="middle" fill="#24292f">Dec</text>
-  <text x="450.0" y="330" font-size="12" text-anchor="middle" fill="#57606a">1998 vulnerabilities by month of publication, by CVSS severity · * current month to date</text>
+  <text x="450.0" y="330" font-size="12" text-anchor="middle" fill="#57606a">2008 vulnerabilities by month of publication, by CVSS severity · * current month to date</text>
 </svg>

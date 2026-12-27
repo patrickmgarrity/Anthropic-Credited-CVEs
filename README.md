@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 780**
 
-**GHSAs w/o CVE: 1218**
+**GHSAs w/o CVE: 1228**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -1575,6 +1575,16 @@ This project is maintained on a best effort basis.
 | [GHSA-rjcv-6975-fwqp](https://github.com/tox-dev/platformdirs/security/advisories/GHSA-rjcv-6975-fwqp) | 2026-10-28 | pip | platformdirs | 2.5 |  |  | Anthropic finding ANT-2026-L3YYHYGD, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/670 |
 | [CVE-2026-77172](https://www.cve.org/CVERecord?id=CVE-2026-77172) | 2026-10-27 | Nextcloud | Server | 5.3 |  |  | Nicholas Carlini (npc) |
 | [CVE-2026-57191](https://www.cve.org/CVERecord?id=CVE-2026-57191) | Reserved | asterisk | asterisk |  | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-HFGGE6HR) |  | Anthropic |
+| [GHSA-357p-6mjj-f8jr](https://github.com/kohler/hotcrp/security/advisories/GHSA-357p-6mjj-f8jr) | 2026-10-27 | kohler | HotCRP | 5.4 |  |  | Thanks to Milad Nasr at Anthropic for reporting these issues. |
+| [GHSA-6r22-552m-7pv5](https://github.com/kohler/hotcrp/security/advisories/GHSA-6r22-552m-7pv5) | 2026-10-27 | kohler | HotCRP | 6.5 |  |  | Thanks to Milad Nasr at Anthropic for reporting these issues. |
+| [GHSA-7xrm-6p9c-4wmj](https://github.com/kohler/hotcrp/security/advisories/GHSA-7xrm-6p9c-4wmj) | 2026-10-27 | kohler | HotCRP | 7.1 |  |  | Thanks to Milad Nasr at Anthropic for reporting these issues. |
+| [GHSA-84xx-cv82-jqv8](https://github.com/kohler/hotcrp/security/advisories/GHSA-84xx-cv82-jqv8) | 2026-10-27 | kohler | HotCRP | 5.3 |  |  | Thanks to Milad Nasr at Anthropic for reporting these issues. |
+| [GHSA-8hpm-q65w-xpfv](https://github.com/kohler/hotcrp/security/advisories/GHSA-8hpm-q65w-xpfv) | 2026-10-27 | kohler | HotCRP | 9.1 |  |  | Found via Anthropic OSS Program. Thanks to Milad Nasr. The third issue was also concurrently reported by user @smaeljaish771 on GitHub. \| @smaeljaish771 (finder) |
+| [GHSA-9cff-2f8h-5hj3](https://github.com/kohler/hotcrp/security/advisories/GHSA-9cff-2f8h-5hj3) | 2026-10-27 | kohler | HotCRP | 6.5 |  |  | Thanks to Milad Nasr at Anthropic for reporting these issues. |
+| [GHSA-ghw2-58rh-vw4w](https://github.com/kohler/hotcrp/security/advisories/GHSA-ghw2-58rh-vw4w) | 2026-10-27 | kohler | HotCRP | 4.3 |  |  | Thanks to Milad Nasr at Anthropic for reporting these issues. |
+| [GHSA-hqfx-q434-6rq2](https://github.com/kohler/hotcrp/security/advisories/GHSA-hqfx-q434-6rq2) | 2026-10-27 | kohler | HotCRP | 7.4 |  |  | Thanks to Milad Nasr at Anthropic for reporting these issues. |
+| [GHSA-v2fv-53cr-7w9v](https://github.com/kohler/hotcrp/security/advisories/GHSA-v2fv-53cr-7w9v) | 2026-10-27 | kohler | HotCRP | 6.5 |  |  | Thanks to Milad Nasr at Anthropic for reporting these issues. |
+| [GHSA-xfq9-h3px-hv62](https://github.com/kohler/hotcrp/security/advisories/GHSA-xfq9-h3px-hv62) | 2026-10-27 | kohler | HotCRP | 7.3 |  |  | Thanks to Milad Nasr at Anthropic for reporting these issues. |
 | [GHSA-2g6j-vhr6-6wrj](https://github.com/strukturag/libheif/security/advisories/GHSA-2g6j-vhr6-6wrj) | 2026-10-26 | strukturag | libheif | 7.5 |  |  | Discovered by Anthropic \| @farindk (remediation_developer) Anthropic finding ANT-2026-9W6QJITH, seen in the repository advisory |
 | [GHSA-35mc-3887-rr37](https://github.com/strukturag/libheif/security/advisories/GHSA-35mc-3887-rr37) | 2026-10-26 | strukturag | libheif | 7.5 |  |  | Discovered by Anthropic \| @farindk (remediation_developer) Anthropic finding ANT-2026-DTFMOJ5O, seen in the repository advisory |
 | [GHSA-48p4-gj45-w9v6](https://github.com/strukturag/libheif/security/advisories/GHSA-48p4-gj45-w9v6) | 2026-10-26 | strukturag | libheif | 7.5 |  |  | Discovered by Anthropic \| @farindk (remediation_developer) Anthropic finding ANT-2026-XHT9G07S, seen in the repository advisory |

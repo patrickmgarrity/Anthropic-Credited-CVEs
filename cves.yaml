@@ -20124,6 +20124,128 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-357p-6mjj-f8jr
+  date: '2026-10-27'
+  vendor: kohler
+  product: HotCRP
+  cvss: 5.4
+  credit: Thanks to Milad Nasr at Anthropic for reporting these issues.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/kohler/hotcrp/security/advisories/GHSA-357p-6mjj-f8jr
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6r22-552m-7pv5
+  date: '2026-10-27'
+  vendor: kohler
+  product: HotCRP
+  cvss: 6.5
+  credit: Thanks to Milad Nasr at Anthropic for reporting these issues.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/kohler/hotcrp/security/advisories/GHSA-6r22-552m-7pv5
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7xrm-6p9c-4wmj
+  date: '2026-10-27'
+  vendor: kohler
+  product: HotCRP
+  cvss: 7.1
+  credit: Thanks to Milad Nasr at Anthropic for reporting these issues.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/kohler/hotcrp/security/advisories/GHSA-7xrm-6p9c-4wmj
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-84xx-cv82-jqv8
+  date: '2026-10-27'
+  vendor: kohler
+  product: HotCRP
+  cvss: 5.3
+  credit: Thanks to Milad Nasr at Anthropic for reporting these issues.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/kohler/hotcrp/security/advisories/GHSA-84xx-cv82-jqv8
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8hpm-q65w-xpfv
+  date: '2026-10-27'
+  vendor: kohler
+  product: HotCRP
+  cvss: 9.1
+  credit: >-
+    Found via Anthropic OSS Program. Thanks to Milad Nasr. The third issue was also concurrently reported
+    by user @smaeljaish771 on GitHub. | @smaeljaish771 (finder)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/kohler/hotcrp/security/advisories/GHSA-8hpm-q65w-xpfv
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9cff-2f8h-5hj3
+  date: '2026-10-27'
+  vendor: kohler
+  product: HotCRP
+  cvss: 6.5
+  credit: Thanks to Milad Nasr at Anthropic for reporting these issues.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/kohler/hotcrp/security/advisories/GHSA-9cff-2f8h-5hj3
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-ghw2-58rh-vw4w
+  date: '2026-10-27'
+  vendor: kohler
+  product: HotCRP
+  cvss: 4.3
+  credit: Thanks to Milad Nasr at Anthropic for reporting these issues.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/kohler/hotcrp/security/advisories/GHSA-ghw2-58rh-vw4w
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hqfx-q434-6rq2
+  date: '2026-10-27'
+  vendor: kohler
+  product: HotCRP
+  cvss: 7.4
+  credit: Thanks to Milad Nasr at Anthropic for reporting these issues.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/kohler/hotcrp/security/advisories/GHSA-hqfx-q434-6rq2
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-v2fv-53cr-7w9v
+  date: '2026-10-27'
+  vendor: kohler
+  product: HotCRP
+  cvss: 6.5
+  credit: Thanks to Milad Nasr at Anthropic for reporting these issues.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/kohler/hotcrp/security/advisories/GHSA-v2fv-53cr-7w9v
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xfq9-h3px-hv62
+  date: '2026-10-27'
+  vendor: kohler
+  product: HotCRP
+  cvss: 7.3
+  credit: Thanks to Milad Nasr at Anthropic for reporting these issues.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/kohler/hotcrp/security/advisories/GHSA-xfq9-h3px-hv62
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-2g6j-vhr6-6wrj
   date: '2026-10-26'
   vendor: strukturag
