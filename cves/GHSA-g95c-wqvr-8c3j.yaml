@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-g95c-wqvr-8c3j
+date: '2026-11-03'
+vendor: npm
+product: better-auth
+cvss: 6.8
+credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-938BEJ5J.
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/better-auth/better-auth/security/advisories/GHSA-g95c-wqvr-8c3j
+notes: Anthropic finding ANT-2026-938BEJ5J, seen in the repository advisory
+auto_discovered: true
