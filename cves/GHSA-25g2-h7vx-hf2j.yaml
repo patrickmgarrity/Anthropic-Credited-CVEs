@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-25g2-h7vx-hf2j
+date: '2026-12-04'
+vendor: pip
+product: weblate
+cvss: 9.9
+credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-25g2-h7vx-hf2j
+notes: Anthropic finding ANT-2026-5AVALARP, seen in the repository advisory
+auto_discovered: true

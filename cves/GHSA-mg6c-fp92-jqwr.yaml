@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-mg6c-fp92-jqwr
+date: '2026-12-04'
+vendor: pip
+product: weblate
+cvss: 8.1
+credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-mg6c-fp92-jqwr
+notes: Anthropic finding ANT-2026-M5RELEPS, seen in the repository advisory
+auto_discovered: true

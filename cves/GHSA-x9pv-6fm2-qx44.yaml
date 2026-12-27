@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-x9pv-6fm2-qx44
+date: '2026-12-04'
+vendor: pip
+product: weblate
+cvss: 9.9
+credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-x9pv-6fm2-qx44
+notes: Anthropic finding ANT-2026-OG9U7F3N, seen in the repository advisory
+auto_discovered: true

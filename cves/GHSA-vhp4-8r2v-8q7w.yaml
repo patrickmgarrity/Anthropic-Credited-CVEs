@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-vhp4-8r2v-8q7w
+date: '2026-11-13'
+vendor: pip
+product: Weblate
+cvss: 7.5
+credit: >-
+  oss-scanner | Reported by [oss-scanner](https://github.com/oss-scanner). | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-vhp4-8r2v-8q7w
+notes: null
+auto_discovered: true

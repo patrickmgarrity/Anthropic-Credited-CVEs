@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-h5qc-9ccp-2jpr
+date: '2026-11-13'
+vendor: pip
+product: Weblate
+cvss: 7.2
+credit: >-
+  oss-scanner | Reported by [miauuu](https://hackerone.com/miauuu), [oss-scanner](https://github.com/oss-scanner).
+  | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-h5qc-9ccp-2jpr
+notes: null
+auto_discovered: true

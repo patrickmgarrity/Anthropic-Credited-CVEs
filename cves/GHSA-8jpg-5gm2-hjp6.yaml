@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-8jpg-5gm2-hjp6
+date: '2026-11-13'
+vendor: pip
+product: Weblate
+cvss: 8.8
+credit: >-
+  oss-scanner | Reported by [mask0ff](https://hackerone.com/mask0ff), [oss-scanner](https://github.com/oss-scanner).
+  | @nijel (remediation_developer) | @Shawky0-0 (reporter) | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-8jpg-5gm2-hjp6
+notes: null
+auto_discovered: true
