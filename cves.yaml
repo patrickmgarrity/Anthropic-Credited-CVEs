@@ -4022,6 +4022,306 @@
   notes: >-
     Anthropic finding ANT-2026-NS23L1D8, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/287
   auto_discovered: true
+- cve: null
+  ghsa: GHSA-2c63-crpq-2pr2
+  date: '2026-11-27'
+  vendor: pip
+  product: social-auth-core
+  cvss: 9.1
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/python-social-auth/social-core/security/advisories/GHSA-2c63-crpq-2pr2
+  notes: Anthropic finding ANT-2026-OUHTNXOC, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-335g-jfr7-jff5
+  date: '2026-11-27'
+  vendor: pip
+  product: social-auth-core
+  cvss: 8.1
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/python-social-auth/social-core/security/advisories/GHSA-335g-jfr7-jff5
+  notes: Anthropic finding ANT-2026-UVM7L01B, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3cc9-56x4-7j4m
+  date: '2026-11-27'
+  vendor: pip
+  product: social-auth-core
+  cvss: 8.1
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/python-social-auth/social-core/security/advisories/GHSA-3cc9-56x4-7j4m
+  notes: >-
+    Anthropic finding ANT-2026-5P7Q6WRI, ANT-2026-EA82LT8H, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3vrg-2xfw-8mhx
+  date: '2026-11-27'
+  vendor: pip
+  product: social-auth-core
+  cvss: 8.2
+  credit: Discovered by Anthropic | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/python-social-auth/social-core/security/advisories/GHSA-3vrg-2xfw-8mhx
+  notes: Anthropic finding ANT-2026-S00GO8V4, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6758-wpq5-c656
+  date: '2026-11-27'
+  vendor: pip
+  product: social-auth-core
+  cvss: 8.1
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/python-social-auth/social-core/security/advisories/GHSA-6758-wpq5-c656
+  notes: Anthropic finding ANT-2026-LSSZH1DT, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fqx9-5q37-vf2h
+  date: '2026-11-27'
+  vendor: pip
+  product: social-auth-core
+  cvss: 8.1
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/python-social-auth/social-core/security/advisories/GHSA-fqx9-5q37-vf2h
+  notes: Anthropic finding ANT-2026-Y2PYA0YL, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fv92-mxfc-54hf
+  date: '2026-11-27'
+  vendor: pip
+  product: social-auth-core
+  cvss: 7.4
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/python-social-auth/social-core/security/advisories/GHSA-fv92-mxfc-54hf
+  notes: Anthropic finding ANT-2026-NR2JHOND, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-grmr-jgg4-4994
+  date: '2026-11-27'
+  vendor: pip
+  product: social-auth-core
+  cvss: 7.4
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/python-social-auth/social-core/security/advisories/GHSA-grmr-jgg4-4994
+  notes: Anthropic finding ANT-2026-C51L9S7E, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gxrw-q9g6-24x2
+  date: '2026-11-27'
+  vendor: pip
+  product: social-auth-core
+  cvss: 7.4
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/python-social-auth/social-core/security/advisories/GHSA-gxrw-q9g6-24x2
+  notes: Anthropic finding ANT-2026-GGW4PSCT, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hjv8-29vw-3xrr
+  date: '2026-11-27'
+  vendor: pip
+  product: social-auth-core
+  cvss: 9.3
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/python-social-auth/social-core/security/advisories/GHSA-hjv8-29vw-3xrr
+  notes: Anthropic finding ANT-2026-61HBTJF5, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j6mx-m7x9-vf3r
+  date: '2026-11-27'
+  vendor: pip
+  product: social-auth-core
+  cvss: 7.1
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/python-social-auth/social-core/security/advisories/GHSA-j6mx-m7x9-vf3r
+  notes: Anthropic finding ANT-2026-9NW1P1D1, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j7mp-vxx6-vj7p
+  date: '2026-11-27'
+  vendor: pip
+  product: social-auth-core
+  cvss: 7.1
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/python-social-auth/social-core/security/advisories/GHSA-j7mp-vxx6-vj7p
+  notes: Anthropic finding ANT-2026-YOBJI5GX, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-m2mv-gv4m-hvm9
+  date: '2026-11-27'
+  vendor: pip
+  product: social-auth-core
+  cvss: 8.1
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/python-social-auth/social-core/security/advisories/GHSA-m2mv-gv4m-hvm9
+  notes: Anthropic finding ANT-2026-040Z1RXJ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p3w5-fmxq-9m4r
+  date: '2026-11-27'
+  vendor: pip
+  product: social-auth-core
+  cvss: 8.1
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/python-social-auth/social-core/security/advisories/GHSA-p3w5-fmxq-9m4r
+  notes: Anthropic finding ANT-2026-AGMNZALJ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p44f-m45x-5jgv
+  date: '2026-11-27'
+  vendor: pip
+  product: social-auth-core
+  cvss: 8.2
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/python-social-auth/social-core/security/advisories/GHSA-p44f-m45x-5jgv
+  notes: Anthropic finding ANT-2026-T3JC671B, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p8gw-m738-g88g
+  date: '2026-11-27'
+  vendor: pip
+  product: social-auth-core
+  cvss: 7.4
+  credit: Discovered by Anthropic | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/python-social-auth/social-core/security/advisories/GHSA-p8gw-m738-g88g
+  notes: Anthropic finding ANT-2026-KIKYI2IV, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pfx2-5j97-jjxj
+  date: '2026-11-27'
+  vendor: pip
+  product: social-auth-core
+  cvss: 8.1
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/python-social-auth/social-core/security/advisories/GHSA-pfx2-5j97-jjxj
+  notes: Anthropic finding ANT-2026-1S46YCD2, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qggj-7g45-h888
+  date: '2026-11-27'
+  vendor: pip
+  product: social-auth-core
+  cvss: 7.1
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/python-social-auth/social-core/security/advisories/GHSA-qggj-7g45-h888
+  notes: Anthropic finding ANT-2026-YCGP2JS2, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r2gr-xq75-34h2
+  date: '2026-11-27'
+  vendor: pip
+  product: social-auth-core
+  cvss: 8.1
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/python-social-auth/social-core/security/advisories/GHSA-r2gr-xq75-34h2
+  notes: Anthropic finding ANT-2026-HCZYC81C, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-v2r4-wqw2-5562
+  date: '2026-11-27'
+  vendor: pip
+  product: social-auth-core
+  cvss: 9.1
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/python-social-auth/social-core/security/advisories/GHSA-v2r4-wqw2-5562
+  notes: Anthropic finding ANT-2026-OUHTNXOC, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-w2x9-r6m7-3484
+  date: '2026-11-27'
+  vendor: pip
+  product: social-auth-core
+  cvss: 8.1
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/python-social-auth/social-core/security/advisories/GHSA-w2x9-r6m7-3484
+  notes: Anthropic finding ANT-2026-040Z1RXJ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xp3g-9j9g-432j
+  date: '2026-11-27'
+  vendor: pip
+  product: social-auth-core
+  cvss: 7.1
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/python-social-auth/social-core/security/advisories/GHSA-xp3g-9j9g-432j
+  notes: Anthropic finding ANT-2026-H8HIDBOH, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xp6r-wxh2-xjhh
+  date: '2026-11-27'
+  vendor: pip
+  product: social-auth-core
+  cvss: 7.4
+  credit: Discovered by Anthropic | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/python-social-auth/social-core/security/advisories/GHSA-xp6r-wxh2-xjhh
+  notes: Anthropic finding ANT-2026-I97QSUF9, seen in the repository advisory
+  auto_discovered: true
 - cve: CVE-2026-132165
   ghsa: null
   date: '2026-11-26'
