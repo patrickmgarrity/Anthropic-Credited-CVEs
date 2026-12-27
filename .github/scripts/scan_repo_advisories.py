@@ -224,9 +224,6 @@ def build_entry(adv: dict, repo: str) -> dict:
     adv["credits"] = adv.get("credits_detailed") or []
     entry = extract_ghsa_summary(adv)
     entry["ghsa_link"] = adv.get("html_url") or f"https://github.com/{repo}/security/advisories/{adv['ghsa_id']}"
-    cvss = ((adv.get("cvss_severities") or {}).get("cvss_v3") or {}).get("score")
-    if entry.get("cvss") is None and cvss is not None:
-        entry["cvss"] = float(cvss)
     # Repository advisories often have no package; fall back to owner/repo.
     if not entry.get("product") or entry.get("vendor") in ("", "other"):
         owner, name = repo.split("/", 1)

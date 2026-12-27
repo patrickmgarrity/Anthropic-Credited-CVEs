@@ -66,7 +66,7 @@ from scan_cves import (  # noqa: E402
     write_cve_entry,
 )
 from recheck_reserved import fetch_record  # noqa: E402  (MITRE cveawg lookup)
-from scan_ghsas import fetch_repo_advisory  # noqa: E402  (repo-only advisories)
+from scan_ghsas import fetch_repo_advisory, ghsa_cvss  # noqa: E402  (repo-only advisories, v4/v3 score)
 from public_dates import earliest, ghsa_published, public_advisory, public_date  # noqa: E402
 
 LEDGER_JSON_URL = "https://red.anthropic.com/2026/cvd/data/ledger.json"
@@ -287,8 +287,7 @@ def ghsa_only_entry(ghsa_id: str, ant_id: str, row: dict,
     # Ledger dates are a placeholder only, for an advisory that isn't public.
     date = row.get("revealed_at") or row.get("patched_at") or row.get("committed_at")
     if advisory:
-        score = (advisory.get("cvss") or {}).get("score")
-        cvss = float(score) if score else None
+        cvss = ghsa_cvss(advisory)
         date = (advisory.get("published_at") or "")[:10] or date
     return normalize({
         "cve": None,
