@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-xp6r-wxh2-xjhh
+date: '2026-11-27'
+vendor: pip
+product: social-auth-core
+cvss: 7.4
+credit: Discovered by Anthropic | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/python-social-auth/social-core/security/advisories/GHSA-xp6r-wxh2-xjhh
+notes: Anthropic finding ANT-2026-I97QSUF9, seen in the repository advisory
+auto_discovered: true
