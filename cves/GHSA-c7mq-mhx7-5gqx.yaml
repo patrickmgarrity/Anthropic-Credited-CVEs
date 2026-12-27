@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-c7mq-mhx7-5gqx
+date: '2026-12-17'
+vendor: maven
+product: org.jupnp:org.jupnp
+cvss: null
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-c7mq-mhx7-5gqx
+notes: >-
+  Anthropic finding ANT-2026-2TIAHF6K, ANT-2026-8Y7PI9VW, ANT-2026-D500DI13, ANT-2026-LYBL4CK2, ANT-2026-VNBP2NUJ,
+  seen in the repository advisory
+auto_discovered: true

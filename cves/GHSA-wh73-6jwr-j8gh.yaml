@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-wh73-6jwr-j8gh
+date: '2026-12-17'
+vendor: maven
+product: org.jupnp:org.jupnp
+cvss: null
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-wh73-6jwr-j8gh
+notes: >-
+  Anthropic finding ANT-2026-A0SD22GF, ANT-2026-MEQJBEUE, ANT-2026-UAIV3F7M, seen in the repository advisory
+auto_discovered: true

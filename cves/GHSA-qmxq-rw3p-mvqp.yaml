@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-qmxq-rw3p-mvqp
+date: '2026-12-17'
+vendor: maven
+product: org.jupnp:org.jupnp
+cvss: null
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-qmxq-rw3p-mvqp
+notes: >-
+  Anthropic finding ANT-2026-2L2BTDI4, ANT-2026-544VX0KX, ANT-2026-9K3LH96Q, ANT-2026-AOMWTFT9, ANT-2026-NLMDZ9OL,
+  ANT-2026-TPW36K6C, seen in the repository advisory
+auto_discovered: true

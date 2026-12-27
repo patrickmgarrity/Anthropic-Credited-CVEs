@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-f5cg-vp82-c274
+date: '2026-12-17'
+vendor: maven
+product: org.jupnp:org.jupnp
+cvss: null
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-f5cg-vp82-c274
+notes: >-
+  Anthropic finding ANT-2026-1Q29FC0Z, ANT-2026-2KXJ8PX6, seen in the repository advisory
+auto_discovered: true

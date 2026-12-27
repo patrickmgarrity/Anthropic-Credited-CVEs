@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-7h87-p7vv-r2rc
+date: '2026-12-17'
+vendor: maven
+product: org.jupnp:org.jupnp
+cvss: null
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-7h87-p7vv-r2rc
+notes: >-
+  Anthropic finding ANT-2026-MSPV87UF, ANT-2026-RIC2XR4A, ANT-2026-UACU2ZIA, ANT-2026-ZOSCXI2N, seen in
+  the repository advisory
+auto_discovered: true

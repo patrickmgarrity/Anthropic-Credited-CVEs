@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-p84w-vwr8-3mjw
+date: '2026-12-17'
+vendor: maven
+product: org.jupnp:org.jupnp
+cvss: null
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-p84w-vwr8-3mjw
+notes: >-
+  Anthropic finding ANT-2026-40HUXDFW, ANT-2026-VMKM1SB0, ANT-2026-VYP2QFTT, ANT-2026-X3A2TSOS, seen in
+  the repository advisory
+auto_discovered: true
