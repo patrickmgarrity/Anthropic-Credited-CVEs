@@ -1,0 +1,17 @@
+cve: null
+ghsa: GHSA-367g-m2q9-pwqh
+date: '2026-11-19'
+vendor: '@cdxgen'
+product: cdxgen
+cvss: null
+credit: >-
+  These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261117-013) and reported as ANT-2026-0MSH0VVR,
+  ANT-2026-9VH4NTAO, ANT-2026-GSRKP88P, ANT-2026-ML3SF13Y, ANT-2026-QA6KO8PG, ANT-2026-TNYBMWZE, and were
+  fixed by AI agents working for the cdxgen maintainers.
+status: published
+cve_link: null
+ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-367g-m2q9-pwqh
+notes: >-
+  Anthropic finding ANT-2026-0MSH0VVR, ANT-2026-9VH4NTAO, ANT-2026-GSRKP88P, ANT-2026-ML3SF13Y, ANT-2026-QA6KO8PG,
+  ANT-2026-TNYBMWZE, seen in the repository advisory
+auto_discovered: true

@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-hg24-7q3v-56qv
+date: '2026-11-13'
+vendor: '@cdxgen'
+product: cdxgen
+cvss: 5.9
+credit: >-
+  These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-1S1RFDK3,
+  ANT-2026-FZ7WCM0Q, ANT-2026-APD8U05F.
+status: published
+cve_link: null
+ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-hg24-7q3v-56qv
+notes: >-
+  Anthropic finding ANT-2026-1S1RFDK3, ANT-2026-APD8U05F, ANT-2026-FZ7WCM0Q, seen in the repository advisory
+auto_discovered: true

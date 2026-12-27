@@ -1,0 +1,17 @@
+cve: null
+ghsa: GHSA-9232-cjmp-gg6q
+date: '2026-11-19'
+vendor: '@cdxgen'
+product: cdxgen
+cvss: null
+credit: >-
+  These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261117-013) and reported as ANT-2026-6BBTHBT7,
+  ANT-2026-6SEQUCPU, ANT-2026-8LMBSPQW, ANT-2026-AB0V1H2P, ANT-2026-IL5U4HC4, ANT-2026-NHDDTEVK, and were
+  fixed by AI agents working for the cdxgen maintainers.
+status: published
+cve_link: null
+ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-9232-cjmp-gg6q
+notes: >-
+  Anthropic finding ANT-2026-6BBTHBT7, ANT-2026-6SEQUCPU, ANT-2026-8LMBSPQW, ANT-2026-AB0V1H2P, ANT-2026-IL5U4HC4,
+  ANT-2026-NHDDTEVK, seen in the repository advisory
+auto_discovered: true

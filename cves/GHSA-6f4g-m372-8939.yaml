@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-6f4g-m372-8939
+date: '2026-11-13'
+vendor: '@cdxgen'
+product: cdxgen
+cvss: 3.1
+credit: >-
+  This issue was found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-4C9PSJI4.
+status: published
+cve_link: null
+ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-6f4g-m372-8939
+notes: Anthropic finding ANT-2026-4C9PSJI4, seen in the repository advisory
+auto_discovered: true

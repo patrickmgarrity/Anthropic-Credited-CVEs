@@ -1,0 +1,18 @@
+cve: null
+ghsa: GHSA-3f44-hm6h-jhgp
+date: '2026-11-13'
+vendor: '@cdxgen'
+product: cdxgen
+cvss: 7.5
+credit: >-
+  These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-GAFQSIEV,
+  ANT-2026-HKBWL6AT, ANT-2026-3EBKCJ0C, ANT-2026-GS8ONUJ4, ANT-2026-CUQUCRWC, ANT-2026-C52SDFFC, ANT-2026-VOZ3HIQR,
+  ANT-2026-S9TN0BUZ, ANT-2026-3LHJVRV5, ANT-2026-CLA2F63R, ANT-2026-XBY2TZI
+status: published
+cve_link: null
+ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-3f44-hm6h-jhgp
+notes: >-
+  Anthropic finding ANT-2026-3EBKCJ0C, ANT-2026-3LHJVRV5, ANT-2026-4G1ZQMPH, ANT-2026-6BOOOQ7V, ANT-2026-C52SDFFC,
+  ANT-2026-CLA2F63R, ANT-2026-CUQUCRWC, ANT-2026-GAFQSIEV, ANT-2026-GS8ONUJ4, ANT-2026-HKBWL6AT, ANT-2026-S9TN0BUZ,
+  ANT-2026-VOZ3HIQR, ANT-2026-XBY2TZI6, ANT-2026-ZMVH8SX0, seen in the repository advisory
+auto_discovered: true

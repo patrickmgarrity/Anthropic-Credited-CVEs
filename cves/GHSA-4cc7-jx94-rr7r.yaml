@@ -1,0 +1,19 @@
+cve: null
+ghsa: GHSA-4cc7-jx94-rr7r
+date: '2026-11-13'
+vendor: '@cdxgen'
+product: cdxgen
+cvss: 5.9
+credit: >-
+  These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-NJWFKVYH,
+  ANT-2026-61579L10, ANT-2026-EUOBECQT, ANT-2026-4WKQCJH0, ANT-2026-ZMT0XJI6, ANT-2026-JKMK1737, ANT-2026-5GLCTP5V,
+  ANT-2026-APXK0XJ7, ANT-2026-N1M6XU3P, ANT-2026-0L4PELZ8, ANT-2026-L18WT71
+status: published
+cve_link: null
+ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-4cc7-jx94-rr7r
+notes: >-
+  Anthropic finding ANT-2026-0L4PELZ8, ANT-2026-0R4G3VDH, ANT-2026-4WKQCJH0, ANT-2026-5GLCTP5V, ANT-2026-61579L10,
+  ANT-2026-9K7J3ZN5, ANT-2026-ABZSVBN7, ANT-2026-APXK0XJ7, ANT-2026-EUOBECQT, ANT-2026-GQZVS6OF, ANT-2026-JKMK1737,
+  ANT-2026-L18WT71C, ANT-2026-N1M6XU3P, ANT-2026-NJWFKVYH, ANT-2026-WGIV5IE7, ANT-2026-Z4SQ3E1R, ANT-2026-ZMT0XJI6,
+  seen in the repository advisory
+auto_discovered: true

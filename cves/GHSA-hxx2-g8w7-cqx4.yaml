@@ -1,0 +1,18 @@
+cve: null
+ghsa: GHSA-hxx2-g8w7-cqx4
+date: '2026-11-13'
+vendor: '@cdxgen'
+product: cdxgen
+cvss: 6.5
+credit: >-
+  These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-TBXY3XZ6,
+  ANT-2026-XFMXE0K1, ANT-2026-IXPELN80, ANT-2026-TFHS9ZHO, ANT-2026-1L74B55N, ANT-2026-99G22PG4, ANT-2026-U9YQFH1L,
+  ANT-2026-PS9OCH3C, ANT-2026-UU2MGDK6, ANT-2026-H08SY0XO.
+status: published
+cve_link: null
+ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-hxx2-g8w7-cqx4
+notes: >-
+  Anthropic finding ANT-2026-1L74B55N, ANT-2026-99G22PG4, ANT-2026-H08SY0XO, ANT-2026-IXPELN80, ANT-2026-PS9OCH3C,
+  ANT-2026-TBXY3XZ6, ANT-2026-TFHS9ZHO, ANT-2026-U9YQFH1L, ANT-2026-UU2MGDK6, ANT-2026-XFMXE0K1, seen
+  in the repository advisory
+auto_discovered: true
