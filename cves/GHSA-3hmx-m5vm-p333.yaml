@@ -1,0 +1,16 @@
+cve: null
+ghsa: GHSA-3hmx-m5vm-p333
+date: '2026-12-06'
+vendor: pip
+product: pipx
+cvss: 7.5
+credit: >-
+  OSS Scanner | OSS Scanner reported this under `ANT-2026-F4H6TH80`, `ANT-2026-M8LXB2KT`, `ANT-2026-DX27WYFV`,
+  `ANT-2026-0FSBTNZ3`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-3hmx-m5vm-p333
+notes: >-
+  Anthropic finding ANT-2026-0FSBTNZ3, ANT-2026-DX27WYFV, ANT-2026-F4H6TH80, ANT-2026-M8LXB2KT, seen in
+  the repository advisory
+auto_discovered: true

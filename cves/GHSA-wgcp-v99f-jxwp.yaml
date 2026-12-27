@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-wgcp-v99f-jxwp
+date: '2026-12-06'
+vendor: pip
+product: pipx
+cvss: 6.7
+credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-K64GRZ3O`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-wgcp-v99f-jxwp
+notes: Anthropic finding ANT-2026-K64GRZ3O, seen in the repository advisory
+auto_discovered: true

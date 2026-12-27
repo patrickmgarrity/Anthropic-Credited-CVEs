@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-49mg-6fv9-pp3v
+date: '2026-12-06'
+vendor: pip
+product: pipx
+cvss: 7.5
+credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-OXZY72W0`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-49mg-6fv9-pp3v
+notes: Anthropic finding ANT-2026-OXZY72W0, seen in the repository advisory
+auto_discovered: true

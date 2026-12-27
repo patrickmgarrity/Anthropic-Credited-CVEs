@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-c5jr-r8fv-6x8g
+date: '2026-12-06'
+vendor: pip
+product: pipx
+cvss: 7.5
+credit: >-
+  OSS Scanner | OSS Scanner reported this under `ANT-2026-WAHMMOHR`, `ANT-2026-8UNZPP1L`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-c5jr-r8fv-6x8g
+notes: >-
+  Anthropic finding ANT-2026-8UNZPP1L, ANT-2026-WAHMMOHR, seen in the repository advisory
+auto_discovered: true

@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-g9qr-p3j6-m9f3
+date: '2026-12-06'
+vendor: pip
+product: pipx
+cvss: 3.3
+credit: >-
+  OSS Scanner | OSS Scanner reported this under `ANT-2026-H3HPLS0Z`, `ANT-2026-0ZHYKR54`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-g9qr-p3j6-m9f3
+notes: >-
+  Anthropic finding ANT-2026-0ZHYKR54, ANT-2026-H3HPLS0Z, seen in the repository advisory
+auto_discovered: true
