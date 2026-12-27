@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-gj4v-r6x3-66jp
+date: '2026-11-11'
+vendor: maven
+product: io.micronaut:micronaut-http-server-netty
+cvss: 4.8
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/micronaut-projects/micronaut-core/security/advisories/GHSA-gj4v-r6x3-66jp
+notes: >-
+  Anthropic finding ANT-2026-LX2W055I, ANT-2026-M3ERVTCE, ANT-2026-RNE5JPDX, seen in the repository advisory
+auto_discovered: true

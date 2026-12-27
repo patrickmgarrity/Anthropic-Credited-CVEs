@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-p72j-v3qh-v5mm
+date: '2026-11-11'
+vendor: maven
+product: io.micronaut:micronaut-router
+cvss: 4.8
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/micronaut-projects/micronaut-core/security/advisories/GHSA-p72j-v3qh-v5mm
+notes: >-
+  Anthropic finding ANT-2026-QFUWJBP7, ANT-2026-SX2SMDCJ, ANT-2026-TD36CYP1, seen in the repository advisory
+auto_discovered: true

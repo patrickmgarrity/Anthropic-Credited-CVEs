@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-jj39-pp85-xj49
+date: '2026-11-11'
+vendor: maven
+product: io.micronaut:micronaut-http
+cvss: 5.3
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/micronaut-projects/micronaut-core/security/advisories/GHSA-jj39-pp85-xj49
+notes: >-
+  Anthropic finding ANT-2026-002EMMO8, ANT-2026-86FR77RQ, ANT-2026-JV5QSOE9, ANT-2026-KXHIU602, seen in
+  the repository advisory
+auto_discovered: true

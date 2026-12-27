@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-hm9j-m8h9-32v9
+date: '2026-11-11'
+vendor: maven
+product: io.micronaut:micronaut-router
+cvss: 3.7
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/micronaut-projects/micronaut-core/security/advisories/GHSA-hm9j-m8h9-32v9
+notes: Anthropic finding ANT-2026-RAW04XDN, seen in the repository advisory
+auto_discovered: true

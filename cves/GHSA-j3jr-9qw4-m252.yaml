@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-j3jr-9qw4-m252
+date: '2026-11-11'
+vendor: maven
+product: io.micronaut:micronaut-http-client
+cvss: 5.9
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/micronaut-projects/micronaut-core/security/advisories/GHSA-j3jr-9qw4-m252
+notes: >-
+  Anthropic finding ANT-2026-H5BZIK2T, ANT-2026-HWM5BSP8, ANT-2026-SW9I6938, ANT-2026-SX7T9KV3, ANT-2026-X3YOV5XM,
+  seen in the repository advisory
+auto_discovered: true
