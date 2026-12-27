@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-hgr8-24vm-5m54
+date: '2026-11-01'
+vendor: tableproapp
+product: TablePro for macOS
+cvss: null
+credit: Reported by Anthropic's OSS Scanner.
+status: published
+cve_link: null
+ghsa_link: https://github.com/TableProApp/TablePro/security/advisories/GHSA-hgr8-24vm-5m54
+notes: >-
+  Anthropic finding ANT-2026-CDER3MTT, ANT-2026-CRPAPF23, ANT-2026-PEGM4H4N, seen in the repository advisory
+auto_discovered: true

@@ -1,0 +1,16 @@
+cve: null
+ghsa: GHSA-gg4q-84m8-8jhv
+date: '2026-11-01'
+vendor: tableproapp
+product: TablePro for macOS
+cvss: null
+credit: Reported by Anthropic's OSS Scanner.
+status: published
+cve_link: null
+ghsa_link: https://github.com/TableProApp/TablePro/security/advisories/GHSA-gg4q-84m8-8jhv
+notes: >-
+  Anthropic finding ANT-2026-0WQ6GN07, ANT-2026-1KLNA54L, ANT-2026-3CFSRVB9, ANT-2026-5BPFIX62, ANT-2026-5H2DRTGD,
+  ANT-2026-75OXA89M, ANT-2026-76KHXTER, ANT-2026-APRDPOPQ, ANT-2026-BFGN15RH, ANT-2026-ELQB6JC2, ANT-2026-FIK4MMTE,
+  ANT-2026-J1NQZAA4, ANT-2026-NPWEHMEH, ANT-2026-RWV5R6KH, ANT-2026-T03WFSGH, ANT-2026-T2IXRIQZ, ANT-2026-TBK6W4KL,
+  ANT-2026-TU0ACYJI, ANT-2026-VKYFYDT1, ANT-2026-WZ4W0W5V, seen in the repository advisory
+auto_discovered: true

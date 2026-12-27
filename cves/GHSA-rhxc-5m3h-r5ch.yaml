@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-rhxc-5m3h-r5ch
+date: '2026-11-01'
+vendor: tableproapp
+product: TablePro for macOS
+cvss: null
+credit: Reported by Anthropic's OSS Scanner.
+status: published
+cve_link: null
+ghsa_link: https://github.com/TableProApp/TablePro/security/advisories/GHSA-rhxc-5m3h-r5ch
+notes: Anthropic finding ANT-2026-FRDSB33T, seen in the repository advisory
+auto_discovered: true
