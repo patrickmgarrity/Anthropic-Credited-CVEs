@@ -94,12 +94,29 @@ SCANNER_TEXT_RE = re.compile(
     r"oss[ -]?scanner"
     r"|scan(?:ner)?\s+(?:run|operated)\s+by\s+anthropic"
     r"|anthropic'?s?\s+(?:open[ -]source\s+)?(?:security\s+)?scann"
-    # Credit phrasings for Anthropic itself (not tool-use disclosures)
-    r"|(?:discovered|reported|disclosed|found)\b[^.\n]{0,40}\bby\s+(?:the\s+)?anthropic\b"
-    r"|in\s+collaboration\s+with\s+anthropic"
-    r"|anthropic\s+(?:cvd|mythos|research|security\s+team)"
+    # Credit phrasings for Anthropic itself (not tool-use disclosures such as
+    # "Anthropic API key" or "Co-Authored-By: Claude <noreply@anthropic.com>").
+    # Matched against markdown-stripped text (see anthropic_text()).
+    r"|(?:discovered|reported|disclosed|found|identified)\b[^.\n]{0,40}"
+    r"\bby\s+(?:the\s+)?(?:@?claude\W{1,4})?anthropic\b"   # by Claude (Anthropic)
+    r"|in\s+collaboration\s+with\s+(?:@?claude\s+and\s+)?anthropic"
+    r"|anthropic\s+(?:cvd|mythos|research|security\s+team|agents?\b)"
+    r"|anthropic'?s\s+coordinated\s+vulnerability"
+    r"|anthropic\s+used\s+claude"
+    r"|(?:assistance|assisted)\s+(?:to|from|by)\s+anthropic"
+    r"|^\W*(?:credits?|acknowledge?ments?|thanks)\s*[:\-][^\n]*\banthropic\b"
+    r"|glasswing"                                          # Anthropic's program
     r"|mythos\s+(?:\(anthropic[^)]*\)\s+)?audit",
-    re.I)
+    re.I | re.M)
+
+
+def anthropic_text(adv: dict) -> str:
+    """Summary + description with markdown emphasis removed, so that
+    "in collaboration with **Anthropic**" reads as plain text."""
+    text = (adv.get("summary") or "") + "\n" + (adv.get("description") or "")
+    return re.sub(r"[*_`]", "", text)
+
+
 CREDITS_SECTION_RE = re.compile(
     r"^#{1,6}\s*(?:credits?|acknowledge?ments?|reported by)\s*\n+(.+?)(?:\n\s*\n|\n#|\Z)",
     re.I | re.M | re.S)
@@ -227,7 +244,7 @@ def classify(adv: dict, matches: dict) -> str | None:
     """
     if "credits.user.login" in matches:
         return "strong"
-    text = (adv.get("summary") or "") + "\n" + (adv.get("description") or "")
+    text = anthropic_text(adv)
     if ANT_ID_RE.search(text) or SCANNER_TEXT_RE.search(text):
         return "strong"
     m = CREDITS_SECTION_RE.search(adv.get("description") or "")
@@ -261,7 +278,7 @@ def build_entry(adv: dict, repo: str) -> dict:
     # Make the Anthropic attribution visible in the credit column when the
     # structured credits only name maintainers/submitters.
     if "anthropic" not in (entry.get("credit") or "").lower():
-        sm = SCANNER_TEXT_RE.search(text)
+        sm = SCANNER_TEXT_RE.search(anthropic_text(adv))
         tag = (" ".join(sm.group(0).split()) if sm
                else "Anthropic OSS Scanner" if ids else "")
         if tag:
