@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-597j-c234-fgmw
+date: '2026-12-24'
+vendor: vbpf
+product: prevail
+cvss: null
+credit: Anthropic OSS Scanner | @inanna-malick (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/vbpf/prevail/security/advisories/GHSA-597j-c234-fgmw
+notes: >-
+  Anthropic finding ANT-2026-HGX610AD, ANT-2026-U39J9S2I, seen in the repository advisory
+auto_discovered: true
