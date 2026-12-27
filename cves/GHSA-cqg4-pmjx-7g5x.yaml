@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-cqg4-pmjx-7g5x
+date: '2026-12-02'
+vendor: rust
+product: freenet
+cvss: null
+credit: >-
+  Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-SXX9TOQQ and ANT-2026-ICMR2D2C.
+status: published
+cve_link: null
+ghsa_link: https://github.com/freenet/freenet-core/security/advisories/GHSA-cqg4-pmjx-7g5x
+notes: >-
+  Anthropic finding ANT-2026-ICMR2D2C, ANT-2026-SXX9TOQQ, seen in the repository advisory
+auto_discovered: true
