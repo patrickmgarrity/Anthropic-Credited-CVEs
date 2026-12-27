@@ -2246,6 +2246,19 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: null
+  ghsa: GHSA-rwc4-66fr-575m
+  date: '2026-12-11'
+  vendor: go.opentelemetry.io
+  product: collector/pdata/pprofile
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/open-telemetry/opentelemetry-collector/security/advisories/GHSA-rwc4-66fr-575m
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-144380
   ghsa: GHSA-57mj-2m8m-5rrq
   date: '2026-12-10'
