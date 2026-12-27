@@ -1,0 +1,18 @@
+cve: null
+ghsa: GHSA-c4x7-982j-7625
+date: '2026-12-17'
+vendor: humhub
+product: HumHub
+cvss: null
+credit: >-
+  Thanks to Anthropic's OSS Scanner for finding and reporting these issues (`ANT-2026-3YWZWC5L`, `ANT-2026-ARQT9GTA`,
+  `ANT-2026-BAE1XY1M`, `ANT-2026-EDFFP824`, `ANT-2026-EIM93FXY`, `ANT-2026-OZ5P374Y`, `ANT-2026-PCVOSLU6`,
+  `ANT-2026-RNJN5N77`, `ANT-2026-TAIOCYYK`, `ANT-2026-TLVLIZOP`, `ANT-2026-WK11WY
+status: published
+cve_link: null
+ghsa_link: https://github.com/humhub/humhub/security/advisories/GHSA-c4x7-982j-7625
+notes: >-
+  Anthropic finding ANT-2026-3YWZWC5L, ANT-2026-ARQT9GTA, ANT-2026-BAE1XY1M, ANT-2026-EDFFP824, ANT-2026-EIM93FXY,
+  ANT-2026-OZ5P374Y, ANT-2026-PCVOSLU6, ANT-2026-RNJN5N77, ANT-2026-TAIOCYYK, ANT-2026-TLVLIZOP, ANT-2026-WK11WYCL,
+  ANT-2026-XZJHO1AX, ANT-2026-YRC5BY8S, seen in the repository advisory
+auto_discovered: true

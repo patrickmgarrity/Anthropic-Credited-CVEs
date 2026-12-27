@@ -1,0 +1,16 @@
+cve: null
+ghsa: GHSA-83xm-rjcp-mm99
+date: '2026-12-17'
+vendor: humhub
+product: HumHub
+cvss: null
+credit: >-
+  Thanks to Anthropic's OSS Scanner for finding and reporting these issues (`ANT-2026-0IQVHYTQ`, `ANT-2026-2ULFSXGN`,
+  `ANT-2026-AQRWFYHH`, `ANT-2026-PJ1ZIVNR`, `ANT-2026-R56RCAKX`).
+status: published
+cve_link: null
+ghsa_link: https://github.com/humhub/humhub/security/advisories/GHSA-83xm-rjcp-mm99
+notes: >-
+  Anthropic finding ANT-2026-0IQVHYTQ, ANT-2026-2ULFSXGN, ANT-2026-AQRWFYHH, ANT-2026-PJ1ZIVNR, ANT-2026-R56RCAKX,
+  seen in the repository advisory
+auto_discovered: true
