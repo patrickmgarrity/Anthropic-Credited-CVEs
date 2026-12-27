@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-43hx-4j66-v486
+date: '2026-10-29'
+vendor: jdx
+product: mise
+cvss: null
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: https://github.com/jdx/mise/security/advisories/GHSA-43hx-4j66-v486
+notes: Anthropic finding ANT-2026-H0F941P3, seen in the repository advisory
+auto_discovered: true
