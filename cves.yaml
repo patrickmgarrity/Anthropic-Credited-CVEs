@@ -4565,6 +4565,18 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: null
+  ghsa: GHSA-4v9j-h5v5-4vjw
+  date: '2026-11-18'
+  vendor: jhaals
+  product: yopass
+  cvss: 4.3
+  credit: Anthropic OSS Scanner | @inanna-malick (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-4v9j-h5v5-4vjw
+  notes: Anthropic finding ANT-2026-GYM6EOBN, seen in the repository advisory
+  auto_discovered: true
 - cve: CVE-2026-129512
   ghsa: null
   date: '2026-11-17'
@@ -7504,6 +7516,330 @@
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-98589
   ghsa_link: null
   notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-243g-72v2-g9cq
+  date: '2026-10-17'
+  vendor: jhaals
+  product: yopass
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-3S1O398V.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-243g-72v2-g9cq
+  notes: Anthropic finding ANT-2026-3S1O398V, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2mg3-54g4-g87p
+  date: '2026-10-17'
+  vendor: jhaals
+  product: yopass
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-W3PN9FWD.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-2mg3-54g4-g87p
+  notes: Anthropic finding ANT-2026-W3PN9FWD, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4fgj-gp6x-j658
+  date: '2026-10-17'
+  vendor: jhaals
+  product: yopass
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-9JKHLPH0.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-4fgj-gp6x-j658
+  notes: Anthropic finding ANT-2026-9JKHLPH0, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4p9m-w8m2-r497
+  date: '2026-10-17'
+  vendor: jhaals
+  product: yopass
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-RMHYNY0H.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-4p9m-w8m2-r497
+  notes: Anthropic finding ANT-2026-RMHYNY0H, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4x6j-r8q8-6mpc
+  date: '2026-10-17'
+  vendor: jhaals
+  product: yopass
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-CXQNQUUN.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-4x6j-r8q8-6mpc
+  notes: Anthropic finding ANT-2026-CXQNQUUN, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-65wg-22g4-gw53
+  date: '2026-10-17'
+  vendor: jhaals
+  product: yopass
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-B3QUPQBQ.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-65wg-22g4-gw53
+  notes: Anthropic finding ANT-2026-B3QUPQBQ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6qx2-rj54-97gv
+  date: '2026-10-17'
+  vendor: jhaals
+  product: yopass
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-J3491EU6.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-6qx2-rj54-97gv
+  notes: Anthropic finding ANT-2026-J3491EU6, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-724h-m642-8g9m
+  date: '2026-10-17'
+  vendor: jhaals
+  product: yopass
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-HOPH9XYE.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-724h-m642-8g9m
+  notes: Anthropic finding ANT-2026-HOPH9XYE, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8xxw-g2p6-x5h6
+  date: '2026-10-17'
+  vendor: jhaals
+  product: yopass
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-AX5EL1AH.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-8xxw-g2p6-x5h6
+  notes: Anthropic finding ANT-2026-AX5EL1AH, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9jg6-967j-2f79
+  date: '2026-10-17'
+  vendor: jhaals
+  product: yopass
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-GYM6EOBN.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-9jg6-967j-2f79
+  notes: Anthropic finding ANT-2026-GYM6EOBN, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-c4rw-cr8m-fpmm
+  date: '2026-10-17'
+  vendor: jhaals
+  product: yopass
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-M2X5ID3X.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-c4rw-cr8m-fpmm
+  notes: Anthropic finding ANT-2026-M2X5ID3X, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-ffww-82j2-gm4g
+  date: '2026-10-17'
+  vendor: jhaals
+  product: yopass
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-H2NTICM8.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-ffww-82j2-gm4g
+  notes: Anthropic finding ANT-2026-H2NTICM8, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gcgc-828x-8gpx
+  date: '2026-10-17'
+  vendor: jhaals
+  product: yopass
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-WKMLNL5Z.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-gcgc-828x-8gpx
+  notes: Anthropic finding ANT-2026-WKMLNL5Z, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gp6q-chjf-5g3v
+  date: '2026-10-17'
+  vendor: jhaals
+  product: yopass
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-YEZ39BJO.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-gp6q-chjf-5g3v
+  notes: Anthropic finding ANT-2026-YEZ39BJO, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-h525-pfjg-6wxr
+  date: '2026-10-17'
+  vendor: jhaals
+  product: yopass
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-H3B67P9H.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-h525-pfjg-6wxr
+  notes: Anthropic finding ANT-2026-H3B67P9H, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hgfr-gcvc-5p7v
+  date: '2026-10-17'
+  vendor: jhaals
+  product: yopass
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-G11RYABM.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-hgfr-gcvc-5p7v
+  notes: Anthropic finding ANT-2026-G11RYABM, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hmgj-m9jv-pxwx
+  date: '2026-10-17'
+  vendor: jhaals
+  product: yopass
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-ZKY4YGO5.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-hmgj-m9jv-pxwx
+  notes: Anthropic finding ANT-2026-ZKY4YGO5, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j7q8-7xqh-jw4m
+  date: '2026-10-17'
+  vendor: jhaals
+  product: yopass
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-WWS26S8I.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-j7q8-7xqh-jw4m
+  notes: Anthropic finding ANT-2026-WWS26S8I, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p283-rmr6-72qp
+  date: '2026-10-17'
+  vendor: jhaals
+  product: yopass
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-MXD9LKP9.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-p283-rmr6-72qp
+  notes: Anthropic finding ANT-2026-MXD9LKP9, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-prmp-p6hv-m586
+  date: '2026-10-17'
+  vendor: jhaals
+  product: yopass
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-YO3NMOEY.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-prmp-p6hv-m586
+  notes: Anthropic finding ANT-2026-YO3NMOEY, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-q743-qjq4-mvgj
+  date: '2026-10-17'
+  vendor: jhaals
+  product: yopass
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-T049A448.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-q743-qjq4-mvgj
+  notes: Anthropic finding ANT-2026-T049A448, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-q8j3-39w4-v9jj
+  date: '2026-10-17'
+  vendor: jhaals
+  product: yopass
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-JYW1XRSF.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-q8j3-39w4-v9jj
+  notes: Anthropic finding ANT-2026-JYW1XRSF, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rp5f-p3w5-8g76
+  date: '2026-10-17'
+  vendor: jhaals
+  product: yopass
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-GL21UC1S.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-rp5f-p3w5-8g76
+  notes: Anthropic finding ANT-2026-GL21UC1S, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wfwp-rv9h-wrf5
+  date: '2026-10-17'
+  vendor: jhaals
+  product: yopass
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-II2RQ6XD.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-wfwp-rv9h-wrf5
+  notes: Anthropic finding ANT-2026-II2RQ6XD, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wwgv-c8hw-fxwx
+  date: '2026-10-17'
+  vendor: jhaals
+  product: yopass
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-NMBDPUNH.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-wwgv-c8hw-fxwx
+  notes: Anthropic finding ANT-2026-NMBDPUNH, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xgh2-mqxc-gr72
+  date: '2026-10-17'
+  vendor: jhaals
+  product: yopass
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-0C9UZSIT.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-xgh2-mqxc-gr72
+  notes: Anthropic finding ANT-2026-0C9UZSIT, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xmqv-88g6-r8w5
+  date: '2026-10-17'
+  vendor: jhaals
+  product: yopass
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-X3RZ0JUL.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-xmqv-88g6-r8w5
+  notes: Anthropic finding ANT-2026-X3RZ0JUL, seen in the repository advisory
   auto_discovered: true
 - cve: CVE-2026-109588
   ghsa: null
