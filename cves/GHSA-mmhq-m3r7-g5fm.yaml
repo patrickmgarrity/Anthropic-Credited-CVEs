@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-mmhq-m3r7-g5fm
+date: '2026-12-23'
+vendor: rsyslog
+product: rsyslog
+cvss: 6.5
+credit: Found by Anthropic
+status: published
+cve_link: null
+ghsa_link: https://github.com/rsyslog/rsyslog/security/advisories/GHSA-mmhq-m3r7-g5fm
+notes: Anthropic finding ANT-2026-VXWB8O8O, seen in the repository advisory
+auto_discovered: true
