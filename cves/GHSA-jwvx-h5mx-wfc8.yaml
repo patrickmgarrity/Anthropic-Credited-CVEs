@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-jwvx-h5mx-wfc8
+date: '2026-12-17'
+vendor: cpan-authors
+product: Template-Toolkit
+cvss: null
+credit: OSS Scanner
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/cpan-authors/Template2/security/advisories/GHSA-jwvx-h5mx-wfc8
+notes: Anthropic finding ANT-2026-I7O3RREL, seen in the repository advisory
+auto_discovered: true

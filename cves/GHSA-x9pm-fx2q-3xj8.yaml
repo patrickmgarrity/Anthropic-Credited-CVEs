@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-x9pm-fx2q-3xj8
+date: '2026-12-17'
+vendor: cpan-authors
+product: Template-Toolkit
+cvss: null
+credit: OSS Scanner
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/cpan-authors/Template2/security/advisories/GHSA-x9pm-fx2q-3xj8
+notes: Anthropic finding ANT-2026-X99CE6A3, seen in the repository advisory
+auto_discovered: true
