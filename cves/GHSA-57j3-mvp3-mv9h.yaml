@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-57j3-mvp3-mv9h
+date: '2026-12-06'
+vendor: freerdp
+product: FreeRDP (libwinpr3)
+cvss: null
+credit: Anthropic OSS Scanner | @inanna-malick (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-57j3-mvp3-mv9h
+notes: Anthropic finding ANT-2026-4L09BXL5, seen in the repository advisory
+auto_discovered: true

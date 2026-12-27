@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-2f2x-cvpp-3636
+date: '2026-12-07'
+vendor: freerdp
+product: freerdp
+cvss: 7.8
+credit: Anthropic OSS Scanner | @TristanInSec (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-2f2x-cvpp-3636
+notes: Anthropic finding ANT-2026-DH0Z6C1N, seen in the repository advisory
+auto_discovered: true

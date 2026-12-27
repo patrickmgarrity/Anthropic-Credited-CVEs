@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-9r9q-9r7p-4mr6
+date: '2026-11-09'
+vendor: c
+product: FreeRDP
+cvss: 6.5
+credit: Found by Anthropic | @sphl (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-9r9q-9r7p-4mr6
+notes: null
+auto_discovered: true
