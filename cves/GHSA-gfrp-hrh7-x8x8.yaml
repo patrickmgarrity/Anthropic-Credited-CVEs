@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-gfrp-hrh7-x8x8
+date: '2026-11-17'
+vendor: github release
+product: autogpt-platform-beta
+cvss: 9.6
+credit: '@oss-scanner (finder)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-gfrp-hrh7-x8x8
+notes: null
+auto_discovered: true
