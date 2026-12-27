@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 738**
 
-**GHSAs w/o CVE: 722**
+**GHSAs w/o CVE: 724**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -459,6 +459,8 @@ This project is maintained on a best effort basis.
 | [CVE-2026-150602](https://www.cve.org/CVERecord?id=CVE-2026-150602) | 2026-12-12 | nvm-sh | nvm | 7.1 |  |  | Anthropic's OSS Scanner, as vulnerability ANT-2026-ZF4UWQNS \| Jordan Harband (https://github.com/ljharb) |
 | [CVE-2026-150601](https://www.cve.org/CVERecord?id=CVE-2026-150601) | 2026-12-12 | nvm-sh | nvm | 4.1 |  |  | Anthropic's OSS Scanner, as vulnerability ANT-2026-MNDN98RD \| Jordan Harband (https://github.com/ljharb) |
 | [CVE-2026-150600](https://www.cve.org/CVERecord?id=CVE-2026-150600) | 2026-12-12 | nvm-sh | nvm | 4.1 |  |  | Anthropic's OSS Scanner, as vulnerability ANT-2026-GG4I2LOU \| Jordan Harband (https://github.com/ljharb) |
+| [GHSA-3q63-grjx-m99c](https://github.com/open-telemetry/opentelemetry-collector-contrib/security/advisories/GHSA-3q63-grjx-m99c) | 2026-12-11 | open-telemetry | opentelemetry-collector-contrib |  |  |  | @oss-scanner (reporter) \| @mwear (remediation_developer) |
+| [GHSA-jvhw-69x8-wj4r](https://github.com/open-telemetry/opentelemetry-collector-contrib/security/advisories/GHSA-jvhw-69x8-wj4r) | 2026-12-11 | open-telemetry | opentelemetry-collector-contrib |  |  |  | @oss-scanner (reporter) \| @jackap (finder) |
 | [GHSA-rwc4-66fr-575m](https://github.com/open-telemetry/opentelemetry-collector/security/advisories/GHSA-rwc4-66fr-575m) | 2026-12-11 | go.opentelemetry.io | collector/pdata/pprofile |  |  |  | @oss-scanner (reporter) |
 | [CVE-2026-144380](https://www.cve.org/CVERecord?id=CVE-2026-144380) | 2026-12-10 | pip | filelock | 3.3 |  |  | Anthropic finding ANT-2026-1P9AKHNH, seen on GitHub: https://github.com/tox-dev/filelock/pull/1032 |
 | [CVE-2026-140264](https://www.cve.org/CVERecord?id=CVE-2026-140264) | 2026-12-10 | CISA | Malcolm | 7.5 |  |  | Found by Anthropic using Claude to study the security of open-source software, and validated by Ada Logics. |
