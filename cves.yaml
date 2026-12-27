@@ -5452,6 +5452,702 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-23wv-rhfv-fx53
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-23wv-rhfv-fx53
+  notes: Anthropic finding ANT-2026-QGQAES3U, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-265f-wpfw-pgxw
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-265f-wpfw-pgxw
+  notes: Anthropic finding ANT-2026-ABIRBGXF, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2gx5-2jhj-h754
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-2gx5-2jhj-h754
+  notes: Anthropic finding ANT-2026-Z7UCO16M, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2p82-vw6m-444c
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-2p82-vw6m-444c
+  notes: Anthropic finding ANT-2026-X55WXCOB, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2r27-5rcm-3jqw
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-2r27-5rcm-3jqw
+  notes: Anthropic finding ANT-2026-HUH2DQ4T, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-34jm-g47g-xg3x
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-34jm-g47g-xg3x
+  notes: Anthropic finding ANT-2026-5H7N2VR3, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-35gw-2qvf-4j4f
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-35gw-2qvf-4j4f
+  notes: Anthropic finding ANT-2026-09Q924KW, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3678-qmcw-r9r8
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-3678-qmcw-r9r8
+  notes: Anthropic finding ANT-2026-2CB8U5XV, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3963-xh89-qrmf
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-3963-xh89-qrmf
+  notes: Anthropic finding ANT-2026-61UV1R1Y, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3mp3-69vg-875m
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-3mp3-69vg-875m
+  notes: Anthropic finding ANT-2026-DB93MB8Q, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3xjp-33jv-33mf
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-3xjp-33jv-33mf
+  notes: Anthropic finding ANT-2026-ODYTWH9E, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4frq-4vcf-p9pf
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-4frq-4vcf-p9pf
+  notes: Anthropic finding ANT-2026-41T1Z9W5, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4ph7-7pmp-qjm4
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-4ph7-7pmp-qjm4
+  notes: Anthropic finding ANT-2026-K684194F, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-523p-3cc8-7g96
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-523p-3cc8-7g96
+  notes: Anthropic finding ANT-2026-2H9HF5Q2, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-52c4-vjj7-hpqj
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-52c4-vjj7-hpqj
+  notes: Anthropic finding ANT-2026-1E0LVNW7, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-587x-hhcm-hpgw
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-587x-hhcm-hpgw
+  notes: Anthropic finding ANT-2026-HG6AAYOV, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5889-x24r-g3rv
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-5889-x24r-g3rv
+  notes: Anthropic finding ANT-2026-JQXI2Z74, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5m7m-fr36-9rg3
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-5m7m-fr36-9rg3
+  notes: Anthropic finding ANT-2026-3PP6F90F, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5rjc-ccf9-3q74
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-5rjc-ccf9-3q74
+  notes: Anthropic finding ANT-2026-XK0MU0QZ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5vf8-p3vw-j4x2
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-5vf8-p3vw-j4x2
+  notes: Anthropic finding ANT-2026-D9ND0TR0, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-67fm-5778-4hq9
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-67fm-5778-4hq9
+  notes: Anthropic finding ANT-2026-Q24S7UQI, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-699q-5c22-829w
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-699q-5c22-829w
+  notes: Anthropic finding ANT-2026-3A8S4OOU, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6q82-hcmp-29m8
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-6q82-hcmp-29m8
+  notes: Anthropic finding ANT-2026-Z0HZMULE, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7pw9-jx3p-82cq
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-7pw9-jx3p-82cq
+  notes: Anthropic finding ANT-2026-HU86YLAJ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8228-fw85-m62p
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-8228-fw85-m62p
+  notes: Anthropic finding ANT-2026-SV2RCZMK, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-89pr-4mmh-f6h6
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-89pr-4mmh-f6h6
+  notes: Anthropic finding ANT-2026-NZ1T5HDI, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8f57-pfc9-574g
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-8f57-pfc9-574g
+  notes: Anthropic finding ANT-2026-ANBA99V9, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8gf2-47m7-fm68
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-8gf2-47m7-fm68
+  notes: Anthropic finding ANT-2026-BG4GM8RG, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8jjf-q872-jm37
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-8jjf-q872-jm37
+  notes: Anthropic finding ANT-2026-XEK35DHD, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9336-j8pm-6mr7
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-9336-j8pm-6mr7
+  notes: Anthropic finding ANT-2026-BYIGC6B1, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-95w6-mmgp-g279
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-95w6-mmgp-g279
+  notes: Anthropic finding ANT-2026-DUDKDWXN, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-996j-299v-2647
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-996j-299v-2647
+  notes: Anthropic finding ANT-2026-IUJACX8Q, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9m5m-6268-p5w7
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-9m5m-6268-p5w7
+  notes: Anthropic finding ANT-2026-J7YXQHKF, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-c33m-89p2-7wwh
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-c33m-89p2-7wwh
+  notes: Anthropic finding ANT-2026-Z1Q4T9U4, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-c7c3-m7mq-2whj
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-c7c3-m7mq-2whj
+  notes: Anthropic finding ANT-2026-31GNDSFT, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-cgch-cj24-chgj
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-cgch-cj24-chgj
+  notes: Anthropic finding ANT-2026-4W978HUL, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-cp34-8vmm-j86f
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-cp34-8vmm-j86f
+  notes: Anthropic finding ANT-2026-UVEUUE4S, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-cpjh-2qmc-ppr9
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-cpjh-2qmc-ppr9
+  notes: Anthropic finding ANT-2026-MDH7LDFO, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-f38w-m4x6-554r
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-f38w-m4x6-554r
+  notes: Anthropic finding ANT-2026-D9KVDMBJ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-f5gw-h5wp-v346
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-f5gw-h5wp-v346
+  notes: Anthropic finding ANT-2026-5QWWRLK1, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-f8g4-qfwc-85c4
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-f8g4-qfwc-85c4
+  notes: Anthropic finding ANT-2026-XGA8CHCG, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fcq9-c7x9-846h
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-fcq9-c7x9-846h
+  notes: Anthropic finding ANT-2026-U906KYMP, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fmmm-66xc-vfj3
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-fmmm-66xc-vfj3
+  notes: Anthropic finding ANT-2026-9A9IK93Y, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fr3v-7mqc-ccgv
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-fr3v-7mqc-ccgv
+  notes: Anthropic finding ANT-2026-C11XRMU9, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fv27-xx3p-gqwf
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-fv27-xx3p-gqwf
+  notes: Anthropic finding ANT-2026-MZH94AC0, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g6h9-gp9r-8r9m
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-g6h9-gp9r-8r9m
+  notes: Anthropic finding ANT-2026-ZWTVXIY6, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g95q-x2vr-mqv9
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-g95q-x2vr-mqv9
+  notes: Anthropic finding ANT-2026-2ZLCJT68, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gw58-j5cm-475x
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-gw58-j5cm-475x
+  notes: Anthropic finding ANT-2026-HLXY5D6B, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-h22j-95fg-8mqq
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-h22j-95fg-8mqq
+  notes: Anthropic finding ANT-2026-O41R85XP, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hgxf-cx54-56qq
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-hgxf-cx54-56qq
+  notes: Anthropic finding ANT-2026-XXHBCRSN, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j958-363f-826f
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-j958-363f-826f
+  notes: Anthropic finding ANT-2026-CSCSVM8J, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jwqh-83mj-jc74
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-jwqh-83mj-jc74
+  notes: Anthropic finding ANT-2026-O88XJ332, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mw3h-p38c-gw44
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-mw3h-p38c-gw44
+  notes: Anthropic finding ANT-2026-POK99UYC, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-ppq9-9947-j7xr
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-ppq9-9947-j7xr
+  notes: Anthropic finding ANT-2026-JP3IG6W3, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-q7gg-3cvh-gqj2
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-q7gg-3cvh-gqj2
+  notes: Anthropic finding ANT-2026-MEF17B92, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rq4c-j5r2-m36q
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-rq4c-j5r2-m36q
+  notes: Anthropic finding ANT-2026-NGQHKOK8, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wp9j-mg3x-9r84
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-wp9j-mg3x-9r84
+  notes: Anthropic finding ANT-2026-Q7AJP6DN, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wv49-hh6g-wgw9
+  date: '2026-12-07'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-wv49-hh6g-wgw9
+  notes: Anthropic finding ANT-2026-7F5P27VB, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-2rq5-v439-p4f2
   date: '2026-12-06'
   vendor: pip
@@ -7632,6 +8328,426 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: null
+  ghsa: GHSA-3c6g-r9x9-fprg
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-3c6g-r9x9-fprg
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-478h-4w73-cvh2
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-478h-4w73-cvh2
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5cxf-cv45-cmh3
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-5cxf-cv45-cmh3
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5f3m-f7ff-qx23
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-5f3m-f7ff-qx23
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6333-qp4g-mgvf
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-6333-qp4g-mgvf
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-692f-3qgr-8f2w
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-692f-3qgr-8f2w
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6h53-r83v-9gf5
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-6h53-r83v-9gf5
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6rcv-q5hm-4cp3
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-6rcv-q5hm-4cp3
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8335-r3c5-xf6w
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-8335-r3c5-xf6w
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-885h-652f-wqg9
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-885h-652f-wqg9
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8ccj-9325-vmmc
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-8ccj-9325-vmmc
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8gg6-m89x-hph3
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-8gg6-m89x-hph3
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8jpf-c6qf-m889
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-8jpf-c6qf-m889
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9g8r-7fg2-8pqq
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-9g8r-7fg2-8pqq
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9wch-63f9-g87p
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-9wch-63f9-g87p
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-c6hg-x2hg-pxph
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-c6hg-x2hg-pxph
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-cv7f-7gm5-p5f2
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-cv7f-7gm5-p5f2
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-f393-cp4g-grv6
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-f393-cp4g-grv6
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-f6x6-wfjp-53hj
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-f6x6-wfjp-53hj
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fhg7-cpj8-g2jh
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-fhg7-cpj8-g2jh
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g939-jj29-8j96
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-g939-jj29-8j96
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-h37h-cxcw-hjmx
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-h37h-cxcw-hjmx
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hg85-q69h-635g
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-hg85-q69h-635g
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-m2mg-56mf-33hh
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-m2mg-56mf-33hh
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mm99-qxf6-wpcp
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-mm99-qxf6-wpcp
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mvj3-p3q2-8x34
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-mvj3-p3q2-8x34
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mx8m-m9gg-936w
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-mx8m-m9gg-936w
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pfvc-wf36-hxvv
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-pfvc-wf36-hxvv
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qc2x-w9cp-2fj8
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-qc2x-w9cp-2fj8
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qw65-qjr3-f7fx
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-qw65-qjr3-f7fx
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qwww-3rmj-5frc
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-qwww-3rmj-5frc
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rfhq-24hx-vp5r
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-rfhq-24hx-vp5r
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-w96v-qgp5-323q
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-w96v-qgp5-323q
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wfhp-cgfw-x6hx
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-wfhp-cgfw-x6hx
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x9jj-95cf-cwg3
+  date: '2026-11-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-x9jj-95cf-cwg3
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-134847
   ghsa: null
   date: '2026-11-23'
@@ -8321,6 +9437,18 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/ruby/ruby/security/advisories/GHSA-7x2q-68qv-6p8x
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9wx3-2gr4-jp45
+  date: '2026-11-19'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-9wx3-2gr4-jp45
   notes: null
   auto_discovered: true
 - cve: null
