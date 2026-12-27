@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-fhhm-2gph-285x
 date: '2026-12-08'
-vendor: maven
+vendor: ArcadeData
 product: com.arcadedb:arcadedb-engine
 cvss: null
 credit: oss-scanner | Reported by oss-scanner, shaunpatterson. | @oss-scanner (reporter)

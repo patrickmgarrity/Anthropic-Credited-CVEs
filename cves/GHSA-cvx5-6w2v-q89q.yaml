@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-cvx5-6w2v-q89q
 date: '2026-12-04'
-vendor: pip
+vendor: WeblateOrg
 product: weblate
 cvss: 8.5
 credit: Anthropic OSS Scanner | @oss-scanner (reporter)

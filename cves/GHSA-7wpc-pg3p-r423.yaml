@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-7wpc-pg3p-r423
 date: '2026-11-23'
-vendor: maven
+vendor: micronaut-projects
 product: io.micronaut.security:micronaut-security-csrf
 cvss: 4.8
 credit: Anthropic OSS Scanner

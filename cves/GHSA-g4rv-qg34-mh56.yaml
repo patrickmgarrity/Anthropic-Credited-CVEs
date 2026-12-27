@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-g4rv-qg34-mh56
 date: '2026-12-10'
-vendor: npm
+vendor: TryGhost
 product: ghost
 cvss: 8.2
 credit: Discovered by Anthropic

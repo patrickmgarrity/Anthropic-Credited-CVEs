@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-fqvm-r5xf-5g32
 date: '2026-12-02'
-vendor: linux
+vendor: Linux
 product: policycoreutils-newrole
 cvss: null
 credit: >-

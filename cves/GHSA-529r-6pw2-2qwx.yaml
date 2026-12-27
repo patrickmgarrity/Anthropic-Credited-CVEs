@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-529r-6pw2-2qwx
 date: '2026-12-02'
-vendor: pip
+vendor: readthedocs
 product: Read the Docs
 cvss: 9.8
 credit: oss-scanner | @stsewd (analyst)

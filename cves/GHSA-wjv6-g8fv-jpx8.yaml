@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-wjv6-g8fv-jpx8
 date: '2026-11-19'
-vendor: pip
+vendor: pytest-dev
 product: pytest-env
 cvss: 2.6
 credit: ''

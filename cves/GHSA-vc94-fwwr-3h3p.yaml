@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-vc94-fwwr-3h3p
 date: '2026-10-29'
-vendor: pip
+vendor: tox-dev
 product: pipdeptree
 cvss: null
 credit: ''

@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-fwcg-w62g-38x8
 date: '2026-11-23'
-vendor: maven
+vendor: micronaut-projects
 product: io.micronaut.security:micronaut-security
 cvss: 5.4
 credit: Anthropic OSS Scanner

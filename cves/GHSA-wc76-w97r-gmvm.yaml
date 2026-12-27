@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-wc76-w97r-gmvm
 date: '2026-12-01'
-vendor: pip
+vendor: tox-dev
 product: pipdeptree
 cvss: 3.3
 credit: ''

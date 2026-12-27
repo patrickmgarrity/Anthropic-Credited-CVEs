@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-655x-rwmw-vcv8
 date: '2026-11-13'
-vendor: pip
+vendor: WeblateOrg
 product: Weblate
 cvss: 7.6
 credit: >-

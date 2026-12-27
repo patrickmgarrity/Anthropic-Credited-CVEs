@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-w3cc-5xm6-7262
 date: '2026-11-16'
-vendor: pip
+vendor: tox-dev
 product: turbohtml
 cvss: null
 credit: Anthropic OSS Scanner, `ANT-2026-QUSWPQO7` (scan `turbohtml-20261112-004`).

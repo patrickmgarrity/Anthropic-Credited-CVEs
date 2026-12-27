@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-35fh-x97j-86ww
 date: '2026-12-06'
-vendor: pip
+vendor: pypa
 product: pipx
 cvss: 3.1
 credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-IMDYTCO2`.

@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-69rq-68pp-774f
 date: '2026-12-07'
-vendor: npm
+vendor: emdash-cms
 product: emdash
 cvss: null
 credit: >-

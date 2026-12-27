@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-m5hc-8vx6-x364
 date: '2026-12-01'
-vendor: pip
+vendor: tox-dev
 product: pipdeptree
 cvss: 7.8
 credit: Anthropic's OSS Scanner, `ANT-2026-NDM8KGQ6`.

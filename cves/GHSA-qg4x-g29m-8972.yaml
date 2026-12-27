@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-qg4x-g29m-8972
 date: '2026-11-11'
-vendor: maven
+vendor: micronaut-projects
 product: io.micronaut.security:micronaut-security-oauth2
 cvss: 8.1
 credit: Anthropic OSS Scanner

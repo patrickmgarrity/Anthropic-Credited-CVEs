@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-jvc6-vj8m-5q6h
 date: '2026-08-07'
-vendor: rust
+vendor: uutils
 product: uu_chmod
 cvss: 4.4
 credit: Anthropic Mythos

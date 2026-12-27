@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-gm75-4285-phgw
 date: '2026-11-21'
-vendor: pip
+vendor: pypa
 product: virtualenv
 cvss: 6.0
 credit: ''

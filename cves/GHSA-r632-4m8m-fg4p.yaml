@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-r632-4m8m-fg4p
 date: '2026-12-06'
-vendor: pip
+vendor: pypa
 product: pipx
 cvss: 7.5
 credit: >-

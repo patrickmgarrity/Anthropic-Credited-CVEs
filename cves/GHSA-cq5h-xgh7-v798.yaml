@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-cq5h-xgh7-v798
 date: '2026-12-21'
-vendor: rust
+vendor: Mozilla
 product: sccache
 cvss: null
 credit: OSS Scanner

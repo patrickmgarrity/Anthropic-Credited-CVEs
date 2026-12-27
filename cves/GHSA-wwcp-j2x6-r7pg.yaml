@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-wwcp-j2x6-r7pg
 date: '2026-12-22'
-vendor: maven
+vendor: openhab
 product: org.openhab.core.bundles:org.openhab.core.io.rest.core
 cvss: null
 credit: Discovered by Anthropic's OSS Scanner (ANT-2026-E5PGP4OY, ANT-2026-J0N6M4VH).

@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-p6r2-4hgm-m6ff
 date: '2026-05-12'
-vendor: c
+vendor: FreeRDP
 product: FreeRDP
 cvss: 8.8
 credit: Anthropic research | @kevin-valerio (reporter)

@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-vh86-h77g-cr2g
 date: '2026-12-25'
-vendor: pip
+vendor: tox-dev
 product: turbohtml
 cvss: 3.7
 credit: OSS scanner | OSS scanner, `ANT-2026-Z664DBVT`.

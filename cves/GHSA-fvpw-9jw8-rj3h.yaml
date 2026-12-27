@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-fvpw-9jw8-rj3h
 date: '2026-11-19'
-vendor: pip
+vendor: aiogram
 product: aiogram
 cvss: 6.5
 credit: 'Reported by the **Anthropic OSS Scanner**:'

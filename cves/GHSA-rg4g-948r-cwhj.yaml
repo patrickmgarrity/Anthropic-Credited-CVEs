@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-rg4g-948r-cwhj
 date: '2026-11-18'
-vendor: rust
+vendor: freenet
 product: freenet
 cvss: null
 credit: Reported by Anthropic

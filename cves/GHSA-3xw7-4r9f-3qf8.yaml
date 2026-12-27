@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-3xw7-4r9f-3qf8
 date: '2026-12-05'
-vendor: pip
+vendor: modelcontextprotocol
 product: mcp-server-fetch
 cvss: null
 credit: Anthropic OSS Scanner | @oss-scanner (reporter)

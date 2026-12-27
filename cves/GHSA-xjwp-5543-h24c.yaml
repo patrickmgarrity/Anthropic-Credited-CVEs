@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-xjwp-5543-h24c
 date: '2026-11-29'
-vendor: npm
+vendor: fallow-rs
 product: fallow
 cvss: null
 credit: Reported by the Anthropic OSS Scanner team.

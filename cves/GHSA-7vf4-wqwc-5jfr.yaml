@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-7vf4-wqwc-5jfr
 date: '2026-12-24'
-vendor: rust
+vendor: moq-dev
 product: web-transport-proto
 cvss: null
 credit: ''

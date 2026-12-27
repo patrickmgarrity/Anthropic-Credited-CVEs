@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-57j3-mvp3-mv9h
 date: '2026-12-06'
-vendor: freerdp
+vendor: FreeRDP
 product: FreeRDP (libwinpr3)
 cvss: null
 credit: Anthropic OSS Scanner | @inanna-malick (reporter)

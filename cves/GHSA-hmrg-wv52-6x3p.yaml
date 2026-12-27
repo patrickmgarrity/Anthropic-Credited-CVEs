@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-hmrg-wv52-6x3p
 date: '2026-11-20'
-vendor: pip
+vendor: tox-dev
 product: platformdirs
 cvss: null
 credit: ''

@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-hrr5-j85x-fjfm
 date: '2026-12-14'
-vendor: pip
+vendor: tox-dev
 product: pipdeptree
 cvss: 3.1
 credit: ''

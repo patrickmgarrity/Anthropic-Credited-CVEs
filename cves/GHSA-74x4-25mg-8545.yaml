@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-74x4-25mg-8545
 date: '2026-12-06'
-vendor: pip
+vendor: pypa
 product: pipx
 cvss: 2.2
 credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-60U04EJS`.

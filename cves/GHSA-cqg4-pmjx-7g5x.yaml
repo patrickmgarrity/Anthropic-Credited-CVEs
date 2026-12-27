@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-cqg4-pmjx-7g5x
 date: '2026-12-02'
-vendor: rust
+vendor: freenet
 product: freenet
 cvss: null
 credit: >-

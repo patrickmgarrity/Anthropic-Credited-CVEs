@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-p72j-v3qh-v5mm
 date: '2026-11-11'
-vendor: maven
+vendor: micronaut-projects
 product: io.micronaut:micronaut-router
 cvss: 4.8
 credit: Anthropic OSS Scanner

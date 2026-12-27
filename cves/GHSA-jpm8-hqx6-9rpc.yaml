@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-jpm8-hqx6-9rpc
 date: '2026-11-25'
-vendor: rust
+vendor: freenet
 product: freenet
 cvss: null
 credit: reported by Anthropic

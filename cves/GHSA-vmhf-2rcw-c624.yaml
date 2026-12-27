@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-vmhf-2rcw-c624
 date: '2026-11-21'
-vendor: pip
+vendor: pypa
 product: virtualenv
 cvss: 4.5
 credit: ''

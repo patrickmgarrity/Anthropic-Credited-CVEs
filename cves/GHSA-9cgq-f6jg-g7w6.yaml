@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-9cgq-f6jg-g7w6
 date: '2026-11-19'
-vendor: rust
+vendor: n0-computer
 product: iroh
 cvss: 5.3
 credit: Found by Anthropic's OSS Scanner (finding ANT-2026-VLPHAYRL).

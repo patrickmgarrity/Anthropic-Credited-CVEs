@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-634v-6r3g-q866
 date: '2026-12-02'
-vendor: linux
+vendor: Linux
 product: policycoreutils-python-utils, policycoreutils-dbus
 cvss: null
 credit: >-

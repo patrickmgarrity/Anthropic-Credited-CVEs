@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-qg4p-5hjx-7cm4
 date: '2026-12-03'
-vendor: rust
+vendor: near
 product: near-sdk
 cvss: null
 credit: '@oss-scanner (reporter) | @mitinarseny (reporter)'

@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-wjxw-jjr4-4mqr
 date: '2026-11-11'
-vendor: maven
+vendor: micronaut-projects
 product: io.micronaut:micronaut-http-server-netty
 cvss: 5.9
 credit: Anthropic OSS Scanner

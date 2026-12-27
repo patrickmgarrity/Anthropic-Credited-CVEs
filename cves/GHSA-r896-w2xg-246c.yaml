@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-r896-w2xg-246c
 date: '2026-12-01'
-vendor: pip
+vendor: tox-dev
 product: tox
 cvss: 6.0
 credit: '@oss-scanner (reporter)'

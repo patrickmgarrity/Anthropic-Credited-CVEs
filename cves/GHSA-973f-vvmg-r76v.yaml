@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-973f-vvmg-r76v
 date: '2026-11-11'
-vendor: maven
+vendor: micronaut-projects
 product: io.micronaut:micronaut-http-netty
 cvss: 5.9
 credit: Anthropic OSS Scanner

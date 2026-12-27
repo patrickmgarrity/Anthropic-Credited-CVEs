@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-v87w-xpvm-29vx
 date: '2026-11-23'
-vendor: maven
+vendor: micronaut-projects
 product: io.micronaut.security:micronaut-security-oauth2
 cvss: 7.1
 credit: Anthropic OSS Scanner

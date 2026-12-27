@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-wmx9-j2cg-269w
 date: '2026-12-06'
-vendor: pip
+vendor: pypa
 product: pipx
 cvss: 7.5
 credit: >-

@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-pm52-r82m-vfj6
 date: '2026-11-21'
-vendor: pip
+vendor: pypa
 product: virtualenv
 cvss: 6.7
 credit: ''

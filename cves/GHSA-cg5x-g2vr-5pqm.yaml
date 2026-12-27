@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-cg5x-g2vr-5pqm
 date: '2026-12-01'
-vendor: pip
+vendor: tox-dev
 product: tox
 cvss: 2.2
 credit: oss-scanner | `oss-scanner`, ANT-2026-A4MD33UL. | @oss-scanner (reporter)

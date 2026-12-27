@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-fjxm-3v4q-mrc4
 date: '2026-12-14'
-vendor: pip
+vendor: tox-dev
 product: pipdeptree
 cvss: 3.3
 credit: ''

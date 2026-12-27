@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-mprx-ccc5-533h
 date: '2026-11-23'
-vendor: maven
+vendor: micronaut-projects
 product: io.micronaut.security:micronaut-security-ldap
 cvss: 6.8
 credit: Anthropic OSS Scanner

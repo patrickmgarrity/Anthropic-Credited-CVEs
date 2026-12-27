@@ -177,6 +177,21 @@ def repo_from_ghsa_link(link: str | None) -> str | None:
     return m.group(1) if m else None
 
 
+GITHUB_OWNER_RE = re.compile(r"https?://github\.com/([\w.-]+)/[\w.-]+", re.I)
+
+
+def advisory_repo_owner(advisory: dict) -> str:
+    """Owner of the advisory's GitHub source repository, or "".
+
+    Global advisories carry `source_code_location`; repository advisories are
+    served from github.com/<owner>/<repo>/security/advisories/... (html_url)."""
+    for url in (advisory.get("source_code_location"), advisory.get("html_url")):
+        m = GITHUB_OWNER_RE.match(url or "")
+        if m and m.group(1).lower() != "advisories":
+            return m.group(1)
+    return ""
+
+
 # ---------- Matching ----------
 
 def advisory_matches(advisory: dict, keywords: list[str],
@@ -265,11 +280,14 @@ def extract_ghsa_summary(advisory: dict) -> dict:
     vulns = advisory.get("vulnerabilities") or []
     pkg = (vulns[0].get("package") or {}) if vulns else {}
     pkg_name = pkg.get("name") or ""
-    # Composer-style "vendor/product" splits cleanly; otherwise use ecosystem as vendor
+    # Composer-style "vendor/product" splits cleanly. Otherwise (PyPI "tox",
+    # Maven "group:artifact", npm, crates, ...) the package name has no vendor:
+    # use the owner of the source repository, not the ecosystem, which made
+    # hundreds of entries read vendor "pip" / "maven".
     if "/" in pkg_name:
         vendor, product = pkg_name.split("/", 1)
     else:
-        vendor = pkg.get("ecosystem") or ""
+        vendor = advisory_repo_owner(advisory)
         product = pkg_name
 
     credit_parts: list[str] = []

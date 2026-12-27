@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-7c26-x6xg-6f39
 date: '2026-11-21'
-vendor: pip
+vendor: pypa
 product: virtualenv
 cvss: 3.6
 credit: oss-scanner | Reported by oss-scanner as `ANT-2026-IWGPKH6Q`.

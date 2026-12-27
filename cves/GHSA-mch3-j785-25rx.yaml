@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-mch3-j785-25rx
 date: '2026-11-11'
-vendor: maven
+vendor: micronaut-projects
 product: io.micronaut.security:micronaut-security-ldap
 cvss: 3.7
 credit: Anthropic OSS Scanner

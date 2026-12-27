@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-mwcv-237q-3874
 date: '2026-11-20'
-vendor: pip
+vendor: tox-dev
 product: platformdirs
 cvss: null
 credit: ''

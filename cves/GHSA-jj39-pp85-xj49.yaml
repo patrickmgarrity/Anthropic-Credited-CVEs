@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-jj39-pp85-xj49
 date: '2026-11-11'
-vendor: maven
+vendor: micronaut-projects
 product: io.micronaut:micronaut-http
 cvss: 5.3
 credit: Anthropic OSS Scanner

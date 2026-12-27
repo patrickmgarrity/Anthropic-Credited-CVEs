@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-m55w-f6r6-9w9r
 date: '2026-11-20'
-vendor: pip
+vendor: tox-dev
 product: platformdirs
 cvss: null
 credit: ''

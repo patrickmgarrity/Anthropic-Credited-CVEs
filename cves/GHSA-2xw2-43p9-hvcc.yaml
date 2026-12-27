@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-2xw2-43p9-hvcc
 date: '2026-12-06'
-vendor: pip
+vendor: pypa
 product: pipx
 cvss: 3.3
 credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-G0P3AX12`.

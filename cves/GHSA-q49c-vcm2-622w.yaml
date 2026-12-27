@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-q49c-vcm2-622w
 date: '2026-12-07'
-vendor: npm
+vendor: emdash-cms
 product: emdash
 cvss: 6.8
 credit: >-

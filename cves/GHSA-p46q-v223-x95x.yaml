@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-p46q-v223-x95x
 date: '2026-10-31'
-vendor: pip
+vendor: tox-dev
 product: tox
 cvss: null
 credit: ''

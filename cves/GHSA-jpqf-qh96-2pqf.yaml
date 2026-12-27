@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-jpqf-qh96-2pqf
 date: '2026-11-03'
-vendor: pip
+vendor: pypa
 product: pipx
 cvss: 6.7
 credit: ''

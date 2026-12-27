@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-v2r4-wqw2-5562
 date: '2026-11-27'
-vendor: pip
+vendor: python-social-auth
 product: social-auth-core
 cvss: 9.1
 credit: Discovered by Anthropic

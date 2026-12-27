@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-rvc4-v86f-44w7
 date: '2026-12-01'
-vendor: pip
+vendor: tox-dev
 product: tox
 cvss: 2.6
 credit: '@oss-scanner (reporter)'

@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-g85g-79j2-rpm4
 date: '2026-12-06'
-vendor: pip
+vendor: pypa
 product: pipx
 cvss: 3.1
 credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-ZMMR4MAJ`.

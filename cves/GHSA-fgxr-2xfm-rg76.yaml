@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-fgxr-2xfm-rg76
 date: '2026-12-06'
-vendor: pip
+vendor: pypa
 product: pipx
 cvss: 3.3
 credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-C108ONQU`.

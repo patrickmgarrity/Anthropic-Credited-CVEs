@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-p7vf-vhh6-xqcc
 date: '2026-12-02'
-vendor: linux
+vendor: Linux
 product: policycoreutils-sandbox
 cvss: null
 credit: >-

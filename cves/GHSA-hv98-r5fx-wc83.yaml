@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-hv98-r5fx-wc83
 date: '2026-11-19'
-vendor: pip
+vendor: aiogram
 product: aiogram
 cvss: 5.9
 credit: 'Reported by the **Anthropic OSS Scanner**:'

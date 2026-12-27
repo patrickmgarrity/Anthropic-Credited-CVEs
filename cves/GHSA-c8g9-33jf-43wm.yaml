@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-c8g9-33jf-43wm
 date: '2026-10-29'
-vendor: pip
+vendor: pypa
 product: pipx
 cvss: null
 credit: ''

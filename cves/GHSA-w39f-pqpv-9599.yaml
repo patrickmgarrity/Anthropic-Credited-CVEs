@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-w39f-pqpv-9599
 date: '2026-11-30'
-vendor: pip
+vendor: tox-dev
 product: python-discovery
 cvss: 6.7
 credit: '@oss-scanner (reporter)'

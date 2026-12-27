@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-7wv5-qfrr-wx45
 date: '2026-12-02'
-vendor: linux
+vendor: Linux
 product: policycoreutils-newrole
 cvss: null
 credit: >-

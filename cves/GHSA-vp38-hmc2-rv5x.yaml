@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-vp38-hmc2-rv5x
 date: '2026-12-14'
-vendor: pip
+vendor: tox-dev
 product: tox
 cvss: 2.6
 credit: ''

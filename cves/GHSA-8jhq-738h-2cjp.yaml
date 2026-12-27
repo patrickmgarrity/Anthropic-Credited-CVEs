@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-8jhq-738h-2cjp
 date: '2026-12-04'
-vendor: c
+vendor: FreeRDP
 product: FreeRDP
 cvss: 5.9
 credit: Anthropic OSS Scanner | @seonwook-kim (reporter)

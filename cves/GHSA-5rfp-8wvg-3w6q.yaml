@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-5rfp-8wvg-3w6q
 date: '2026-12-02'
-vendor: linux
+vendor: Linux
 product: policycoreutils-sandbox
 cvss: null
 credit: >-

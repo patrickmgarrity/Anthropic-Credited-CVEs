@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-fp7x-m8rj-c99q
 date: '2026-11-11'
-vendor: maven
+vendor: micronaut-projects
 product: io.micronaut.security:micronaut-security
 cvss: 4.7
 credit: Anthropic OSS Scanner

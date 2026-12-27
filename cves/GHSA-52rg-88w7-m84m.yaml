@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-52rg-88w7-m84m
 date: '2026-12-06'
-vendor: pip
+vendor: pypa
 product: pipx
 cvss: 6.7
 credit: >-

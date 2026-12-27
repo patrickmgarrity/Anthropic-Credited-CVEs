@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-8hj9-8rxh-47jx
 date: '2026-12-14'
-vendor: linux
+vendor: Linux
 product: policycoreutils-devel
 cvss: null
 credit: >-

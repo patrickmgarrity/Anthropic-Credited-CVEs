@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-475f-3983-rp27
 date: '2026-10-29'
-vendor: pip
+vendor: pypa
 product: pipx
 cvss: null
 credit: ''

@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-fv5q-88h2-r825
 date: '2026-11-19'
-vendor: pip
+vendor: pytest-dev
 product: pytest-env
 cvss: 2.6
 credit: ''

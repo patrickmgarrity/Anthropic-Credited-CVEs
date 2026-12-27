@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-23v7-vrjc-9m3p
 date: '2026-11-23'
-vendor: maven
+vendor: micronaut-projects
 product: io.micronaut.security:micronaut-security
 cvss: 5.9
 credit: Anthropic OSS Scanner

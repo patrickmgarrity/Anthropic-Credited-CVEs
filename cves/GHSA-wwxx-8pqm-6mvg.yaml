@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-wwxx-8pqm-6mvg
 date: '2026-11-23'
-vendor: maven
+vendor: micronaut-projects
 product: io.micronaut.security:micronaut-security-ldap
 cvss: 5.9
 credit: Anthropic OSS Scanner

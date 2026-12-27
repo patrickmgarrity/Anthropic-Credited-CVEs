@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-mjfp-f59m-5whh
 date: '2026-12-06'
-vendor: pip
+vendor: pypa
 product: pipx
 cvss: 7.5
 credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-20R8S6K5`.

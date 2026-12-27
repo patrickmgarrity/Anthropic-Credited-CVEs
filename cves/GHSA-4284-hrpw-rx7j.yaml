@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-4284-hrpw-rx7j
 date: '2026-12-06'
-vendor: pip
+vendor: pypa
 product: pipx
 cvss: 4.4
 credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-C46X42AG`.

@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-mggw-279c-7cj9
 date: '2026-12-19'
-vendor: freerdp
+vendor: FreeRDP
 product: freerdp
 cvss: 8.2
 credit: Anthropic OSS Scanner
