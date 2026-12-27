@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-27q8-99gx-2jhw
+date: '2026-11-05'
+vendor: gopacket
+product: gopacket
+cvss: 7.5
+credit: >-
+  Reported by Anthropic's OSS scanner (@oss-scanner). Fixes verified and developed with @FoxhoundAI. |
+  @oss-scanner (reporter) | @FoxhoundAI (remediation_developer)
+status: published
+cve_link: null
+ghsa_link: https://github.com/gopacket/gopacket/security/advisories/GHSA-27q8-99gx-2jhw
+notes: null
+auto_discovered: true
