@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-jp3q-56pj-mpx7
+date: '2026-11-29'
+vendor: npm
+product: fallow
+cvss: null
+credit: Reported by the Anthropic OSS Scanner team.
+status: published
+cve_link: null
+ghsa_link: https://github.com/fallow-rs/fallow/security/advisories/GHSA-jp3q-56pj-mpx7
+notes: null
+auto_discovered: true
