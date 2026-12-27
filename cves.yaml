@@ -10425,6 +10425,32 @@
     ANT-2026-RR42K3M2, ANT-2026-TU4SHQ74, ANT-2026-U6QDC7K7, ANT-2026-VO9984CK, ANT-2026-VZV1HJ12, ANT-2026-W711QMY5,
     ANT-2026-W7M7VA8A, ANT-2026-YNB53YIM, ANT-2026-ZQHDCVCU, seen in the repository advisory
   auto_discovered: true
+- cve: CVE-2026-147386
+  ghsa: GHSA-wpp4-fx5c-2pjv
+  date: '2026-12-04'
+  vendor: rust
+  product: wasmtime
+  cvss: 9.8
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147386
+  ghsa_link: >-
+    https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-wpp4-fx5c-2pjv
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147383
+  ghsa: GHSA-grwg-pjfq-cww7
+  date: '2026-12-04'
+  vendor: rust
+  product: wasmtime
+  cvss: 9.8
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147383
+  ghsa_link: >-
+    https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-grwg-pjfq-cww7
+  notes: null
+  auto_discovered: true
 - cve: null
   ghsa: GHSA-26w4-x7cp-hqrf
   date: '2026-12-04'
@@ -10476,6 +10502,19 @@
   ghsa_link: https://github.com/jupyterlab/jupyterlab/security/advisories/GHSA-2v7v-5fcf-3c6m
   notes: >-
     Anthropic finding ANT-2026-23WR1PY3, ANT-2026-BN798KLI, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2w65-gj86-pqc2
+  date: '2026-12-04'
+  vendor: rust
+  product: wasmtime
+  cvss: 7.5
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-2w65-gj86-pqc2
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-2x2m-r343-wq32
@@ -10577,6 +10616,19 @@
   ghsa_link: >-
     https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-3m9m-888v-4275
   notes: Anthropic finding ANT-2026-U4HB42VM, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3w86-2w25-m799
+  date: '2026-12-04'
+  vendor: rust
+  product: wasmtime
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-3w86-2w25-m799
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-3wq2-9wh7-q55f
@@ -10699,6 +10751,32 @@
   notes: Anthropic finding ANT-2026-6NRX0QKY, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-52vg-7v39-w5jm
+  date: '2026-12-04'
+  vendor: rust
+  product: wasmtime
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-52vg-7v39-w5jm
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5465-gf7f-ghgp
+  date: '2026-12-04'
+  vendor: rust
+  product: wasmtime
+  cvss: 3.3
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-5465-gf7f-ghgp
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-54j3-mrh5-8564
   date: '2026-12-04'
   vendor: pip
@@ -10779,6 +10857,45 @@
   cve_link: null
   ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-65pg-wjv4-hcg8
   notes: Anthropic finding ANT-2026-2Z391DQM, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-68w3-gjjh-vrrc
+  date: '2026-12-04'
+  vendor: rust
+  product: wasmtime
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-68w3-gjjh-vrrc
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6f38-8qp3-g7gf
+  date: '2026-12-04'
+  vendor: rust
+  product: wasmtime
+  cvss: 3.7
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-6f38-8qp3-g7gf
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6gh3-x826-qmwh
+  date: '2026-12-04'
+  vendor: rust
+  product: wasmtime
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-6gh3-x826-qmwh
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-6j85-qw7c-jx5m
@@ -11031,6 +11148,19 @@
   notes: Anthropic finding ANT-2026-O7RJF9JH, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-fc7q-w4mv-833p
+  date: '2026-12-04'
+  vendor: rust
+  product: wasmtime
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-fc7q-w4mv-833p
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-fmx6-3569-fxwp
   date: '2026-12-04'
   vendor: libffi
@@ -11079,6 +11209,19 @@
   notes: Anthropic finding ANT-2026-X1EL3M3F, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-gwgc-gc57-mv5f
+  date: '2026-12-04'
+  vendor: rust
+  product: wasmtime-wasi-http
+  cvss: 3.7
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-gwgc-gc57-mv5f
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-h6m9-v87c-hv9x
   date: '2026-12-04'
   vendor: libffi
@@ -11101,6 +11244,19 @@
   cve_link: null
   ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-h8mr-643h-pxv2
   notes: Anthropic finding ANT-2026-A9KLCS64, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hp5q-cm98-8mcj
+  date: '2026-12-04'
+  vendor: rust
+  product: wasmtime-wasi-http
+  cvss: 3.7
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-hp5q-cm98-8mcj
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-j448-7jm3-3646
@@ -11163,6 +11319,19 @@
   notes: Anthropic finding ANT-2026-GFWCNR8S, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-jhrw-5vg6-wjrr
+  date: '2026-12-04'
+  vendor: rust
+  product: wasmtime-wasi-http
+  cvss: 5.3
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-jhrw-5vg6-wjrr
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-jjr5-g9h2-6rg9
   date: '2026-12-04'
   vendor: libffi
@@ -11197,6 +11366,19 @@
   cve_link: null
   ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-jv63-53jg-w9c4
   notes: Anthropic finding ANT-2026-0TXSCE9C, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-m52w-cccm-qw7c
+  date: '2026-12-04'
+  vendor: rust
+  product: wasmtime
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-m52w-cccm-qw7c
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-m77m-mfq6-4q44
@@ -11360,6 +11542,19 @@
   cve_link: null
   ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-phv8-5583-cpm7
   notes: Anthropic finding ANT-2026-XNM4Z2FZ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pv4f-cfmc-gph7
+  date: '2026-12-04'
+  vendor: rust
+  product: wasmtime
+  cvss: 7.5
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-pv4f-cfmc-gph7
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-q9m4-8x8q-7j2h
@@ -11568,6 +11763,19 @@
   notes: Anthropic finding ANT-2026-Y654Y66F, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-w2v8-7333-jx5p
+  date: '2026-12-04'
+  vendor: rust
+  product: wasmtime-wasi-http
+  cvss: 5.3
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-w2v8-7333-jx5p
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-w3jj-j4c7-fxhj
   date: '2026-12-04'
   vendor: pip
@@ -11596,6 +11804,19 @@
   cve_link: null
   ghsa_link: https://github.com/jupyterlab/jupyterlab/security/advisories/GHSA-wjrj-337v-c7f7
   notes: Anthropic finding ANT-2026-DILIGPSF, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-ww46-ggg6-p7m4
+  date: '2026-12-04'
+  vendor: rust
+  product: wasmtime
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-ww46-ggg6-p7m4
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-x484-2v5q-wpf4
