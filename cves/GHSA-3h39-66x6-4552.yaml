@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-3h39-66x6-4552
+date: '2026-12-14'
+vendor: pip
+product: tox
+cvss: 6.3
+credit: >-
+  Anthropic's OSS Scanner, `ANT-2026-ADV0K6E9` (first sent as `ANT-2026-T17665XI`). | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-3h39-66x6-4552
+notes: >-
+  Anthropic finding ANT-2026-ADV0K6E9, ANT-2026-T17665XI, seen in the repository advisory
+auto_discovered: true
