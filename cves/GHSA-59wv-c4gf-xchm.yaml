@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-59wv-c4gf-xchm
+date: '2026-12-03'
+vendor: freerdp
+product: FreeRDP (libfreerdp3)
+cvss: null
+credit: Anthropic OSS Scanner | @inanna-malick (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-59wv-c4gf-xchm
+notes: Anthropic finding ANT-2026-DQDSZE9M, seen in the repository advisory
+auto_discovered: true

@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-vfcc-qgxx-x8mh
+date: '2026-12-19'
+vendor: freerdp
+product: freerdp
+cvss: 7.5
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-vfcc-qgxx-x8mh
+notes: >-
+  Anthropic finding ANT-2026-15V34ZAP, ANT-2026-B56B73UU, seen in the repository advisory
+auto_discovered: true

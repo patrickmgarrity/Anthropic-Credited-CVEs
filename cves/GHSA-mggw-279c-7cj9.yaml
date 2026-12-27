@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-mggw-279c-7cj9
+date: '2026-12-19'
+vendor: freerdp
+product: freerdp
+cvss: 8.2
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-mggw-279c-7cj9
+notes: Anthropic finding ANT-2026-YLJOHZVG, seen in the repository advisory
+auto_discovered: true

@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-6vjv-4hm3-6698
+date: '2026-09-28'
+vendor: c
+product: FreeRDP
+cvss: null
+credit: found by Anthropic | @DavidKorczynski (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-6vjv-4hm3-6698
+notes: Anthropic finding ANT-2026-EJ1Z5MY5, seen in the repository advisory
+auto_discovered: true

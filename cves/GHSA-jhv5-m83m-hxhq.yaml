@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-jhv5-m83m-hxhq
+date: '2026-09-28'
+vendor: c
+product: FreeRDP
+cvss: null
+credit: >-
+  Found by Anthropic using Claude to study the security of open-source software, validated manually by
+  Ada Logics. Disclosed under Anthropic's coordinated vulnerability disclosure policy (https://www.anthropic.com/coordinated-vulnerability-disclosure,
+  90 days). Please credit Claude and Ada Logics in a | @DavidKorczynski (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-jhv5-m83m-hxhq
+notes: Anthropic finding ANT-2026-GP8MQ9VN, seen in the repository advisory
+auto_discovered: true

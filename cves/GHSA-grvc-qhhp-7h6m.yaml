@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-grvc-qhhp-7h6m
+date: '2026-09-28'
+vendor: c
+product: FreeRDP
+cvss: null
+credit: >-
+  Found by Anthropic using Claude to study the security of open-source software, validated manually by
+  Ada Logics. Please credit Claude and Ada Logics in any advisory. | @DavidKorczynski (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-grvc-qhhp-7h6m
+notes: Anthropic finding ANT-2026-0H3M36C1, seen in the repository advisory
+auto_discovered: true
