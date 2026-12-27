@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-84xx-cv82-jqv8
+date: '2026-10-27'
+vendor: kohler
+product: HotCRP
+cvss: 5.3
+credit: Thanks to Milad Nasr at Anthropic for reporting these issues.
+status: published
+cve_link: null
+ghsa_link: https://github.com/kohler/hotcrp/security/advisories/GHSA-84xx-cv82-jqv8
+notes: null
+auto_discovered: true

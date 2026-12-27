@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-8hpm-q65w-xpfv
+date: '2026-10-27'
+vendor: kohler
+product: HotCRP
+cvss: 9.1
+credit: >-
+  Found via Anthropic OSS Program. Thanks to Milad Nasr. The third issue was also concurrently reported
+  by user @smaeljaish771 on GitHub. | @smaeljaish771 (finder)
+status: published
+cve_link: null
+ghsa_link: https://github.com/kohler/hotcrp/security/advisories/GHSA-8hpm-q65w-xpfv
+notes: null
+auto_discovered: true
