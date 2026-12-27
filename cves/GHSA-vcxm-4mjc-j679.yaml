@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-vcxm-4mjc-j679
+date: '2026-12-21'
+vendor: corazawaf
+product: coraza
+cvss: 5.8
+credit: Found with the Anthropic OSS Scanner (Claude). | @fzipi (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-vcxm-4mjc-j679
+notes: null
+auto_discovered: true

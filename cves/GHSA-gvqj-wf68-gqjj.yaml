@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-gvqj-wf68-gqjj
+date: '2026-12-16'
+vendor: corazawaf
+product: coraza
+cvss: 5.8
+credit: >-
+  Found with the Anthropic OSS Scanner (Claude). | @WalTeR-RE (reporter) | @mamgad (reporter) | @aelmosalamy
+  (reporter) | @shehab910 (remediation_developer) | @RanaEzzat (remediation_developer)
+status: published
+cve_link: null
+ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-gvqj-wf68-gqjj
+notes: null
+auto_discovered: true

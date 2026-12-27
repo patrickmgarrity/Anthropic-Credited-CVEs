@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-vf74-3w22-p5v9
+date: '2026-12-21'
+vendor: corazawaf
+product: coraza
+cvss: 5.3
+credit: OSS Scanner | @fzipi (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-vf74-3w22-p5v9
+notes: null
+auto_discovered: true

@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-27h8-q3p9-wx4g
+date: '2026-12-16'
+vendor: corazawaf
+product: coraza
+cvss: 5.8
+credit: Found with the Anthropic OSS Scanner (Claude).
+status: published
+cve_link: null
+ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-27h8-q3p9-wx4g
+notes: null
+auto_discovered: true

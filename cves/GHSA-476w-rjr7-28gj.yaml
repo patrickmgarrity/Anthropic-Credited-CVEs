@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-476w-rjr7-28gj
+date: '2026-12-16'
+vendor: corazawaf
+product: coraza
+cvss: 5.8
+credit: Found with the Anthropic OSS Scanner (Claude).
+status: published
+cve_link: null
+ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-476w-rjr7-28gj
+notes: null
+auto_discovered: true

@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-h6jr-ffqg-x3gx
+date: '2026-12-16'
+vendor: corazawaf
+product: coraza
+cvss: 7.5
+credit: Found with the Anthropic OSS Scanner (Claude).
+status: published
+cve_link: null
+ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-h6jr-ffqg-x3gx
+notes: null
+auto_discovered: true

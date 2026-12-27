@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-4346-9327-m44c
+date: '2026-12-16'
+vendor: corazawaf
+product: coraza
+cvss: 4.0
+credit: Found with the Anthropic OSS Scanner (Claude).
+status: published
+cve_link: null
+ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-4346-9327-m44c
+notes: null
+auto_discovered: true
