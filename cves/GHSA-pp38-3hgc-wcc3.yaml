@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-pp38-3hgc-wcc3
+date: '2026-12-10'
+vendor: rust
+product: zebrad
+cvss: 5.3
+credit: >-
+  OSS scanner | Reported by the OSS scanner (@oss-scanner), finding ANT-2026-474VNJX6, with measurements
+  and a proposed fix. | @oss-scanner (reporter) | @conradoplg (remediation_reviewer) | @mpguerra (coordinator)
+status: published
+cve_link: null
+ghsa_link: https://github.com/ZcashFoundation/zebra/security/advisories/GHSA-pp38-3hgc-wcc3
+notes: Anthropic finding ANT-2026-474VNJX6, seen in the repository advisory
+auto_discovered: true

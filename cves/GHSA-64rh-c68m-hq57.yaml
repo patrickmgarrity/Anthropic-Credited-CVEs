@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-64rh-c68m-hq57
+date: '2026-12-10'
+vendor: rust
+product: zebrad
+cvss: 7.5
+credit: >-
+  OSS scanner | Reported by the OSS scanner (@oss-scanner), finding ANT-2026-3ONHQZSA, with a reproducer.
+  | @oss-scanner (reporter) | @mpguerra (coordinator) | @conradoplg (remediation_reviewer)
+status: published
+cve_link: null
+ghsa_link: https://github.com/ZcashFoundation/zebra/security/advisories/GHSA-64rh-c68m-hq57
+notes: Anthropic finding ANT-2026-3ONHQZSA, seen in the repository advisory
+auto_discovered: true

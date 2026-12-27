@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-6v36-c42v-v98p
+date: '2026-10-22'
+vendor: rust
+product: zebrad
+cvss: 5.9
+credit: >-
+  Reported by [@SphereDonout](https://github.com/SphereDonout), and independently by [@professorsolderin](https://github.com/professorsolderin).
+  | @SphereDonout (reporter) | @conradoplg (remediation_developer) | @mpguerra (coordinator)
+status: published
+cve_link: null
+ghsa_link: https://github.com/ZcashFoundation/zebra/security/advisories/GHSA-6v36-c42v-v98p
+notes: null
+auto_discovered: true
