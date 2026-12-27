@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-68rj-86jm-2jwh
+date: '2026-11-04'
+vendor: '@nestjs'
+product: graphql
+cvss: 5.9
+credit: Reported by Anthropic's open-source security scanner.
+status: published
+cve_link: null
+ghsa_link: https://github.com/nestjs/graphql/security/advisories/GHSA-68rj-86jm-2jwh
+notes: null
+auto_discovered: true
