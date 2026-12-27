@@ -1752,6 +1752,19 @@
     Anthropic finding ANT-2026-BWXGM4WI, ANT-2026-T8LB21EP, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-9f3j-c4wv-h6jg
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: ModSecurity-nginx
+  cvss: 5.3
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity-nginx/security/advisories/GHSA-9f3j-c4wv-h6jg
+  notes: Anthropic finding ANT-2026-KLDCV89L, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-9mcv-6mfg-5rh7
   date: '2026-12-21'
   vendor: owasp-modsecurity
@@ -1764,6 +1777,20 @@
     https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-9mcv-6mfg-5rh7
   notes: >-
     Anthropic finding ANT-2026-44HIOLJ1, ANT-2026-Z1CLKIG3, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9mwg-4g8r-7jrf
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: ModSecurity-nginx
+  cvss: 4.0
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-LOKZM0OU, ANT-2026-Q9XD6KVL).
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity-nginx/security/advisories/GHSA-9mwg-4g8r-7jrf
+  notes: >-
+    Anthropic finding ANT-2026-LOKZM0OU, ANT-2026-Q9XD6KVL, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-9rc3-6x6f-c8qw
@@ -4696,6 +4723,68 @@
   notes: Anthropic finding ANT-2026-3TPSPO09, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-2cgg-8639-8jr8
+  date: '2026-12-17'
+  vendor: ghcr.io
+  product: tryghost/activitypub
+  cvss: 5.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TryGhost/ActivityPub/security/advisories/GHSA-2cgg-8639-8jr8
+  notes: Anthropic finding ANT-2026-PX682ENX, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2v5m-3jww-j37r
+  date: '2026-12-17'
+  vendor: ghcr.io
+  product: tryghost/activitypub
+  cvss: 6.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TryGhost/ActivityPub/security/advisories/GHSA-2v5m-3jww-j37r
+  notes: >-
+    Anthropic finding ANT-2026-1JW7ZD1N, ANT-2026-2PFW896A, ANT-2026-KMM23ECL, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-522v-vfpq-q95v
+  date: '2026-12-17'
+  vendor: ghcr.io
+  product: tryghost/activitypub
+  cvss: 8.2
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TryGhost/ActivityPub/security/advisories/GHSA-522v-vfpq-q95v
+  notes: Anthropic finding ANT-2026-S3N59G69, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5q98-fgj3-gcm8
+  date: '2026-12-17'
+  vendor: ghcr.io
+  product: tryghost/activitypub
+  cvss: 7.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TryGhost/ActivityPub/security/advisories/GHSA-5q98-fgj3-gcm8
+  notes: Anthropic finding ANT-2026-6BVJHOKR, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6vmf-xcrf-h7v4
+  date: '2026-12-17'
+  vendor: ghcr.io
+  product: tryghost/activitypub
+  cvss: 4.3
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TryGhost/ActivityPub/security/advisories/GHSA-6vmf-xcrf-h7v4
+  notes: Anthropic finding ANT-2026-OL39N1DQ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-7f4v-2965-p478
   date: '2026-12-17'
   vendor: cpan-authors
@@ -4735,6 +4824,30 @@
   notes: Anthropic finding ANT-2026-T4I7PY6D, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-fpff-8cgc-439j
+  date: '2026-12-17'
+  vendor: ghcr.io
+  product: tryghost/activitypub
+  cvss: 5.3
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TryGhost/ActivityPub/security/advisories/GHSA-fpff-8cgc-439j
+  notes: Anthropic finding ANT-2026-VS21VQHX, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gpgf-9vx4-pxgf
+  date: '2026-12-17'
+  vendor: ghcr.io
+  product: tryghost/activitypub
+  cvss: 6.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TryGhost/ActivityPub/security/advisories/GHSA-gpgf-9vx4-pxgf
+  notes: Anthropic finding ANT-2026-VQ9H8A15, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-jwvx-h5mx-wfc8
   date: '2026-12-17'
   vendor: cpan-authors
@@ -4748,6 +4861,56 @@
   notes: Anthropic finding ANT-2026-I7O3RREL, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-mjcg-wq7p-jfc4
+  date: '2026-12-17'
+  vendor: ghcr.io
+  product: tryghost/activitypub
+  cvss: 5.9
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TryGhost/ActivityPub/security/advisories/GHSA-mjcg-wq7p-jfc4
+  notes: Anthropic finding ANT-2026-AODTP3NK, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mq49-chwr-p46j
+  date: '2026-12-17'
+  vendor: ghcr.io
+  product: tryghost/activitypub
+  cvss: 5.8
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TryGhost/ActivityPub/security/advisories/GHSA-mq49-chwr-p46j
+  notes: >-
+    Anthropic finding ANT-2026-ISTE26BI, ANT-2026-YT8X8AUK, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p6fg-rx8g-5hj2
+  date: '2026-12-17'
+  vendor: ghcr.io
+  product: tryghost/activitypub
+  cvss: 5.8
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TryGhost/ActivityPub/security/advisories/GHSA-p6fg-rx8g-5hj2
+  notes: >-
+    Anthropic finding ANT-2026-60ZV6LZ3, ANT-2026-V1QEKUOY, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-q448-p86h-qjmf
+  date: '2026-12-17'
+  vendor: ghcr.io
+  product: tryghost/activitypub
+  cvss: 7.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TryGhost/ActivityPub/security/advisories/GHSA-q448-p86h-qjmf
+  notes: Anthropic finding ANT-2026-IU0BT0MH, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-q69r-g675-m78m
   date: '2026-12-17'
   vendor: cpan-authors
@@ -4759,6 +4922,18 @@
   ghsa_link: >-
     https://github.com/cpan-authors/Template2/security/advisories/GHSA-q69r-g675-m78m
   notes: Anthropic finding ANT-2026-2SMJ1XCE, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qrvg-9793-v874
+  date: '2026-12-17'
+  vendor: ghcr.io
+  product: tryghost/activitypub
+  cvss: 8.2
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TryGhost/ActivityPub/security/advisories/GHSA-qrvg-9793-v874
+  notes: Anthropic finding ANT-2026-X186JHCK, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-whhm-pm88-c24p
@@ -6325,6 +6500,21 @@
   notes: Anthropic finding ANT-2026-GQMOVRFJ, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-278m-3w2f-cc2q
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity-nginx
+  cvss: 5.8
+  credit: >-
+    Reported by the Anthropic OSS Scanner (oss-scanner@anthropic.com). Machine-generated report; triaged
+    by the ModSecurity maintainers.
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity-nginx/security/advisories/GHSA-278m-3w2f-cc2q
+  notes: Anthropic finding ANT-2026-58LJBF9G, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-2wgm-6fw5-w2jj
   date: '2026-12-14'
   vendor: owasp-modsecurity
@@ -6336,6 +6526,21 @@
   ghsa_link: >-
     https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-2wgm-6fw5-w2jj
   notes: Anthropic finding ANT-2026-5NJDP7B4, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3456-jqw9-4gr4
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity-nginx
+  cvss: 5.8
+  credit: >-
+    Reported by the Anthropic OSS Scanner (oss-scanner@anthropic.com). Machine-generated report; triaged
+    by the ModSecurity maintainers.
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity-nginx/security/advisories/GHSA-3456-jqw9-4gr4
+  notes: Anthropic finding ANT-2026-R850QI6T, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-367x-ppw2-2mrv
@@ -6367,6 +6572,20 @@
   notes: Anthropic finding ANT-2026-V79YJ5XZ, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-3h39-66x6-4552
+  date: '2026-12-14'
+  vendor: pip
+  product: tox
+  cvss: 6.3
+  credit: >-
+    Anthropic's OSS Scanner, `ANT-2026-ADV0K6E9` (first sent as `ANT-2026-T17665XI`). | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-3h39-66x6-4552
+  notes: >-
+    Anthropic finding ANT-2026-ADV0K6E9, ANT-2026-T17665XI, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-3p8c-f4gh-qmr2
   date: '2026-12-14'
   vendor: owasp-modsecurity
@@ -6391,6 +6610,20 @@
   ghsa_link: >-
     https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-3pxc-86jm-rhmj
   notes: Anthropic finding ANT-2026-78U8JZ4N, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-468q-j9h6-8gfx
+  date: '2026-12-14'
+  vendor: pip
+  product: tox
+  cvss: 6.3
+  credit: >-
+    Anthropic's OSS Scanner, `ANT-2026-DEE3RZH5` (first sent as `ANT-2026-3YC8837B`). | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-468q-j9h6-8gfx
+  notes: >-
+    Anthropic finding ANT-2026-3YC8837B, ANT-2026-DEE3RZH5, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-4cvg-pv76-wg37
@@ -6434,6 +6667,19 @@
   notes: Anthropic finding ANT-2026-E3J5VDGP, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-4p43-6vgc-x9j9
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity-nginx
+  cvss: 5.8
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity-nginx/security/advisories/GHSA-4p43-6vgc-x9j9
+  notes: Anthropic finding ANT-2026-L233HLAM, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-4qx9-mgjw-vxq3
   date: '2026-12-14'
   vendor: pip
@@ -6474,6 +6720,21 @@
     https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-577v-7m83-pq35
   notes: >-
     Anthropic finding ANT-2026-14CHKMQY, ANT-2026-LWJP8RTQ, ANT-2026-TNNGK1HY, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5fq2-9hwx-9v3r
+  date: '2026-12-14'
+  vendor: pip
+  product: tox
+  cvss: 2.6
+  credit: >-
+    Anthropic's OSS Scanner, `ANT-2026-6Y3S72N1` and `ANT-2026-8XYOQM56` (related to `ANT-2026-RBHNAX74`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-5fq2-9hwx-9v3r
+  notes: >-
+    Anthropic finding ANT-2026-6Y3S72N1, ANT-2026-8XYOQM56, ANT-2026-RBHNAX74, seen in the repository
     advisory
   auto_discovered: true
 - cve: null
@@ -6531,6 +6792,34 @@
   notes: Anthropic finding ANT-2026-AQD4X78B, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-72qf-5vr9-3pqc
+  date: '2026-12-14'
+  vendor: pip
+  product: tox
+  cvss: 3.1
+  credit: Anthropic's OSS Scanner, `ANT-2026-AC9IBIW1` (related to `ANT-2026-BY55A26Z`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-72qf-5vr9-3pqc
+  notes: >-
+    Anthropic finding ANT-2026-AC9IBIW1, ANT-2026-BY55A26Z, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7748-q8qp-wp28
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity-nginx
+  cvss: 7.5
+  credit: >-
+    Reported by the Anthropic OSS Scanner (oss-scanner@anthropic.com). Machine-generated report; triaged
+    by the ModSecurity maintainers.
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity-nginx/security/advisories/GHSA-7748-q8qp-wp28
+  notes: Anthropic finding ANT-2026-3TN1FV26, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-777j-f5p7-gmcr
   date: '2026-12-14'
   vendor: pip
@@ -6557,6 +6846,21 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-FHQ4UO6Y, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/995
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7hhv-x783-78j8
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity-nginx
+  cvss: 6.5
+  credit: >-
+    Reported by the Anthropic OSS Scanner (oss-scanner@anthropic.com). Machine-generated report; triaged
+    by the ModSecurity maintainers.
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity-nginx/security/advisories/GHSA-7hhv-x783-78j8
+  notes: Anthropic finding ANT-2026-GPY5IKNL, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-7vh9-8384-6jwq
@@ -6774,6 +7078,21 @@
   notes: Anthropic finding ANT-2026-FXEEIJBB, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-h468-rphv-32xj
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity-nginx
+  cvss: 5.9
+  credit: >-
+    Reported by the Anthropic OSS Scanner (oss-scanner@anthropic.com). Machine-generated report; triaged
+    by the ModSecurity maintainers. | @fzipi (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity-nginx/security/advisories/GHSA-h468-rphv-32xj
+  notes: Anthropic finding ANT-2026-OBP6UYOQ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-hhp7-5f32-7h29
   date: '2026-12-14'
   vendor: owasp-modsecurity
@@ -6939,6 +7258,21 @@
   ghsa_link: >-
     https://github.com/SELinuxProject/selinux/security/advisories/GHSA-jhc3-3926-mg98
   notes: Anthropic finding ANT-2026-U5WOFLW7, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jqxg-36p5-9cm3
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity-nginx
+  cvss: 4.8
+  credit: >-
+    Reported by the Anthropic OSS Scanner (oss-scanner@anthropic.com). Machine-generated report; triaged
+    by the ModSecurity maintainers.
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity-nginx/security/advisories/GHSA-jqxg-36p5-9cm3
+  notes: Anthropic finding ANT-2026-RM5OZJCR, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-jwhj-jp4f-rq9j
@@ -7116,6 +7450,21 @@
     Anthropic finding ANT-2026-KVKLN4FI, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/996
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-qhmw-95pf-vvf2
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity-nginx
+  cvss: 5.9
+  credit: >-
+    Reported by the Anthropic OSS Scanner (oss-scanner@anthropic.com). Machine-generated report; triaged
+    by the ModSecurity maintainers.
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity-nginx/security/advisories/GHSA-qhmw-95pf-vvf2
+  notes: Anthropic finding ANT-2026-CC2JGSRZ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-qj4c-fqw9-v2fj
   date: '2026-12-14'
   vendor: owasp-modsecurity
@@ -7127,6 +7476,20 @@
   ghsa_link: >-
     https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-qj4c-fqw9-v2fj
   notes: Anthropic finding ANT-2026-4QMJTKUJ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qvxc-rm6v-gxqq
+  date: '2026-12-14'
+  vendor: pip
+  product: tox
+  cvss: 6.3
+  credit: >-
+    Anthropic's OSS Scanner, `ANT-2026-T4JB72Q6` (related: `ANT-2026-92T0HSW8`). | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-qvxc-rm6v-gxqq
+  notes: >-
+    Anthropic finding ANT-2026-92T0HSW8, ANT-2026-T4JB72Q6, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-r26m-gvq5-52fc
@@ -7141,6 +7504,21 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-QQPLMG5T, seen on GitHub: https://github.com/tox-dev/tox/pull/4739
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r356-2ww2-r69w
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity-nginx
+  cvss: 5.9
+  credit: >-
+    Reported by the Anthropic OSS Scanner (oss-scanner@anthropic.com). Machine-generated report; triaged
+    by the ModSecurity maintainers.
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity-nginx/security/advisories/GHSA-r356-2ww2-r69w
+  notes: Anthropic finding ANT-2026-M6V5HSVJ, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-r6xf-mg9q-wm97
@@ -7276,6 +7654,19 @@
   ghsa_link: >-
     https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-w9w4-g8f2-6x2w
   notes: Anthropic finding ANT-2026-DX5X0HJB, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x7j5-xv47-cxxw
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity-nginx
+  cvss: 4.0
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity-nginx/security/advisories/GHSA-x7j5-xv47-cxxw
+  notes: Anthropic finding ANT-2026-F5TH7TYT, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-xch6-xj2j-j6cg
@@ -7707,6 +8098,18 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-4r56-833v-jcr6
+  date: '2026-12-08'
+  vendor: ghcr.io
+  product: tryghost/activitypub
+  cvss: 7.0
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TryGhost/ActivityPub/security/advisories/GHSA-4r56-833v-jcr6
+  notes: Anthropic finding ANT-2026-0YPQS0PX, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-5fh2-98ff-q6h4
   date: '2026-12-08'
   vendor: maven
@@ -7779,6 +8182,30 @@
   cve_link: null
   ghsa_link: https://github.com/ArcadeData/arcadedb/security/advisories/GHSA-jqjg-5x88-g57r
   notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jx5j-hhj9-8h6q
+  date: '2026-12-08'
+  vendor: ghcr.io
+  product: tryghost/activitypub
+  cvss: 8.2
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TryGhost/ActivityPub/security/advisories/GHSA-jx5j-hhj9-8h6q
+  notes: Anthropic finding ANT-2026-MTDSM805, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pjj8-jcw2-hxj2
+  date: '2026-12-08'
+  vendor: ghcr.io
+  product: tryghost/activitypub
+  cvss: 5.0
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/TryGhost/ActivityPub/security/advisories/GHSA-pjj8-jcw2-hxj2
+  notes: Anthropic finding ANT-2026-OJ3DHQIR, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-rh68-xw7c-42pm
@@ -8586,6 +9013,20 @@
   cve_link: null
   ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-q7gg-3cvh-gqj2
   notes: Anthropic finding ANT-2026-MEF17B92, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qcpv-rmvf-89r5
+  date: '2026-12-07'
+  vendor: pip
+  product: jupyterlab
+  cvss: null
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-IHICRIUI. | @MUFFANUJ (remediation_developer)
+    | @krassowski (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupyterlab/jupyterlab/security/advisories/GHSA-qcpv-rmvf-89r5
+  notes: Anthropic finding ANT-2026-IHICRIUI, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-r8qx-6fp3-32j5
@@ -9492,6 +9933,21 @@
   notes: Anthropic finding ANT-2026-7VPXMJQI, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-2v7v-5fcf-3c6m
+  date: '2026-12-04'
+  vendor: pip
+  product: jupyterlab
+  cvss: null
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-23WR1PY3. | @Darshan808 (remediation_developer)
+    | @krassowski (coordinator)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupyterlab/jupyterlab/security/advisories/GHSA-2v7v-5fcf-3c6m
+  notes: >-
+    Anthropic finding ANT-2026-23WR1PY3, ANT-2026-BN798KLI, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-2x2m-r343-wq32
   date: '2026-12-04'
   vendor: libffi
@@ -9562,6 +10018,22 @@
   cve_link: null
   ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-3c69-f74q-6j4w
   notes: Anthropic finding ANT-2026-PUVI5J6N, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3hvx-gjq6-v8qw
+  date: '2026-12-04'
+  vendor: pip
+  product: jupyterlab
+  cvss: null
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-YW6GXQ16. Also reported by @rexpository
+    | @rexpository (reporter) | @Carreau (coordinator) | @Darshan808 (remediation_developer) | @krassowski
+    (remediation_reviewer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupyterlab/jupyterlab/security/advisories/GHSA-3hvx-gjq6-v8qw
+  notes: >-
+    Anthropic finding ANT-2026-BN798KLI, ANT-2026-YW6GXQ16, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-3m9m-888v-4275
@@ -9697,6 +10169,21 @@
   notes: Anthropic finding ANT-2026-6NRX0QKY, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-54j3-mrh5-8564
+  date: '2026-12-04'
+  vendor: pip
+  product: jupyterlab
+  cvss: null
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-WWJSJXYK. Also reported by @SounLabs
+    and @gladeaster482 | @Darshan808 (remediation_developer) | @krassowski (remediation_reviewer) | @SounLabs
+    (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupyterlab/jupyterlab/security/advisories/GHSA-54j3-mrh5-8564
+  notes: Anthropic finding ANT-2026-WWJSJXYK, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-5q3x-q3j3-crqq
   date: '2026-12-04'
   vendor: libffi
@@ -9707,6 +10194,37 @@
   cve_link: null
   ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-5q3x-q3j3-crqq
   notes: Anthropic finding ANT-2026-SZPK0SXY, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5ww6-jv8j-qg83
+  date: '2026-12-04'
+  vendor: pip
+  product: jupyterlab
+  cvss: null
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-BN798KLI. Also reported by @manus-pi,
+    @glenaster and @rexpository. | @manus-pi (reporter) | @Darshan808 (remediation_developer) | @krassowski
+    (remediation_developer) | @glenaster (reporter) | @rexpository (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupyterlab/jupyterlab/security/advisories/GHSA-5ww6-jv8j-qg83
+  notes: >-
+    Anthropic finding ANT-2026-23WR1PY3, ANT-2026-BN798KLI, ANT-2026-YW6GXQ16, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-629w-8cx8-mwcf
+  date: '2026-12-04'
+  vendor: pip
+  product: jupyterlab
+  cvss: null
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-70UXKX5E. | @Darshan808 (remediation_developer)
+    | @krassowski (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupyterlab/jupyterlab/security/advisories/GHSA-629w-8cx8-mwcf
+  notes: Anthropic finding ANT-2026-70UXKX5E, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-658h-m3hx-82cw
@@ -9793,6 +10311,21 @@
   notes: Anthropic finding ANT-2026-GUZWMK0Y, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-7f3q-4xm7-hwc8
+  date: '2026-12-04'
+  vendor: pip
+  product: jupyterlab
+  cvss: null
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-741UBCWX. Also reported by @rexpository,
+    @grainaxiom684 and @maxtli | @rexpository (reporter) | @Darshan808 (remediation_developer) | @krassowski
+    (remediation_developer) | @MUFFANUJ (remediation_reviewer) | @maxtli (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupyterlab/jupyterlab/security/advisories/GHSA-7f3q-4xm7-hwc8
+  notes: Anthropic finding ANT-2026-741UBCWX, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-7h77-7p98-xvjp
   date: '2026-12-04'
   vendor: libffi
@@ -9815,6 +10348,20 @@
   cve_link: null
   ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-7j9f-98wq-3q69
   notes: Anthropic finding ANT-2026-P6TJAUY5, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7mxp-rxgc-hxp8
+  date: '2026-12-04'
+  vendor: pip
+  product: jupyterlab
+  cvss: null
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-IEJK984A. | @krassowski (remediation_developer)
+    | @MUFFANUJ (remediation_reviewer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupyterlab/jupyterlab/security/advisories/GHSA-7mxp-rxgc-hxp8
+  notes: Anthropic finding ANT-2026-IEJK984A, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-7pm3-9p5h-6jx2
@@ -9925,6 +10472,21 @@
   cve_link: null
   ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-crmr-jj5p-g9m9
   notes: Anthropic finding ANT-2026-455D3EW3, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-f74x-hgwm-2849
+  date: '2026-12-04'
+  vendor: pip
+  product: jupyterlab
+  cvss: null
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-OSZQH6D4. | @Darshan808 (remediation_reviewer)
+    | @krassowski (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupyterlab/jupyterlab/security/advisories/GHSA-f74x-hgwm-2849
+  notes: >-
+    Anthropic finding ANT-2026-7WI11XU6, ANT-2026-OSZQH6D4, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-fc52-fqjv-qgxf
@@ -10167,6 +10729,35 @@
   notes: Anthropic finding ANT-2026-UC5HAY37, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-mrp8-89fh-4g5j
+  date: '2026-12-04'
+  vendor: pip
+  product: jupyterlab
+  cvss: null
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-YW6GXQ16. Also reported by @rexpository
+    | @rexpository (reporter) | @Darshan808 (remediation_developer) | @krassowski (remediation_reviewer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupyterlab/jupyterlab/security/advisories/GHSA-mrp8-89fh-4g5j
+  notes: >-
+    Anthropic finding ANT-2026-BN798KLI, ANT-2026-YW6GXQ16, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mv93-4788-vq8f
+  date: '2026-12-04'
+  vendor: pip
+  product: jupyterlab
+  cvss: null
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-A0T87SO8. Also reported by @rexpository
+    | @Darshan808 (remediation_developer) | @krassowski (remediation_reviewer) | @rexpository (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupyterlab/jupyterlab/security/advisories/GHSA-mv93-4788-vq8f
+  notes: Anthropic finding ANT-2026-A0T87SO8, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-p254-mv9f-8qjr
   date: '2026-12-04'
   vendor: web-token
@@ -10251,6 +10842,20 @@
   cve_link: null
   ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-q9m4-8x8q-7j2h
   notes: Anthropic finding ANT-2026-M3G2ZG7K, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qm7h-2957-7cc3
+  date: '2026-12-04'
+  vendor: pip
+  product: jupyterlab
+  cvss: null
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-7WI11XU6. | @Darshan808 (remediation_developer)
+    | @krassowski (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupyterlab/jupyterlab/security/advisories/GHSA-qm7h-2957-7cc3
+  notes: Anthropic finding ANT-2026-7WI11XU6, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-qmvf-hpvp-9c7m
@@ -10433,6 +11038,36 @@
   notes: Anthropic finding ANT-2026-Y654Y66F, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-w3jj-j4c7-fxhj
+  date: '2026-12-04'
+  vendor: pip
+  product: jupyterlab
+  cvss: null
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-N913JUF0. Also reported by @adityasunny06help-coder
+    and @rexpository | @adityasunny06help-coder (reporter) | @Darshan808 (remediation_developer) | @krassowski
+    (remediation_developer) | @rexpository (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupyterlab/jupyterlab/security/advisories/GHSA-w3jj-j4c7-fxhj
+  notes: >-
+    Anthropic finding ANT-2026-741UBCWX, ANT-2026-N913JUF0, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wjrj-337v-c7f7
+  date: '2026-12-04'
+  vendor: pip
+  product: jupyterlab
+  cvss: null
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-DILIGPSF. | @Darshan808 (remediation_developer)
+    | @krassowski (remediation_reviewer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupyterlab/jupyterlab/security/advisories/GHSA-wjrj-337v-c7f7
+  notes: Anthropic finding ANT-2026-DILIGPSF, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-x484-2v5q-wpf4
   date: '2026-12-04'
   vendor: libffi
@@ -10443,6 +11078,21 @@
   cve_link: null
   ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-x484-2v5q-wpf4
   notes: Anthropic finding ANT-2026-2IGP68TG, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x6gv-jwhv-j8w6
+  date: '2026-12-04'
+  vendor: pip
+  product: jupyterlab
+  cvss: null
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-RCTTI4DN. Also reported by @NotACop38
+    and @glacieraxiom. | @NotACop38 (finder) | @Darshan808 (remediation_developer) | @krassowski (remediation_developer)
+    | @MUFFANUJ (remediation_reviewer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupyterlab/jupyterlab/security/advisories/GHSA-x6gv-jwhv-j8w6
+  notes: Anthropic finding ANT-2026-RCTTI4DN, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-x75f-6hch-vwvj
@@ -11377,6 +12027,19 @@
     Anthropic finding ANT-2026-OO3BHH9E, seen on GitHub: https://github.com/tox-dev/tox/pull/4498
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-8c6w-xxj9-xw7v
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 3.6
+  credit: >-
+    Anthropic OSS Scanner (`oss-scanner`), ANT-2026-IH7V3KKD. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-8c6w-xxj9-xw7v
+  notes: Anthropic finding ANT-2026-IH7V3KKD, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-8g3g-cp8x-2xf2
   date: '2026-12-01'
   vendor: pip
@@ -11473,6 +12136,18 @@
     Anthropic finding ANT-2026-G3QS96QS, seen on GitHub: https://github.com/tox-dev/tox/pull/4500
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-cg5x-g2vr-5pqm
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 2.2
+  credit: oss-scanner | `oss-scanner`, ANT-2026-A4MD33UL. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-cg5x-g2vr-5pqm
+  notes: Anthropic finding ANT-2026-A4MD33UL, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-f6hw-x3v5-3pqr
   date: '2026-12-01'
   vendor: pip
@@ -11552,6 +12227,19 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-CO80BGUP, seen on GitHub: https://github.com/tox-dev/tox/pull/4494
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-h3hp-7hf3-v24x
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 6.5
+  credit: >-
+    Anthropic OSS Scanner (`oss-scanner`), ANT-2026-OMBFXFAY. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-h3hp-7hf3-v24x
+  notes: Anthropic finding ANT-2026-OMBFXFAY, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-hq5q-qhh5-xrhm
@@ -11730,6 +12418,19 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-1HUVEFTO, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/923
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-q3rp-hcjj-58cf
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 6.8
+  credit: >-
+    oss-scanner | Reported by `oss-scanner`, identifier ANT-2026-04RXU3DO. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-q3rp-hcjj-58cf
+  notes: Anthropic finding ANT-2026-04RXU3DO, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-qf3j-8vgg-2rrg
@@ -11926,6 +12627,19 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-Z0S0IVVE, seen on GitHub: https://github.com/tox-dev/tox/pull/4512
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x6h3-7262-cprp
+  date: '2026-12-01'
+  vendor: pip
+  product: tox
+  cvss: 5.0
+  credit: >-
+    oss-scanner | Reported by oss-scanner as `ANT-2026-JZD5DTKF`. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-x6h3-7262-cprp
+  notes: Anthropic finding ANT-2026-JZD5DTKF, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-xxc6-7758-898f
@@ -19094,6 +19808,18 @@
     Anthropic finding ANT-2026-XJHQS1ML, seen on GitHub: https://github.com/tox-dev/tox/pull/4272
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-5chh-823h-rvqx
+  date: '2026-10-31'
+  vendor: pip
+  product: tox
+  cvss: null
+  credit: Anthropic OSS Scanner, ANT-2026-DG5LSTFN.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-5chh-823h-rvqx
+  notes: Anthropic finding ANT-2026-DG5LSTFN, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-5jgm-g6gm-3vmh
   date: '2026-10-31'
   vendor: pip
@@ -19204,6 +19930,18 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-BTGRA21M, seen on GitHub: https://github.com/tox-dev/tox/pull/4281
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-cjxv-534p-mvj6
+  date: '2026-10-31'
+  vendor: pip
+  product: tox
+  cvss: null
+  credit: Anthropic OSS Scanner, ANT-2026-SGVTF7DO.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-cjxv-534p-mvj6
+  notes: Anthropic finding ANT-2026-SGVTF7DO, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-fc4w-j364-mrcg
