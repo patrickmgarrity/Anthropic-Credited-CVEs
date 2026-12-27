@@ -231,6 +231,25 @@ def advisory_matches(advisory: dict, keywords: list[str],
 
 # ---------- Entry construction ----------
 
+def ghsa_cvss(advisory: dict) -> float | None:
+    """CVSS base score of a GHSA (global or repository advisory), preferring
+    v4.0 then v3.x -- the same order as the CVE/NVD paths in scan_cves.py.
+
+    The legacy top-level `cvss` field only ever holds v3, so advisories scored
+    in v4 alone (common for repository advisories) looked unscored. A score
+    counts only when its vector is set: GitHub reports unset versions as
+    {"score": null or 0.0, "vector_string": null}."""
+    sev = advisory.get("cvss_severities") or {}
+    for metric in (sev.get("cvss_v4"), sev.get("cvss_v3"), advisory.get("cvss")):
+        metric = metric or {}
+        if metric.get("vector_string") and metric.get("score") is not None:
+            try:
+                return float(metric["score"])
+            except (TypeError, ValueError):
+                continue
+    return None
+
+
 def extract_ghsa_summary(advisory: dict) -> dict:
     """Build a cves.yaml-compatible entry from a GHSA advisory."""
     ghsa_id = advisory.get("ghsa_id", "UNKNOWN")
@@ -241,15 +260,7 @@ def extract_ghsa_summary(advisory: dict) -> dict:
     published_at = advisory.get("published_at") or ""
     date_only = earliest(published_at, cve_published(cve_id))
 
-    # CVSS: prefer the structured score; fall back to severity tier mapping
-    cvss = None
-    cvss_field = advisory.get("cvss") or {}
-    score = cvss_field.get("score")
-    if score is not None:
-        try:
-            cvss = float(score)
-        except (TypeError, ValueError):
-            pass
+    cvss = ghsa_cvss(advisory)
 
     vulns = advisory.get("vulnerabilities") or []
     pkg = (vulns[0].get("package") or {}) if vulns else {}

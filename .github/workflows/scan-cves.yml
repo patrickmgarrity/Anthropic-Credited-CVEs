@@ -128,7 +128,10 @@ jobs:
             echo "No KEV marker changes."
           fi
 
-      - name: Backfill missing CVSS from NVD
+      - name: Backfill missing CVSS from GHSA / NVD
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}      # GHSA lookups (1000/hr vs 60/hr anonymous)
+          SEARCH_TOKEN: ${{ secrets.ANT_SEARCH_TOKEN }}  # read other repos' advisories
         run: python .github/scripts/backfill_cvss.py
 
       - name: Commit CVSS backfill (if any)

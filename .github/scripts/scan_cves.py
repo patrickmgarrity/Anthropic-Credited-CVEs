@@ -218,17 +218,19 @@ def extract_summary(record: dict) -> dict:
     vendor = affected_list[0].get("vendor") if affected_list else None
     product = affected_list[0].get("product") if affected_list else None
 
-    # Try to find a CVSS v3.x or v4 base score from metrics
+    # CVSS base score from the CNA's metrics, preferring v4.0, then v3.1, then
+    # v3.0. Versions are checked across ALL metric blocks: CNAs often put each
+    # version in its own block, and the first block may be the v3.1 one.
     cvss: float | None = None
-    for metric in cna.get("metrics") or []:
-        for key in ("cvssV4_0", "cvssV3_1", "cvssV3_0"):
+    metrics = cna.get("metrics") or []
+    for key in ("cvssV4_0", "cvssV3_1", "cvssV3_0"):
+        for metric in metrics:
             if key in metric:
                 try:
                     cvss = float(metric[key].get("baseScore"))
                 except (TypeError, ValueError):
-                    pass
-                if cvss is not None:
-                    break
+                    continue
+                break
         if cvss is not None:
             break
 
