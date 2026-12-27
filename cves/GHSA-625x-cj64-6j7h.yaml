@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-625x-cj64-6j7h
+date: '2021-04-06'
+vendor: readthedocs
+product: readthedocs.org
+cvss: null
+credit: '@alex (analyst)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/readthedocs/readthedocs.org/security/advisories/GHSA-625x-cj64-6j7h
+notes: null
+auto_discovered: true

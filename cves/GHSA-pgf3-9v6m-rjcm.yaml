@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-pgf3-9v6m-rjcm
+date: '2026-12-01'
+vendor: pip
+product: Read the Docs Business
+cvss: 5.3
+credit: discovered by Anthropic
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/readthedocs/readthedocs.org/security/advisories/GHSA-pgf3-9v6m-rjcm
+notes: Anthropic finding ANT-2026-GZWRZUD1, seen in the repository advisory
+auto_discovered: true
