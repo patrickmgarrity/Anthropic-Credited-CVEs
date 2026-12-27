@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-q89q-hqvh-9586
+date: '2026-12-05'
+vendor: pip
+product: mcp-server-git
+cvss: null
+credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-q89q-hqvh-9586
+notes: Anthropic finding ANT-2026-9SDQZH6Y, seen in the repository advisory
+auto_discovered: true

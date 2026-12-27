@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-xchx-7969-4mm4
+date: '2026-12-05'
+vendor: '@modelcontextprotocol'
+product: server-filesystem
+cvss: null
+credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-xchx-7969-4mm4
+notes: Anthropic finding ANT-2026-GKGFWTLD, seen in the repository advisory
+auto_discovered: true

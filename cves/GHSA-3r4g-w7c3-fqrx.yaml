@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-3r4g-w7c3-fqrx
+date: '2026-12-05'
+vendor: pip
+product: mcp-server-git
+cvss: null
+credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-3r4g-w7c3-fqrx
+notes: Anthropic finding ANT-2026-14KAY4VJ, seen in the repository advisory
+auto_discovered: true
