@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-529r-6pw2-2qwx
+date: '2026-12-02'
+vendor: pip
+product: Read the Docs
+cvss: 9.8
+credit: oss-scanner | @stsewd (analyst)
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/readthedocs/readthedocs.org/security/advisories/GHSA-529r-6pw2-2qwx
+notes: Anthropic finding ANT-2026-6Y52VGY9, seen in the repository advisory
+auto_discovered: true

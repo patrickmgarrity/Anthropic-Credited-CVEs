@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-jp6w-f7r5-mrjc
+date: '2026-12-02'
+vendor: python
+product: Read the Docs
+cvss: 9.8
+credit: oss-scanner | @stsewd (analyst)
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/readthedocs/readthedocs.org/security/advisories/GHSA-jp6w-f7r5-mrjc
+notes: Anthropic finding ANT-2026-QM195KJN, seen in the repository advisory
+auto_discovered: true
