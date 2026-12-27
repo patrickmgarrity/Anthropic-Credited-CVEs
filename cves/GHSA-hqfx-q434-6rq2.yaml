@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-hqfx-q434-6rq2
+date: '2026-10-27'
+vendor: kohler
+product: HotCRP
+cvss: 7.4
+credit: Thanks to Milad Nasr at Anthropic for reporting these issues.
+status: published
+cve_link: null
+ghsa_link: https://github.com/kohler/hotcrp/security/advisories/GHSA-hqfx-q434-6rq2
+notes: null
+auto_discovered: true
