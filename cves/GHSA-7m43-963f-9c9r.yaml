@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-7m43-963f-9c9r
+date: '2026-12-19'
+vendor: pip
+product: acme2certifier
+cvss: 6.5
+credit: Discovered by Anthropic
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/grindsa/acme2certifier/security/advisories/GHSA-7m43-963f-9c9r
+notes: Anthropic finding ANT-2026-TH08P81S, seen in the repository advisory
+auto_discovered: true
