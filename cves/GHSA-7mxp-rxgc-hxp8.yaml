@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-7mxp-rxgc-hxp8
+date: '2026-12-04'
+vendor: pip
+product: jupyterlab
+cvss: null
+credit: >-
+  Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-IEJK984A. | @krassowski (remediation_developer)
+  | @MUFFANUJ (remediation_reviewer)
+status: published
+cve_link: null
+ghsa_link: https://github.com/jupyterlab/jupyterlab/security/advisories/GHSA-7mxp-rxgc-hxp8
+notes: Anthropic finding ANT-2026-IEJK984A, seen in the repository advisory
+auto_discovered: true

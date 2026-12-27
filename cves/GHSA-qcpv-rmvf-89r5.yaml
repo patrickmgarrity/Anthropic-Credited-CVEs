@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-qcpv-rmvf-89r5
+date: '2026-12-07'
+vendor: pip
+product: jupyterlab
+cvss: null
+credit: >-
+  Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-IHICRIUI. | @MUFFANUJ (remediation_developer)
+  | @krassowski (remediation_developer)
+status: published
+cve_link: null
+ghsa_link: https://github.com/jupyterlab/jupyterlab/security/advisories/GHSA-qcpv-rmvf-89r5
+notes: Anthropic finding ANT-2026-IHICRIUI, seen in the repository advisory
+auto_discovered: true
