@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-v6h2-qj3f-2h6v
+date: '2026-10-30'
+vendor: go-jose
+product: go-jose
+cvss: null
+credit: Found via [oss-scanner](https://red.anthropic.com/oss-scanner/).
+status: published
+cve_link: null
+ghsa_link: https://github.com/go-jose/go-jose/security/advisories/GHSA-v6h2-qj3f-2h6v
+notes: null
+auto_discovered: true

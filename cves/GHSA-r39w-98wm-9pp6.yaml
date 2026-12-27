@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-r39w-98wm-9pp6
+date: '2026-10-30'
+vendor: go-jose
+product: go-jose
+cvss: null
+credit: Found via [oss-scanner](https://red.anthropic.com/oss-scanner/).
+status: published
+cve_link: null
+ghsa_link: https://github.com/go-jose/go-jose/security/advisories/GHSA-r39w-98wm-9pp6
+notes: null
+auto_discovered: true
