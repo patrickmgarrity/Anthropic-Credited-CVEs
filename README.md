@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 734**
 
-**GHSAs w/o CVE: 332**
+**GHSAs w/o CVE: 334**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -546,6 +546,8 @@ This project is maintained on a best effort basis.
 | [CVE-2026-119192](https://www.cve.org/CVERecord?id=CVE-2026-119192) | 2026-11-10 | npm | node-forge | 7.5 |  |  | @Brechard (remediation_developer) \| @orenyomtov (finder) |
 | [CVE-2026-119610](https://www.cve.org/CVERecord?id=CVE-2026-119610) | 2026-11-09 | Red Hat | Red Hat Enterprise Linux 10 | 8.2 |  |  | Upstream acknowledges Ada Logics (Ada Logics) and Claude (Anthropic) as the original reporters. |
 | [GHSA-7hp7-mg7x-hww4](https://github.com/web-token/jwt-framework/security/advisories/GHSA-7hp7-mg7x-hww4) | 2026-11-08 | web-token | jwt-library |  |  |  | @oss-scanner (reporter) Anthropic finding ANT-2026-GVIDATLB, seen on GitHub: https://github.com/web-token/jwt-framework/issues/774 |
+| [GHSA-4v5c-4hwq-6f6m](https://github.com/Spomky-Labs/otphp/security/advisories/GHSA-4v5c-4hwq-6f6m) | 2026-11-07 | spomky-labs | otphp | 4.3 |  |  | Reported by Anthropic's OSS Scanner (finding ANT-2026-LXJKQ7KL). Anthropic finding ANT-2026-LXJKQ7KL, seen in the repository advisory |
+| [GHSA-h38w-h2gf-6qv2](https://github.com/Spomky-Labs/otphp/security/advisories/GHSA-h38w-h2gf-6qv2) | 2026-11-07 | spomky-labs | otphp | 3.7 |  |  | Reported by Anthropic's OSS Scanner (finding ANT-2026-A3E01AZK). Anthropic finding ANT-2026-A3E01AZK, seen in the repository advisory |
 | [CVE-2026-107124](https://www.cve.org/CVERecord?id=CVE-2026-107124) | 2026-11-06 | Red Hat | Red Hat Build of Keycloak | 6.4 |  |  | Red Hat would like to thank Adam Korczynski (Ada Logics Ltd) and Anthropic for reporting this issue. |
 | [CVE-2026-76181](https://www.cve.org/CVERecord?id=CVE-2026-76181) | 2026-11-05 | The Document Foundation | LibreOffice | 5.4 |  |  | Claude, found by Anthropic using agents to study the security of open-source projects \| Ada Logics, validating and reporting \| Anonymous working with TrendAI Zero Day Initiative \| Caolán McNamara of Collabora Productivity |
 | [CVE-2026-121751](https://www.cve.org/CVERecord?id=CVE-2026-121751) | 2026-11-04 | nvm-sh | nvm | 2.1 |  |  | Anthropic's OSS Scanner, as vulnerabilities ANT-2026-0GXXE91V and ANT-2026-31ZIEY85 \| Adel Assakaf (https://github.com/assakafpix) \| Jordan Harband (https://github.com/ljharb) |
