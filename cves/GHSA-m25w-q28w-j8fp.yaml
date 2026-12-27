@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-m25w-q28w-j8fp
+date: '2026-11-12'
+vendor: '@nestjs'
+product: platform-ws
+cvss: null
+credit: Reported by Anthropic's OSS Scanner.
+status: published
+cve_link: null
+ghsa_link: https://github.com/nestjs/nest/security/advisories/GHSA-m25w-q28w-j8fp
+notes: null
+auto_discovered: true

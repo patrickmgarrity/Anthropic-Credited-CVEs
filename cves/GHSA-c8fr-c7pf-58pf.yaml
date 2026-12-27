@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-c8fr-c7pf-58pf
+date: '2026-11-12'
+vendor: '@nestjs'
+product: platform-express
+cvss: null
+credit: Reported by Anthropic's OSS Scanner.
+status: published
+cve_link: null
+ghsa_link: https://github.com/nestjs/nest/security/advisories/GHSA-c8fr-c7pf-58pf
+notes: null
+auto_discovered: true
