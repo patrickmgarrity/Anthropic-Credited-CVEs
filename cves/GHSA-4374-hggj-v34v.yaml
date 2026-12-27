@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-4374-hggj-v34v
+date: '2026-11-17'
+vendor: easycorp
+product: easyadmin-bundle
+cvss: null
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-4374-hggj-v34v
+notes: null
+auto_discovered: true

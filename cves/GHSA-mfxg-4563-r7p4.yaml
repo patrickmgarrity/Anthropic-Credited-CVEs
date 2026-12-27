@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-mfxg-4563-r7p4
+date: '2026-11-17'
+vendor: easycorp
+product: easyadmin-bundle
+cvss: null
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-mfxg-4563-r7p4
+notes: null
+auto_discovered: true

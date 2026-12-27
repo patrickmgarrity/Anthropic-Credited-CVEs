@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-p5jc-cccc-2r4f
+date: '2026-11-17'
+vendor: easycorp
+product: easyadmin-bundle
+cvss: null
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-p5jc-cccc-2r4f
+notes: null
+auto_discovered: true
