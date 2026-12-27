@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-hp5q-cm98-8mcj
+date: '2026-12-04'
+vendor: rust
+product: wasmtime-wasi-http
+cvss: 3.7
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-hp5q-cm98-8mcj
+notes: null
+auto_discovered: true

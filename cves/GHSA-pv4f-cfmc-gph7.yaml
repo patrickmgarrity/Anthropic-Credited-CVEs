@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-pv4f-cfmc-gph7
+date: '2026-12-04'
+vendor: rust
+product: wasmtime
+cvss: 7.5
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-pv4f-cfmc-gph7
+notes: null
+auto_discovered: true

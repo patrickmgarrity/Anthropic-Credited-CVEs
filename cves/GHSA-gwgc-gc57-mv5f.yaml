@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-gwgc-gc57-mv5f
+date: '2026-12-04'
+vendor: rust
+product: wasmtime-wasi-http
+cvss: 3.7
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-gwgc-gc57-mv5f
+notes: null
+auto_discovered: true
