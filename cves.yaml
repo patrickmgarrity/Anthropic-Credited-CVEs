@@ -9467,6 +9467,19 @@
   notes: Anthropic finding ANT-2026-OE64TQT0, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-27jj-799j-9253
+  date: '2026-12-04'
+  vendor: web-auth
+  product: webauthn-symfony-bundle
+  cvss: 7.4
+  credit: Reported by Anthropic | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-27jj-799j-9253
+  notes: Anthropic finding ANT-2026-0NILIRLA, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-2px9-vcxp-8vvf
   date: '2026-12-04'
   vendor: libffi
@@ -9549,6 +9562,19 @@
   cve_link: null
   ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-3c69-f74q-6j4w
   notes: Anthropic finding ANT-2026-PUVI5J6N, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3m9m-888v-4275
+  date: '2026-12-04'
+  vendor: web-auth
+  product: webauthn-lib
+  cvss: 5.3
+  credit: Reported by Anthropic | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-3m9m-888v-4275
+  notes: Anthropic finding ANT-2026-U4HB42VM, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-3wq2-9wh7-q55f
@@ -10429,6 +10455,19 @@
   cve_link: null
   ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-x75f-6hch-vwvj
   notes: Anthropic finding ANT-2026-VB6VT6UE, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xj53-6vp8-fg9v
+  date: '2026-12-04'
+  vendor: web-auth
+  product: webauthn-symfony-bundle
+  cvss: 6.8
+  credit: Reported by Anthropic | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-xj53-6vp8-fg9v
+  notes: Anthropic finding ANT-2026-HW8N5JAE, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-xxmg-fqfm-rc76
@@ -14390,6 +14429,20 @@
   notes: Anthropic finding ANT-2026-5NEABCX1, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-2jv3-c2vg-rhc4
+  date: '2026-11-19'
+  vendor: web-auth
+  product: webauthn-lib
+  cvss: 4.3
+  credit: >-
+    Reported by Anthropic's OSS Scanner (ANT-2026-12F5P4J2). | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-2jv3-c2vg-rhc4
+  notes: Anthropic finding ANT-2026-12F5P4J2, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-34m4-m9fh-gqp5
   date: '2026-11-19'
   vendor: ruby
@@ -14400,6 +14453,19 @@
   cve_link: null
   ghsa_link: https://github.com/ruby/ruby/security/advisories/GHSA-34m4-m9fh-gqp5
   notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-473f-pfcw-p4h2
+  date: '2026-11-19'
+  vendor: web-auth
+  product: webauthn-symfony-bundle
+  cvss: 4.3
+  credit: Reported by Anthropic | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-473f-pfcw-p4h2
+  notes: Anthropic finding ANT-2026-LMR0JS7O, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-52j5-qrwv-2vf2
@@ -14640,6 +14706,32 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-3chw-82qh-p72w
+  date: '2026-11-17'
+  vendor: web-auth
+  product: webauthn-symfony-bundle
+  cvss: 8.1
+  credit: Reported by Anthropic | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-3chw-82qh-p72w
+  notes: Anthropic finding ANT-2026-XOY615C6, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4485-9q39-m27g
+  date: '2026-11-17'
+  vendor: web-auth
+  product: webauthn-symfony-bundle
+  cvss: 8.1
+  credit: Reported by Anthropic | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-4485-9q39-m27g
+  notes: Anthropic finding ANT-2026-HQ1ZKS1I, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-68gv-pm6q-2prp
   date: '2026-11-17'
   vendor: pip
@@ -14667,6 +14759,19 @@
   cve_link: null
   ghsa_link: https://github.com/radareorg/radare2/security/advisories/GHSA-8h85-6843-vxq8
   notes: Anthropic finding ANT-2026-83PKRPSG, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-c9p6-r72h-rp3x
+  date: '2026-11-17'
+  vendor: web-auth
+  product: webauthn-lib
+  cvss: 7.5
+  credit: Reported by Anthropic | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-c9p6-r72h-rp3x
+  notes: Anthropic finding ANT-2026-RVA1LOTV, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-cgg8-43mg-rp6h
@@ -14698,6 +14803,45 @@
     ANT-2026-CUZ3HS9J, ANT-2026-EZ9QDCGD, ANT-2026-FYH2O92B, ANT-2026-H0QF7C1I, ANT-2026-IBDOALZF, ANT-2026-MK9NXDAD,
     ANT-2026-P1756SEK, ANT-2026-QTPGYMRV, ANT-2026-SX71Y6UC, ANT-2026-T4E5UZZD, ANT-2026-U2RW464B, ANT-2026-UAIW5X86,
     seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g9ff-w9h6-7ff3
+  date: '2026-11-17'
+  vendor: web-auth
+  product: webauthn-symfony-bundle
+  cvss: 3.5
+  credit: OSS Scanner | Reported by the OSS Scanner. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-g9ff-w9h6-7ff3
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p653-gg6c-rrjw
+  date: '2026-11-17'
+  vendor: web-auth
+  product: webauthn-lib
+  cvss: 3.7
+  credit: Reported by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-p653-gg6c-rrjw
+  notes: Anthropic finding ANT-2026-RVA1LOTV, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p8cj-mmjr-5c2m
+  date: '2026-11-17'
+  vendor: web-auth
+  product: webauthn-lib
+  cvss: 3.7
+  credit: Reported by Anthropic | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-p8cj-mmjr-5c2m
+  notes: Anthropic finding ANT-2026-W05KQ90Q, seen in the repository advisory
   auto_discovered: true
 - cve: CVE-2026-106535
   ghsa: null
