@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-fp7x-m8rj-c99q
+date: '2026-11-11'
+vendor: maven
+product: io.micronaut.security:micronaut-security
+cvss: 4.7
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/micronaut-projects/micronaut-security/security/advisories/GHSA-fp7x-m8rj-c99q
+notes: Anthropic finding ANT-2026-S35IVDLK, seen in the repository advisory
+auto_discovered: true

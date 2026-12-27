@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-3342-vfw6-p36c
+date: '2026-11-11'
+vendor: maven
+product: io.micronaut.security:micronaut-security-jwt
+cvss: 3.7
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/micronaut-projects/micronaut-security/security/advisories/GHSA-3342-vfw6-p36c
+notes: Anthropic finding ANT-2026-DSCZJQZC, seen in the repository advisory
+auto_discovered: true

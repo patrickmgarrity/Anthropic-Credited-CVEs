@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-7mr8-3phg-5p2c
+date: '2026-11-11'
+vendor: maven
+product: io.micronaut.security:micronaut-security-oauth2
+cvss: 2.7
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/micronaut-projects/micronaut-security/security/advisories/GHSA-7mr8-3phg-5p2c
+notes: Anthropic finding ANT-2026-C7IAMNQ1, seen in the repository advisory
+auto_discovered: true

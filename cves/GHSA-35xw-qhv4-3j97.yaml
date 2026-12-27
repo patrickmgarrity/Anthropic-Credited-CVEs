@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-35xw-qhv4-3j97
+date: '2026-11-11'
+vendor: maven
+product: io.micronaut.security:micronaut-security-oauth2
+cvss: 2.2
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/micronaut-projects/micronaut-security/security/advisories/GHSA-35xw-qhv4-3j97
+notes: Anthropic finding ANT-2026-W78M58BC, seen in the repository advisory
+auto_discovered: true

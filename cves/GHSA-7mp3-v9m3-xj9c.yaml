@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-7mp3-v9m3-xj9c
+date: '2026-11-11'
+vendor: maven
+product: io.micronaut.security:micronaut-security-jwt
+cvss: 5.0
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/micronaut-projects/micronaut-security/security/advisories/GHSA-7mp3-v9m3-xj9c
+notes: Anthropic finding ANT-2026-GVORTNA2, seen in the repository advisory
+auto_discovered: true

@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-gc9r-29h7-j22g
+date: '2026-11-11'
+vendor: maven
+product: io.micronaut.security:micronaut-security-oauth2
+cvss: 3.0
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/micronaut-projects/micronaut-security/security/advisories/GHSA-gc9r-29h7-j22g
+notes: Anthropic finding ANT-2026-B0TP0XCP, seen in the repository advisory
+auto_discovered: true

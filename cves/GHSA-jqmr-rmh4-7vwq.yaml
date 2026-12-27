@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-jqmr-rmh4-7vwq
+date: '2026-11-11'
+vendor: maven
+product: io.micronaut.security:micronaut-security-csrf
+cvss: 5.3
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/micronaut-projects/micronaut-security/security/advisories/GHSA-jqmr-rmh4-7vwq
+notes: Anthropic finding ANT-2026-JLS1ZJFY, seen in the repository advisory
+auto_discovered: true

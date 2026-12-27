@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-2hvh-qgrg-9x4v
+date: '2026-11-11'
+vendor: maven
+product: io.micronaut.security:micronaut-security-oauth2
+cvss: 5.0
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/micronaut-projects/micronaut-security/security/advisories/GHSA-2hvh-qgrg-9x4v
+notes: Anthropic finding ANT-2026-MKPXZ63O, seen in the repository advisory
+auto_discovered: true

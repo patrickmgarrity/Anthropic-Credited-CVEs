@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-5jg2-867c-v33w
+date: '2026-11-11'
+vendor: maven
+product: io.micronaut.security:micronaut-security-csrf
+cvss: 4.8
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/micronaut-projects/micronaut-security/security/advisories/GHSA-5jg2-867c-v33w
+notes: Anthropic finding ANT-2026-FWAXD5SG, seen in the repository advisory
+auto_discovered: true
