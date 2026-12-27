@@ -1230,6 +1230,99 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-gmph-c5rh-fm32
+  date: '2026-12-22'
+  vendor: thomaspoignant
+  product: go-feature-flag
+  cvss: 7.5
+  credit: >-
+    Reported by the Anthropic OSS scanner (scan `go-feature-flag-20261212-006`, commit `9a52bdfb1e2a`).
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/thomaspoignant/go-feature-flag/security/advisories/GHSA-gmph-c5rh-fm32
+  notes: >-
+    Anthropic finding ANT-2026-8GZBFCO9, ANT-2026-KKG5R0IP, ANT-2026-U29MWXV5, ANT-2026-WZB6LSLD, ANT-2026-ZRLDND1C,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jh2w-7f9q-j94g
+  date: '2026-12-22'
+  vendor: thomaspoignant
+  product: go-feature-flag
+  cvss: 7.7
+  credit: >-
+    Reported by the Anthropic OSS scanner (scan `go-feature-flag-20261212-006`, commit `9a52bdfb1e2a`).
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/thomaspoignant/go-feature-flag/security/advisories/GHSA-jh2w-7f9q-j94g
+  notes: Anthropic finding ANT-2026-SB8L8VCH, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qggg-67hg-52wr
+  date: '2026-12-22'
+  vendor: thomaspoignant
+  product: go-feature-flag
+  cvss: 7.5
+  credit: >-
+    Reported by the Anthropic OSS scanner (scan `go-feature-flag-20261212-006`, commit `9a52bdfb1e2a`).
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/thomaspoignant/go-feature-flag/security/advisories/GHSA-qggg-67hg-52wr
+  notes: >-
+    Anthropic finding ANT-2026-2VVASVXC, ANT-2026-F1N1QK8E, ANT-2026-TT02V4V8, ANT-2026-V5HB29II, ANT-2026-VCAMQHA9,
+    ANT-2026-Y0SAB62F, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qqrx-2f3x-fwjx
+  date: '2026-12-22'
+  vendor: thomaspoignant
+  product: go-feature-flag
+  cvss: 5.5
+  credit: >-
+    Reported by the Anthropic OSS scanner (scan `go-feature-flag-20261212-006`, commit `9a52bdfb1e2a`).
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/thomaspoignant/go-feature-flag/security/advisories/GHSA-qqrx-2f3x-fwjx
+  notes: >-
+    Anthropic finding ANT-2026-ESW8F6HO, ANT-2026-Q4IOVGUT, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rr5j-gv6x-xv7r
+  date: '2026-12-22'
+  vendor: thomaspoignant
+  product: go-feature-flag
+  cvss: 8.2
+  credit: >-
+    Reported by the Anthropic OSS scanner (scan `go-feature-flag-20261212-006`, commit `9a52bdfb1e2a`).
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/thomaspoignant/go-feature-flag/security/advisories/GHSA-rr5j-gv6x-xv7r
+  notes: >-
+    Anthropic finding ANT-2026-9MRPR09Q, ANT-2026-CCTO9MUF, ANT-2026-ORXY8RC1, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wmmw-wj49-9v8f
+  date: '2026-12-22'
+  vendor: thomaspoignant
+  product: go-feature-flag
+  cvss: 8.2
+  credit: >-
+    Reported by the Anthropic OSS scanner (scan `go-feature-flag-20261212-006`, commit `9a52bdfb1e2a`).
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/thomaspoignant/go-feature-flag/security/advisories/GHSA-wmmw-wj49-9v8f
+  notes: >-
+    Anthropic finding ANT-2026-1JH3KSYE, ANT-2026-LMPG3JZH, ANT-2026-QGIF4PA0, ANT-2026-T00C2O1F, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-2292-qq94-gv8r
   date: '2026-12-21'
   vendor: owasp-modsecurity
@@ -12956,6 +13049,42 @@
     Anthropic finding ANT-2026-U1GPYG3E, seen on GitHub: https://github.com/pypa/virtualenv/pull/3742
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-53f7-jpv2-qw87
+  date: '2026-11-21'
+  vendor: pip
+  product: virtualenv
+  cvss: 6.7
+  credit: oss-scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-53f7-jpv2-qw87
+  notes: Anthropic finding ANT-2026-CR2KPIYY, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-728h-vv5j-4hmv
+  date: '2026-11-21'
+  vendor: pip
+  product: virtualenv
+  cvss: 2.2
+  credit: oss-scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-728h-vv5j-4hmv
+  notes: Anthropic finding ANT-2026-KCAY5STH, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7c26-x6xg-6f39
+  date: '2026-11-21'
+  vendor: pip
+  product: virtualenv
+  cvss: 3.6
+  credit: oss-scanner | Reported by oss-scanner as `ANT-2026-IWGPKH6Q`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-7c26-x6xg-6f39
+  notes: Anthropic finding ANT-2026-IWGPKH6Q, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-7gcp-3594-fh5q
   date: '2026-11-21'
   vendor: pip
@@ -12968,6 +13097,31 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-3YPDYV5C, seen on GitHub: https://github.com/pypa/virtualenv/pull/3699
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-89gv-w9hq-m9x5
+  date: '2026-11-21'
+  vendor: pip
+  product: virtualenv
+  cvss: 6.0
+  credit: oss-scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-89gv-w9hq-m9x5
+  notes: >-
+    Anthropic finding ANT-2026-O78QCJVN, ANT-2026-RYS141KV, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8wv8-wv7v-7374
+  date: '2026-11-21'
+  vendor: pip
+  product: virtualenv
+  cvss: 3.3
+  credit: oss-scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-8wv8-wv7v-7374
+  notes: Anthropic finding ANT-2026-QYT82Z20, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-9j8m-4gfw-64r6
@@ -13008,6 +13162,18 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-Y91OJFTQ, seen on GitHub: https://github.com/pypa/virtualenv/pull/3743
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-cj3j-q68f-vxgx
+  date: '2026-11-21'
+  vendor: pip
+  product: virtualenv
+  cvss: 6.7
+  credit: oss-scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-cj3j-q68f-vxgx
+  notes: Anthropic finding ANT-2026-UMMZJBBH, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-fj4g-j5mv-5xhv
