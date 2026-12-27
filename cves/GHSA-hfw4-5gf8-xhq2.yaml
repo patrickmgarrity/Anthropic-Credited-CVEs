@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-hfw4-5gf8-xhq2
+date: '2026-12-04'
+vendor: pip
+product: weblate
+cvss: 8.1
+credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-hfw4-5gf8-xhq2
+notes: Anthropic finding ANT-2026-6BIPOTRA, seen in the repository advisory
+auto_discovered: true

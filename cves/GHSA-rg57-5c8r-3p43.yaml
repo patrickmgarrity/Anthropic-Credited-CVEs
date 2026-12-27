@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-rg57-5c8r-3p43
+date: '2026-11-13'
+vendor: pip
+product: Weblate
+cvss: 9.1
+credit: >-
+  oss-scanner | Reported by [oss-scanner](https://github.com/oss-scanner). | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-rg57-5c8r-3p43
+notes: null
+auto_discovered: true
