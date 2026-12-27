@@ -1735,6 +1735,186 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-2228-jwvp-379m
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-2228-jwvp-379m
+  notes: Anthropic finding ANT-2026-WAPG5RCQ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-24q7-q478-pg2w
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-24q7-q478-pg2w
+  notes: Anthropic finding ANT-2026-YSCIUR6W, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-25pf-5hhw-7fxv
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-25pf-5hhw-7fxv
+  notes: Anthropic finding ANT-2026-IF9SLUGB, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-26vw-5cr2-9p78
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-26vw-5cr2-9p78
+  notes: Anthropic finding ANT-2026-KBK9GI10, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-27v7-x4gq-vm38
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-27v7-x4gq-vm38
+  notes: Anthropic finding ANT-2026-FF6JNCAS, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2848-2r58-j8qg
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-2848-2r58-j8qg
+  notes: Anthropic finding ANT-2026-D7BQLO67, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2jc3-43ch-vmcw
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-2jc3-43ch-vmcw
+  notes: Anthropic finding ANT-2026-OR6DWTNF, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2q9c-hc9m-mm29
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-2q9c-hc9m-mm29
+  notes: Anthropic finding ANT-2026-EZP9QKYY, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2vx5-px56-fjvg
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-2vx5-px56-fjvg
+  notes: Anthropic finding ANT-2026-QB643A7P, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-39mg-pmww-78w6
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-39mg-pmww-78w6
+  notes: Anthropic finding ANT-2026-MKJ7BR0S, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3rrq-3g49-2hc2
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-3rrq-3g49-2hc2
+  notes: Anthropic finding ANT-2026-1F2CPIQL, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3rx2-xp2w-4574
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-3rx2-xp2w-4574
+  notes: Anthropic finding ANT-2026-BWN10KYW, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3v5x-9gwv-jmq9
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-3v5x-9gwv-jmq9
+  notes: Anthropic finding ANT-2026-7DW1C059, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3xcf-3243-pj3c
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-3xcf-3243-pj3c
+  notes: Anthropic finding ANT-2026-7BRBCA6A, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-436h-g668-r9pj
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-436h-g668-r9pj
+  notes: Anthropic finding ANT-2026-X7BTWEA0, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-49h3-2f2x-9f8x
   date: '2026-12-18'
   vendor: ntop
@@ -1747,6 +1927,1146 @@
   notes: >-
     Anthropic finding ANT-2026-3CVKWV8V, ANT-2026-3F1HXJXQ, ANT-2026-U2NTW31Z, ANT-2026-XK525I42, seen
     in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4q29-hcc5-h7hx
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-4q29-hcc5-h7hx
+  notes: Anthropic finding ANT-2026-G0F4HGOW, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4rgr-4qp4-8x28
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-4rgr-4qp4-8x28
+  notes: Anthropic finding ANT-2026-YWHM3GCM, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4v28-7q2j-24pp
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-4v28-7q2j-24pp
+  notes: Anthropic finding ANT-2026-D6LGB37K, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4xfw-wf7g-rh7x
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-4xfw-wf7g-rh7x
+  notes: Anthropic finding ANT-2026-YLRZ39FN, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-54cq-v6cv-fw36
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-54cq-v6cv-fw36
+  notes: Anthropic finding ANT-2026-VPUG87CB, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-587v-6rqg-cmv4
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-587v-6rqg-cmv4
+  notes: Anthropic finding ANT-2026-BXBY5MEG, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5c97-m5xw-9rw6
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-5c97-m5xw-9rw6
+  notes: Anthropic finding ANT-2026-7ZFA6OLJ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5g8f-mvg5-hph5
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-5g8f-mvg5-hph5
+  notes: Anthropic finding ANT-2026-H67JZ5Z4, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5gvh-6fmg-jc9q
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-5gvh-6fmg-jc9q
+  notes: Anthropic finding ANT-2026-M8T0RC5J, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5jj4-pqqg-cqfr
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-5jj4-pqqg-cqfr
+  notes: Anthropic finding ANT-2026-BDXX9B8Y, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-629g-3f6q-ggxq
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-629g-3f6q-ggxq
+  notes: Anthropic finding ANT-2026-CVQ34DL6, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-66rw-r69r-7h9q
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-66rw-r69r-7h9q
+  notes: Anthropic finding ANT-2026-M1ZH9AUK, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-67w3-7mqx-gj2p
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-67w3-7mqx-gj2p
+  notes: Anthropic finding ANT-2026-XZ9PZUB9, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6m24-vj4x-fxj3
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-6m24-vj4x-fxj3
+  notes: Anthropic finding ANT-2026-06K1957W, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-73vv-vcxj-h6mc
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-73vv-vcxj-h6mc
+  notes: Anthropic finding ANT-2026-398ES83F, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-75rf-qvvg-fw26
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-75rf-qvvg-fw26
+  notes: Anthropic finding ANT-2026-LFSBJ20F, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-797f-h5q9-9p5w
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-797f-h5q9-9p5w
+  notes: Anthropic finding ANT-2026-MNBHEVTK, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7mf7-gqww-xm7f
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-7mf7-gqww-xm7f
+  notes: Anthropic finding ANT-2026-H7MYPTZI, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7xwc-32hm-pgcg
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-7xwc-32hm-pgcg
+  notes: Anthropic finding ANT-2026-OZUSTJYT, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-89v9-jq7c-fxr6
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-89v9-jq7c-fxr6
+  notes: Anthropic finding ANT-2026-R4KXJDKH, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8cq4-285m-rwr4
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-8cq4-285m-rwr4
+  notes: Anthropic finding ANT-2026-7C4FPNNR, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8g45-2mgc-hqg5
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-8g45-2mgc-hqg5
+  notes: Anthropic finding ANT-2026-G6RNOXII, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8hpw-qx75-vwwv
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-8hpw-qx75-vwwv
+  notes: Anthropic finding ANT-2026-0M80FUXP, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8mg4-hr8h-q6ff
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-8mg4-hr8h-q6ff
+  notes: Anthropic finding ANT-2026-IW80910L, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8q92-p7jq-j2wp
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-8q92-p7jq-j2wp
+  notes: Anthropic finding ANT-2026-DLYD2B8U, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8rv8-pcrp-92f3
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-8rv8-pcrp-92f3
+  notes: Anthropic finding ANT-2026-VH30C2JD, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-92mh-9pcm-jhgc
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-92mh-9pcm-jhgc
+  notes: Anthropic finding ANT-2026-462XTY5X, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9mqm-vcfx-xwc6
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-9mqm-vcfx-xwc6
+  notes: Anthropic finding ANT-2026-BBBW5ZMY, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9vw3-mv9j-vpjf
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-9vw3-mv9j-vpjf
+  notes: Anthropic finding ANT-2026-3PP590UH, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9x42-xr72-hpw4
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-9x42-xr72-hpw4
+  notes: Anthropic finding ANT-2026-1IH4CYSE, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-c2c4-989w-4r6w
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-c2c4-989w-4r6w
+  notes: Anthropic finding ANT-2026-RJHC9KA8, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-c3p7-x42v-pm67
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-c3p7-x42v-pm67
+  notes: Anthropic finding ANT-2026-T1EH3IUX, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-c6vg-8g5q-7pmq
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-c6vg-8g5q-7pmq
+  notes: Anthropic finding ANT-2026-R429BD4Y, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-cjmf-2rr2-5hpx
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-cjmf-2rr2-5hpx
+  notes: Anthropic finding ANT-2026-VLJ3YZXP, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-cw24-765v-wrj8
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-cw24-765v-wrj8
+  notes: Anthropic finding ANT-2026-1VIXN20X, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-f3rc-vhxv-74g3
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-f3rc-vhxv-74g3
+  notes: Anthropic finding ANT-2026-JJD87EQ4, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-ff3w-785m-w793
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-ff3w-785m-w793
+  notes: Anthropic finding ANT-2026-06UPVYN6, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g54j-h4f9-qv7m
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-g54j-h4f9-qv7m
+  notes: Anthropic finding ANT-2026-CH6ONVDJ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g6g9-5pc3-32gx
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-g6g9-5pc3-32gx
+  notes: Anthropic finding ANT-2026-QS35RTQZ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g78f-xpg6-jmwh
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-g78f-xpg6-jmwh
+  notes: Anthropic finding ANT-2026-ZGW9UV20, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gg6h-2789-g9gq
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-gg6h-2789-g9gq
+  notes: Anthropic finding ANT-2026-COA1RN9R, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gh4r-q9pw-99r8
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-gh4r-q9pw-99r8
+  notes: Anthropic finding ANT-2026-0SAWD4NO, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gj9x-c7x4-hc9c
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-gj9x-c7x4-hc9c
+  notes: Anthropic finding ANT-2026-2JJ7MZMD, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gppx-8xw3-93g6
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-gppx-8xw3-93g6
+  notes: Anthropic finding ANT-2026-AULFPKXH, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-grr5-8wc2-953f
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-grr5-8wc2-953f
+  notes: Anthropic finding ANT-2026-UCNU4UUC, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gvm2-p229-wv76
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-gvm2-p229-wv76
+  notes: Anthropic finding ANT-2026-EQSNAVK8, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hwfr-rh5c-qpj9
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-hwfr-rh5c-qpj9
+  notes: Anthropic finding ANT-2026-JZRK0CSP, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j9m5-86pf-2cjh
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-j9m5-86pf-2cjh
+  notes: Anthropic finding ANT-2026-KDT8H2CY, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jc9q-f8j9-7pwj
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-jc9q-f8j9-7pwj
+  notes: Anthropic finding ANT-2026-OGFT2AWI, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jvv2-3q4c-rjxr
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-jvv2-3q4c-rjxr
+  notes: Anthropic finding ANT-2026-OC9DBRWF, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jxrj-x8cv-23q7
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-jxrj-x8cv-23q7
+  notes: Anthropic finding ANT-2026-18F951RV, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-m7g5-96wj-8vrx
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-m7g5-96wj-8vrx
+  notes: Anthropic finding ANT-2026-IOQT1UWO, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-m7wx-5x4v-rq3c
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-m7wx-5x4v-rq3c
+  notes: Anthropic finding ANT-2026-8MSSMET1, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mf7q-vqc7-8x29
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-mf7q-vqc7-8x29
+  notes: Anthropic finding ANT-2026-SROJJODG, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mffj-q3mx-9gqr
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-mffj-q3mx-9gqr
+  notes: Anthropic finding ANT-2026-A5ZLM1EN, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mqx2-fg97-gfjx
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-mqx2-fg97-gfjx
+  notes: Anthropic finding ANT-2026-19DYUUI4, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mx24-p4vh-3jv8
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-mx24-p4vh-3jv8
+  notes: Anthropic finding ANT-2026-8ANLZXRW, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mx4f-3jgp-mqg2
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-mx4f-3jgp-mqg2
+  notes: Anthropic finding ANT-2026-68JG5U47, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mx9f-78gp-xmfg
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-mx9f-78gp-xmfg
+  notes: Anthropic finding ANT-2026-2LUQL768, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p324-7p2f-3x6v
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-p324-7p2f-3x6v
+  notes: Anthropic finding ANT-2026-V44CPK02, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p964-4p57-cmvg
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-p964-4p57-cmvg
+  notes: Anthropic finding ANT-2026-BLFTK2EM, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pf5q-mvqr-f66h
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-pf5q-mvqr-f66h
+  notes: Anthropic finding ANT-2026-T2LG6LH6, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pfw8-vf6q-hxr4
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-pfw8-vf6q-hxr4
+  notes: Anthropic finding ANT-2026-QS5FTVUL, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pjj9-qh29-rjhj
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-pjj9-qh29-rjhj
+  notes: Anthropic finding ANT-2026-83VW0UC5, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pm6v-383f-xh42
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-pm6v-383f-xh42
+  notes: Anthropic finding ANT-2026-DSJE22Z7, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pmfj-v4x7-pxv6
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-pmfj-v4x7-pxv6
+  notes: Anthropic finding ANT-2026-F5DD43O4, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pmgq-px68-633x
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-pmgq-px68-633x
+  notes: Anthropic finding ANT-2026-W4FCOAC9, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pprx-q3fw-pphq
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-pprx-q3fw-pphq
+  notes: Anthropic finding ANT-2026-H1YHMTCE, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-prwh-8447-jcww
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-prwh-8447-jcww
+  notes: Anthropic finding ANT-2026-P925CYF4, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-q9vq-63j6-8h4g
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-q9vq-63j6-8h4g
+  notes: Anthropic finding ANT-2026-ZE2NQ9MD, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qh33-jjfx-4qpg
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-qh33-jjfx-4qpg
+  notes: Anthropic finding ANT-2026-XGN1W5TH, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qqh6-7wjx-xvvm
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-qqh6-7wjx-xvvm
+  notes: Anthropic finding ANT-2026-WFEWC41C, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r36x-vrx7-prwm
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-r36x-vrx7-prwm
+  notes: Anthropic finding ANT-2026-047HIW3S, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r3ww-2mwr-ffc6
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-r3ww-2mwr-ffc6
+  notes: Anthropic finding ANT-2026-7RV38ATJ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r4jv-5954-8m35
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-r4jv-5954-8m35
+  notes: Anthropic finding ANT-2026-I7FO73VV, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r5xh-9q8f-vg79
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-r5xh-9q8f-vg79
+  notes: Anthropic finding ANT-2026-V529PKAY, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r748-wvq5-3qhr
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-r748-wvq5-3qhr
+  notes: Anthropic finding ANT-2026-I35G1WAU, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rgrf-x6vj-5v23
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-rgrf-x6vj-5v23
+  notes: Anthropic finding ANT-2026-70VOIT7X, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rqw2-4vrq-7v4h
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-rqw2-4vrq-7v4h
+  notes: Anthropic finding ANT-2026-8OUJSOT1, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rwmq-9qx5-xvp2
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-rwmq-9qx5-xvp2
+  notes: Anthropic finding ANT-2026-EUPKHWPJ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-v6xx-qvqw-7x8w
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-v6xx-qvqw-7x8w
+  notes: Anthropic finding ANT-2026-6T4GG6GW, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vqf9-2fpp-767v
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-vqf9-2fpp-767v
+  notes: Anthropic finding ANT-2026-ZBHNM3X5, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vqx4-rx75-2m75
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-vqx4-rx75-2m75
+  notes: Anthropic finding ANT-2026-9L26682Z, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vrch-wcr6-m5h4
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-vrch-wcr6-m5h4
+  notes: Anthropic finding ANT-2026-1F4LH9T0, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-w756-m6cc-p78m
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-w756-m6cc-p78m
+  notes: Anthropic finding ANT-2026-YBCSRJQL, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wgj8-f56q-fx5w
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-wgj8-f56q-fx5w
+  notes: Anthropic finding ANT-2026-PHTTIOE6, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wh76-48gq-fcww
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-wh76-48gq-fcww
+  notes: Anthropic finding ANT-2026-DMSO2DNI, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-whrx-3qg3-q5qm
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-whrx-3qg3-q5qm
+  notes: Anthropic finding ANT-2026-IEE22UHT, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wv36-c939-q224
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-wv36-c939-q224
+  notes: Anthropic finding ANT-2026-3BPQ4UWK, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x2h4-g4v8-2f23
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-x2h4-g4v8-2f23
+  notes: Anthropic finding ANT-2026-P86GYWL4, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x4p5-3rqr-7g5j
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-x4p5-3rqr-7g5j
+  notes: Anthropic finding ANT-2026-CVQDV01K, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xch2-j8qr-7479
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-xch2-j8qr-7479
+  notes: Anthropic finding ANT-2026-PZI2NT1M, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xfp4-3547-4gwc
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-xfp4-3547-4gwc
+  notes: Anthropic finding ANT-2026-N9H9PPT7, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xw6h-h586-jgrj
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-xw6h-h586-jgrj
+  notes: Anthropic finding ANT-2026-3POLVDIR, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xwwj-76h2-mf22
+  date: '2026-12-18'
+  vendor: plgd-dev
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-xwwj-76h2-mf22
+  notes: Anthropic finding ANT-2026-XPVPAVH5, seen in the repository advisory
   auto_discovered: true
 - cve: CVE-2026-154269
   ghsa: null
@@ -6966,6 +8286,18 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-359WQ8C1, seen on GitHub: https://github.com/pytest-dev/pytest-env/pull/353
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hj7h-9mr4-fqpp
+  date: '2026-11-19'
+  vendor: go
+  product: go-coap
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-hj7h-9mr4-fqpp
+  notes: Anthropic finding ANT-2026-R9E5GTTM, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-qp92-6qfc-m3qp
