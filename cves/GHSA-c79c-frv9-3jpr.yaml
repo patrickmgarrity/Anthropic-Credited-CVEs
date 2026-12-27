@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-c79c-frv9-3jpr
+date: '2026-09-22'
+vendor: humhub
+product: HumHub
+cvss: null
+credit: '- **Finder**: Google - **Reporter**: [Ada Logics](https://adalogics.com/)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/humhub/humhub/security/advisories/GHSA-c79c-frv9-3jpr
+notes: null
+auto_discovered: true
