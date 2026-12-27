@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 780**
 
-**GHSAs w/o CVE: 1139**
+**GHSAs w/o CVE: 1140**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -1941,6 +1941,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-68521](https://www.cve.org/CVERecord?id=CVE-2026-68521) | Reserved |  | unicorn |  | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-QRHVDRQ1) |  | Anthropic |
 | [CVE-2026-33721](https://www.cve.org/CVERecord?id=CVE-2026-33721) | 2026-03-27 | MapServer | MapServer | 5.3 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-9SZMPW41) |  | [Anthropic Advisory](https://red.anthropic.com/2026/cvd/findings/ANT-2026-9SZMPW41) |
 | [CVE-2026-4747](https://www.cve.org/CVERecord?id=CVE-2026-4747) | 2026-03-26 | FreeBSD | FreeBSD | 8.8 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-MVVACQKN) |  | Nicholas Carlini using Claude, Anthropic |
+| [GHSA-9f49-8x56-jmjc](https://github.com/CESNET/libyang/security/advisories/GHSA-9f49-8x56-jmjc) | 2026-03-26 | cesnet | libyang | 6.5 |  |  | @kevin-valerio (reporter) |
 | [CVE-2026-27654](https://www.cve.org/CVERecord?id=CVE-2026-27654) | 2026-03-24 | F5 | NGINX Plus | 8.2 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-VS18SA90) |  | Calif.io in collaboration with Claude and Anthropic Research |
 | [CVE-2026-4724](https://www.cve.org/CVERecord?id=CVE-2026-4724) | 2026-03-24 | Mozilla | Firefox | 9.1 |  |  | Evyatar Ben Asher, Keane Lucas, Nicholas Carlini, Newton Cheng, Daniel Freeman, Alex Gaynor, and Joel Weinberger using Claude from Anthropic |
 | [CVE-2026-4723](https://www.cve.org/CVERecord?id=CVE-2026-4723) | 2026-03-24 | Mozilla | Firefox | 9.8 |  |  | Evyatar Ben Asher, Keane Lucas, Nicholas Carlini, Newton Cheng, Daniel Freeman, Alex Gaynor, and Joel Weinberger using Claude from Anthropic |
