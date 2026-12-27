@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-86m3-293g-fmp6
+date: '2026-10-31'
+vendor: getgrav
+product: grav
+cvss: null
+credit: >-
+  Discovered by Anthropic's OSS Scanner (ANT-2026-JMJVILN2, ANT-2026-5K6AGDBQ, ANT-2026-OABPDEVA).
+status: published
+cve_link: null
+ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-86m3-293g-fmp6
+notes: >-
+  Anthropic finding ANT-2026-5K6AGDBQ, ANT-2026-JMJVILN2, ANT-2026-OABPDEVA, seen in the repository advisory
+auto_discovered: true

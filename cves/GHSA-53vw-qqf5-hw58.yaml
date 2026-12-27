@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-53vw-qqf5-hw58
+date: '2026-11-25'
+vendor: getgrav
+product: grav
+cvss: null
+credit: Discovered by Anthropic's OSS Scanner (ANT-2026-SPHTG2IB, ANT-2026-QKS497LR).
+status: published
+cve_link: null
+ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-53vw-qqf5-hw58
+notes: >-
+  Anthropic finding ANT-2026-QKS497LR, ANT-2026-SPHTG2IB, seen in the repository advisory
+auto_discovered: true

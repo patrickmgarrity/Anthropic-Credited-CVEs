@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-fwvh-rmx5-4j2w
+date: '2026-10-31'
+vendor: getgrav
+product: grav
+cvss: null
+credit: Discovered by Anthropic's OSS Scanner (ANT-2026-LM3R69G3).
+status: published
+cve_link: null
+ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-fwvh-rmx5-4j2w
+notes: Anthropic finding ANT-2026-LM3R69G3, seen in the repository advisory
+auto_discovered: true
