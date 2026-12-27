@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-5gfg-hq5r-5v4m
+date: '2026-09-29'
+vendor: oisf
+product: Suricata
+cvss: 7.5
+credit: Reported by Nozomi Networks Labs.
+status: published
+cve_link: null
+ghsa_link: https://github.com/OISF/suricata/security/advisories/GHSA-5gfg-hq5r-5v4m
+notes: null
+auto_discovered: true

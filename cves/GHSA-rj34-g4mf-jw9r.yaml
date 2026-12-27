@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-rj34-g4mf-jw9r
+date: '2026-11-16'
+vendor: oisf
+product: Suricata
+cvss: 3.1
+credit: Anthropic and Ada Logics
+status: published
+cve_link: null
+ghsa_link: https://github.com/OISF/suricata/security/advisories/GHSA-rj34-g4mf-jw9r
+notes: null
+auto_discovered: true

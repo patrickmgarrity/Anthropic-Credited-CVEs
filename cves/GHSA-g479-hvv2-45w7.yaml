@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-g479-hvv2-45w7
+date: '2026-11-16'
+vendor: oisf
+product: Suricata
+cvss: 3.7
+credit: Anthropic and Ada Logics
+status: published
+cve_link: null
+ghsa_link: https://github.com/OISF/suricata/security/advisories/GHSA-g479-hvv2-45w7
+notes: null
+auto_discovered: true

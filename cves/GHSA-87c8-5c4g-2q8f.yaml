@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-87c8-5c4g-2q8f
+date: '2026-09-29'
+vendor: oisf
+product: Suricata
+cvss: 7.5
+credit: >-
+  Reported by Kevin Valerio and Quan Nguyen from Trail of Bits in collaboration with OpenAI.
+status: published
+cve_link: null
+ghsa_link: https://github.com/OISF/suricata/security/advisories/GHSA-87c8-5c4g-2q8f
+notes: null
+auto_discovered: true

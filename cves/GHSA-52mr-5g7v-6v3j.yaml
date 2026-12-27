@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-52mr-5g7v-6v3j
+date: '2026-11-16'
+vendor: oisf
+product: Suricata
+cvss: 3.7
+credit: >-
+  Discovered by Claude, Anthropic's AI assistant, with manual validation by Adam Korczynski of Ada Logics.
+status: published
+cve_link: null
+ghsa_link: https://github.com/OISF/suricata/security/advisories/GHSA-52mr-5g7v-6v3j
+notes: null
+auto_discovered: true
