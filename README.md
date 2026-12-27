@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 734**
 
-**GHSAs w/o CVE: 303**
+**GHSAs w/o CVE: 304**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -93,6 +93,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-154210](https://www.cve.org/CVERecord?id=CVE-2026-154210) | 2026-12-18 | Sibionics | SIBIONICS GS3 | 8.7 |  |  | Mohamed Ouad (Doyensec) |
 | [CVE-2026-101932](https://www.cve.org/CVERecord?id=CVE-2026-101932) | 2026-12-18 | The Document Foundation | LibreOffice | 5.4 |  |  | Claude, found by Anthropic using agents to study the security of open-source projects \| Ada Logics, validating and reporting \| Caolán McNamara of Collabora Productivity |
 | [CVE-2026-101931](https://www.cve.org/CVERecord?id=CVE-2026-101931) | 2026-12-18 | The Document Foundation | LibreOffice | 7.3 |  |  | Claude, found by Anthropic using agents to study the security of open-source projects \| Ada Logics, validating and reporting \| Werner S. Teunissen (wSite Technology) \| Michael Stahl of Collabora Productivity \| Stephan Bergmann of Collabora Productivity |
+| [GHSA-49h3-2f2x-9f8x](https://github.com/ntop/ntopng/security/advisories/GHSA-49h3-2f2x-9f8x) | 2026-12-18 | ntop | ntopng | 3.1 |  |  | Anthropic OSS Scanner \| @inanna-malick (reporter) Anthropic finding ANT-2026-3CVKWV8V, ANT-2026-3F1HXJXQ, ANT-2026-U2NTW31Z, ANT-2026-XK525I42, seen in the repository advisory |
 | [CVE-2026-154269](https://www.cve.org/CVERecord?id=CVE-2026-154269) | 2026-12-17 | Drupal | Drupal core | 5.3 |  | ✅ | Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-A0G3R7C7, ANT-2026-5W3IZJDE, and ANT-2026-6Q59KHDW. SA-CORE-2026-020 (https://www.drupal.org/sa-core-2026-020), JSON:API module information disclosure (insufficient access checks on restricted data). Drupal risk: Critical 17/25. Exploited in the wild per advisory. Affected: <10.6.24, >=11.0.0 <11.4.15, >=11.5.0 <11.5.1, >=12.0.0 <12.0.1. |
 | [CVE-2026-152654](https://www.cve.org/CVERecord?id=CVE-2026-152654) | 2026-12-17 | SonicWall | SMA1000 | 9.8 |  | ✅ | Vlad Stolyarov, Defense Threats at Anthropic |
 | [CVE-2026-143945](https://www.cve.org/CVERecord?id=CVE-2026-143945) | 2026-12-17 | nodejs | node | 9.8 |  | ✅ | Tyler Nighswander in collaboration with Claude and Anthropic Research \| RafaelGSS \| anonrig \| legendecas \| marco-ippolito \| mcollina \| richardlau \| ruyadorno \| UlisesGascon \| aduh95 |
