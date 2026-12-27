@@ -4749,6 +4749,33 @@
     advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-38h5-34qc-jc79
+  date: '2026-12-17'
+  vendor: maven
+  product: org.jupnp:org.jupnp
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-38h5-34qc-jc79
+  notes: >-
+    Anthropic finding ANT-2026-1CFRTK9R, ANT-2026-JMVLP06C, ANT-2026-JULK7ZQ0, ANT-2026-LDOTGV3L, ANT-2026-LFY0TY5R,
+    ANT-2026-PEOQ9506, ANT-2026-PTL0JXRI, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3mgf-pg43-xjp3
+  date: '2026-12-17'
+  vendor: maven
+  product: org.jupnp:org.jupnp
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-3mgf-pg43-xjp3
+  notes: >-
+    Anthropic finding ANT-2026-DHPU8Z5V, ANT-2026-LV4AZAH5, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-522v-vfpq-q95v
   date: '2026-12-17'
   vendor: ghcr.io
@@ -4759,6 +4786,20 @@
   cve_link: null
   ghsa_link: https://github.com/TryGhost/ActivityPub/security/advisories/GHSA-522v-vfpq-q95v
   notes: Anthropic finding ANT-2026-S3N59G69, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-56pp-8mgh-7qc8
+  date: '2026-12-17'
+  vendor: maven
+  product: org.jupnp:org.jupnp
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-56pp-8mgh-7qc8
+  notes: >-
+    Anthropic finding ANT-2026-7LC5EJPH, ANT-2026-94LXC4A6, ANT-2026-IJ98KXY5, ANT-2026-MUUYNDAR, seen
+    in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-5q98-fgj3-gcm8
@@ -4785,6 +4826,31 @@
   notes: Anthropic finding ANT-2026-OL39N1DQ, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-73rh-58q7-3w7f
+  date: '2026-12-17'
+  vendor: maven
+  product: org.jupnp:org.jupnp
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-73rh-58q7-3w7f
+  notes: Anthropic finding ANT-2026-2HSCHXI0, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-749p-wmvv-9cvx
+  date: '2026-12-17'
+  vendor: maven
+  product: org.jupnp:org.jupnp.support
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-749p-wmvv-9cvx
+  notes: >-
+    Anthropic finding ANT-2026-9TZVEO8B, ANT-2026-HF8OVHQU, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-7f4v-2965-p478
   date: '2026-12-17'
   vendor: cpan-authors
@@ -4796,6 +4862,48 @@
   ghsa_link: >-
     https://github.com/cpan-authors/Template2/security/advisories/GHSA-7f4v-2965-p478
   notes: Anthropic finding ANT-2026-YRTJ2H3G, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7h87-p7vv-r2rc
+  date: '2026-12-17'
+  vendor: maven
+  product: org.jupnp:org.jupnp
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-7h87-p7vv-r2rc
+  notes: >-
+    Anthropic finding ANT-2026-MSPV87UF, ANT-2026-RIC2XR4A, ANT-2026-UACU2ZIA, ANT-2026-ZOSCXI2N, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8fc6-wgr4-w5xr
+  date: '2026-12-17'
+  vendor: maven
+  product: org.jupnp:org.jupnp
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-8fc6-wgr4-w5xr
+  notes: >-
+    Anthropic finding ANT-2026-5PN8T44I, ANT-2026-6HBACZLQ, ANT-2026-AGWH99LO, ANT-2026-OSM0USEM, ANT-2026-V985VDX2,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-96q5-r9rr-8j3x
+  date: '2026-12-17'
+  vendor: maven
+  product: org.jupnp:org.jupnp
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-96q5-r9rr-8j3x
+  notes: >-
+    Anthropic finding ANT-2026-5756G3IY, ANT-2026-73LSMTAR, ANT-2026-C27XR52A, ANT-2026-KP0O8UGF, ANT-2026-OPDIWXAF,
+    seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-c3mx-4mqr-v9w2
@@ -4811,6 +4919,20 @@
   notes: Anthropic finding ANT-2026-6JLD6QDO, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-c7mq-mhx7-5gqx
+  date: '2026-12-17'
+  vendor: maven
+  product: org.jupnp:org.jupnp
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-c7mq-mhx7-5gqx
+  notes: >-
+    Anthropic finding ANT-2026-2TIAHF6K, ANT-2026-8Y7PI9VW, ANT-2026-D500DI13, ANT-2026-LYBL4CK2, ANT-2026-VNBP2NUJ,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-cjhm-389j-72rh
   date: '2026-12-17'
   vendor: cpan-authors
@@ -4822,6 +4944,19 @@
   ghsa_link: >-
     https://github.com/cpan-authors/Template2/security/advisories/GHSA-cjhm-389j-72rh
   notes: Anthropic finding ANT-2026-T4I7PY6D, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-f5cg-vp82-c274
+  date: '2026-12-17'
+  vendor: maven
+  product: org.jupnp:org.jupnp
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-f5cg-vp82-c274
+  notes: >-
+    Anthropic finding ANT-2026-1Q29FC0Z, ANT-2026-2KXJ8PX6, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-fpff-8cgc-439j
@@ -4846,6 +4981,48 @@
   cve_link: null
   ghsa_link: https://github.com/TryGhost/ActivityPub/security/advisories/GHSA-gpgf-9vx4-pxgf
   notes: Anthropic finding ANT-2026-VQ9H8A15, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hwq7-9269-3c3c
+  date: '2026-12-17'
+  vendor: maven
+  product: org.jupnp:org.jupnp
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-hwq7-9269-3c3c
+  notes: >-
+    Anthropic finding ANT-2026-0JN2GJNU, ANT-2026-2WOMH7J6, ANT-2026-N893SMTH, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j7hw-g48g-jm74
+  date: '2026-12-17'
+  vendor: maven
+  product: org.jupnp:org.jupnp.support
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-j7hw-g48g-jm74
+  notes: >-
+    Anthropic finding ANT-2026-67FTO0GM, ANT-2026-BYFBC36I, ANT-2026-EITW14O5, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j8q6-f8ff-xww8
+  date: '2026-12-17'
+  vendor: maven
+  product: org.jupnp:org.jupnp
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-j8q6-f8ff-xww8
+  notes: >-
+    Anthropic finding ANT-2026-BV33UTJM, ANT-2026-DZS63BNG, ANT-2026-LSYH02ZZ, ANT-2026-M2NQ63II, ANT-2026-TOP1NGCM,
+    seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-jwvx-h5mx-wfc8
@@ -4899,6 +5076,32 @@
     Anthropic finding ANT-2026-60ZV6LZ3, ANT-2026-V1QEKUOY, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-p84w-vwr8-3mjw
+  date: '2026-12-17'
+  vendor: maven
+  product: org.jupnp:org.jupnp
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-p84w-vwr8-3mjw
+  notes: >-
+    Anthropic finding ANT-2026-40HUXDFW, ANT-2026-VMKM1SB0, ANT-2026-VYP2QFTT, ANT-2026-X3A2TSOS, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p98j-p79f-qwrc
+  date: '2026-12-17'
+  vendor: maven
+  product: org.jupnp:org.jupnp.support
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-p98j-p79f-qwrc
+  notes: Anthropic finding ANT-2026-HHL495YA, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-q448-p86h-qjmf
   date: '2026-12-17'
   vendor: ghcr.io
@@ -4924,6 +5127,32 @@
   notes: Anthropic finding ANT-2026-2SMJ1XCE, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-q75g-f7jc-q9xx
+  date: '2026-12-17'
+  vendor: maven
+  product: org.jupnp:org.jupnp.support
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-q75g-f7jc-q9xx
+  notes: Anthropic finding ANT-2026-UN92YIN5, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qmxq-rw3p-mvqp
+  date: '2026-12-17'
+  vendor: maven
+  product: org.jupnp:org.jupnp
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-qmxq-rw3p-mvqp
+  notes: >-
+    Anthropic finding ANT-2026-2L2BTDI4, ANT-2026-544VX0KX, ANT-2026-9K3LH96Q, ANT-2026-AOMWTFT9, ANT-2026-NLMDZ9OL,
+    ANT-2026-TPW36K6C, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-qrvg-9793-v874
   date: '2026-12-17'
   vendor: ghcr.io
@@ -4934,6 +5163,20 @@
   cve_link: null
   ghsa_link: https://github.com/TryGhost/ActivityPub/security/advisories/GHSA-qrvg-9793-v874
   notes: Anthropic finding ANT-2026-X186JHCK, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wh73-6jwr-j8gh
+  date: '2026-12-17'
+  vendor: maven
+  product: org.jupnp:org.jupnp
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-wh73-6jwr-j8gh
+  notes: >-
+    Anthropic finding ANT-2026-A0SD22GF, ANT-2026-MEQJBEUE, ANT-2026-UAIV3F7M, seen in the repository
+    advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-whhm-pm88-c24p
@@ -4947,6 +5190,20 @@
   ghsa_link: >-
     https://github.com/cpan-authors/Template2/security/advisories/GHSA-whhm-pm88-c24p
   notes: Anthropic finding ANT-2026-GYZFMVBJ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x3fj-fwwf-52hf
+  date: '2026-12-17'
+  vendor: maven
+  product: org.jupnp:org.jupnp
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-x3fj-fwwf-52hf
+  notes: >-
+    Anthropic finding ANT-2026-F6V4P7GG, ANT-2026-X5QT9K7L, ANT-2026-YWGGOCBG, seen in the repository
+    advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-x5h9-43rf-9mp7
@@ -13582,6 +13839,32 @@
   notes: Anthropic finding ANT-2026-LS1WY3V7, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-4jgw-cjw7-8j52
+  date: '2026-11-25'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-4jgw-cjw7-8j52
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-63v8-jq78-cmg3
+  date: '2026-11-25'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-63v8-jq78-cmg3
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-64xf-g9qc-vf93
   date: '2026-11-25'
   vendor: libffi
@@ -13630,6 +13913,32 @@
   notes: Anthropic finding ANT-2026-H865DG8Z, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-f7rw-7wx5-3c54
+  date: '2026-11-25'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-f7rw-7wx5-3c54
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-h72x-jh3r-wmqj
+  date: '2026-11-25'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-h72x-jh3r-wmqj
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-j4q2-5r23-67rj
   date: '2026-11-25'
   vendor: libffi
@@ -13666,6 +13975,19 @@
   notes: >-
     Anthropic finding ANT-2026-3U6IOSX2, ANT-2026-99KX2EAB, ANT-2026-EHH56GJP, seen in the repository
     advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jqfc-9phg-ghr7
+  date: '2026-11-25'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-jqfc-9phg-ghr7
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-p8c7-j6j7-h7vg
@@ -13728,6 +14050,32 @@
   notes: Anthropic finding ANT-2026-QUVCPVJU, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-rjcw-39g5-9hqr
+  date: '2026-11-25'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-rjcw-39g5-9hqr
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rrpv-c5fp-ppxr
+  date: '2026-11-25'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@bp0lr (reporter) | @oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-rrpv-c5fp-ppxr
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-rwpw-56v4-44r3
   date: '2026-11-25'
   vendor: libffi
@@ -13752,6 +14100,19 @@
   notes: Anthropic finding ANT-2026-CVMECQB8, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-v773-mfpm-hqgq
+  date: '2026-11-25'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-v773-mfpm-hqgq
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-v9rw-6cxm-q6rf
   date: '2026-11-25'
   vendor: libffi
@@ -13774,6 +14135,19 @@
   cve_link: null
   ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-wc36-xxj4-cxh5
   notes: Anthropic finding ANT-2026-BTYOL2JW, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x7m7-8grf-r6m2
+  date: '2026-11-25'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-x7m7-8grf-r6m2
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-x8f5-9qx3-7q7m
@@ -15605,6 +15979,45 @@
   notes: Anthropic finding ANT-2026-XOY615C6, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-3f6w-mwmx-7m2h
+  date: '2026-11-17'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-3f6w-mwmx-7m2h
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3fpv-3w2x-hr5x
+  date: '2026-11-17'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-3fpv-3w2x-hr5x
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4374-hggj-v34v
+  date: '2026-11-17'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-4374-hggj-v34v
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-4485-9q39-m27g
   date: '2026-11-17'
   vendor: web-auth
@@ -15630,6 +16043,32 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-5FWSIIT0, seen on GitHub: https://github.com/pytest-dev/pytest-env/pull/335
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7435-rgcw-xrhf
+  date: '2026-11-17'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-7435-rgcw-xrhf
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-79rr-99xc-qph7
+  date: '2026-11-17'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-79rr-99xc-qph7
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-8h85-6843-vxq8
@@ -15691,6 +16130,19 @@
     seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-fx5j-rm79-ggpq
+  date: '2026-11-17'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-fx5j-rm79-ggpq
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-g9ff-w9h6-7ff3
   date: '2026-11-17'
   vendor: web-auth
@@ -15701,6 +16153,45 @@
   cve_link: null
   ghsa_link: >-
     https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-g9ff-w9h6-7ff3
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-h56q-w6ch-5948
+  date: '2026-11-17'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-h56q-w6ch-5948
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mfxg-4563-r7p4
+  date: '2026-11-17'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-mfxg-4563-r7p4
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p5jc-cccc-2r4f
+  date: '2026-11-17'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-p5jc-cccc-2r4f
   notes: null
   auto_discovered: true
 - cve: null
