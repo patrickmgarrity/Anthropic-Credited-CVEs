@@ -7588,6 +7588,18 @@
   notes: Anthropic finding ANT-2026-7F5P27VB, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-28p4-f8x3-7wcm
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 6.7
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-VRXNC7D9`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-28p4-f8x3-7wcm
+  notes: Anthropic finding ANT-2026-VRXNC7D9, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-2rq5-v439-p4f2
   date: '2026-12-06'
   vendor: pip
@@ -7616,6 +7628,133 @@
     Anthropic finding ANT-2026-BB4C6TYQ, seen on GitHub: https://github.com/pypa/pipx/issues/2536
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-2xw2-43p9-hvcc
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 3.3
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-G0P3AX12`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-2xw2-43p9-hvcc
+  notes: Anthropic finding ANT-2026-G0P3AX12, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-33m4-mg54-864x
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 7.5
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-OK2QBGQZ`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-33m4-mg54-864x
+  notes: Anthropic finding ANT-2026-OK2QBGQZ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-35fh-x97j-86ww
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 3.1
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-IMDYTCO2`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-35fh-x97j-86ww
+  notes: Anthropic finding ANT-2026-IMDYTCO2, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-36x7-rpxq-gqgx
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 7.5
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-RUK2JEQE`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-36x7-rpxq-gqgx
+  notes: Anthropic finding ANT-2026-RUK2JEQE, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3hmx-m5vm-p333
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 7.5
+  credit: >-
+    OSS Scanner | OSS Scanner reported this under `ANT-2026-F4H6TH80`, `ANT-2026-M8LXB2KT`, `ANT-2026-DX27WYFV`,
+    `ANT-2026-0FSBTNZ3`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-3hmx-m5vm-p333
+  notes: >-
+    Anthropic finding ANT-2026-0FSBTNZ3, ANT-2026-DX27WYFV, ANT-2026-F4H6TH80, ANT-2026-M8LXB2KT, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4284-hrpw-rx7j
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 4.4
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-C46X42AG`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-4284-hrpw-rx7j
+  notes: Anthropic finding ANT-2026-C46X42AG, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4366-77r9-xh83
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 6.7
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-SIOJD1WE`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-4366-77r9-xh83
+  notes: Anthropic finding ANT-2026-SIOJD1WE, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-43cf-xhqg-pwhf
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 6.7
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-CIIC276M`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-43cf-xhqg-pwhf
+  notes: Anthropic finding ANT-2026-CIIC276M, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-49mg-6fv9-pp3v
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 7.5
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-OXZY72W0`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-49mg-6fv9-pp3v
+  notes: Anthropic finding ANT-2026-OXZY72W0, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-52rg-88w7-m84m
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 6.7
+  credit: >-
+    OSS Scanner | OSS Scanner reported this under `ANT-2026-8UXKDGDM`, `ANT-2026-KLITYWLG`, `ANT-2026-H6Z3ZQ22`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-52rg-88w7-m84m
+  notes: >-
+    Anthropic finding ANT-2026-8UXKDGDM, ANT-2026-H6Z3ZQ22, ANT-2026-KLITYWLG, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-5q8v-gqv3-jvf5
   date: '2026-12-06'
   vendor: pip
@@ -7628,6 +7767,66 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-K8AB2UTF, seen on GitHub: https://github.com/pypa/pipx/pull/2678
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-66hf-qqqv-pcfx
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 6.7
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-XVJS0SXS`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-66hf-qqqv-pcfx
+  notes: Anthropic finding ANT-2026-XVJS0SXS, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6ghg-p4rv-w9pc
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 6.7
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-5CI16T0W`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-6ghg-p4rv-w9pc
+  notes: Anthropic finding ANT-2026-5CI16T0W, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-72vr-93rj-f3m6
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 7.5
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-01VGJI16`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-72vr-93rj-f3m6
+  notes: Anthropic finding ANT-2026-01VGJI16, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-74x4-25mg-8545
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 2.2
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-60U04EJS`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-74x4-25mg-8545
+  notes: Anthropic finding ANT-2026-60U04EJS, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7c3c-hqr8-32h8
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 2.2
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-KYRDI4TI`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-7c3c-hqr8-32h8
+  notes: Anthropic finding ANT-2026-KYRDI4TI, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-7f7w-j9gm-m7mv
@@ -7644,6 +7843,44 @@
     Anthropic finding ANT-2026-HIJXJQJ2, seen on GitHub: https://github.com/pypa/pipx/issues/2579
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-7g3h-x6mq-4gr7
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 7.0
+  credit: >-
+    OSS Scanner | OSS Scanner reported this under `ANT-2026-ULBJWCFF`, `ANT-2026-AO3WUK7K`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-7g3h-x6mq-4gr7
+  notes: >-
+    Anthropic finding ANT-2026-AO3WUK7K, ANT-2026-ULBJWCFF, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-84hv-79gx-v7v7
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 6.7
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-RX9O6QVI`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-84hv-79gx-v7v7
+  notes: Anthropic finding ANT-2026-RX9O6QVI, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-875m-c4f9-c94r
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 6.7
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-3QBE7N03`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-875m-c4f9-c94r
+  notes: Anthropic finding ANT-2026-3QBE7N03, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-8jxm-p99r-p32v
   date: '2026-12-06'
   vendor: pip
@@ -7656,6 +7893,32 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-OS790GQD, seen on GitHub: https://github.com/pypa/pipx/pull/2625
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-c4m2-x49p-2594
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 7.5
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-DB1N9YJT`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-c4m2-x49p-2594
+  notes: Anthropic finding ANT-2026-DB1N9YJT, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-c5jr-r8fv-6x8g
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 7.5
+  credit: >-
+    OSS Scanner | OSS Scanner reported this under `ANT-2026-WAHMMOHR`, `ANT-2026-8UNZPP1L`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-c5jr-r8fv-6x8g
+  notes: >-
+    Anthropic finding ANT-2026-8UNZPP1L, ANT-2026-WAHMMOHR, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-fcmq-63m7-32mr
@@ -7672,6 +7935,18 @@
     Anthropic finding ANT-2026-44FRANWL, seen on GitHub: https://github.com/pypa/pipx/issues/2566
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-fgxr-2xfm-rg76
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 3.3
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-C108ONQU`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-fgxr-2xfm-rg76
+  notes: Anthropic finding ANT-2026-C108ONQU, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-fqqf-4r42-34pg
   date: '2026-12-06'
   vendor: pip
@@ -7684,6 +7959,18 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-CXIV3W7D, seen on GitHub: https://github.com/pypa/pipx/issues/2538
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fr78-6jp3-cp3h
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 6.7
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-24CE8UJQ`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-fr78-6jp3-cp3h
+  notes: Anthropic finding ANT-2026-24CE8UJQ, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-fw3x-j9fp-fpgv
@@ -7700,6 +7987,176 @@
     Anthropic finding ANT-2026-K1KOGJGV, seen on GitHub: https://github.com/pypa/pipx/issues/2599
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-g3cp-9m29-59rg
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 3.3
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-TY25Z49K`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-g3cp-9m29-59rg
+  notes: Anthropic finding ANT-2026-TY25Z49K, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g85g-79j2-rpm4
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 3.1
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-ZMMR4MAJ`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-g85g-79j2-rpm4
+  notes: Anthropic finding ANT-2026-ZMMR4MAJ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g8fr-m8ww-r2f6
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 2.2
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-UIXZF5L8`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-g8fr-m8ww-r2f6
+  notes: Anthropic finding ANT-2026-UIXZF5L8, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g9qr-p3j6-m9f3
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 3.3
+  credit: >-
+    OSS Scanner | OSS Scanner reported this under `ANT-2026-H3HPLS0Z`, `ANT-2026-0ZHYKR54`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-g9qr-p3j6-m9f3
+  notes: >-
+    Anthropic finding ANT-2026-0ZHYKR54, ANT-2026-H3HPLS0Z, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gr68-p76w-wgjx
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 2.2
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-79UR7T55`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-gr68-p76w-wgjx
+  notes: Anthropic finding ANT-2026-79UR7T55, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hmm9-wcr3-qj27
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 7.5
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-Q2OG2SCG`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-hmm9-wcr3-qj27
+  notes: Anthropic finding ANT-2026-Q2OG2SCG, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jgjx-rjjj-hcrq
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 6.7
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-1OSFHZHW`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-jgjx-rjjj-hcrq
+  notes: Anthropic finding ANT-2026-1OSFHZHW, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jr9r-6q58-g2wv
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 2.2
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-32FQC1ZZ`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-jr9r-6q58-g2wv
+  notes: Anthropic finding ANT-2026-32FQC1ZZ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jx3v-mm2r-74fg
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 5.9
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-WZ50G16I`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-jx3v-mm2r-74fg
+  notes: Anthropic finding ANT-2026-WZ50G16I, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-m884-g6vm-c4xr
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 6.7
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-2AGESPDU`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-m884-g6vm-c4xr
+  notes: Anthropic finding ANT-2026-2AGESPDU, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-m9ch-j97c-m7q5
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 6.7
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-11Z3JPZL`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-m9ch-j97c-m7q5
+  notes: Anthropic finding ANT-2026-11Z3JPZL, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mc8x-cvqw-mwx8
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 6.7
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-C3XCDG8Q`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-mc8x-cvqw-mwx8
+  notes: Anthropic finding ANT-2026-C3XCDG8Q, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mjfp-f59m-5whh
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 7.5
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-20R8S6K5`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-mjfp-f59m-5whh
+  notes: Anthropic finding ANT-2026-20R8S6K5, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mwmv-6chq-j6xv
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 6.0
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-II0A71OG`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-mwmv-6chq-j6xv
+  notes: Anthropic finding ANT-2026-II0A71OG, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-p82h-q6hf-cmc9
   date: '2026-12-06'
   vendor: ossec
@@ -7710,6 +8167,208 @@
   cve_link: null
   ghsa_link: https://github.com/ossec/ossec-hids/security/advisories/GHSA-p82h-q6hf-cmc9
   notes: Anthropic finding ANT-2026-FB1HYSKP, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pm3w-c8fp-mc5c
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 6.7
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-YL9F8W6H`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-pm3w-c8fp-mc5c
+  notes: Anthropic finding ANT-2026-YL9F8W6H, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pwqf-qvgm-357q
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 6.7
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-50WR2J3G`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-pwqf-qvgm-357q
+  notes: Anthropic finding ANT-2026-50WR2J3G, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-q5c7-4ffm-6q8m
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 7.5
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-9YGCU56S`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-q5c7-4ffm-6q8m
+  notes: Anthropic finding ANT-2026-9YGCU56S, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qm7x-hrjh-rrwr
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 6.0
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-BPTN8F0H`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-qm7x-hrjh-rrwr
+  notes: Anthropic finding ANT-2026-BPTN8F0H, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qpmg-wrmg-hvw4
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 6.7
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-R36EN375`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-qpmg-wrmg-hvw4
+  notes: Anthropic finding ANT-2026-R36EN375, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qv9r-7xmj-fwj5
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 2.2
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-J9L9N4Y9`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-qv9r-7xmj-fwj5
+  notes: Anthropic finding ANT-2026-J9L9N4Y9, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r2j9-2x3w-xp99
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 2.2
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-A9CKZ7MB`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-r2j9-2x3w-xp99
+  notes: Anthropic finding ANT-2026-A9CKZ7MB, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r632-4m8m-fg4p
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 7.5
+  credit: >-
+    OSS Scanner | OSS Scanner reported this under `ANT-2026-E4458M03`, `ANT-2026-7LBF2IYA`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-r632-4m8m-fg4p
+  notes: >-
+    Anthropic finding ANT-2026-7LBF2IYA, ANT-2026-E4458M03, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rwf5-wx58-r9gx
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 6.7
+  credit: >-
+    OSS Scanner | OSS Scanner reported this under `ANT-2026-3ND74B1D`, `ANT-2026-OQ7I8WYE`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-rwf5-wx58-r9gx
+  notes: >-
+    Anthropic finding ANT-2026-3ND74B1D, ANT-2026-OQ7I8WYE, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-v3h8-58gj-ghrv
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 6.7
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-GC6JCJ4L`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-v3h8-58gj-ghrv
+  notes: Anthropic finding ANT-2026-GC6JCJ4L, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-v5h7-9mqh-jrh3
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 7.5
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-P0YQ1A21`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-v5h7-9mqh-jrh3
+  notes: Anthropic finding ANT-2026-P0YQ1A21, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vgp2-jqwx-2g7c
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 6.7
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-1E9PAMG3`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-vgp2-jqwx-2g7c
+  notes: Anthropic finding ANT-2026-1E9PAMG3, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-w356-rhj3-g8pw
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 6.7
+  credit: >-
+    OSS Scanner | OSS Scanner reported this under `ANT-2026-0KHKEO4O`, `ANT-2026-UC3SRHJF`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-w356-rhj3-g8pw
+  notes: >-
+    Anthropic finding ANT-2026-0KHKEO4O, ANT-2026-UC3SRHJF, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wgcp-v99f-jxwp
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 6.7
+  credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-K64GRZ3O`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-wgcp-v99f-jxwp
+  notes: Anthropic finding ANT-2026-K64GRZ3O, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wj2w-j9r4-7xg5
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 7.5
+  credit: >-
+    OSS Scanner | OSS Scanner reported this under `ANT-2026-G03WK2JC`, `ANT-2026-9SSMEQ2C`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-wj2w-j9r4-7xg5
+  notes: >-
+    Anthropic finding ANT-2026-9SSMEQ2C, ANT-2026-G03WK2JC, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wmx9-j2cg-269w
+  date: '2026-12-06'
+  vendor: pip
+  product: pipx
+  cvss: 7.5
+  credit: >-
+    OSS Scanner | OSS Scanner reported this under `ANT-2026-T8QGIC67`, `ANT-2026-BSDX594T`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-wmx9-j2cg-269w
+  notes: >-
+    Anthropic finding ANT-2026-BSDX594T, ANT-2026-T8QGIC67, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-f385-4j35-95f8
@@ -16624,6 +17283,18 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-QXGTF9C3, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/789
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-586r-289f-7qrg
+  date: '2026-10-29'
+  vendor: pip
+  product: pipx
+  cvss: null
+  credit: Anthropic's OSS Scanner (oss-scanner@anthropic.com), report ANT-2026-9E0QOHM7.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-586r-289f-7qrg
+  notes: Anthropic finding ANT-2026-9E0QOHM7, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-635m-p4p2-jj5c
