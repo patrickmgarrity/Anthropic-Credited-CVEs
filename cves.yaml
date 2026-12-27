@@ -1230,6 +1230,172 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-4586-p3mp-xmcw
+  date: '2026-12-22'
+  vendor: maven
+  product: org.openhab.core.bundles:org.openhab.core
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-J3WPGFCV, ANT-2026-L4T7TWOL).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/openhab/openhab-core/security/advisories/GHSA-4586-p3mp-xmcw
+  notes: >-
+    Anthropic finding ANT-2026-J3WPGFCV, ANT-2026-L4T7TWOL, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4g9j-wf24-57qm
+  date: '2026-12-22'
+  vendor: maven
+  product: org.openhab.core.bundles:org.openhab.core.io.rest.core
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-46336ZYN).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/openhab/openhab-core/security/advisories/GHSA-4g9j-wf24-57qm
+  notes: Anthropic finding ANT-2026-46336ZYN, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-57px-fj47-cm57
+  date: '2026-12-22'
+  vendor: maven
+  product: org.openhab.core.bundles:org.openhab.core.io.rest.sse
+  cvss: null
+  credit: >-
+    Discovered independently by Anthropic | Reported by @mappygrid and @cooliscool. | @mappygrid (reporter)
+    | @cooliscool (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/openhab/openhab-core/security/advisories/GHSA-57px-fj47-cm57
+  notes: >-
+    Anthropic finding ANT-2026-EHEAZWYV, ANT-2026-GSMYCBI7, ANT-2026-H3P4E5GS, ANT-2026-TE9V4AKO, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5f8h-7phx-cvwp
+  date: '2026-12-22'
+  vendor: maven
+  product: org.openhab.core.bundles:org.openhab.core.io.rest.auth
+  cvss: null
+  credit: Found while fixing issues reported by Anthropic's OSS Scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/openhab/openhab-core/security/advisories/GHSA-5f8h-7phx-cvwp
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5hjf-9295-mv5q
+  date: '2026-12-22'
+  vendor: maven
+  product: org.openhab.core.bundles:org.openhab.core.ui
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-ZFL0UQRQ).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/openhab/openhab-core/security/advisories/GHSA-5hjf-9295-mv5q
+  notes: Anthropic finding ANT-2026-ZFL0UQRQ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6xwx-473g-7xrq
+  date: '2026-12-22'
+  vendor: maven
+  product: org.openhab.core.bundles:org.openhab.core.ui
+  cvss: null
+  credit: >-
+    Discovered by Anthropic's OSS Scanner (ANT-2026-DNBX36FE, ANT-2026-P0NC7UH6, ANT-2026-AELJ27SO, ANT-2026-MIZP8Q2C,
+    ANT-2026-4T76CMYF).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/openhab/openhab-core/security/advisories/GHSA-6xwx-473g-7xrq
+  notes: >-
+    Anthropic finding ANT-2026-4T76CMYF, ANT-2026-AELJ27SO, ANT-2026-DNBX36FE, ANT-2026-MIZP8Q2C, ANT-2026-P0NC7UH6,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7r6v-3m9f-9fqg
+  date: '2026-12-22'
+  vendor: maven
+  product: org.openhab.core.bundles:org.openhab.core.model.lsp
+  cvss: null
+  credit: >-
+    Discovered by Anthropic's OSS Scanner (ANT-2026-V76HBHHT, ANT-2026-ICDM14NG, ANT-2026-VCFMU1DQ, ANT-2026-U22GNBK3,
+    ANT-2026-FILBSF1Z, ANT-2026-8UAM0Z87, ANT-2026-6SSVD7PS, ANT-2026-MMDZKW4Q).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/openhab/openhab-core/security/advisories/GHSA-7r6v-3m9f-9fqg
+  notes: >-
+    Anthropic finding ANT-2026-6SSVD7PS, ANT-2026-8UAM0Z87, ANT-2026-FILBSF1Z, ANT-2026-ICDM14NG, ANT-2026-MMDZKW4Q,
+    ANT-2026-U22GNBK3, ANT-2026-V76HBHHT, ANT-2026-VCFMU1DQ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8245-95w9-h9hm
+  date: '2026-12-22'
+  vendor: maven
+  product: org.openhab.core.bundles:org.openhab.core.model.lsp
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-PSBXLH97, ANT-2026-T05L40PA).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/openhab/openhab-core/security/advisories/GHSA-8245-95w9-h9hm
+  notes: >-
+    Anthropic finding ANT-2026-PSBXLH97, ANT-2026-T05L40PA, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-f576-5v96-mgjq
+  date: '2026-12-22'
+  vendor: maven
+  product: org.openhab.core.bundles:org.openhab.core.voice
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-8497E99M).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/openhab/openhab-core/security/advisories/GHSA-f576-5v96-mgjq
+  notes: Anthropic finding ANT-2026-8497E99M, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-f6jv-56xq-q28p
+  date: '2026-12-22'
+  vendor: maven
+  product: org.openhab.core.bundles:org.openhab.core.automation.rest
+  cvss: null
+  credit: >-
+    Discovered by Anthropic's OSS Scanner (ANT-2026-VAP2SR7G, ANT-2026-SDZJQTCA, ANT-2026-38VOKJIH, ANT-2026-6WIWMX5H,
+    ANT-2026-TX0AV5HU, ANT-2026-FBABLGT8).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/openhab/openhab-core/security/advisories/GHSA-f6jv-56xq-q28p
+  notes: >-
+    Anthropic finding ANT-2026-38VOKJIH, ANT-2026-6WIWMX5H, ANT-2026-FBABLGT8, ANT-2026-SDZJQTCA, ANT-2026-TX0AV5HU,
+    ANT-2026-VAP2SR7G, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fh54-rrhp-2m3v
+  date: '2026-12-22'
+  vendor: maven
+  product: org.openhab.core.bundles:org.openhab.core.ui
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-R7XXXJS1).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/openhab/openhab-core/security/advisories/GHSA-fh54-rrhp-2m3v
+  notes: Anthropic finding ANT-2026-R7XXXJS1, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fwjx-7wxj-qjcw
+  date: '2026-12-22'
+  vendor: maven
+  product: org.openhab.core.bundles:org.openhab.core.ui.icon
+  cvss: null
+  credit: >-
+    Discovered by Anthropic's OSS Scanner (ANT-2026-P5XHKCWB, ANT-2026-YKAHTLWK, ANT-2026-J7CMBVIP). |
+    @crattack (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/openhab/openhab-core/security/advisories/GHSA-fwjx-7wxj-qjcw
+  notes: >-
+    Anthropic finding ANT-2026-J7CMBVIP, ANT-2026-P5XHKCWB, ANT-2026-YKAHTLWK, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-gmph-c5rh-fm32
   date: '2026-12-22'
   vendor: thomaspoignant
@@ -1246,6 +1412,20 @@
     seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-gx33-ccqx-gp6c
+  date: '2026-12-22'
+  vendor: maven
+  product: org.openhab.core.bundles:org.openhab.core.audio
+  cvss: null
+  credit: Discovered independently by Anthropic | Reported by @thaidn (Calif.io).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/openhab/openhab-core/security/advisories/GHSA-gx33-ccqx-gp6c
+  notes: >-
+    Anthropic finding ANT-2026-03CP054A, ANT-2026-15IX6PWA, ANT-2026-5FDHC3KK, ANT-2026-JWO932RD, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-jh2w-7f9q-j94g
   date: '2026-12-22'
   vendor: thomaspoignant
@@ -1258,6 +1438,18 @@
   ghsa_link: >-
     https://github.com/thomaspoignant/go-feature-flag/security/advisories/GHSA-jh2w-7f9q-j94g
   notes: Anthropic finding ANT-2026-SB8L8VCH, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pwqw-7wmm-f239
+  date: '2026-12-22'
+  vendor: maven
+  product: org.openhab.core.bundles:org.openhab.core.addon.marketplace
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-98P0Z8M5).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/openhab/openhab-core/security/advisories/GHSA-pwqw-7wmm-f239
+  notes: Anthropic finding ANT-2026-98P0Z8M5, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-qggg-67hg-52wr
@@ -1276,6 +1468,19 @@
     ANT-2026-Y0SAB62F, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-qh6j-394m-hh9m
+  date: '2026-12-22'
+  vendor: maven
+  product: org.openhab.core.bundles:org.openhab.core.io.websocket
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-2ENIRCX8, ANT-2026-AMDLHKZM).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/openhab/openhab-core/security/advisories/GHSA-qh6j-394m-hh9m
+  notes: >-
+    Anthropic finding ANT-2026-2ENIRCX8, ANT-2026-AMDLHKZM, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-qqrx-2f3x-fwjx
   date: '2026-12-22'
   vendor: thomaspoignant
@@ -1289,6 +1494,31 @@
     https://github.com/thomaspoignant/go-feature-flag/security/advisories/GHSA-qqrx-2f3x-fwjx
   notes: >-
     Anthropic finding ANT-2026-ESW8F6HO, ANT-2026-Q4IOVGUT, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rfwm-m89r-xg9g
+  date: '2026-12-22'
+  vendor: maven
+  product: org.openhab.core.bundles:org.openhab.core.storage.json
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-UFSDAOSW).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/openhab/openhab-core/security/advisories/GHSA-rfwm-m89r-xg9g
+  notes: Anthropic finding ANT-2026-UFSDAOSW, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rm83-2j6h-p994
+  date: '2026-12-22'
+  vendor: maven
+  product: org.openhab.core.bundles:org.openhab.core.voice
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-47WAKFGP, ANT-2026-AFTCE3GU).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/openhab/openhab-core/security/advisories/GHSA-rm83-2j6h-p994
+  notes: >-
+    Anthropic finding ANT-2026-47WAKFGP, ANT-2026-AFTCE3GU, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-rr5j-gv6x-xv7r
@@ -1307,6 +1537,21 @@
     advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-w6rp-m52r-99fq
+  date: '2026-12-22'
+  vendor: maven
+  product: org.openhab.core.bundles:org.openhab.core.storage.json
+  cvss: null
+  credit: >-
+    Discovered by Anthropic's OSS Scanner (ANT-2026-CXD95F3D, ANT-2026-T7Z7Z0EV, ANT-2026-JMZ09PYZ).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/openhab/openhab-core/security/advisories/GHSA-w6rp-m52r-99fq
+  notes: >-
+    Anthropic finding ANT-2026-CXD95F3D, ANT-2026-JMZ09PYZ, ANT-2026-T7Z7Z0EV, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-wmmw-wj49-9v8f
   date: '2026-12-22'
   vendor: thomaspoignant
@@ -1321,6 +1566,34 @@
   notes: >-
     Anthropic finding ANT-2026-1JH3KSYE, ANT-2026-LMPG3JZH, ANT-2026-QGIF4PA0, ANT-2026-T00C2O1F, seen
     in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wwcp-j2x6-r7pg
+  date: '2026-12-22'
+  vendor: maven
+  product: org.openhab.core.bundles:org.openhab.core.io.rest.core
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-E5PGP4OY, ANT-2026-J0N6M4VH).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/openhab/openhab-core/security/advisories/GHSA-wwcp-j2x6-r7pg
+  notes: >-
+    Anthropic finding ANT-2026-E5PGP4OY, ANT-2026-J0N6M4VH, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wxpw-rpfm-4hj8
+  date: '2026-12-22'
+  vendor: maven
+  product: org.openhab.core.bundles:org.openhab.core
+  cvss: null
+  credit: >-
+    Discovered by Anthropic's OSS Scanner (ANT-2026-AUC5M8GX, ANT-2026-ASRUDLRZ, ANT-2026-2AE8N9XT).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/openhab/openhab-core/security/advisories/GHSA-wxpw-rpfm-4hj8
+  notes: >-
+    Anthropic finding ANT-2026-2AE8N9XT, ANT-2026-ASRUDLRZ, ANT-2026-AUC5M8GX, seen in the repository
+    advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-2292-qq94-gv8r
