@@ -1,3 +1,17 @@
+- cve: CVE-2026-111437
+  ghsa: null
+  date: '2026-12-26'
+  vendor: django-import-export
+  product: django-import-export
+  cvss: 6.5
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-111437
+  ghsa_link: null
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-H81LRF3W, seen on GitHub: https://github.com/cookiecutter/cookiecutter-django/pull/7018
+  auto_discovered: true
 - cve: CVE-2026-158239
   ghsa: null
   date: '2026-12-22'
@@ -6237,20 +6251,6 @@
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-118782
   ghsa_link: https://github.com/advisories/GHSA-jc66-7q78-782g
   notes: null
-  auto_discovered: true
-- cve: CVE-2026-111437
-  ghsa: null
-  date: '2026-10-29'
-  vendor: cookiecutter
-  product: cookiecutter-django
-  cvss: null
-  credit: ''
-  status: reserved
-  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-111437
-  ghsa_link: null
-  ledger_link: null
-  notes: >-
-    Anthropic finding ANT-2026-H81LRF3W, seen on GitHub: https://github.com/cookiecutter/cookiecutter-django/pull/7018
   auto_discovered: true
 - cve: null
   ghsa: GHSA-36c6-ghc8-7r85

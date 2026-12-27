@@ -56,6 +56,7 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | Ledger | vcKEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [CVE-2026-111437](https://www.cve.org/CVERecord?id=CVE-2026-111437) | 2026-12-26 | django-import-export | django-import-export | 6.5 |  |  | Anthropic finding ANT-2026-H81LRF3W, seen on GitHub: https://github.com/cookiecutter/cookiecutter-django/pull/7018 |
 | [CVE-2026-158239](https://www.cve.org/CVERecord?id=CVE-2026-158239) | 2026-12-22 | HumHub | HumHub | 5.3 |  |  | OrolXamraev \| Anthropic's OSS Scanner \| Lucas Bartholemy |
 | [CVE-2026-120664](https://www.cve.org/CVERecord?id=CVE-2026-120664) | 2026-12-22 | OpenSSL Projects | OpenSSL Library | 7.5 |  |  | Anthropic's OSS Scanner. \| Bob Beck |
 | [CVE-2026-156416](https://www.cve.org/CVERecord?id=CVE-2026-156416) | 2026-12-20 | FFmpeg | FFmpeg | 7.3 |  |  | Joshua Rogers (AISLE Research), Anthropic's OSS Scanner \| Michael Niedermayer |
@@ -532,7 +533,6 @@ This project is maintained on a best effort basis.
 | [GHSA-x4p5-qwgx-4v9x](https://github.com/tox-dev/tox/security/advisories/GHSA-x4p5-qwgx-4v9x) | 2026-10-31 | pip | tox |  |  |  | Anthropic finding ANT-2026-NXLEM0Q7, seen on GitHub: https://github.com/tox-dev/tox/pull/4271 |
 | [CVE-2026-119378](https://www.cve.org/CVERecord?id=CVE-2026-119378) | 2026-10-30 | SQLite | SQLite | 6.8 |  |  | Claude and Ada Logics \| Abraxas Labs \| Dan Kennedy |
 | [CVE-2026-118782](https://www.cve.org/CVERecord?id=CVE-2026-118782) | 2026-10-29 | npm | node-forge | 7.5 |  |  |  |
-| [CVE-2026-111437](https://www.cve.org/CVERecord?id=CVE-2026-111437) | Reserved | cookiecutter | cookiecutter-django |  |  |  | Anthropic finding ANT-2026-H81LRF3W, seen on GitHub: https://github.com/cookiecutter/cookiecutter-django/pull/7018 |
 | [GHSA-36c6-ghc8-7r85](https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-36c6-ghc8-7r85) | 2026-10-29 | pip | pipdeptree |  |  |  | Anthropic finding ANT-2026-XYJTX7TF, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/782 |
 | [GHSA-42xh-2xjj-jxvf](https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-42xh-2xjj-jxvf) | 2026-10-29 | pip | pipdeptree |  |  |  | Anthropic finding ANT-2026-CMROQDYA, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/787 |
 | [GHSA-475f-3983-rp27](https://github.com/pypa/pipx/security/advisories/GHSA-475f-3983-rp27) | 2026-10-29 | pip | pipx |  |  |  | Anthropic finding ANT-2026-Y8DNWZ8Q, seen on GitHub: https://github.com/pypa/pipx/pull/2224 |
