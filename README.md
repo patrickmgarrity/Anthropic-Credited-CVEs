@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 734**
 
-**GHSAs w/o CVE: 255**
+**GHSAs w/o CVE: 256**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -234,6 +234,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-97050](https://www.cve.org/CVERecord?id=CVE-2026-97050) | 2026-12-10 | Go standard library | encoding/json | 7.5 |  |  | Anthropic and Ada Logics |
 | [CVE-2026-97048](https://www.cve.org/CVERecord?id=CVE-2026-97048) | 2026-12-10 | Go standard library | mime/multipart | 7.5 |  |  | Anthropic and Ada Logics |
 | [GHSA-6c98-5j4p-f69x](https://github.com/pypa/virtualenv/security/advisories/GHSA-6c98-5j4p-f69x) | 2026-12-10 | pip | virtualenv | 3.1 |  |  | Anthropic finding ANT-2026-AEJDURNH, seen on GitHub: https://github.com/pypa/virtualenv/pull/3783 |
+| [GHSA-fc9f-wpf7-548x](https://github.com/tox-dev/filelock/security/advisories/GHSA-fc9f-wpf7-548x) | 2026-12-10 | pip | filelock | 2.5 |  |  | Anthropic's OSS Scanner, `ANT-2026-QO9TS07I`. Anthropic finding ANT-2026-QO9TS07I, seen in the repository advisory |
 | [GHSA-q8x5-5vj8-hpr9](https://github.com/pypa/virtualenv/security/advisories/GHSA-q8x5-5vj8-hpr9) | 2026-12-10 | pip | virtualenv | 6.7 |  |  | Anthropic finding ANT-2026-ZMOCG7SF, seen on GitHub: https://github.com/pypa/virtualenv/pull/3784 |
 | [CVE-2026-144283](https://www.cve.org/CVERecord?id=CVE-2026-144283) | 2026-12-09 | nodejs | node | 5.9 |  |  | Chris Rohlf in collaboration with Claude and Anthropic Research \| ShogunPanda \| aduh95 |
 | [CVE-2026-133557](https://www.cve.org/CVERecord?id=CVE-2026-133557) | 2026-12-09 | NLnet Labs | Unbound | 9.3 |  |  | Ben Morris (Anthropic) \| huhpn (Independent Security Researcher) \| OpenAI Security Research |

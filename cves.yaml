@@ -2244,6 +2244,18 @@
     Anthropic finding ANT-2026-AEJDURNH, seen on GitHub: https://github.com/pypa/virtualenv/pull/3783
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-fc9f-wpf7-548x
+  date: '2026-12-10'
+  vendor: pip
+  product: filelock
+  cvss: 2.5
+  credit: Anthropic's OSS Scanner, `ANT-2026-QO9TS07I`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/filelock/security/advisories/GHSA-fc9f-wpf7-548x
+  notes: Anthropic finding ANT-2026-QO9TS07I, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-q8x5-5vj8-hpr9
   date: '2026-12-10'
   vendor: pip
