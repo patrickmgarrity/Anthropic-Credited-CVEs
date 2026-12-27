@@ -2182,6 +2182,18 @@
   notes: Anthropic finding ANT-2026-FF7Z6JPC, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-2qv6-f8fr-pqwg
+  date: '2026-12-21'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: OSS Scanner | @fzipi (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-2qv6-f8fr-pqwg
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-2x73-pmqm-jpgv
   date: '2026-12-21'
   vendor: owasp-modsecurity
@@ -2378,6 +2390,18 @@
     advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-6h5w-jg32-29jh
+  date: '2026-12-21'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude). | @fzipi (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-6h5w-jg32-29jh
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-6vc5-6jv2-23c5
   date: '2026-12-21'
   vendor: owasp-modsecurity
@@ -2417,6 +2441,18 @@
     https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-6xv7-6fhc-jqxq
   notes: >-
     Anthropic finding ANT-2026-9T28XL2Y, ANT-2026-I6GKEP0G, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7cq8-xvrv-qg93
+  date: '2026-12-21'
+  vendor: corazawaf
+  product: coraza
+  cvss: 4.0
+  credit: OSS Scanner | @fzipi (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-7cq8-xvrv-qg93
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-7fm7-grqq-f9x2
@@ -2651,6 +2687,18 @@
     Anthropic finding ANT-2026-6W3IG0WR, ANT-2026-H2GSKT46, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-fxfj-x3w2-w4rq
+  date: '2026-12-21'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: OSS Scanner | @fzipi (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-fxfj-x3w2-w4rq
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-g2cc-j69w-g935
   date: '2026-12-21'
   vendor: owasp-modsecurity
@@ -2721,6 +2769,18 @@
     Anthropic finding ANT-2026-3WO32FNA, ANT-2026-7RLHU3N2, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-gpvw-99g6-jxmq
+  date: '2026-12-21'
+  vendor: corazawaf
+  product: coraza
+  cvss: 4.0
+  credit: OSS Scanner | @fzipi (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-gpvw-99g6-jxmq
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-gr75-9mh4-3p26
   date: '2026-12-21'
   vendor: rust
@@ -2761,6 +2821,30 @@
     Anthropic finding ANT-2026-Q2NY7J0Q, ANT-2026-UVDLCNZL, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-hpj3-cgmv-2vg7
+  date: '2026-12-21'
+  vendor: corazawaf
+  product: coraza
+  cvss: 4.0
+  credit: OSS Scanner | @fzipi (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-hpj3-cgmv-2vg7
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j4wj-cxgv-hhv8
+  date: '2026-12-21'
+  vendor: corazawaf
+  product: coraza
+  cvss: 4.0
+  credit: OSS Scanner | @fzipi (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-j4wj-cxgv-hhv8
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-jc9j-wm7g-6mf3
   date: '2026-12-21'
   vendor: owasp-modsecurity
@@ -2772,6 +2856,32 @@
   ghsa_link: >-
     https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-jc9j-wm7g-6mf3
   notes: Anthropic finding ANT-2026-8LEXHJ5A, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jcgr-2q8v-ffw2
+  date: '2026-12-21'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: OSS Scanner | @fzipi (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-jcgr-2q8v-ffw2
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jgq8-436j-7rvc
+  date: '2026-12-21'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.3
+  credit: >-
+    Anthropic OSS Scanner | Reported by zx (Jace) — GitHub: @manus-use | @fzipi (remediation_developer)
+    | @M4tteoP (remediation_reviewer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-jgq8-436j-7rvc
+  notes: Anthropic finding ANT-2026-8PB9QFL6, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-m5gx-rm2g-vhx4
@@ -2840,6 +2950,18 @@
   ghsa_link: >-
     https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-p9mv-4x95-hm55
   notes: Anthropic finding ANT-2026-JM4PGTNA, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pj3h-fm8r-q9rg
+  date: '2026-12-21'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude). | @fzipi (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-pj3h-fm8r-q9rg
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-q89h-47fr-hq24
@@ -3009,6 +3131,30 @@
     Anthropic finding ANT-2026-D5PO89M0, ANT-2026-PLG2A5A4, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-vcxm-4mjc-j679
+  date: '2026-12-21'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude). | @fzipi (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-vcxm-4mjc-j679
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vf74-3w22-p5v9
+  date: '2026-12-21'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.3
+  credit: OSS Scanner | @fzipi (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-vf74-3w22-p5v9
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-vf75-9r8x-6pq3
   date: '2026-12-21'
   vendor: owasp-modsecurity
@@ -3047,6 +3193,18 @@
     https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-vfrh-2w66-6rp2
   notes: >-
     Anthropic finding ANT-2026-1X9JT90X, ANT-2026-O28VSHJA, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wg8m-wxc5-83f4
+  date: '2026-12-21'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude). | @fzipi (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-wg8m-wxc5-83f4
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-wmv5-gp2j-p998
@@ -3088,6 +3246,18 @@
     https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-x7fw-2fmw-2rgh
   notes: >-
     Anthropic finding ANT-2026-U444OTDF, ANT-2026-V80B272H, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xw42-fxgp-mrxq
+  date: '2026-12-21'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude). | @fzipi (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-xw42-fxgp-mrxq
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-xwvh-5rj8-3772
@@ -8153,6 +8323,18 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-269p-8pf3-v476
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 7.5
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-269p-8pf3-v476
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-26f4-f934-rwvx
   date: '2026-12-16'
   vendor: gofiber
@@ -8165,6 +8347,30 @@
   notes: >-
     Anthropic finding ANT-2026-9EKU5Q4H, ANT-2026-HGUYYX56, ANT-2026-PSYCLWPW, ANT-2026-VN2LHWIU, seen
     in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-27h8-q3p9-wx4g
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-27h8-q3p9-wx4g
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2ch7-3w32-hp44
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-2ch7-3w32-hp44
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-2gfr-48c9-68fg
@@ -8197,6 +8403,18 @@
     in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-2pff-7gg5-xxqp
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 4.0
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-2pff-7gg5-xxqp
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-2q6j-pvxf-j89p
   date: '2026-12-16'
   vendor: gofiber
@@ -8207,6 +8425,18 @@
   cve_link: null
   ghsa_link: https://github.com/gofiber/fiber/security/advisories/GHSA-2q6j-pvxf-j89p
   notes: Anthropic finding ANT-2026-FNRNGE0T, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2vq9-cx49-g4gr
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-2vq9-cx49-g4gr
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-3334-mf47-f2h4
@@ -8223,6 +8453,30 @@
     advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-3c8f-9qqq-84pv
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-3c8f-9qqq-84pv
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3gxj-xf5g-hxv4
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 4.0
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-3gxj-xf5g-hxv4
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-3h49-w6xj-f6hp
   date: '2026-12-16'
   vendor: gofiber
@@ -8237,6 +8491,90 @@
     ANT-2026-LNBOUMGP, ANT-2026-SIJ0FT3H, ANT-2026-Z4N84GCJ, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-3h53-cwpg-pcm8
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 4.0
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-3h53-cwpg-pcm8
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3hrg-2gr4-m5mx
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 4.0
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-3hrg-2gr4-m5mx
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3jc2-52pg-prmc
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 4.0
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-3jc2-52pg-prmc
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3mq2-3vv7-mcf8
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-3mq2-3vv7-mcf8
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3mv2-px53-9pfm
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-3mv2-px53-9pfm
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3pmc-j95f-gx8g
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-3pmc-j95f-gx8g
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3vxq-gfx4-w82x
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-3vxq-gfx4-w82x
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-42mx-gc4h-vvq5
   date: '2026-12-16'
   vendor: gofiber
@@ -8249,6 +8587,66 @@
   notes: >-
     Anthropic finding ANT-2026-63YL9BHO, ANT-2026-K7PRF4J3, ANT-2026-QVJE4ZAS, ANT-2026-TYO5QDC3, ANT-2026-VX98JUWM,
     seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4346-9327-m44c
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 4.0
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-4346-9327-m44c
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-44c3-hgxx-vp28
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.3
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-44c3-hgxx-vp28
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-46hp-fr95-c3w9
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-46hp-fr95-c3w9
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-476w-rjr7-28gj
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-476w-rjr7-28gj
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4hh9-mcr9-r7qf
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 4.0
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-4hh9-mcr9-r7qf
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-4pm5-f6g8-q9rq
@@ -8289,6 +8687,178 @@
     Anthropic finding ANT-2026-6FDAM4PK, ANT-2026-K4F9OSDN, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-5cfh-hv76-qvwv
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-5cfh-hv76-qvwv
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5jrw-38v3-xj72
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 4.0
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-5jrw-38v3-xj72
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5jw3-qm44-qcxx
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: >-
+    JMak-Security (reporter); yourpwnguy (co-reporter); DogukanK (co-reporter), using Claude. Also found
+    with the Anthropic OSS Scanner (Claude). | @JMak-Security (reporter) | @yourpwnguy (reporter) | @DogukanK
+    (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-5jw3-qm44-qcxx
+  notes: Anthropic finding ANT-2026-ED7J31RC, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6mcm-5v9h-vh74
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-6mcm-5v9h-vh74
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6qr9-75qr-2cxg
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-6qr9-75qr-2cxg
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6qxq-vj9m-fwjv
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-6qxq-vj9m-fwjv
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6vgf-w5jm-c73f
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-6vgf-w5jm-c73f
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6x9j-3xrj-6429
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude). | @Yanchon918s (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-6x9j-3xrj-6429
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7325-r9vj-cgpp
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-7325-r9vj-cgpp
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7734-j387-57m9
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-7734-j387-57m9
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-77g8-6c73-226c
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-77g8-6c73-226c
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-77r9-6fg8-qc32
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-77r9-6fg8-qc32
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-79xr-gp55-gvjv
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-79xr-gp55-gvjv
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7xrh-q7wf-g6rf
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: >-
+    Anthropic OSS Scanner | M4tteoP (reporter), using Claude Code with Claude Opus 5.5 | @M4tteoP (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-7xrh-q7wf-g6rf
+  notes: Anthropic finding ANT-2026-RGLJHV0S, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-83m5-chq7-j4v5
   date: '2026-12-16'
   vendor: gofiber
@@ -8315,6 +8885,42 @@
     ANT-2026-VXPOSWS0, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-8cw8-7vc3-56pv
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 4.0
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-8cw8-7vc3-56pv
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8f8p-rc9h-jxfx
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.9
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-8f8p-rc9h-jxfx
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8j8m-6h6g-rfcc
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-8j8m-6h6g-rfcc
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-8jjj-rpxg-mcc3
   date: '2026-12-16'
   vendor: gofiber
@@ -8327,6 +8933,150 @@
   notes: >-
     Anthropic finding ANT-2026-0WXM2K8R, ANT-2026-E9JOXL1W, ANT-2026-F3ZLONDW, ANT-2026-FF9HXDFT, ANT-2026-XYQJJ3VI,
     seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8r4w-h428-g8g3
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-8r4w-h428-g8g3
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8xm8-jx8h-fq66
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-8xm8-jx8h-fq66
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9275-h9m8-p6rh
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 4.0
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-9275-h9m8-p6rh
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-92h4-p5g8-m828
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-92h4-p5g8-m828
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-94qx-v882-xgh3
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.9
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-94qx-v882-xgh3
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9833-hx75-8r3x
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 7.5
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-9833-hx75-8r3x
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-99wj-4rm8-hm5q
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 4.0
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-99wj-4rm8-hm5q
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9qv4-x33h-8gwq
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-9qv4-x33h-8gwq
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-c7fr-6q72-h2xw
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-c7fr-6q72-h2xw
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-cg23-cv27-838v
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-cg23-cv27-838v
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-cg77-q7qh-7w58
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 4.0
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-cg77-q7qh-7w58
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-cj6x-9248-qp4j
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-cj6x-9248-qp4j
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-cjgf-8cgp-v92x
@@ -8373,6 +9123,102 @@
     advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-f4pr-472q-gvj5
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 4.0
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-f4pr-472q-gvj5
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-f4rm-534x-hp48
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-f4rm-534x-hp48
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-f668-j86x-788r
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-f668-j86x-788r
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-f765-73xr-67p8
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-f765-73xr-67p8
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-f93x-hc58-5f9r
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-f93x-hc58-5f9r
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g26p-w5j7-2g8j
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 4.0
+  credit: Found with the Anthropic OSS Scanner (Claude). | @fzipi (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-g26p-w5j7-2g8j
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g553-2pgc-rw6v
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-g553-2pgc-rw6v
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g7hv-f99m-66cc
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-g7hv-f99m-66cc
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-gchj-gxpw-6vx3
   date: '2026-12-16'
   vendor: gofiber
@@ -8384,6 +9230,236 @@
   ghsa_link: https://github.com/gofiber/fiber/security/advisories/GHSA-gchj-gxpw-6vx3
   notes: >-
     Anthropic finding ANT-2026-BDA9SYAD, ANT-2026-N4Z9OGQX, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gf8v-w523-3m8g
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.3
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-gf8v-w523-3m8g
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gj8p-9j3j-m438
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-gj8p-9j3j-m438
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gvqj-wf68-gqjj
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: >-
+    Found with the Anthropic OSS Scanner (Claude). | @WalTeR-RE (reporter) | @mamgad (reporter) | @aelmosalamy
+    (reporter) | @shehab910 (remediation_developer) | @RanaEzzat (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-gvqj-wf68-gqjj
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-h3h6-2x2h-533p
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-h3h6-2x2h-533p
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-h6jr-ffqg-x3gx
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 7.5
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-h6jr-ffqg-x3gx
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-h7vp-j6r6-8762
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 4.0
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-h7vp-j6r6-8762
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hc79-f2w8-647r
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-hc79-f2w8-647r
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hc98-vpwq-5cjf
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 4.0
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-hc98-vpwq-5cjf
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hr3f-35xh-wv3h
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-hr3f-35xh-wv3h
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hxv9-gx4h-hpw4
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.3
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-hxv9-gx4h-hpw4
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j2rx-6h9q-w52p
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 3.7
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-j2rx-6h9q-w52p
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j6rf-42cg-5962
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 4.0
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-j6rf-42cg-5962
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j7x2-x46f-qhcq
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-j7x2-x46f-qhcq
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jm7g-xc3j-9mh6
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 4.0
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-jm7g-xc3j-9mh6
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jmf7-m387-vqrx
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-jmf7-m387-vqrx
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jpfr-2qr5-gw54
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 4.0
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-jpfr-2qr5-gw54
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jw4w-cm73-8xmp
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-jw4w-cm73-8xmp
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-m45q-9cg6-r8j8
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-m45q-9cg6-r8j8
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mx2h-372h-vvhr
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-mx2h-372h-vvhr
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-p288-47vj-38rv
@@ -8400,6 +9476,30 @@
   notes: >-
     Anthropic finding ANT-2026-CZKBY6F0, ANT-2026-H0QKD6IY, ANT-2026-RNE3RMAO, ANT-2026-TFU71873, seen
     in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p5vx-cfhh-3x39
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-p5vx-cfhh-3x39
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pj62-v432-f9q3
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 4.0
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-pj62-v432-f9q3
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-pj7f-4762-fp3w
@@ -8430,6 +9530,18 @@
     advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-q2jg-g3f5-w2fg
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-q2jg-g3f5-w2fg
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-qr9h-hc73-gp79
   date: '2026-12-16'
   vendor: gofiber
@@ -8442,6 +9554,78 @@
   notes: >-
     Anthropic finding ANT-2026-A32XMEOW, ANT-2026-G83HPRYH, ANT-2026-LIVVKWY9, ANT-2026-NMM2R9BC, ANT-2026-Z81FOT9D,
     seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r64r-wccr-rx49
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-r64r-wccr-rx49
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r67q-cf5h-r4j9
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-r67q-cf5h-r4j9
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r77c-m3hp-c874
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 4.0
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-r77c-m3hp-c874
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r8gj-8pmq-7c8v
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-r8gj-8pmq-7c8v
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r9cg-63p5-63x3
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-r9cg-63p5-63x3
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r9vm-gpmh-3366
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-r9vm-gpmh-3366
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-rf8j-hqpc-jm58
@@ -8472,6 +9656,30 @@
     ANT-2026-TXYMVMAM, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-rw83-ff5q-hfqg
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 4.0
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-rw83-ff5q-hfqg
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rxjg-vxh2-gw26
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-rxjg-vxh2-gw26
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-v6wc-9vmg-mv2f
   date: '2026-12-16'
   vendor: gofiber
@@ -8482,6 +9690,68 @@
   cve_link: null
   ghsa_link: https://github.com/gofiber/schema/security/advisories/GHSA-v6wc-9vmg-mv2f
   notes: Anthropic finding ANT-2026-ZK4M7C6C, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-v873-m98r-x44r
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 4.0
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-v873-m98r-x44r
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-v8r9-2qm7-5prq
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-v8r9-2qm7-5prq
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vxff-vvgh-c3c4
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: >-
+    OSS scanner | Found by an automated OSS scanner (scan coraza-20261116-007); no individual reporter
+    to credit.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-vxff-vvgh-c3c4
+  notes: Anthropic finding ANT-2026-BIQGRSRS, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-w2wg-wch9-gm79
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 7.5
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-w2wg-wch9-gm79
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-w545-p4p4-58r5
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.9
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-w545-p4p4-58r5
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-w933-27p2-cg68
@@ -8510,6 +9780,66 @@
     ANT-2026-W2ISP5B2, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-wfgm-rqhm-7g2r
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 4.0
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-wfgm-rqhm-7g2r
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wfr5-mhjf-78rv
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-wfr5-mhjf-78rv
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wqrv-943h-j5c6
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-wqrv-943h-j5c6
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wxqm-h544-5x9f
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-wxqm-h544-5x9f
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x956-5g5f-3c6r
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-x956-5g5f-3c6r
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-xpfw-gxc2-gmm5
   date: '2026-12-16'
   vendor: gofiber
@@ -8521,6 +9851,18 @@
   ghsa_link: https://github.com/gofiber/fiber/security/advisories/GHSA-xpfw-gxc2-gmm5
   notes: >-
     Anthropic finding ANT-2026-DM0SHBDH, ANT-2026-ZNC28CQF, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xr5r-w5hm-xvh5
+  date: '2026-12-16'
+  vendor: corazawaf
+  product: coraza
+  cvss: 5.8
+  credit: Found with the Anthropic OSS Scanner (Claude).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-xr5r-w5hm-xvh5
+  notes: null
   auto_discovered: true
 - cve: CVE-2026-136450
   ghsa: null
