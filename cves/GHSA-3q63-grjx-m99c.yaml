@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-3q63-grjx-m99c
+date: '2026-12-11'
+vendor: open-telemetry
+product: opentelemetry-collector-contrib
+cvss: null
+credit: '@oss-scanner (reporter) | @mwear (remediation_developer)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/open-telemetry/opentelemetry-collector-contrib/security/advisories/GHSA-3q63-grjx-m99c
+notes: null
+auto_discovered: true
