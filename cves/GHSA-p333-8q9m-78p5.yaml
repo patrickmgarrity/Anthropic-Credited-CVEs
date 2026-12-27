@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-p333-8q9m-78p5
+date: '2026-12-02'
+vendor: dunglas
+product: mercure
+cvss: 3.1
+credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-WEVNRMB2.
+status: published
+cve_link: null
+ghsa_link: https://github.com/dunglas/mercure/security/advisories/GHSA-p333-8q9m-78p5
+notes: Anthropic finding ANT-2026-WEVNRMB2, seen in the repository advisory
+auto_discovered: true

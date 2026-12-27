@@ -1,0 +1,16 @@
+cve: null
+ghsa: GHSA-67jq-5q8f-jmgr
+date: '2026-12-02'
+vendor: dunglas
+product: mercure
+cvss: 7.5
+credit: "Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-PB89SOMX. Discovered by Anthropic's\
+  \ OSS Scanner, as vulnerability ANT-2026-5Z3T97LV. Discovered by Anthropic's OSS Scanner, as vulnerability\
+  \ ANT-2026-E4DQPFNH. Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-GL70PM59. "
+status: published
+cve_link: null
+ghsa_link: https://github.com/dunglas/mercure/security/advisories/GHSA-67jq-5q8f-jmgr
+notes: >-
+  Anthropic finding ANT-2026-5Z3T97LV, ANT-2026-E1P4ZAPB, ANT-2026-E4DQPFNH, ANT-2026-GL70PM59, ANT-2026-PB89SOMX,
+  seen in the repository advisory
+auto_discovered: true

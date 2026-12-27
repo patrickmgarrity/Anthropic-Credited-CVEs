@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-65rj-8f2v-m5g4
+date: '2026-12-02'
+vendor: dunglas
+product: mercure
+cvss: 7.5
+credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-4QJHJA57.
+status: published
+cve_link: null
+ghsa_link: https://github.com/dunglas/mercure/security/advisories/GHSA-65rj-8f2v-m5g4
+notes: Anthropic finding ANT-2026-4QJHJA57, seen in the repository advisory
+auto_discovered: true

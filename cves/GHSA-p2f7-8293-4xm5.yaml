@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-p2f7-8293-4xm5
+date: '2026-12-02'
+vendor: dunglas
+product: mercure
+cvss: 7.5
+credit: >-
+  Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-RV70BGEK. Discovered by Anthropic's
+  OSS Scanner, as vulnerability ANT-2026-3I55SWNZ.
+status: published
+cve_link: null
+ghsa_link: https://github.com/dunglas/mercure/security/advisories/GHSA-p2f7-8293-4xm5
+notes: >-
+  Anthropic finding ANT-2026-3I55SWNZ, ANT-2026-RV70BGEK, seen in the repository advisory
+auto_discovered: true
