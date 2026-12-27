@@ -6294,6 +6294,138 @@
     ANT-2026-W7M7VA8A, ANT-2026-YNB53YIM, ANT-2026-ZQHDCVCU, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-26w4-x7cp-hqrf
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-26w4-x7cp-hqrf
+  notes: Anthropic finding ANT-2026-OE64TQT0, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2px9-vcxp-8vvf
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-2px9-vcxp-8vvf
+  notes: Anthropic finding ANT-2026-7VPXMJQI, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2x2m-r343-wq32
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-2x2m-r343-wq32
+  notes: Anthropic finding ANT-2026-5R5AJSSV, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-32vc-xp8w-c7g4
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-32vc-xp8w-c7g4
+  notes: Anthropic finding ANT-2026-C1WLXNQR, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3364-pfq9-hr35
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-3364-pfq9-hr35
+  notes: Anthropic finding ANT-2026-GM21XTQJ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-35xq-j76p-6xxr
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-35xq-j76p-6xxr
+  notes: Anthropic finding ANT-2026-6Z4DGKGP, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3768-f4h6-mc9f
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-3768-f4h6-mc9f
+  notes: Anthropic finding ANT-2026-JB36T3X0, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3c69-f74q-6j4w
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-3c69-f74q-6j4w
+  notes: Anthropic finding ANT-2026-PUVI5J6N, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3wq2-9wh7-q55f
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-3wq2-9wh7-q55f
+  notes: Anthropic finding ANT-2026-K2183QQB, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-496g-xr45-r65g
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-496g-xr45-r65g
+  notes: Anthropic finding ANT-2026-VNEHJ56Y, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4974-p6mw-j6c4
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-4974-p6mw-j6c4
+  notes: Anthropic finding ANT-2026-VIAQ5LIN, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-49w6-cc9g-2vg6
   date: '2026-12-04'
   vendor: ijhack
@@ -6328,6 +6460,798 @@
     ANT-2026-VQGRD45V, ANT-2026-W7W7B1M9, ANT-2026-WCJM5G0D, ANT-2026-WIB6OLKY, ANT-2026-XQUAU1HG, ANT-2026-XZKCLIWH,
     ANT-2026-YG619YO8, ANT-2026-YL6RC1I6, ANT-2026-Z1A342BL, ANT-2026-Z2NFWEZT, ANT-2026-Z32IO5YF, ANT-2026-Z3Q1EMNR,
     ANT-2026-ZQIJE21W, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4h3f-ccxx-93fj
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-4h3f-ccxx-93fj
+  notes: Anthropic finding ANT-2026-Q8DANRQG, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4rw4-cjgp-f67q
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-4rw4-cjgp-f67q
+  notes: Anthropic finding ANT-2026-ERX1AESL, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4wcj-4jp8-2hcj
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-4wcj-4jp8-2hcj
+  notes: Anthropic finding ANT-2026-7CQOH4UT, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-529m-c54w-f2mx
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-529m-c54w-f2mx
+  notes: Anthropic finding ANT-2026-6NRX0QKY, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5q3x-q3j3-crqq
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-5q3x-q3j3-crqq
+  notes: Anthropic finding ANT-2026-SZPK0SXY, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-658h-m3hx-82cw
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-658h-m3hx-82cw
+  notes: Anthropic finding ANT-2026-WRN435RW, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-65pg-wjv4-hcg8
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-65pg-wjv4-hcg8
+  notes: Anthropic finding ANT-2026-2Z391DQM, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6j85-qw7c-jx5m
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-6j85-qw7c-jx5m
+  notes: Anthropic finding ANT-2026-8J3J0GO7, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6mqv-f389-qqfp
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-6mqv-f389-qqfp
+  notes: Anthropic finding ANT-2026-UZGT7T5S, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-722c-22fv-c8c2
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-722c-22fv-c8c2
+  notes: Anthropic finding ANT-2026-RI5MDBHV, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-73rr-g5cx-9vv5
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-73rr-g5cx-9vv5
+  notes: Anthropic finding ANT-2026-F0VZ57W1, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-77cv-g7wq-956w
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-77cv-g7wq-956w
+  notes: Anthropic finding ANT-2026-GUZWMK0Y, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7h77-7p98-xvjp
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-7h77-7p98-xvjp
+  notes: Anthropic finding ANT-2026-G3N2I407, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7j9f-98wq-3q69
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-7j9f-98wq-3q69
+  notes: Anthropic finding ANT-2026-P6TJAUY5, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7pm3-9p5h-6jx2
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-7pm3-9p5h-6jx2
+  notes: Anthropic finding ANT-2026-UCXBTFLY, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-836r-pf7m-9h2g
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-836r-pf7m-9h2g
+  notes: Anthropic finding ANT-2026-7CXJTO19, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8m94-mxq7-rgvq
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-8m94-mxq7-rgvq
+  notes: Anthropic finding ANT-2026-9Z6S1Z7G, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8vw3-2vmw-q49v
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-8vw3-2vmw-q49v
+  notes: Anthropic finding ANT-2026-DTVC1EPG, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-93cv-5wh7-x97j
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-93cv-5wh7-x97j
+  notes: Anthropic finding ANT-2026-R7CLFMVR, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-c53h-r358-jq5p
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-c53h-r358-jq5p
+  notes: Anthropic finding ANT-2026-SB9QFHSW, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-c9q4-86gv-65mm
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-c9q4-86gv-65mm
+  notes: Anthropic finding ANT-2026-I55QRT8R, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-crmr-jj5p-g9m9
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-crmr-jj5p-g9m9
+  notes: Anthropic finding ANT-2026-455D3EW3, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fc52-fqjv-qgxf
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-fc52-fqjv-qgxf
+  notes: Anthropic finding ANT-2026-O7RJF9JH, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fmx6-3569-fxwp
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-fmx6-3569-fxwp
+  notes: Anthropic finding ANT-2026-9655RWDF, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fqmg-5fgh-qxh8
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-fqmg-5fgh-qxh8
+  notes: Anthropic finding ANT-2026-ODX9IE8A, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gh7f-rmhg-8xfp
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-gh7f-rmhg-8xfp
+  notes: Anthropic finding ANT-2026-OG5QX7BE, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gr8m-rp95-5qgx
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-gr8m-rp95-5qgx
+  notes: Anthropic finding ANT-2026-X1EL3M3F, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-h6m9-v87c-hv9x
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-h6m9-v87c-hv9x
+  notes: Anthropic finding ANT-2026-NAB2BPJU, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-h8mr-643h-pxv2
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-h8mr-643h-pxv2
+  notes: Anthropic finding ANT-2026-A9KLCS64, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j448-7jm3-3646
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-j448-7jm3-3646
+  notes: Anthropic finding ANT-2026-60C1RSDW, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j5wr-9gx4-wfvp
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-j5wr-9gx4-wfvp
+  notes: Anthropic finding ANT-2026-KGSQ0M65, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jcm7-p6wr-hfvc
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-jcm7-p6wr-hfvc
+  notes: Anthropic finding ANT-2026-J1EEY1UR, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jcw7-j6f7-7f6c
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-jcw7-j6f7-7f6c
+  notes: Anthropic finding ANT-2026-AOQ7ZL0H, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jff3-c46r-53v3
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-jff3-c46r-53v3
+  notes: Anthropic finding ANT-2026-GFWCNR8S, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jjr5-g9h2-6rg9
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-jjr5-g9h2-6rg9
+  notes: Anthropic finding ANT-2026-3CGDY77J, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jrcv-gw2r-69p2
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-jrcv-gw2r-69p2
+  notes: Anthropic finding ANT-2026-SXKEW8TX, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jv63-53jg-w9c4
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-jv63-53jg-w9c4
+  notes: Anthropic finding ANT-2026-0TXSCE9C, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-m77m-mfq6-4q44
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-m77m-mfq6-4q44
+  notes: Anthropic finding ANT-2026-EHHBAWIN, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-m8w3-c647-j386
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-m8w3-c647-j386
+  notes: Anthropic finding ANT-2026-U7GMWG5M, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mc4m-mrcj-873f
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-mc4m-mrcj-873f
+  notes: Anthropic finding ANT-2026-GYABST7U, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mfj5-g22f-8hr6
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-mfj5-g22f-8hr6
+  notes: Anthropic finding ANT-2026-95XI90HA, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mj95-3cxf-vh6w
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-mj95-3cxf-vh6w
+  notes: Anthropic finding ANT-2026-UC5HAY37, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p3p7-wm2f-8x9h
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-p3p7-wm2f-8x9h
+  notes: Anthropic finding ANT-2026-O26WP2OK, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p4qf-9qp5-wr7m
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-p4qf-9qp5-wr7m
+  notes: Anthropic finding ANT-2026-CAPO1W6B, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p5g4-rcpp-fmxr
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-p5g4-rcpp-fmxr
+  notes: Anthropic finding ANT-2026-0VD350P5, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p5vv-6gc6-g2qm
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-p5vv-6gc6-g2qm
+  notes: Anthropic finding ANT-2026-F1R44ZBC, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-phv8-5583-cpm7
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-phv8-5583-cpm7
+  notes: Anthropic finding ANT-2026-XNM4Z2FZ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-q9m4-8x8q-7j2h
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-q9m4-8x8q-7j2h
+  notes: Anthropic finding ANT-2026-M3G2ZG7K, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qmvf-hpvp-9c7m
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-qmvf-hpvp-9c7m
+  notes: Anthropic finding ANT-2026-PBLBJZQ1, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qmw4-fc8v-qhp2
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-qmw4-fc8v-qhp2
+  notes: Anthropic finding ANT-2026-GASD74JO, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r95v-2vw6-fhgg
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-r95v-2vw6-fhgg
+  notes: Anthropic finding ANT-2026-QFNE9WSD, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r9g2-p4xg-w9rm
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-r9g2-p4xg-w9rm
+  notes: Anthropic finding ANT-2026-HTRM8NNR, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rg7h-586f-j3jq
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-rg7h-586f-j3jq
+  notes: Anthropic finding ANT-2026-P7J93EPH, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rh9g-99qh-jqh7
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-rh9g-99qh-jqh7
+  notes: Anthropic finding ANT-2026-DJ6CAYP0, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rp3f-3774-6cw8
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-rp3f-3774-6cw8
+  notes: Anthropic finding ANT-2026-XKLBFOJT, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rp9f-q7gw-h768
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-rp9f-q7gw-h768
+  notes: Anthropic finding ANT-2026-33P8K5M6, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rxq3-66x8-h25f
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-rxq3-66x8-h25f
+  notes: Anthropic finding ANT-2026-PPYH8VOU, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vhp7-44f9-gp2g
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-vhp7-44f9-gp2g
+  notes: Anthropic finding ANT-2026-PAFXSUD7, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vp66-qmjw-4c67
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-vp66-qmjw-4c67
+  notes: Anthropic finding ANT-2026-DIILRJKN, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vrg6-8crj-fj5h
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-vrg6-8crj-fj5h
+  notes: Anthropic finding ANT-2026-H94LQKE3, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vvfm-pfc8-2v7c
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-vvfm-pfc8-2v7c
+  notes: Anthropic finding ANT-2026-BJ6IA6CX, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vw6q-85pv-vhgp
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-vw6q-85pv-vhgp
+  notes: Anthropic finding ANT-2026-Y71C2GU0, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vxrh-9x7w-f873
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-vxrh-9x7w-f873
+  notes: Anthropic finding ANT-2026-Y654Y66F, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x484-2v5q-wpf4
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-x484-2v5q-wpf4
+  notes: Anthropic finding ANT-2026-2IGP68TG, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x75f-6hch-vwvj
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-x75f-6hch-vwvj
+  notes: Anthropic finding ANT-2026-VB6VT6UE, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xxmg-fqfm-rc76
+  date: '2026-12-04'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-xxmg-fqfm-rc76
+  notes: Anthropic finding ANT-2026-E2M5ACUU, seen in the repository advisory
   auto_discovered: true
 - cve: CVE-2026-144404
   ghsa: GHSA-qhq2-c99f-cqjv
@@ -8169,6 +9093,198 @@
     Anthropic finding ANT-2026-EBDZH2WU, ANT-2026-EFGX2BJ2, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-2xrh-7r9c-rwmf
+  date: '2026-11-25'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-2xrh-7r9c-rwmf
+  notes: Anthropic finding ANT-2026-HDYD8KG6, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-34hv-975q-7p7w
+  date: '2026-11-25'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-34hv-975q-7p7w
+  notes: Anthropic finding ANT-2026-LS1WY3V7, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-64xf-g9qc-vf93
+  date: '2026-11-25'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-64xf-g9qc-vf93
+  notes: Anthropic finding ANT-2026-9KYPNLY7, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-76jh-g582-v8x4
+  date: '2026-11-25'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-76jh-g582-v8x4
+  notes: Anthropic finding ANT-2026-KYDPZ7H5, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7qx4-vhpx-x6qm
+  date: '2026-11-25'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-7qx4-vhpx-x6qm
+  notes: Anthropic finding ANT-2026-FSNDWSWJ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-f45x-cg8q-3q9w
+  date: '2026-11-25'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-f45x-cg8q-3q9w
+  notes: Anthropic finding ANT-2026-H865DG8Z, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j4q2-5r23-67rj
+  date: '2026-11-25'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-j4q2-5r23-67rj
+  notes: Anthropic finding ANT-2026-VK76FMFX, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j9pv-w354-7fg2
+  date: '2026-11-25'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-j9pv-w354-7fg2
+  notes: Anthropic finding ANT-2026-JW8WSFLT, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p8c7-j6j7-h7vg
+  date: '2026-11-25'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-p8c7-j6j7-h7vg
+  notes: Anthropic finding ANT-2026-H5SC3C6W, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p8w7-v539-c775
+  date: '2026-11-25'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-p8w7-v539-c775
+  notes: Anthropic finding ANT-2026-6ZMMPRMP, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qgq7-fxgw-wrp4
+  date: '2026-11-25'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-qgq7-fxgw-wrp4
+  notes: Anthropic finding ANT-2026-XSEPCMVK, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qpm4-52vm-3xff
+  date: '2026-11-25'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-qpm4-52vm-3xff
+  notes: Anthropic finding ANT-2026-QUVCPVJU, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rwpw-56v4-44r3
+  date: '2026-11-25'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-rwpw-56v4-44r3
+  notes: Anthropic finding ANT-2026-HFUPZPUU, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-v569-599f-q4hr
+  date: '2026-11-25'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-v569-599f-q4hr
+  notes: Anthropic finding ANT-2026-CVMECQB8, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-v9rw-6cxm-q6rf
+  date: '2026-11-25'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-v9rw-6cxm-q6rf
+  notes: Anthropic finding ANT-2026-TPIJU9MR, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wc36-xxj4-cxh5
+  date: '2026-11-25'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-wc36-xxj4-cxh5
+  notes: Anthropic finding ANT-2026-BTYOL2JW, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-x8f5-9qx3-7q7m
   date: '2026-11-25'
   vendor: theupdateframework
@@ -8181,6 +9297,18 @@
   ghsa_link: >-
     https://github.com/theupdateframework/go-tuf/security/advisories/GHSA-x8f5-9qx3-7q7m
   notes: Anthropic finding ANT-2026-JRE4EQ6Y, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xh8m-x7vg-ww5m
+  date: '2026-11-25'
+  vendor: libffi
+  product: libffi
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-xh8m-x7vg-ww5m
+  notes: Anthropic finding ANT-2026-ZUY08AZM, seen in the repository advisory
   auto_discovered: true
 - cve: CVE-2026-135393
   ghsa: GHSA-qpgj-64qg-5m4r
