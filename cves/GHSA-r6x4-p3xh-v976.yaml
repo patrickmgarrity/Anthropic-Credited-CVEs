@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-r6x4-p3xh-v976
+date: '2026-12-02'
+vendor: linux
+product: policycoreutils-newrole
+cvss: null
+credit: >-
+  Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-HU8VQC8B. | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/SELinuxProject/selinux/security/advisories/GHSA-r6x4-p3xh-v976
+notes: Anthropic finding ANT-2026-HU8VQC8B, seen in the repository advisory
+auto_discovered: true

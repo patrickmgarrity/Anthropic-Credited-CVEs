@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-5rfp-8wvg-3w6q
+date: '2026-12-02'
+vendor: linux
+product: policycoreutils-sandbox
+cvss: null
+credit: >-
+  Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-6UHKPD0L. | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/SELinuxProject/selinux/security/advisories/GHSA-5rfp-8wvg-3w6q
+notes: Anthropic finding ANT-2026-6UHKPD0L, seen in the repository advisory
+auto_discovered: true

@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-r2v7-vcw3-q989
+date: '2026-12-02'
+vendor: linux
+product: policycoreutils-sandbox
+cvss: null
+credit: >-
+  Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-I2JZURRB. | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/SELinuxProject/selinux/security/advisories/GHSA-r2v7-vcw3-q989
+notes: Anthropic finding ANT-2026-I2JZURRB, seen in the repository advisory
+auto_discovered: true
