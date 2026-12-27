@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-p44f-m45x-5jgv
+date: '2026-11-27'
+vendor: pip
+product: social-auth-core
+cvss: 8.2
+credit: Discovered by Anthropic
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/python-social-auth/social-core/security/advisories/GHSA-p44f-m45x-5jgv
+notes: Anthropic finding ANT-2026-T3JC671B, seen in the repository advisory
+auto_discovered: true
