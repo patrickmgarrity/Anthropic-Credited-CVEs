@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-x7m7-8grf-r6m2
+date: '2026-11-25'
+vendor: easycorp
+product: easyadmin-bundle
+cvss: null
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-x7m7-8grf-r6m2
+notes: null
+auto_discovered: true
