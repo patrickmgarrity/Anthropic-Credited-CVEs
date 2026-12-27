@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-7vf4-wqwc-5jfr
+date: '2026-12-24'
+vendor: rust
+product: web-transport-proto
+cvss: null
+credit: ''
+status: published
+cve_link: null
+ghsa_link: https://github.com/moq-dev/web-transport/security/advisories/GHSA-7vf4-wqwc-5jfr
+ledger_link: null
+notes: >-
+  Anthropic finding ANT-2026-W2PPZGPW, seen on GitHub: https://github.com/moq-dev/web-transport/pull/704
+auto_discovered: true
