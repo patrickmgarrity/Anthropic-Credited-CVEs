@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-j9jm-vqf2-324h
+date: '2026-12-19'
+vendor: sni
+product: thruk
+cvss: null
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: https://github.com/sni/thruk/security/advisories/GHSA-j9jm-vqf2-324h
+notes: Anthropic finding ANT-2026-8XHGK03R, seen in the repository advisory
+auto_discovered: true
