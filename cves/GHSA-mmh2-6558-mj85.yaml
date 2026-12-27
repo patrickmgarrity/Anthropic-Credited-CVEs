@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-mmh2-6558-mj85
+date: '2026-10-29'
+vendor: pip
+product: pipdeptree
+cvss: null
+credit: Original report was supplied by Anthropic's OSS Scanner as ANT-2026-Z9AS1DJ5.
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-mmh2-6558-mj85
+notes: Anthropic finding ANT-2026-Z9AS1DJ5, seen in the repository advisory
+auto_discovered: true

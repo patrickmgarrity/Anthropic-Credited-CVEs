@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-hxcp-hwj4-5g3r
+date: '2026-12-14'
+vendor: pip
+product: pipdeptree
+cvss: 3.3
+credit: >-
+  Anthropic's OSS Scanner, `ANT-2026-S4BYXOLX` (first sent as `ANT-2026-NKL8GC4H`).
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-hxcp-hwj4-5g3r
+notes: >-
+  Anthropic finding ANT-2026-NKL8GC4H, ANT-2026-S4BYXOLX, seen in the repository advisory
+auto_discovered: true

@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-pr49-x9fc-2fcx
+date: '2026-12-14'
+vendor: pip
+product: pipdeptree
+cvss: 2.5
+credit: Anthropic's OSS Scanner, `ANT-2026-KSW7CCMX` and `ANT-2026-DFX7KKQ3`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-pr49-x9fc-2fcx
+notes: >-
+  Anthropic finding ANT-2026-DFX7KKQ3, ANT-2026-KSW7CCMX, seen in the repository advisory
+auto_discovered: true

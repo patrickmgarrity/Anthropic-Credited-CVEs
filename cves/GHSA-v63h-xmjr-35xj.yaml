@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-v63h-xmjr-35xj
+date: '2026-12-14'
+vendor: pip
+product: pipdeptree
+cvss: 3.1
+credit: Anthropic's OSS Scanner, `ANT-2026-BHH6DTNR` and `ANT-2026-JQHHGYSY`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-v63h-xmjr-35xj
+notes: >-
+  Anthropic finding ANT-2026-BHH6DTNR, ANT-2026-JQHHGYSY, seen in the repository advisory
+auto_discovered: true

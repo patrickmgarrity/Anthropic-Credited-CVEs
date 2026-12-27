@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-fh43-vj43-8xrr
+date: '2026-12-01'
+vendor: pip
+product: pipdeptree
+cvss: 3.3
+credit: Anthropic's OSS Scanner, `ANT-2026-938HQN9B` and `ANT-2026-ABCMA2ZR`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-fh43-vj43-8xrr
+notes: >-
+  Anthropic finding ANT-2026-938HQN9B, ANT-2026-ABCMA2ZR, seen in the repository advisory
+auto_discovered: true

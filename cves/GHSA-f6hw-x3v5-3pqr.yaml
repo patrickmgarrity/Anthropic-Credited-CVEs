@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-f6hw-x3v5-3pqr
+date: '2026-12-01'
+vendor: pip
+product: pipdeptree
+cvss: null
+credit: Original report was supplied by Anthropic's OSS Scanner as ANT-2026-FJ9T8ZC3.
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-f6hw-x3v5-3pqr
+notes: Anthropic finding ANT-2026-FJ9T8ZC3, seen in the repository advisory
+auto_discovered: true
