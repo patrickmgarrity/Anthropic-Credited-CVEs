@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-fvpw-9jw8-rj3h
+date: '2026-11-19'
+vendor: pip
+product: aiogram
+cvss: 6.5
+credit: 'Reported by the **Anthropic OSS Scanner**:'
+status: published
+cve_link: null
+ghsa_link: https://github.com/aiogram/aiogram/security/advisories/GHSA-fvpw-9jw8-rj3h
+notes: >-
+  Anthropic finding ANT-2026-0M5J1VQ7, ANT-2026-664Y7GWN, ANT-2026-9QFTXU7P, ANT-2026-EZKREY5K, ANT-2026-IYO3AS6K,
+  ANT-2026-RO3G83HJ, seen in the repository advisory
+auto_discovered: true
