@@ -18730,6 +18730,199 @@
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-HFGGE6HR
   notes: null
   auto_discovered: true
+- cve: null
+  ghsa: GHSA-2g6j-vhr6-6wrj
+  date: '2026-10-26'
+  vendor: strukturag
+  product: libheif
+  cvss: 7.5
+  credit: Discovered by Anthropic | @farindk (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/strukturag/libheif/security/advisories/GHSA-2g6j-vhr6-6wrj
+  notes: Anthropic finding ANT-2026-9W6QJITH, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-35mc-3887-rr37
+  date: '2026-10-26'
+  vendor: strukturag
+  product: libheif
+  cvss: 7.5
+  credit: Discovered by Anthropic | @farindk (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/strukturag/libheif/security/advisories/GHSA-35mc-3887-rr37
+  notes: Anthropic finding ANT-2026-DTFMOJ5O, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-48p4-gj45-w9v6
+  date: '2026-10-26'
+  vendor: strukturag
+  product: libheif
+  cvss: 7.5
+  credit: Discovered by Anthropic | @farindk (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/strukturag/libheif/security/advisories/GHSA-48p4-gj45-w9v6
+  notes: Anthropic finding ANT-2026-XHT9G07S, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-73j7-gvm9-x8q6
+  date: '2026-10-26'
+  vendor: strukturag
+  product: libheif
+  cvss: 7.5
+  credit: Discovered by Anthropic | @farindk (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/strukturag/libheif/security/advisories/GHSA-73j7-gvm9-x8q6
+  notes: Anthropic finding ANT-2026-4HMHRLYL, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-74mj-m37q-h3q9
+  date: '2026-10-26'
+  vendor: strukturag
+  product: libheif
+  cvss: 7.5
+  credit: >-
+    discovered by Anthropic | @iPlayForSG (reporter) | @SounLabs (finder) | @farindk (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/strukturag/libheif/security/advisories/GHSA-74mj-m37q-h3q9
+  notes: Anthropic finding ANT-2026-ZNJZAJWY, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7qm8-hj35-269r
+  date: '2026-10-26'
+  vendor: strukturag
+  product: libheif
+  cvss: 7.5
+  credit: Discovered by Anthropic | @farindk (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/strukturag/libheif/security/advisories/GHSA-7qm8-hj35-269r
+  notes: Anthropic finding ANT-2026-8VYSUBRQ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9rpf-2x22-78m9
+  date: '2026-10-26'
+  vendor: strukturag
+  product: libheif
+  cvss: 7.5
+  credit: Discovered by Anthropic | @farindk (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/strukturag/libheif/security/advisories/GHSA-9rpf-2x22-78m9
+  notes: Anthropic finding ANT-2026-F9U9FFM3, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fpr5-xpfr-vcq3
+  date: '2026-10-26'
+  vendor: strukturag
+  product: libheif
+  cvss: 7.5
+  credit: Discovered by Anthropic | @farindk (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/strukturag/libheif/security/advisories/GHSA-fpr5-xpfr-vcq3
+  notes: Anthropic finding ANT-2026-ESNQYZED, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gff5-3vgr-p8h2
+  date: '2026-10-26'
+  vendor: strukturag
+  product: libheif
+  cvss: 5.8
+  credit: Discovered by Anthropic | @farindk (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/strukturag/libheif/security/advisories/GHSA-gff5-3vgr-p8h2
+  notes: Anthropic finding ANT-2026-1XUR5PVQ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hhg3-fxg7-3gxw
+  date: '2026-10-26'
+  vendor: strukturag
+  product: libheif
+  cvss: 7.5
+  credit: Discovered by Anthropic | @farindk (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/strukturag/libheif/security/advisories/GHSA-hhg3-fxg7-3gxw
+  notes: Anthropic finding ANT-2026-H7YE4FE8, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hpg4-g2gc-pq42
+  date: '2026-10-26'
+  vendor: strukturag
+  product: libheif
+  cvss: 7.5
+  credit: Discovered by Anthropic | @farindk (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/strukturag/libheif/security/advisories/GHSA-hpg4-g2gc-pq42
+  notes: Anthropic finding ANT-2026-QL0PMTMT, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jx54-6rm6-2cgj
+  date: '2026-10-26'
+  vendor: strukturag
+  product: libheif
+  cvss: 7.5
+  credit: Discovered by Anthropic | @farindk (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/strukturag/libheif/security/advisories/GHSA-jx54-6rm6-2cgj
+  notes: Anthropic finding ANT-2026-OSGR5L95, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pfcm-ffqg-84hx
+  date: '2026-10-26'
+  vendor: strukturag
+  product: libheif
+  cvss: 7.5
+  credit: Discovered by Anthropic | @farindk (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/strukturag/libheif/security/advisories/GHSA-pfcm-ffqg-84hx
+  notes: Anthropic finding ANT-2026-TKUGU4GZ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r9cg-w542-g7hj
+  date: '2026-10-26'
+  vendor: strukturag
+  product: libheif
+  cvss: 3.3
+  credit: Discovered by Anthropic | @farindk (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/strukturag/libheif/security/advisories/GHSA-r9cg-w542-g7hj
+  notes: Anthropic finding ANT-2026-QVQYWGC7, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rcqc-842v-m26h
+  date: '2026-10-26'
+  vendor: strukturag
+  product: libheif
+  cvss: 7.5
+  credit: Discovered by Anthropic | @farindk (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/strukturag/libheif/security/advisories/GHSA-rcqc-842v-m26h
+  notes: Anthropic finding ANT-2026-OTCOV03Y, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xwcv-cp39-m2w4
+  date: '2026-10-26'
+  vendor: strukturag
+  product: libheif
+  cvss: 7.4
+  credit: Discovered by Anthropic | @farindk (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/strukturag/libheif/security/advisories/GHSA-xwcv-cp39-m2w4
+  notes: Anthropic finding ANT-2026-W4QT31RS, seen in the repository advisory
+  auto_discovered: true
 - cve: CVE-2026-115933
   ghsa: null
   date: '2026-10-24'

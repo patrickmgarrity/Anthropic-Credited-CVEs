@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 779**
 
-**GHSAs w/o CVE: 1100**
+**GHSAs w/o CVE: 1116**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -1473,6 +1473,22 @@ This project is maintained on a best effort basis.
 | [GHSA-rjcv-6975-fwqp](https://github.com/tox-dev/platformdirs/security/advisories/GHSA-rjcv-6975-fwqp) | 2026-10-28 | pip | platformdirs | 2.5 |  |  | Anthropic finding ANT-2026-L3YYHYGD, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/670 |
 | [CVE-2026-77172](https://www.cve.org/CVERecord?id=CVE-2026-77172) | 2026-10-27 | Nextcloud | Server | 5.3 |  |  | Nicholas Carlini (npc) |
 | [CVE-2026-57191](https://www.cve.org/CVERecord?id=CVE-2026-57191) | Reserved | asterisk | asterisk |  | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-HFGGE6HR) |  | Anthropic |
+| [GHSA-2g6j-vhr6-6wrj](https://github.com/strukturag/libheif/security/advisories/GHSA-2g6j-vhr6-6wrj) | 2026-10-26 | strukturag | libheif | 7.5 |  |  | Discovered by Anthropic \| @farindk (remediation_developer) Anthropic finding ANT-2026-9W6QJITH, seen in the repository advisory |
+| [GHSA-35mc-3887-rr37](https://github.com/strukturag/libheif/security/advisories/GHSA-35mc-3887-rr37) | 2026-10-26 | strukturag | libheif | 7.5 |  |  | Discovered by Anthropic \| @farindk (remediation_developer) Anthropic finding ANT-2026-DTFMOJ5O, seen in the repository advisory |
+| [GHSA-48p4-gj45-w9v6](https://github.com/strukturag/libheif/security/advisories/GHSA-48p4-gj45-w9v6) | 2026-10-26 | strukturag | libheif | 7.5 |  |  | Discovered by Anthropic \| @farindk (remediation_developer) Anthropic finding ANT-2026-XHT9G07S, seen in the repository advisory |
+| [GHSA-73j7-gvm9-x8q6](https://github.com/strukturag/libheif/security/advisories/GHSA-73j7-gvm9-x8q6) | 2026-10-26 | strukturag | libheif | 7.5 |  |  | Discovered by Anthropic \| @farindk (remediation_developer) Anthropic finding ANT-2026-4HMHRLYL, seen in the repository advisory |
+| [GHSA-74mj-m37q-h3q9](https://github.com/strukturag/libheif/security/advisories/GHSA-74mj-m37q-h3q9) | 2026-10-26 | strukturag | libheif | 7.5 |  |  | discovered by Anthropic \| @iPlayForSG (reporter) \| @SounLabs (finder) \| @farindk (remediation_developer) Anthropic finding ANT-2026-ZNJZAJWY, seen in the repository advisory |
+| [GHSA-7qm8-hj35-269r](https://github.com/strukturag/libheif/security/advisories/GHSA-7qm8-hj35-269r) | 2026-10-26 | strukturag | libheif | 7.5 |  |  | Discovered by Anthropic \| @farindk (remediation_developer) Anthropic finding ANT-2026-8VYSUBRQ, seen in the repository advisory |
+| [GHSA-9rpf-2x22-78m9](https://github.com/strukturag/libheif/security/advisories/GHSA-9rpf-2x22-78m9) | 2026-10-26 | strukturag | libheif | 7.5 |  |  | Discovered by Anthropic \| @farindk (remediation_developer) Anthropic finding ANT-2026-F9U9FFM3, seen in the repository advisory |
+| [GHSA-fpr5-xpfr-vcq3](https://github.com/strukturag/libheif/security/advisories/GHSA-fpr5-xpfr-vcq3) | 2026-10-26 | strukturag | libheif | 7.5 |  |  | Discovered by Anthropic \| @farindk (remediation_developer) Anthropic finding ANT-2026-ESNQYZED, seen in the repository advisory |
+| [GHSA-gff5-3vgr-p8h2](https://github.com/strukturag/libheif/security/advisories/GHSA-gff5-3vgr-p8h2) | 2026-10-26 | strukturag | libheif | 5.8 |  |  | Discovered by Anthropic \| @farindk (remediation_developer) Anthropic finding ANT-2026-1XUR5PVQ, seen in the repository advisory |
+| [GHSA-hhg3-fxg7-3gxw](https://github.com/strukturag/libheif/security/advisories/GHSA-hhg3-fxg7-3gxw) | 2026-10-26 | strukturag | libheif | 7.5 |  |  | Discovered by Anthropic \| @farindk (remediation_developer) Anthropic finding ANT-2026-H7YE4FE8, seen in the repository advisory |
+| [GHSA-hpg4-g2gc-pq42](https://github.com/strukturag/libheif/security/advisories/GHSA-hpg4-g2gc-pq42) | 2026-10-26 | strukturag | libheif | 7.5 |  |  | Discovered by Anthropic \| @farindk (remediation_developer) Anthropic finding ANT-2026-QL0PMTMT, seen in the repository advisory |
+| [GHSA-jx54-6rm6-2cgj](https://github.com/strukturag/libheif/security/advisories/GHSA-jx54-6rm6-2cgj) | 2026-10-26 | strukturag | libheif | 7.5 |  |  | Discovered by Anthropic \| @farindk (remediation_developer) Anthropic finding ANT-2026-OSGR5L95, seen in the repository advisory |
+| [GHSA-pfcm-ffqg-84hx](https://github.com/strukturag/libheif/security/advisories/GHSA-pfcm-ffqg-84hx) | 2026-10-26 | strukturag | libheif | 7.5 |  |  | Discovered by Anthropic \| @farindk (remediation_developer) Anthropic finding ANT-2026-TKUGU4GZ, seen in the repository advisory |
+| [GHSA-r9cg-w542-g7hj](https://github.com/strukturag/libheif/security/advisories/GHSA-r9cg-w542-g7hj) | 2026-10-26 | strukturag | libheif | 3.3 |  |  | Discovered by Anthropic \| @farindk (remediation_developer) Anthropic finding ANT-2026-QVQYWGC7, seen in the repository advisory |
+| [GHSA-rcqc-842v-m26h](https://github.com/strukturag/libheif/security/advisories/GHSA-rcqc-842v-m26h) | 2026-10-26 | strukturag | libheif | 7.5 |  |  | Discovered by Anthropic \| @farindk (remediation_developer) Anthropic finding ANT-2026-OTCOV03Y, seen in the repository advisory |
+| [GHSA-xwcv-cp39-m2w4](https://github.com/strukturag/libheif/security/advisories/GHSA-xwcv-cp39-m2w4) | 2026-10-26 | strukturag | libheif | 7.4 |  |  | Discovered by Anthropic \| @farindk (remediation_developer) Anthropic finding ANT-2026-W4QT31RS, seen in the repository advisory |
 | [CVE-2026-115933](https://www.cve.org/CVERecord?id=CVE-2026-115933) | 2026-10-24 | GitroomHQ | postiz-app | 9.9 |  |  | Anthropic, PBC \| Enno Gelhaus \| Nevo David |
 | [CVE-2026-115932](https://www.cve.org/CVERecord?id=CVE-2026-115932) | 2026-10-24 | GitroomHQ | postiz-app | 9.6 |  |  | Anthropic, PBC \| Enno Gelhaus \| Nevo David |
 | [CVE-2026-115931](https://www.cve.org/CVERecord?id=CVE-2026-115931) | 2026-10-23 | GitroomHQ | postiz-app | 9.9 |  |  | Anthropic, PBC \| Enno Gelhaus \| Nevo David |
