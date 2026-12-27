@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-cj3j-q68f-vxgx
+date: '2026-11-21'
+vendor: pip
+product: virtualenv
+cvss: 6.7
+credit: oss-scanner
+status: published
+cve_link: null
+ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-cj3j-q68f-vxgx
+notes: Anthropic finding ANT-2026-UMMZJBBH, seen in the repository advisory
+auto_discovered: true

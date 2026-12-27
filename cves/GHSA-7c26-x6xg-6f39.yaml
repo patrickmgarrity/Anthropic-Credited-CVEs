@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-7c26-x6xg-6f39
+date: '2026-11-21'
+vendor: pip
+product: virtualenv
+cvss: 3.6
+credit: oss-scanner | Reported by oss-scanner as `ANT-2026-IWGPKH6Q`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-7c26-x6xg-6f39
+notes: Anthropic finding ANT-2026-IWGPKH6Q, seen in the repository advisory
+auto_discovered: true
