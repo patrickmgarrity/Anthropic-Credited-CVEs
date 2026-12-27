@@ -1298,6 +1298,18 @@
     Anthropic finding ANT-2026-HGX610AD, ANT-2026-U39J9S2I, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-gvm3-m7rw-gpvq
+  date: '2026-12-24'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 3.7
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-MOUAX71S.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-gvm3-m7rw-gpvq
+  notes: Anthropic finding ANT-2026-MOUAX71S, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-hmjm-gm84-qmx6
   date: '2026-12-24'
   vendor: vbpf
@@ -1309,6 +1321,395 @@
   ghsa_link: https://github.com/vbpf/prevail/security/advisories/GHSA-hmjm-gm84-qmx6
   notes: >-
     Anthropic finding ANT-2026-BP86KB72, ANT-2026-SG6XOZ8A, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qvv6-x7vg-cj95
+  date: '2026-12-24'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 5.9
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-6PWT1A0U.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-qvv6-x7vg-cj95
+  notes: Anthropic finding ANT-2026-6PWT1A0U, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2hfj-344j-3mrc
+  date: '2026-12-23'
+  vendor: crewjam
+  product: saml
+  cvss: null
+  credit: Reported by Anthropic OSS Scanner (ANT-2026-UO9GJN0M).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-2hfj-344j-3mrc
+  notes: Anthropic finding ANT-2026-UO9GJN0M, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3hh8-j5jv-348m
+  date: '2026-12-23'
+  vendor: crewjam
+  product: saml
+  cvss: null
+  credit: Reported by Anthropic OSS Scanner (ANT-2026-LSETHLYJ).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-3hh8-j5jv-348m
+  notes: Anthropic finding ANT-2026-LSETHLYJ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3wq2-pfc2-5j9c
+  date: '2026-12-23'
+  vendor: crewjam
+  product: saml
+  cvss: 5.5
+  credit: Reported by Anthropic OSS Scanner (ANT-2026-8Q1NXO45).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-3wq2-pfc2-5j9c
+  notes: Anthropic finding ANT-2026-8Q1NXO45, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-55gh-jh4g-w99w
+  date: '2026-12-23'
+  vendor: crewjam
+  product: saml
+  cvss: 7.4
+  credit: Reported by Anthropic OSS Scanner (ANT-2026-OUKTKA9Z).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-55gh-jh4g-w99w
+  notes: Anthropic finding ANT-2026-OUKTKA9Z, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5qhr-5pqx-v3xp
+  date: '2026-12-23'
+  vendor: crewjam
+  product: saml
+  cvss: null
+  credit: Reported by Anthropic OSS Scanner (ANT-2026-ORWF11GA).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-5qhr-5pqx-v3xp
+  notes: Anthropic finding ANT-2026-ORWF11GA, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-67ch-gr62-pqgp
+  date: '2026-12-23'
+  vendor: crewjam
+  product: saml
+  cvss: 3.1
+  credit: Reported by Anthropic OSS Scanner (ANT-2026-PJ5H90N3).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-67ch-gr62-pqgp
+  notes: Anthropic finding ANT-2026-PJ5H90N3, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-73gc-vpcw-frmp
+  date: '2026-12-23'
+  vendor: crewjam
+  product: saml
+  cvss: 3.1
+  credit: Reported by Anthropic OSS Scanner (ANT-2026-IJ6XC7IL).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-73gc-vpcw-frmp
+  notes: Anthropic finding ANT-2026-IJ6XC7IL, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7p2x-vwcm-8hhj
+  date: '2026-12-23'
+  vendor: crewjam
+  product: saml
+  cvss: null
+  credit: Reported by Anthropic OSS Scanner (ANT-2026-S7ZGWQF5).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-7p2x-vwcm-8hhj
+  notes: Anthropic finding ANT-2026-S7ZGWQF5, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-82h3-9pqh-4wgg
+  date: '2026-12-23'
+  vendor: crewjam
+  product: saml
+  cvss: null
+  credit: Reported by Anthropic OSS Scanner (ANT-2026-YL48H30Z).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-82h3-9pqh-4wgg
+  notes: Anthropic finding ANT-2026-YL48H30Z, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-87pq-wjhg-7rpc
+  date: '2026-12-23'
+  vendor: crewjam
+  product: saml
+  cvss: null
+  credit: Reported by Anthropic OSS Scanner (ANT-2026-LL0IRB1X).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-87pq-wjhg-7rpc
+  notes: Anthropic finding ANT-2026-LL0IRB1X, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8q3h-xwh4-f86m
+  date: '2026-12-23'
+  vendor: crewjam
+  product: saml
+  cvss: 6.8
+  credit: Reported by Anthropic OSS Scanner (ANT-2026-469WJ2PH).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-8q3h-xwh4-f86m
+  notes: Anthropic finding ANT-2026-469WJ2PH, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-cpvw-7754-9pf7
+  date: '2026-12-23'
+  vendor: crewjam
+  product: saml
+  cvss: null
+  credit: Reported by Anthropic OSS Scanner (ANT-2026-SLI82ZY9).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-cpvw-7754-9pf7
+  notes: Anthropic finding ANT-2026-SLI82ZY9, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fwrg-gcc5-4392
+  date: '2026-12-23'
+  vendor: crewjam
+  product: saml
+  cvss: null
+  credit: Reported by Anthropic OSS Scanner (ANT-2026-UZHJ50UR).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-fwrg-gcc5-4392
+  notes: Anthropic finding ANT-2026-UZHJ50UR, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g2hq-pq32-8pp3
+  date: '2026-12-23'
+  vendor: crewjam
+  product: saml
+  cvss: 4.8
+  credit: Reported by Anthropic OSS Scanner (ANT-2026-LNZ68H0F).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-g2hq-pq32-8pp3
+  notes: Anthropic finding ANT-2026-LNZ68H0F, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g2vp-grpf-wffc
+  date: '2026-12-23'
+  vendor: crewjam
+  product: saml
+  cvss: null
+  credit: Reported by Anthropic OSS Scanner (ANT-2026-HIQP57GM).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-g2vp-grpf-wffc
+  notes: Anthropic finding ANT-2026-HIQP57GM, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g8fq-7m45-c4v7
+  date: '2026-12-23'
+  vendor: crewjam
+  product: saml
+  cvss: null
+  credit: Reported by Anthropic OSS Scanner (ANT-2026-1B9Y7HLJ).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-g8fq-7m45-c4v7
+  notes: Anthropic finding ANT-2026-1B9Y7HLJ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hf65-vr6x-c7wq
+  date: '2026-12-23'
+  vendor: crewjam
+  product: saml
+  cvss: null
+  credit: Reported by Anthropic OSS Scanner (ANT-2026-8DI55LFP).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-hf65-vr6x-c7wq
+  notes: Anthropic finding ANT-2026-8DI55LFP, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hrm6-32rj-x77f
+  date: '2026-12-23'
+  vendor: crewjam
+  product: saml
+  cvss: null
+  credit: Reported by Anthropic OSS Scanner (ANT-2026-4Y9JMGT7).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-hrm6-32rj-x77f
+  notes: Anthropic finding ANT-2026-4Y9JMGT7, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j89r-2jp7-4j8r
+  date: '2026-12-23'
+  vendor: crewjam
+  product: saml
+  cvss: null
+  credit: Reported by Anthropic OSS Scanner (ANT-2026-HFPE4MOB).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-j89r-2jp7-4j8r
+  notes: Anthropic finding ANT-2026-HFPE4MOB, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jm4x-xfjp-46r7
+  date: '2026-12-23'
+  vendor: crewjam
+  product: saml
+  cvss: 6.8
+  credit: Reported by Anthropic OSS Scanner (ANT-2026-F4A04D6W).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-jm4x-xfjp-46r7
+  notes: Anthropic finding ANT-2026-F4A04D6W, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p2vh-9wxr-r983
+  date: '2026-12-23'
+  vendor: crewjam
+  product: saml
+  cvss: null
+  credit: Reported by Anthropic OSS Scanner (ANT-2026-JHS3KQ9X).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-p2vh-9wxr-r983
+  notes: Anthropic finding ANT-2026-JHS3KQ9X, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pgvj-73fp-p79g
+  date: '2026-12-23'
+  vendor: crewjam
+  product: saml
+  cvss: null
+  credit: >-
+    Reported by Anthropic OSS Scanner (ANT-2026-VWJLCCVR, ANT-2026-A8QBPOEI, ANT-2026-YQ1U73HC, ANT-2026-RTWCR5BL,
+    ANT-2026-S17DE4O5, ANT-2026-93HJB02H, ANT-2026-PUIJ870Y, ANT-2026-31XPULSF, ANT-2026-OC4E8R96).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-pgvj-73fp-p79g
+  notes: >-
+    Anthropic finding ANT-2026-31XPULSF, ANT-2026-93HJB02H, ANT-2026-A8QBPOEI, ANT-2026-OC4E8R96, ANT-2026-PUIJ870Y,
+    ANT-2026-RTWCR5BL, ANT-2026-S17DE4O5, ANT-2026-VWJLCCVR, ANT-2026-YQ1U73HC, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-ppc8-3743-m2vv
+  date: '2026-12-23'
+  vendor: crewjam
+  product: saml
+  cvss: 7.4
+  credit: Reported by Anthropic OSS Scanner (ANT-2026-7NN79Y10).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-ppc8-3743-m2vv
+  notes: Anthropic finding ANT-2026-7NN79Y10, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qp33-q34q-hp47
+  date: '2026-12-23'
+  vendor: crewjam
+  product: saml
+  cvss: 6.8
+  credit: Reported by Anthropic OSS Scanner (ANT-2026-5M2IF3HE).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-qp33-q34q-hp47
+  notes: Anthropic finding ANT-2026-5M2IF3HE, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rmc5-3g39-rgh4
+  date: '2026-12-23'
+  vendor: crewjam
+  product: saml
+  cvss: null
+  credit: Reported by Anthropic OSS Scanner (ANT-2026-I1PES10C).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-rmc5-3g39-rgh4
+  notes: Anthropic finding ANT-2026-I1PES10C, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-v34q-vq7g-rxwj
+  date: '2026-12-23'
+  vendor: crewjam
+  product: saml
+  cvss: null
+  credit: Reported by Anthropic OSS Scanner (ANT-2026-24ERW8RA).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-v34q-vq7g-rxwj
+  notes: Anthropic finding ANT-2026-24ERW8RA, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vq95-8p7g-qrjf
+  date: '2026-12-23'
+  vendor: crewjam
+  product: saml
+  cvss: null
+  credit: Reported by Anthropic OSS Scanner (ANT-2026-0NAJV21P).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-vq95-8p7g-qrjf
+  notes: Anthropic finding ANT-2026-0NAJV21P, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xc8p-5hj6-mmcx
+  date: '2026-12-23'
+  vendor: crewjam
+  product: saml
+  cvss: 6.8
+  credit: Reported by Anthropic OSS Scanner (ANT-2026-5R4UBJF4).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-xc8p-5hj6-mmcx
+  notes: Anthropic finding ANT-2026-5R4UBJF4, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xf6f-wjgg-wvr3
+  date: '2026-12-23'
+  vendor: crewjam
+  product: saml
+  cvss: null
+  credit: Reported by Anthropic OSS Scanner (ANT-2026-5W4WDZ5T).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-xf6f-wjgg-wvr3
+  notes: Anthropic finding ANT-2026-5W4WDZ5T, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xfm3-qw8q-86fx
+  date: '2026-12-23'
+  vendor: crewjam
+  product: saml
+  cvss: null
+  credit: Reported by Anthropic OSS Scanner (ANT-2026-R6UU41JI).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-xfm3-qw8q-86fx
+  notes: Anthropic finding ANT-2026-R6UU41JI, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xph2-x5fr-vhfh
+  date: '2026-12-23'
+  vendor: crewjam
+  product: saml
+  cvss: null
+  credit: Reported by Anthropic OSS Scanner (ANT-2026-9IMVBJ7F).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-xph2-x5fr-vhfh
+  notes: Anthropic finding ANT-2026-9IMVBJ7F, seen in the repository advisory
   auto_discovered: true
 - cve: CVE-2026-158239
   ghsa: null
@@ -5260,6 +5661,18 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-29m3-rgqf-r6xg
+  date: '2026-12-17'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 4.4
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-X8E0UMFR.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-29m3-rgqf-r6xg
+  notes: Anthropic finding ANT-2026-X8E0UMFR, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-2c4g-765f-jmq2
   date: '2026-12-17'
   vendor: cpan-authors
@@ -5326,6 +5739,18 @@
     Anthropic finding ANT-2026-DHPU8Z5V, ANT-2026-LV4AZAH5, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-3qrj-qhp9-8p3c
+  date: '2026-12-17'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 4.8
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-1SMCZC2F.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-3qrj-qhp9-8p3c
+  notes: Anthropic finding ANT-2026-1SMCZC2F, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-522v-vfpq-q95v
   date: '2026-12-17'
   vendor: ghcr.io
@@ -5364,6 +5789,30 @@
   notes: Anthropic finding ANT-2026-6BVJHOKR, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-666g-qv9m-jw4j
+  date: '2026-12-17'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 6.5
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-7FI6RXTS.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-666g-qv9m-jw4j
+  notes: Anthropic finding ANT-2026-7FI6RXTS, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6ch7-hcgm-ch56
+  date: '2026-12-17'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 6.8
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-8CPQOW5D.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-6ch7-hcgm-ch56
+  notes: Anthropic finding ANT-2026-8CPQOW5D, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-6vmf-xcrf-h7v4
   date: '2026-12-17'
   vendor: ghcr.io
@@ -5399,6 +5848,18 @@
   ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-749p-wmvv-9cvx
   notes: >-
     Anthropic finding ANT-2026-9TZVEO8B, ANT-2026-HF8OVHQU, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-75j9-f38w-7vc9
+  date: '2026-12-17'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 4.8
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-ZZ9844VF.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-75j9-f38w-7vc9
+  notes: Anthropic finding ANT-2026-ZZ9844VF, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-7f4v-2965-p478
@@ -5440,6 +5901,20 @@
   notes: >-
     Anthropic finding ANT-2026-5PN8T44I, ANT-2026-6HBACZLQ, ANT-2026-AGWH99LO, ANT-2026-OSM0USEM, ANT-2026-V985VDX2,
     seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8m4q-mprv-2j9v
+  date: '2026-12-17'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 6.5
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-R02WAT0A. Also reported independently
+    by uaaw as GHSA-h79r-pvc7-cm3f. | @uaaw (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-8m4q-mprv-2j9v
+  notes: Anthropic finding ANT-2026-R02WAT0A, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-96q5-r9rr-8j3x
@@ -5533,6 +6008,18 @@
   notes: Anthropic finding ANT-2026-VQ9H8A15, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-hcv2-j2xv-j358
+  date: '2026-12-17'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 5.9
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-E80XZC2F.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-hcv2-j2xv-j358
+  notes: Anthropic finding ANT-2026-E80XZC2F, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-hwq7-9269-3c3c
   date: '2026-12-17'
   vendor: maven
@@ -5586,6 +6073,30 @@
   ghsa_link: >-
     https://github.com/cpan-authors/Template2/security/advisories/GHSA-jwvx-h5mx-wfc8
   notes: Anthropic finding ANT-2026-I7O3RREL, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-m453-c8jm-qhv7
+  date: '2026-12-17'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 3.7
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-GNQ00H4N.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-m453-c8jm-qhv7
+  notes: Anthropic finding ANT-2026-GNQ00H4N, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-m6v8-q55p-j4jm
+  date: '2026-12-17'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 6.5
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-QLR58A1Q.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-m6v8-q55p-j4jm
+  notes: Anthropic finding ANT-2026-QLR58A1Q, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-mjcg-wq7p-jfc4
@@ -5715,6 +6226,18 @@
   notes: Anthropic finding ANT-2026-X186JHCK, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-rp3q-6h54-9q7h
+  date: '2026-12-17'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 3.7
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-I3HHREHC.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-rp3q-6h54-9q7h
+  notes: Anthropic finding ANT-2026-I3HHREHC, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-wh73-6jwr-j8gh
   date: '2026-12-17'
   vendor: maven
@@ -5740,6 +6263,18 @@
   ghsa_link: >-
     https://github.com/cpan-authors/Template2/security/advisories/GHSA-whhm-pm88-c24p
   notes: Anthropic finding ANT-2026-GYZFMVBJ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wqvh-58pc-qfx4
+  date: '2026-12-17'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 4.8
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-KJH6KE4C.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-wqvh-58pc-qfx4
+  notes: Anthropic finding ANT-2026-KJH6KE4C, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-x3fj-fwwf-52hf
@@ -13041,6 +13576,42 @@
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-115490
   ghsa_link: null
   notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2v8j-j26h-cpx5
+  date: '2026-12-03'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 7.0
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-8JSRJPSS.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-2v8j-j26h-cpx5
+  notes: Anthropic finding ANT-2026-8JSRJPSS, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-h69m-723r-5w86
+  date: '2026-12-03'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 7.4
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-GXFUZ7EW.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-h69m-723r-5w86
+  notes: Anthropic finding ANT-2026-GXFUZ7EW, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hg2f-3j3f-v3r3
+  date: '2026-12-03'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 4.8
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-AUWBXOST.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-hg2f-3j3f-v3r3
+  notes: Anthropic finding ANT-2026-AUWBXOST, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-qg4p-5hjx-7cm4
@@ -21831,6 +22402,18 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-2725-rh2w-9j9w
+  date: '2026-11-05'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 4.8
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-I4TNNU7U.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-2725-rh2w-9j9w
+  notes: Anthropic finding ANT-2026-I4TNNU7U, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-27q8-99gx-2jhw
   date: '2026-11-05'
   vendor: gopacket
@@ -21845,6 +22428,19 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-28vm-87fh-3px5
+  date: '2026-11-05'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 3.7
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-TYJNC5MI. | @alepacheco (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-28vm-87fh-3px5
+  notes: Anthropic finding ANT-2026-TYJNC5MI, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-2qf9-j66w-rgm2
   date: '2026-11-05'
   vendor: gopacket
@@ -21857,6 +22453,42 @@
   cve_link: null
   ghsa_link: https://github.com/gopacket/gopacket/security/advisories/GHSA-2qf9-j66w-rgm2
   notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2x4j-r638-wxff
+  date: '2026-11-05'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 6.5
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-LJMPBIGX.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-2x4j-r638-wxff
+  notes: Anthropic finding ANT-2026-LJMPBIGX, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-388m-835f-7723
+  date: '2026-11-05'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 6.8
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-FWNWEGEQ.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-388m-835f-7723
+  notes: Anthropic finding ANT-2026-FWNWEGEQ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5359-vg53-5464
+  date: '2026-11-05'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 5.9
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-CDG8FSAB.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-5359-vg53-5464
+  notes: Anthropic finding ANT-2026-CDG8FSAB, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-63gp-f575-ch7c
@@ -21888,6 +22520,23 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-8qcf-v46r-g2mc
+  date: '2026-11-05'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 4.8
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-9R2SVW8L. Discovered by Anthropic's
+    OSS Scanner, as vulnerability ANT-2026-RJAGFIR0. Discovered by Anthropic's OSS Scanner, as vulnerability
+    ANT-2026-CNFOEEJX.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-8qcf-v46r-g2mc
+  notes: >-
+    Anthropic finding ANT-2026-9R2SVW8L, ANT-2026-CNFOEEJX, ANT-2026-RJAGFIR0, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-c3q5-67f6-rx5w
   date: '2026-11-05'
   vendor: gopacket
@@ -21913,6 +22562,116 @@
   cve_link: null
   ghsa_link: https://github.com/gopacket/gopacket/security/advisories/GHSA-c68q-5h9r-235g
   notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-cp2q-fc46-38f5
+  date: '2026-11-05'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 3.7
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-XRD9JA0Y.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-cp2q-fc46-38f5
+  notes: Anthropic finding ANT-2026-XRD9JA0Y, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g7pw-whv8-97j7
+  date: '2026-11-05'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 4.8
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-24JPX8J2.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-g7pw-whv8-97j7
+  notes: Anthropic finding ANT-2026-24JPX8J2, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g9v4-rp77-rv76
+  date: '2026-11-05'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 3.7
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-5C66LZ4S.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-g9v4-rp77-rv76
+  notes: Anthropic finding ANT-2026-5C66LZ4S, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hfxc-999w-mp67
+  date: '2026-11-05'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 3.7
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-JLXPASPI.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-hfxc-999w-mp67
+  notes: Anthropic finding ANT-2026-JLXPASPI, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j2f3-wxf2-8qgv
+  date: '2026-11-05'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 6.7
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-OKK6GLE8.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-j2f3-wxf2-8qgv
+  notes: Anthropic finding ANT-2026-OKK6GLE8, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j45x-h238-h4xx
+  date: '2026-11-05'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 5.3
+  credit: >-
+    Reported by @alexandre-daubois. Also discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-SOADHUU9.
+    | @alexandre-daubois (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-j45x-h238-h4xx
+  notes: Anthropic finding ANT-2026-SOADHUU9, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j99q-3wr8-xj43
+  date: '2026-11-05'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 7.5
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-2KBPI7KZ.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-j99q-3wr8-xj43
+  notes: Anthropic finding ANT-2026-2KBPI7KZ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jvmv-5538-pqpg
+  date: '2026-11-05'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 4.3
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-109TAVHY.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-jvmv-5538-pqpg
+  notes: Anthropic finding ANT-2026-109TAVHY, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-q6vv-3p75-53wr
+  date: '2026-11-05'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 5.9
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-UV4G0KZN.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-q6vv-3p75-53wr
+  notes: Anthropic finding ANT-2026-UV4G0KZN, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-rf8g-g3f7-2v59
@@ -21941,6 +22700,30 @@
   cve_link: null
   ghsa_link: https://github.com/gopacket/gopacket/security/advisories/GHSA-rrrf-6rxv-5554
   notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-v7hf-4gqv-hf8p
+  date: '2026-11-05'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 5.9
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-9HGVH264.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-v7hf-4gqv-hf8p
+  notes: Anthropic finding ANT-2026-9HGVH264, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xh92-4p94-ch7x
+  date: '2026-11-05'
+  vendor: dunglas
+  product: frankenphp
+  cvss: 3.7
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-30F8W2OH.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-xh92-4p94-ch7x
+  notes: Anthropic finding ANT-2026-30F8W2OH, seen in the repository advisory
   auto_discovered: true
 - cve: CVE-2026-121751
   ghsa: null
