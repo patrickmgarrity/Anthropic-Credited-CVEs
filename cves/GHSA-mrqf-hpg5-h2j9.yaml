@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-mrqf-hpg5-h2j9
+date: '2026-12-25'
+vendor: pip
+product: turbohtml
+cvss: 3.7
+credit: OSS scanner | OSS scanner, `ANT-2026-NRZ9VYKB`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-mrqf-hpg5-h2j9
+notes: Anthropic finding ANT-2026-NRZ9VYKB, seen in the repository advisory
+auto_discovered: true

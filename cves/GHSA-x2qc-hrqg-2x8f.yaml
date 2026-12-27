@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-x2qc-hrqg-2x8f
+date: '2026-11-16'
+vendor: pip
+product: turbohtml
+cvss: null
+credit: Anthropic OSS Scanner, `ANT-2026-3I22A95V` (scan `turbohtml-20261112-004`).
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-x2qc-hrqg-2x8f
+notes: >-
+  Anthropic finding ANT-2026-3I22A95V, ANT-2026-ADCT115A, ANT-2026-W22MW53I, seen in the repository advisory
+auto_discovered: true

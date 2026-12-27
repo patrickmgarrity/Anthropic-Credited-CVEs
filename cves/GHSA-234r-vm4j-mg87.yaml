@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-234r-vm4j-mg87
+date: '2026-12-25'
+vendor: pip
+product: turbohtml
+cvss: 7.5
+credit: OSS scanner | OSS scanner, `ANT-2026-7TTDECQU` and `ANT-2026-1YPTHLSW`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-234r-vm4j-mg87
+notes: >-
+  Anthropic finding ANT-2026-1YPTHLSW, ANT-2026-7TTDECQU, ANT-2026-H44UEETG, ANT-2026-S3IY0WUL, seen in
+  the repository advisory
+auto_discovered: true

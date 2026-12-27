@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-62cf-6hm7-qxc9
+date: '2026-11-16'
+vendor: pip
+product: turbohtml
+cvss: null
+credit: Anthropic OSS Scanner, `ANT-2026-0N3G872I` (scan `turbohtml-20261112-004`).
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-62cf-6hm7-qxc9
+notes: >-
+  Anthropic finding ANT-2026-0N3G872I, ANT-2026-3IE18XQQ, ANT-2026-82Z8OGXR, ANT-2026-HSMNM0FY, ANT-2026-I8T0CKLZ,
+  ANT-2026-IOVVDV6A, ANT-2026-PBJZ0S3H, ANT-2026-YMTDKDG0, seen in the repository advisory
+auto_discovered: true

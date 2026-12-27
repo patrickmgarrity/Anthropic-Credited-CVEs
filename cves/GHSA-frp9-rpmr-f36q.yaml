@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-frp9-rpmr-f36q
+date: '2026-11-16'
+vendor: pip
+product: turbohtml
+cvss: null
+credit: Anthropic OSS Scanner, `ANT-2026-GIXL2B6R` (scan `turbohtml-20261112-004`).
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-frp9-rpmr-f36q
+notes: >-
+  Anthropic finding ANT-2026-11B8JQ5S, ANT-2026-1H55XTBF, ANT-2026-1W5TQ78C, ANT-2026-2DP8L35Y, ANT-2026-3IE18XQQ,
+  ANT-2026-6CDMBYUC, ANT-2026-92KYFF83, ANT-2026-D6B61EBB, ANT-2026-EUY7TJP9, ANT-2026-GIXL2B6R, ANT-2026-ZVJM1KPV,
+  seen in the repository advisory
+auto_discovered: true

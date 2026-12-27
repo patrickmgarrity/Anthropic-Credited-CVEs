@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-2567-9rhp-65f2
+date: '2026-11-16'
+vendor: pip
+product: turbohtml
+cvss: null
+credit: Anthropic OSS Scanner, `ANT-2026-E3CQUFYS` (scan `turbohtml-20261112-004`).
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-2567-9rhp-65f2
+notes: >-
+  Anthropic finding ANT-2026-3GT9JLYB, ANT-2026-97PTNAH2, ANT-2026-9AK1D4QW, ANT-2026-A331GV1L, ANT-2026-B9WQUHL3,
+  ANT-2026-C71D7FRS, ANT-2026-E0PIDQ4K, ANT-2026-E3CQUFYS, ANT-2026-RCEHBM4S, ANT-2026-RX96WHHG, seen
+  in the repository advisory
+auto_discovered: true

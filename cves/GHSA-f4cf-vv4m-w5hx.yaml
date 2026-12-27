@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-f4cf-vv4m-w5hx
+date: '2026-12-25'
+vendor: pip
+product: turbohtml
+cvss: 5.3
+credit: OSS scanner | OSS scanner, `ANT-2026-YC6RTZND`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-f4cf-vv4m-w5hx
+notes: >-
+  Anthropic finding ANT-2026-AQ5Y1SID, ANT-2026-YC6RTZND, seen in the repository advisory
+auto_discovered: true

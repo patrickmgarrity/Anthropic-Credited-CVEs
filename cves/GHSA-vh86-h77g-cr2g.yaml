@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-vh86-h77g-cr2g
+date: '2026-12-25'
+vendor: pip
+product: turbohtml
+cvss: 3.7
+credit: OSS scanner | OSS scanner, `ANT-2026-Z664DBVT`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-vh86-h77g-cr2g
+notes: >-
+  Anthropic finding ANT-2026-E161WQYG, ANT-2026-T4NK9FBV, ANT-2026-Z664DBVT, seen in the repository advisory
+auto_discovered: true

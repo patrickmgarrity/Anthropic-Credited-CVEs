@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-48r2-5335-x994
+date: '2026-12-25'
+vendor: pip
+product: turbohtml
+cvss: 5.9
+credit: OSS scanner | OSS scanner, `ANT-2026-31NG0GHT`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-48r2-5335-x994
+notes: Anthropic finding ANT-2026-31NG0GHT, seen in the repository advisory
+auto_discovered: true

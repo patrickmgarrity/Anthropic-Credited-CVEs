@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-945h-rw6p-p39q
+date: '2026-11-16'
+vendor: pip
+product: turbohtml
+cvss: null
+credit: Anthropic OSS Scanner, `ANT-2026-IA0G5C54` (scan `turbohtml-20261112-004`).
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-945h-rw6p-p39q
+notes: >-
+  Anthropic finding ANT-2026-0EZBJFCJ, ANT-2026-4SDTP16F, ANT-2026-4UEC5YO5, ANT-2026-6U1JICJG, ANT-2026-7SMS4JD9,
+  ANT-2026-GN5IBQZF, ANT-2026-GTW2DDRK, ANT-2026-IA0G5C54, seen in the repository advisory
+auto_discovered: true

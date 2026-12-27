@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-x288-xf9c-6gc9
+date: '2026-12-25'
+vendor: pip
+product: turbohtml
+cvss: 5.3
+credit: OSS scanner | OSS scanner, `ANT-2026-COKSYORY`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-x288-xf9c-6gc9
+notes: >-
+  Anthropic finding ANT-2026-2OP1IUY0, ANT-2026-COKSYORY, ANT-2026-GA00VNHD, ANT-2026-TCAZDEND, seen in
+  the repository advisory
+auto_discovered: true

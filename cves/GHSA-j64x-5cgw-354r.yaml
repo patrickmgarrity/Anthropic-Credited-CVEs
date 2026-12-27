@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-j64x-5cgw-354r
+date: '2026-11-16'
+vendor: pip
+product: turbohtml
+cvss: null
+credit: Anthropic OSS Scanner, `ANT-2026-FWR0YN6U` (scan `turbohtml-20261112-004`).
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-j64x-5cgw-354r
+notes: >-
+  Anthropic finding ANT-2026-3I22A95V, ANT-2026-7A8J9WM2, ANT-2026-ADCT115A, ANT-2026-CUPXN1GX, ANT-2026-FN4PLNQI,
+  ANT-2026-FWR0YN6U, ANT-2026-UPW63QSL, ANT-2026-W51O1EFR, seen in the repository advisory
+auto_discovered: true

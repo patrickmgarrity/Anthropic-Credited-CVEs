@@ -1,0 +1,16 @@
+cve: null
+ghsa: GHSA-rx2j-c8jx-rgc3
+date: '2026-11-16'
+vendor: pip
+product: turbohtml
+cvss: null
+credit: Anthropic OSS Scanner, `ANT-2026-VTF2FZQ1` (scan `turbohtml-20261112-004`).
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-rx2j-c8jx-rgc3
+notes: >-
+  Anthropic finding ANT-2026-0R7YDM66, ANT-2026-250UL70J, ANT-2026-2OTQ5W3A, ANT-2026-3A98YY4U, ANT-2026-C81HBR97,
+  ANT-2026-FGWL2HOA, ANT-2026-G91WNSGQ, ANT-2026-HHT7Z8ZC, ANT-2026-JPYRIZKW, ANT-2026-K1VU49UU, ANT-2026-Q27TWIWR,
+  ANT-2026-T0G4LNIA, ANT-2026-T0P9RX6F, ANT-2026-U2OH3LZM, ANT-2026-UHI730VW, ANT-2026-UJHJYLW5, ANT-2026-UPQFP1OX,
+  ANT-2026-VTF2FZQ1, ANT-2026-VUHE1W9M, seen in the repository advisory
+auto_discovered: true

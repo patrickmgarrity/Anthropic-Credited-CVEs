@@ -1,0 +1,17 @@
+cve: null
+ghsa: GHSA-vwrx-22c4-f63w
+date: '2026-12-25'
+vendor: pip
+product: turbohtml
+cvss: 5.9
+credit: >-
+  OSS scanner | OSS scanner, `ANT-2026-AQ5Y1SID`, `ANT-2026-TEL669M7`, `ANT-2026-PRPFKS07`, `ANT-2026-WYKUZRIB`,
+  `ANT-2026-FZXGYJ4M`, `ANT-2026-I9RJWGNP`, `ANT-2026-J5EZPRNT`, `ANT-2026-TD2P13XY` and `ANT-2026-8L2AHDYD`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-vwrx-22c4-f63w
+notes: >-
+  Anthropic finding ANT-2026-1XCGKAZY, ANT-2026-8L2AHDYD, ANT-2026-AQ5Y1SID, ANT-2026-FZXGYJ4M, ANT-2026-H9Y9AVLK,
+  ANT-2026-I9RJWGNP, ANT-2026-J5EZPRNT, ANT-2026-JH9KA0CK, ANT-2026-PRPFKS07, ANT-2026-TD2P13XY, ANT-2026-TEL669M7,
+  ANT-2026-WYKUZRIB, ANT-2026-YC6RTZND, ANT-2026-Z4KIUOYI, seen in the repository advisory
+auto_discovered: true

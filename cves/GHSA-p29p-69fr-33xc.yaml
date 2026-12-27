@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-p29p-69fr-33xc
+date: '2026-11-16'
+vendor: pip
+product: turbohtml
+cvss: null
+credit: Anthropic OSS Scanner, `ANT-2026-I8T0CKLZ` (scan `turbohtml-20261112-004`).
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-p29p-69fr-33xc
+notes: >-
+  Anthropic finding ANT-2026-0N3G872I, ANT-2026-3GT9JLYB, ANT-2026-97PTNAH2, ANT-2026-9AK1D4QW, ANT-2026-A331GV1L,
+  ANT-2026-B9WQUHL3, ANT-2026-C71D7FRS, ANT-2026-E0PIDQ4K, ANT-2026-E3CQUFYS, ANT-2026-HRIDG5YJ, ANT-2026-I8T0CKLZ,
+  ANT-2026-RMV8CHPO, ANT-2026-TV9J0Y3V, seen in the repository advisory
+auto_discovered: true

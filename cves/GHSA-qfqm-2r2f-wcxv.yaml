@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-qfqm-2r2f-wcxv
+date: '2026-12-25'
+vendor: pip
+product: turbohtml
+cvss: 6.5
+credit: OSS scanner | OSS scanner, `ANT-2026-G3R0R6ZH`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-qfqm-2r2f-wcxv
+notes: >-
+  Anthropic finding ANT-2026-G3R0R6ZH, ANT-2026-I7K7ZA4G, ANT-2026-QU9MOIEI, ANT-2026-TULTSCIP, seen in
+  the repository advisory
+auto_discovered: true

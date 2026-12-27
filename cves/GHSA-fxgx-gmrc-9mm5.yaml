@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-fxgx-gmrc-9mm5
+date: '2026-12-25'
+vendor: pip
+product: turbohtml
+cvss: 5.9
+credit: OSS scanner | OSS scanner, `ANT-2026-DIQFHRSV`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-fxgx-gmrc-9mm5
+notes: >-
+  Anthropic finding ANT-2026-13NG74MG, ANT-2026-BCNJJW2L, ANT-2026-DIQFHRSV, ANT-2026-NLJAPYCW, ANT-2026-TUJUC5EV,
+  seen in the repository advisory
+auto_discovered: true

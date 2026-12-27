@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-5q3g-59pp-wq8v
+date: '2026-12-25'
+vendor: pip
+product: turbohtml
+cvss: 5.3
+credit: OSS scanner | OSS scanner, `ANT-2026-TCAZDEND` and `ANT-2026-LF6XMGQD`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-5q3g-59pp-wq8v
+notes: >-
+  Anthropic finding ANT-2026-LF6XMGQD, ANT-2026-PYXZTDEQ, ANT-2026-SN94V65J, ANT-2026-SRQA4IKO, ANT-2026-TCAZDEND,
+  seen in the repository advisory
+auto_discovered: true

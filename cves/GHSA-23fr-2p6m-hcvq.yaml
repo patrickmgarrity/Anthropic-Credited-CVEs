@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-23fr-2p6m-hcvq
+date: '2026-12-25'
+vendor: pip
+product: turbohtml
+cvss: 5.3
+credit: OSS scanner | OSS scanner, `ANT-2026-1XCGKAZY` and `ANT-2026-JH9KA0CK`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-23fr-2p6m-hcvq
+notes: >-
+  Anthropic finding ANT-2026-1XCGKAZY, ANT-2026-AQ5Y1SID, ANT-2026-CE91SI40, ANT-2026-JH9KA0CK, seen in
+  the repository advisory
+auto_discovered: true

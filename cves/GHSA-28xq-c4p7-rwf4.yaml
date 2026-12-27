@@ -1,0 +1,16 @@
+cve: null
+ghsa: GHSA-28xq-c4p7-rwf4
+date: '2026-11-16'
+vendor: pip
+product: turbohtml
+cvss: null
+credit: Anthropic OSS Scanner, `ANT-2026-RCEHBM4S` (scan `turbohtml-20261112-004`).
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-28xq-c4p7-rwf4
+notes: >-
+  Anthropic finding ANT-2026-3GT9JLYB, ANT-2026-97PTNAH2, ANT-2026-9AK1D4QW, ANT-2026-A331GV1L, ANT-2026-B9WQUHL3,
+  ANT-2026-C71D7FRS, ANT-2026-E0PIDQ4K, ANT-2026-E3CQUFYS, ANT-2026-HRIDG5YJ, ANT-2026-I8T0CKLZ, ANT-2026-ILS20FYK,
+  ANT-2026-IOVVDV6A, ANT-2026-J0NKW2TO, ANT-2026-JIJKUX5Q, ANT-2026-K9692DF8, ANT-2026-KUNVILSA, ANT-2026-NG2D42OS,
+  ANT-2026-QUSWPQO7, ANT-2026-RCEHBM4S, seen in the repository advisory
+auto_discovered: true

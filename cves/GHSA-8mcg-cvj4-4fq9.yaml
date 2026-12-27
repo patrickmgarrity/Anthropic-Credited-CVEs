@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-8mcg-cvj4-4fq9
+date: '2026-12-25'
+vendor: pip
+product: turbohtml
+cvss: 7.5
+credit: OSS scanner | OSS scanner, `ANT-2026-WRT74RYX`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-8mcg-cvj4-4fq9
+notes: Anthropic finding ANT-2026-WRT74RYX, seen in the repository advisory
+auto_discovered: true

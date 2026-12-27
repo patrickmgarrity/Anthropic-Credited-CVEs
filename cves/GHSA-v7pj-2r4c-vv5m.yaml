@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-v7pj-2r4c-vv5m
+date: '2026-12-25'
+vendor: pip
+product: turbohtml
+cvss: 3.7
+credit: OSS scanner | OSS scanner, `ANT-2026-3CKQH2YH`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-v7pj-2r4c-vv5m
+notes: >-
+  Anthropic finding ANT-2026-3CKQH2YH, ANT-2026-TGE0NPMB, ANT-2026-TVK0JQ1U, seen in the repository advisory
+auto_discovered: true

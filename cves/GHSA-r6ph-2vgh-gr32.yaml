@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-r6ph-2vgh-gr32
+date: '2026-11-16'
+vendor: pip
+product: turbohtml
+cvss: null
+credit: Anthropic OSS Scanner, `ANT-2026-4Z8PLUK6` (scan `turbohtml-20261112-004`).
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-r6ph-2vgh-gr32
+notes: >-
+  Anthropic finding ANT-2026-0N3G872I, ANT-2026-1MRXFKFA, ANT-2026-2B8C5GW4, ANT-2026-2Q09FCPF, ANT-2026-39DW53W0,
+  ANT-2026-39EXKR7V, ANT-2026-3JA6YC5O, ANT-2026-4Z8PLUK6, ANT-2026-ELKOZEHT, seen in the repository advisory
+auto_discovered: true

@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-r5rx-j6j4-7r4m
+date: '2026-12-25'
+vendor: pip
+product: turbohtml
+cvss: 3.7
+credit: OSS scanner | OSS scanner, `ANT-2026-R52WSJ37`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-r5rx-j6j4-7r4m
+notes: >-
+  Anthropic finding ANT-2026-E161WQYG, ANT-2026-GA00VNHD, ANT-2026-R52WSJ37, ANT-2026-Z664DBVT, seen in
+  the repository advisory
+auto_discovered: true

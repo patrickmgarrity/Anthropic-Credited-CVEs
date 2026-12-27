@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-f46x-6g2m-cxpf
+date: '2026-12-25'
+vendor: pip
+product: turbohtml
+cvss: 5.3
+credit: OSS scanner | OSS scanner, `ANT-2026-7Z3AXOPB`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-f46x-6g2m-cxpf
+notes: >-
+  Anthropic finding ANT-2026-3FJMYELS, ANT-2026-7Z3AXOPB, ANT-2026-JIVCUTX0, seen in the repository advisory
+auto_discovered: true

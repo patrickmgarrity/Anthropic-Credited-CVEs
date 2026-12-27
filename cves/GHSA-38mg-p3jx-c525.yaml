@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-38mg-p3jx-c525
+date: '2026-12-25'
+vendor: pip
+product: turbohtml
+cvss: 7.5
+credit: OSS scanner | OSS scanner, `ANT-2026-WW41CS2N` and `ANT-2026-H9Y9AVLK`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-38mg-p3jx-c525
+notes: >-
+  Anthropic finding ANT-2026-2NHS97MK, ANT-2026-H9Y9AVLK, ANT-2026-WW41CS2N, seen in the repository advisory
+auto_discovered: true

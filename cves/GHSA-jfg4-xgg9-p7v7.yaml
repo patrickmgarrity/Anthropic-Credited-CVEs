@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-jfg4-xgg9-p7v7
+date: '2026-12-25'
+vendor: pip
+product: turbohtml
+cvss: 5.9
+credit: OSS scanner | OSS scanner, `ANT-2026-E161WQYG` and `ANT-2026-T4NK9FBV`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-jfg4-xgg9-p7v7
+notes: >-
+  Anthropic finding ANT-2026-E161WQYG, ANT-2026-R52WSJ37, ANT-2026-T4NK9FBV, ANT-2026-W8F8FKIQ, ANT-2026-Z664DBVT,
+  seen in the repository advisory
+auto_discovered: true

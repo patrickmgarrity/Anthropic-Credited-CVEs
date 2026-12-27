@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-4vp5-fgxp-4cjv
+date: '2026-11-16'
+vendor: pip
+product: turbohtml
+cvss: null
+credit: Anthropic OSS Scanner, `ANT-2026-CUPXN1GX` (scan `turbohtml-20261112-004`).
+status: published
+cve_link: null
+ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-4vp5-fgxp-4cjv
+notes: >-
+  Anthropic finding ANT-2026-3I22A95V, ANT-2026-7A8J9WM2, ANT-2026-ADCT115A, ANT-2026-CUPXN1GX, ANT-2026-H1KZYJMX,
+  ANT-2026-KTN96IE4, ANT-2026-NN41LY1L, ANT-2026-R0BFLZKR, seen in the repository advisory
+auto_discovered: true
