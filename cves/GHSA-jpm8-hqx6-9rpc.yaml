@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-jpm8-hqx6-9rpc
+date: '2026-11-25'
+vendor: rust
+product: freenet
+cvss: null
+credit: reported by Anthropic
+status: published
+cve_link: null
+ghsa_link: https://github.com/freenet/freenet-core/security/advisories/GHSA-jpm8-hqx6-9rpc
+notes: >-
+  Anthropic finding ANT-2026-3U6IOSX2, ANT-2026-99KX2EAB, ANT-2026-EHH56GJP, seen in the repository advisory
+auto_discovered: true
