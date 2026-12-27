@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-fwgc-rh6f-782r
+date: '2026-10-30'
+vendor: nuget
+product: HotChocolate.Types
+cvss: 7.0
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-fwgc-rh6f-782r
+notes: null
+auto_discovered: true

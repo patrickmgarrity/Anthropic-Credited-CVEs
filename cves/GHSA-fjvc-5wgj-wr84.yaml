@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-fjvc-5wgj-wr84
+date: '2026-11-12'
+vendor: nuget
+product: HotChocolate.Fusion.Composition
+cvss: 5.9
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-fjvc-5wgj-wr84
+notes: null
+auto_discovered: true

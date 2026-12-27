@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-g485-r83w-3cxj
+date: '2026-10-30'
+vendor: nuget
+product: HotChocolate.Validation
+cvss: 9.1
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-g485-r83w-3cxj
+notes: null
+auto_discovered: true

@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-xj23-p564-9h29
+date: '2026-10-30'
+vendor: nuget
+product: HotChocolate.Authorization
+cvss: 8.2
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-xj23-p564-9h29
+notes: null
+auto_discovered: true

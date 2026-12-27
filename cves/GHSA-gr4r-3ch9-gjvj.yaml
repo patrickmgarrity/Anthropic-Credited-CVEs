@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-gr4r-3ch9-gjvj
+date: '2026-10-30'
+vendor: nuget
+product: HotChocolate.AspNetCore.Pipeline
+cvss: 5.9
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-gr4r-3ch9-gjvj
+notes: null
+auto_discovered: true

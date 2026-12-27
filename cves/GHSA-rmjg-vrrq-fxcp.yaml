@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-rmjg-vrrq-fxcp
+date: '2026-11-12'
+vendor: nuget
+product: HotChocolate.Caching
+cvss: 5.9
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-rmjg-vrrq-fxcp
+notes: null
+auto_discovered: true
