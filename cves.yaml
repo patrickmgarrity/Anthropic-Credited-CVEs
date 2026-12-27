@@ -1373,6 +1373,18 @@
   notes: Anthropic finding ANT-2026-UO9GJN0M, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-35qq-c6rv-vjmp
+  date: '2026-12-23'
+  vendor: rsyslog
+  product: rsyslog
+  cvss: 5.9
+  credit: Found by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/rsyslog/rsyslog/security/advisories/GHSA-35qq-c6rv-vjmp
+  notes: Anthropic finding ANT-2026-IE35H6GH, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-3hh8-j5jv-348m
   date: '2026-12-23'
   vendor: crewjam
@@ -1395,6 +1407,18 @@
   cve_link: null
   ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-3wq2-pfc2-5j9c
   notes: Anthropic finding ANT-2026-8Q1NXO45, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4r6j-94jf-j2j3
+  date: '2026-12-23'
+  vendor: rsyslog
+  product: rsyslog
+  cvss: 5.9
+  credit: Found by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/rsyslog/rsyslog/security/advisories/GHSA-4r6j-94jf-j2j3
+  notes: Anthropic finding ANT-2026-GLYKPJXO, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-55gh-jh4g-w99w
@@ -1491,6 +1515,18 @@
   cve_link: null
   ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-8q3h-xwh4-f86m
   notes: Anthropic finding ANT-2026-469WJ2PH, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-cgw2-vc9c-p4g9
+  date: '2026-12-23'
+  vendor: rsyslog
+  product: rsyslog
+  cvss: 5.9
+  credit: Anthropic OSS Scanner | @NotACop38 (reporter) | @carfeii (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/rsyslog/rsyslog/security/advisories/GHSA-cgw2-vc9c-p4g9
+  notes: Anthropic finding ANT-2026-PJCGIZ1C, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-cpvw-7754-9pf7
@@ -1601,6 +1637,18 @@
   notes: Anthropic finding ANT-2026-F4A04D6W, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-mmhq-m3r7-g5fm
+  date: '2026-12-23'
+  vendor: rsyslog
+  product: rsyslog
+  cvss: 6.5
+  credit: Found by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/rsyslog/rsyslog/security/advisories/GHSA-mmhq-m3r7-g5fm
+  notes: Anthropic finding ANT-2026-VXWB8O8O, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-p2vh-9wxr-r983
   date: '2026-12-23'
   vendor: crewjam
@@ -1688,6 +1736,18 @@
   cve_link: null
   ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-vq95-8p7g-qrjf
   notes: Anthropic finding ANT-2026-0NAJV21P, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-w4vm-9m2m-m27j
+  date: '2026-12-23'
+  vendor: rsyslog
+  product: rsyslog
+  cvss: 5.3
+  credit: Found by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/rsyslog/rsyslog/security/advisories/GHSA-w4vm-9m2m-m27j
+  notes: Anthropic finding ANT-2026-97PIPRAJ, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-xc8p-5hj6-mmcx
@@ -10073,6 +10133,18 @@
     ANT-2026-WG15G1TJ, ANT-2026-ZYUA9UD9, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-2vfx-pj53-8x2c
+  date: '2026-12-15'
+  vendor: rsyslog
+  product: rsyslog
+  cvss: 7.8
+  credit: Anthropic OSS Scanner | @Iwancof (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c
+  notes: Anthropic finding ANT-2026-AGPC072J, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-368g-xj5r-c9r9
   date: '2026-12-15'
   vendor: folbricht
@@ -10422,6 +10494,18 @@
   notes: >-
     Anthropic finding ANT-2026-14CHKMQY, ANT-2026-LWJP8RTQ, ANT-2026-TNNGK1HY, seen in the repository
     advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5ffx-w6g8-6wqj
+  date: '2026-12-14'
+  vendor: rsyslog
+  product: rsyslog
+  cvss: null
+  credit: Anthropic OSS Scanner | @xingmuse (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/rsyslog/rsyslog/security/advisories/GHSA-5ffx-w6g8-6wqj
+  notes: Anthropic finding ANT-2026-NITHVSQK, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-5fq2-9hwx-9v3r
@@ -11939,6 +12023,21 @@
   cve_link: null
   ghsa_link: https://github.com/TryGhost/Ghost/security/advisories/GHSA-9p4q-fw28-pgx8
   notes: Anthropic finding ANT-2026-D7X72DVD, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-cc95-63cx-9c9v
+  date: '2026-12-10'
+  vendor: rsyslog
+  product: rsyslog
+  cvss: 4.7
+  credit: >-
+    - Rainer Gerhards of Adiscon with a Claude agent (imfile audit), 2026-11-16 - Anthropic (Claude OSS
+    Scan, ANT-2026-R7273BS7), 2026-11-23 - xiandu568 (public report rsyslog#8174), 2026-12-03 (AI use:
+    not yet stated) - Robson Pereira (fix for case 2, rsyslog#8197), 2026-12-07 (AI use: not yet stated)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/rsyslog/rsyslog/security/advisories/GHSA-cc95-63cx-9c9v
+  notes: Anthropic finding ANT-2026-R7273BS7, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-fc9f-wpf7-548x
@@ -20007,6 +20106,18 @@
   ghsa_link: https://github.com/advisories/GHSA-7c2r-jhm9-43vf
   notes: null
   auto_discovered: true
+- cve: CVE-2026-132145
+  ghsa: GHSA-85fj-w7cw-38fv
+  date: '2026-11-24'
+  vendor: rsyslog
+  product: rsyslog
+  cvss: 5.9
+  credit: '@arthurscchan (reporter) | @DavidKorczynski (reporter) | @AdamKorcz (reporter)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-132145
+  ghsa_link: https://github.com/rsyslog/rsyslog/security/advisories/GHSA-85fj-w7cw-38fv
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-129394
   ghsa: null
   date: '2026-11-24'
@@ -26973,6 +27084,20 @@
   kev_date_added: '2026-11-15'
   notes: null
   auto_discovered: true
+- cve: CVE-2026-93404
+  ghsa: GHSA-8rx7-ww92-p4vr
+  date: '2026-11-11'
+  vendor: rsyslog
+  product: rsyslog
+  cvss: null
+  credit: >-
+    Found by Anthropic using Claude and manually validated by David Korczynski of Ada Logics. | @DavidKorczynski
+    (reporter)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-93404
+  ghsa_link: https://github.com/rsyslog/rsyslog/security/advisories/GHSA-8rx7-ww92-p4vr
+  notes: null
+  auto_discovered: true
 - cve: null
   ghsa: GHSA-225x-m3g7-h3fc
   date: '2026-11-11'
@@ -33757,6 +33882,21 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-93402
+  ghsa: GHSA-8v8w-f8wf-475j
+  date: '2026-09-22'
+  vendor: rsyslog
+  product: rsyslog
+  cvss: 4.3
+  credit: >-
+    This issue was found by Anthropic using Claude to study the security of open-source software and was
+    manually validated by David Korczynski from Ada Logics. Kudos to David for the clear report and the
+    end-to-end validation. | @DavidKorczynski (reporter)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-93402
+  ghsa_link: https://github.com/rsyslog/rsyslog/security/advisories/GHSA-8v8w-f8wf-475j
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-89422
   ghsa: null
   date: '2026-09-22'
@@ -34138,6 +34278,20 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-80590
   ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-78002
+  ghsa: GHSA-g72f-gc6v-f2w3
+  date: '2026-08-26'
+  vendor: rsyslog
+  product: rsyslog
+  cvss: 7.5
+  credit: >-
+    Reported by DavidKorczynski. The issue was found by Anthropic using Claude and manually validated
+    by Ada Logics. | @DavidKorczynski (reporter)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-78002
+  ghsa_link: https://github.com/rsyslog/rsyslog/security/advisories/GHSA-g72f-gc6v-f2w3
   notes: null
   auto_discovered: true
 - cve: CVE-2026-73513
