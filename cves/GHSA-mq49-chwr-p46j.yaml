@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-mq49-chwr-p46j
+date: '2026-12-17'
+vendor: ghcr.io
+product: tryghost/activitypub
+cvss: 5.8
+credit: Discovered by Anthropic
+status: published
+cve_link: null
+ghsa_link: https://github.com/TryGhost/ActivityPub/security/advisories/GHSA-mq49-chwr-p46j
+notes: >-
+  Anthropic finding ANT-2026-ISTE26BI, ANT-2026-YT8X8AUK, seen in the repository advisory
+auto_discovered: true

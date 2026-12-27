@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-522v-vfpq-q95v
+date: '2026-12-17'
+vendor: ghcr.io
+product: tryghost/activitypub
+cvss: 8.2
+credit: Discovered by Anthropic
+status: published
+cve_link: null
+ghsa_link: https://github.com/TryGhost/ActivityPub/security/advisories/GHSA-522v-vfpq-q95v
+notes: Anthropic finding ANT-2026-S3N59G69, seen in the repository advisory
+auto_discovered: true

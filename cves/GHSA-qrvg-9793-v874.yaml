@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-qrvg-9793-v874
+date: '2026-12-17'
+vendor: ghcr.io
+product: tryghost/activitypub
+cvss: 8.2
+credit: Discovered by Anthropic
+status: published
+cve_link: null
+ghsa_link: https://github.com/TryGhost/ActivityPub/security/advisories/GHSA-qrvg-9793-v874
+notes: Anthropic finding ANT-2026-X186JHCK, seen in the repository advisory
+auto_discovered: true
