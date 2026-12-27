@@ -1,0 +1,16 @@
+cve: null
+ghsa: GHSA-9gwr-j6qf-2wc8
+date: '2026-12-18'
+vendor: lxc
+product: incus
+cvss: 7.5
+credit: >-
+  Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-3RZF5CQO, ANT-2026-E8P0SLQD, ANT-2026-KWPUCGD7,
+  ANT-2026-UBLF5O0W, ANT-2026-XV4NS8AU. | @stgraber (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-9gwr-j6qf-2wc8
+notes: >-
+  Anthropic finding ANT-2026-3RZF5CQO, ANT-2026-E8P0SLQD, ANT-2026-KWPUCGD7, ANT-2026-UBLF5O0W, ANT-2026-XV4NS8AU,
+  seen in the repository advisory
+auto_discovered: true

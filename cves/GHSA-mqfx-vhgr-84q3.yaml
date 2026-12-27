@@ -1,0 +1,18 @@
+cve: null
+ghsa: GHSA-mqfx-vhgr-84q3
+date: '2026-12-18'
+vendor: lxc
+product: incus
+cvss: 7.7
+credit: >-
+  Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-1S2OTYJX, ANT-2026-21DFQLYR, ANT-2026-36OOPSUT,
+  ANT-2026-7TNVS61Y, ANT-2026-7ZJJFRVT, ANT-2026-80TY4M8U, ANT-2026-BL89HEVS, ANT-2026-DPQ0M34Z, ANT-2026-DZ36IKA2,
+  ANT-2026-H0M213YQ, ANT-2026-HJZLQ6S7, ANT-2026-HZQBJGO3, ANT-2026-QQ8EO | @stgraber (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-mqfx-vhgr-84q3
+notes: >-
+  Anthropic finding ANT-2026-1S2OTYJX, ANT-2026-21DFQLYR, ANT-2026-36OOPSUT, ANT-2026-7TNVS61Y, ANT-2026-7ZJJFRVT,
+  ANT-2026-80TY4M8U, ANT-2026-BL89HEVS, ANT-2026-DPQ0M34Z, ANT-2026-DZ36IKA2, ANT-2026-H0M213YQ, ANT-2026-HJZLQ6S7,
+  ANT-2026-HZQBJGO3, ANT-2026-QQ8EOQBR, seen in the repository advisory
+auto_discovered: true
