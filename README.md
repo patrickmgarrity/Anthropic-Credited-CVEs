@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 835**
 
-**GHSAs w/o CVE: 1856**
+**GHSAs w/o CVE: 1857**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -152,6 +152,7 @@ This project is maintained on a best effort basis.
 | [GHSA-x98c-rpj9-wr92](https://github.com/tox-dev/turbohtml/security/advisories/GHSA-x98c-rpj9-wr92) | 2026-12-25 | pip | turbohtml | 5.3 |  |  | OSS scanner \| OSS scanner, `ANT-2026-K33X13RE`. Anthropic finding ANT-2026-G4PEK502, ANT-2026-K33X13RE, seen in the repository advisory |
 | [GHSA-xmrc-w92h-mq57](https://github.com/tox-dev/turbohtml/security/advisories/GHSA-xmrc-w92h-mq57) | 2026-12-25 | pip | turbohtml | 5.3 |  |  | OSS scanner \| OSS scanner, `ANT-2026-OC1Z4O97`. Anthropic finding ANT-2026-GREQELOD, ANT-2026-OC1Z4O97, seen in the repository advisory |
 | [GHSA-597j-c234-fgmw](https://github.com/vbpf/prevail/security/advisories/GHSA-597j-c234-fgmw) | 2026-12-24 | vbpf | prevail |  |  |  | Anthropic OSS Scanner \| @inanna-malick (reporter) Anthropic finding ANT-2026-HGX610AD, ANT-2026-U39J9S2I, seen in the repository advisory |
+| [GHSA-7vf4-wqwc-5jfr](https://github.com/moq-dev/web-transport/security/advisories/GHSA-7vf4-wqwc-5jfr) | 2026-12-24 | rust | web-transport-proto |  |  |  | Anthropic finding ANT-2026-W2PPZGPW, seen on GitHub: https://github.com/moq-dev/web-transport/pull/704 |
 | [GHSA-gvm3-m7rw-gpvq](https://github.com/php/frankenphp/security/advisories/GHSA-gvm3-m7rw-gpvq) | 2026-12-24 | dunglas | frankenphp | 3.7 |  |  | Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-MOUAX71S. Anthropic finding ANT-2026-MOUAX71S, seen in the repository advisory |
 | [GHSA-hmjm-gm84-qmx6](https://github.com/vbpf/prevail/security/advisories/GHSA-hmjm-gm84-qmx6) | 2026-12-24 | vbpf | prevail |  |  |  | Anthropic OSS Scanner \| @inanna-malick (reporter) Anthropic finding ANT-2026-BP86KB72, ANT-2026-SG6XOZ8A, seen in the repository advisory |
 | [GHSA-qvv6-x7vg-cj95](https://github.com/php/frankenphp/security/advisories/GHSA-qvv6-x7vg-cj95) | 2026-12-24 | dunglas | frankenphp | 5.9 |  |  | Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-6PWT1A0U. Anthropic finding ANT-2026-6PWT1A0U, seen in the repository advisory |
