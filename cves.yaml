@@ -1230,6 +1230,461 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-2292-qq94-gv8r
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 4.0
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-2292-qq94-gv8r
+  notes: Anthropic finding ANT-2026-OLPS14ZC, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-28fm-c3cp-5cjf
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 5.8
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-28fm-c3cp-5cjf
+  notes: >-
+    Anthropic finding ANT-2026-1DAFCRY5, ANT-2026-278M90EU, ANT-2026-BX2FMRYH, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2939-fr28-hww6
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: libmodsecurity3
+  cvss: 4.0
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-2939-fr28-hww6
+  notes: Anthropic finding ANT-2026-MFZLU071, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2qcj-gv95-j6mv
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: libmodsecurity3
+  cvss: 4.0
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-2qcj-gv95-j6mv
+  notes: Anthropic finding ANT-2026-FF7Z6JPC, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2x73-pmqm-jpgv
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 7.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-2x73-pmqm-jpgv
+  notes: >-
+    Anthropic finding ANT-2026-8N91DZGX, ANT-2026-M4XVCOEU, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3f8r-632r-7f7r
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 5.8
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-3f8r-632r-7f7r
+  notes: >-
+    Anthropic finding ANT-2026-L2YRBV6Y, ANT-2026-T433K05R, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3qj7-7m5f-hp4v
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: libmodsecurity3
+  cvss: 4.0
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-3qj7-7m5f-hp4v
+  notes: >-
+    Anthropic finding ANT-2026-2QCFNRGI, ANT-2026-8GT8R4BI, ANT-2026-Y1YRDTCY, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3whg-22vv-595h
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: libmodsecurity3
+  cvss: 5.8
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-3whg-22vv-595h
+  notes: Anthropic finding ANT-2026-74ZWYXJK, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-44gg-v9jw-j7ch
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: libmodsecurity3
+  cvss: 5.3
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-44gg-v9jw-j7ch
+  notes: Anthropic finding ANT-2026-HKE82R7T, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-44j9-r678-m47c
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 4.0
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-44j9-r678-m47c
+  notes: >-
+    Anthropic finding ANT-2026-DVXOHOTG, ANT-2026-Y3O7X2D3, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4678-fgqf-c58f
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 5.8
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-4678-fgqf-c58f
+  notes: >-
+    Anthropic finding ANT-2026-0SQJTL74, ANT-2026-C5HT70DA, ANT-2026-U30OMXE3, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-47mw-9m43-92jv
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: libmodsecurity3
+  cvss: 4.0
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-47mw-9m43-92jv
+  notes: Anthropic finding ANT-2026-QF7649BO, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4mh4-w2xj-wwww
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 5.8
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-4mh4-w2xj-wwww
+  notes: >-
+    Anthropic finding ANT-2026-P03H5OGG, ANT-2026-S08LGQNK, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5cpf-29xh-23wq
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 7.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-5cpf-29xh-23wq
+  notes: Anthropic finding ANT-2026-5C3QE61S, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5xf6-vj93-f8mr
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 4.0
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-5xf6-vj93-f8mr
+  notes: >-
+    Anthropic finding ANT-2026-20Y8ZERW, ANT-2026-QA45HDXG, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-64p4-v677-843q
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 8.2
+  credit: >-
+    Discovered by Anthropic | @brakogh (finder) | @Hamibubu (finder) | @kuzushi (finder)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-64p4-v677-843q
+  notes: Anthropic finding ANT-2026-JH4K3KZ1, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6g2j-2436-v8x8
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 5.8
+  credit: Discovered by Anthropic | @Easton97-Jens (finder)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-6g2j-2436-v8x8
+  notes: >-
+    Anthropic finding ANT-2026-26BTQMOV, ANT-2026-W95BGM9O, ANT-2026-Y2PGXR4A, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6vc5-6jv2-23c5
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 8.6
+  credit: Discovered by Anthropic | @kylekkkk61 (finder)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-6vc5-6jv2-23c5
+  notes: >-
+    Anthropic finding ANT-2026-4DJJ9TSF, ANT-2026-CDO4ASFQ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6wxm-vhjj-458r
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 7.2
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-6wxm-vhjj-458r
+  notes: Anthropic finding ANT-2026-KVWUNE0B, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6xv7-6fhc-jqxq
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 5.3
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-6xv7-6fhc-jqxq
+  notes: >-
+    Anthropic finding ANT-2026-9T28XL2Y, ANT-2026-I6GKEP0G, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7fm7-grqq-f9x2
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 5.8
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-7fm7-grqq-f9x2
+  notes: >-
+    Anthropic finding ANT-2026-THO1H983, ANT-2026-WL92YKNG, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7q3j-r64m-8gqp
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 4.0
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-7q3j-r64m-8gqp
+  notes: >-
+    Anthropic finding ANT-2026-0MY37FSW, ANT-2026-TRY4TXP7, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7r28-pqff-qxvx
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 5.8
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-7r28-pqff-qxvx
+  notes: Anthropic finding ANT-2026-VF1HDKW9, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7wg3-v37m-47p2
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 7.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-7wg3-v37m-47p2
+  notes: Anthropic finding ANT-2026-L360G2NO, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-82g5-vc3j-xfr5
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 5.8
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-82g5-vc3j-xfr5
+  notes: >-
+    Anthropic finding ANT-2026-1MJPBTFU, ANT-2026-VEGWLW1Y, ANT-2026-ZVYNEF2D, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-872r-g866-gv4x
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 7.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-872r-g866-gv4x
+  notes: Anthropic finding ANT-2026-F5KNIQAX, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8rq3-g9vg-2xpf
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 4.0
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-8rq3-g9vg-2xpf
+  notes: Anthropic finding ANT-2026-JILZGGNR, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8xhq-p394-q6fp
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 3.7
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-8xhq-p394-q6fp
+  notes: >-
+    Anthropic finding ANT-2026-KJGN1XWI, ANT-2026-Q34CN67N, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-925v-h679-9fj7
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 5.8
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-925v-h679-9fj7
+  notes: >-
+    Anthropic finding ANT-2026-DKVMRI6K, ANT-2026-XL24ID4O, ANT-2026-YT9UFY6I, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9cv2-877h-9hmm
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 4.0
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-9cv2-877h-9hmm
+  notes: >-
+    Anthropic finding ANT-2026-BWXGM4WI, ANT-2026-T8LB21EP, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9mcv-6mfg-5rh7
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 4.0
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-9mcv-6mfg-5rh7
+  notes: >-
+    Anthropic finding ANT-2026-44HIOLJ1, ANT-2026-Z1CLKIG3, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9rc3-6x6f-c8qw
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 5.8
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-9rc3-6x6f-c8qw
+  notes: >-
+    Anthropic finding ANT-2026-520I6VUU, ANT-2026-PROAPPRN, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-c443-868w-r7xf
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 7.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-c443-868w-r7xf
+  notes: Anthropic finding ANT-2026-MDF2TYQO, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-cq5h-xgh7-v798
   date: '2026-12-21'
   vendor: rust
@@ -1242,6 +1697,90 @@
   notes: Anthropic finding ANT-2026-B5XPB43T, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-fh6q-524m-g494
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 5.8
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-fh6q-524m-g494
+  notes: >-
+    Anthropic finding ANT-2026-6W3IG0WR, ANT-2026-H2GSKT46, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g2cc-j69w-g935
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 5.9
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-g2cc-j69w-g935
+  notes: >-
+    Anthropic finding ANT-2026-499VAGOB, ANT-2026-55517M99, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g6w5-g5v7-94m5
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 4.0
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-g6w5-g5v7-94m5
+  notes: >-
+    Anthropic finding ANT-2026-RIMXH65E, ANT-2026-T32I0775, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g946-5f24-9jg5
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 5.8
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-g946-5f24-9jg5
+  notes: >-
+    Anthropic finding ANT-2026-1IQREO8D, ANT-2026-TM7PK5SW, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gcgf-7qg8-hwjx
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 7.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-gcgf-7qg8-hwjx
+  notes: >-
+    Anthropic finding ANT-2026-8Z38O64V, ANT-2026-TPQRXX4W, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gp35-rwgg-2p8w
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: libmodsecurity3
+  cvss: 3.7
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-gp35-rwgg-2p8w
+  notes: >-
+    Anthropic finding ANT-2026-3WO32FNA, ANT-2026-7RLHU3N2, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-gr75-9mh4-3p26
   date: '2026-12-21'
   vendor: rust
@@ -1252,6 +1791,360 @@
   cve_link: null
   ghsa_link: https://github.com/mozilla/sccache/security/advisories/GHSA-gr75-9mh4-3p26
   notes: Anthropic finding ANT-2026-YWGPBTE0, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-h297-22wh-624q
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: libmodsecurity3
+  cvss: 4.0
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-h297-22wh-624q
+  notes: >-
+    Anthropic finding ANT-2026-MV7I6F36, ANT-2026-TJYZT506, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hjm5-7qww-m57w
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 5.8
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-hjm5-7qww-m57w
+  notes: >-
+    Anthropic finding ANT-2026-Q2NY7J0Q, ANT-2026-UVDLCNZL, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jc9j-wm7g-6mf3
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: libmodsecurity3
+  cvss: 4.0
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-jc9j-wm7g-6mf3
+  notes: Anthropic finding ANT-2026-8LEXHJ5A, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-m5gx-rm2g-vhx4
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 5.3
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-m5gx-rm2g-vhx4
+  notes: >-
+    Anthropic finding ANT-2026-P6VU16XM, ANT-2026-UK4F0U2F, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-m9rq-hfm2-6m49
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 7.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-m9rq-hfm2-6m49
+  notes: Anthropic finding ANT-2026-PJ199N7S, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mm72-hhwm-8428
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 5.8
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-mm72-hhwm-8428
+  notes: >-
+    Anthropic finding ANT-2026-CDSOJQ1D, ANT-2026-CYUSP7EK, ANT-2026-DRSTQU3G, ANT-2026-JC0ST4Y2, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p5fg-5854-5gfr
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 7.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-p5fg-5854-5gfr
+  notes: Anthropic finding ANT-2026-7PIJEHVO, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p9mv-4x95-hm55
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: libmodsecurity3
+  cvss: 5.8
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-p9mv-4x95-hm55
+  notes: Anthropic finding ANT-2026-JM4PGTNA, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-q89h-47fr-hq24
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 5.9
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-q89h-47fr-hq24
+  notes: Anthropic finding ANT-2026-K0AQDOPG, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-q9c9-2475-2qhx
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 7.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-q9c9-2475-2qhx
+  notes: Anthropic finding ANT-2026-5BICZJ35, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qgf7-g997-9888
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 5.8
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-qgf7-g997-9888
+  notes: >-
+    Anthropic finding ANT-2026-3LXRDZPV, ANT-2026-WQI4I46A, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qgrh-jpmm-4gjv
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 5.8
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-qgrh-jpmm-4gjv
+  notes: >-
+    Anthropic finding ANT-2026-OHK8SOF3, ANT-2026-ONHGLWSM, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r2fc-q8vq-3p5r
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 4.0
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-r2fc-q8vq-3p5r
+  notes: >-
+    Anthropic finding ANT-2026-0SL6WWC7, ANT-2026-59QF9DFZ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rc8j-45h6-f49q
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 4.0
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-rc8j-45h6-f49q
+  notes: >-
+    Anthropic finding ANT-2026-5N6XA7PA, ANT-2026-MTISBI1F, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rgrg-m6jp-jjcg
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 5.8
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-rgrg-m6jp-jjcg
+  notes: >-
+    Anthropic finding ANT-2026-2DDMSYAS, ANT-2026-FH1DOTBO, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rhcj-369w-cjx7
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 7.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-rhcj-369w-cjx7
+  notes: >-
+    Anthropic finding ANT-2026-5RR2000T, ANT-2026-JTQ2ENE0, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rhq8-q449-6r57
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: libmodsecurity3
+  cvss: 5.9
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-rhq8-q449-6r57
+  notes: Anthropic finding ANT-2026-M96MRINH, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-v36c-6mp3-f3p9
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 5.8
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-v36c-6mp3-f3p9
+  notes: >-
+    Anthropic finding ANT-2026-D5PO89M0, ANT-2026-PLG2A5A4, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vf75-9r8x-6pq3
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: libmodsecurity3
+  cvss: 5.3
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-vf75-9r8x-6pq3
+  notes: Anthropic finding ANT-2026-KCNWRU4R, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vf79-45vc-rm83
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 5.9
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-vf79-45vc-rm83
+  notes: Anthropic finding ANT-2026-Z11LV509, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vfrh-2w66-6rp2
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 5.8
+  credit: Discovered by Anthropic | @Easton97-Jens (finder)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-vfrh-2w66-6rp2
+  notes: >-
+    Anthropic finding ANT-2026-1X9JT90X, ANT-2026-O28VSHJA, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wmv5-gp2j-p998
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 5.3
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-wmv5-gp2j-p998
+  notes: Anthropic finding ANT-2026-GGL42VV0, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wwwj-74pc-mqg6
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 5.8
+  credit: Discovered by Anthropic | @andypitcher (finder) | @superbot-helper (finder)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-wwwj-74pc-mqg6
+  notes: >-
+    Anthropic finding ANT-2026-DWQDWVSW, ANT-2026-KZ395GPQ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x7fw-2fmw-2rgh
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 4.0
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-x7fw-2fmw-2rgh
+  notes: >-
+    Anthropic finding ANT-2026-U444OTDF, ANT-2026-V80B272H, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xwvh-5rj8-3772
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 3.7
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-xwvh-5rj8-3772
+  notes: Anthropic finding ANT-2026-RRN1NKHY, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xxww-r6jm-qh9p
+  date: '2026-12-21'
+  vendor: owasp-modsecurity
+  product: mod_security2
+  cvss: 4.0
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-xxww-r6jm-qh9p
+  notes: >-
+    Anthropic finding ANT-2026-I6EWBKEV, ANT-2026-PTL18TFL, seen in the repository advisory
   auto_discovered: true
 - cve: CVE-2026-156416
   ghsa: null
@@ -4620,6 +5513,87 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-269h-m99f-jggq
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 7.0
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-269h-m99f-jggq
+  notes: Anthropic finding ANT-2026-GQMOVRFJ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2wgm-6fw5-w2jj
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 5.8
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-2wgm-6fw5-w2jj
+  notes: Anthropic finding ANT-2026-5NJDP7B4, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-367x-ppw2-2mrv
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 5.8
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-367x-ppw2-2mrv
+  notes: >-
+    Anthropic finding ANT-2026-2DDMSYAS, ANT-2026-7SO0XNCZ, ANT-2026-AV11G956, ANT-2026-H8TXT41S, ANT-2026-IK6IIWBO,
+    ANT-2026-KOVU7FP2, ANT-2026-S3UFPT68, ANT-2026-TK6G1VB2, ANT-2026-WFF80RHB, ANT-2026-WZAZ4DYY, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3968-x6q8-p2hf
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 3.7
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-3968-x6q8-p2hf
+  notes: Anthropic finding ANT-2026-V79YJ5XZ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3p8c-f4gh-qmr2
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 5.9
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-3p8c-f4gh-qmr2
+  notes: Anthropic finding ANT-2026-744JEXVM, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3pxc-86jm-rhmj
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 6.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-3pxc-86jm-rhmj
+  notes: Anthropic finding ANT-2026-78U8JZ4N, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-4cvg-pv76-wg37
   date: '2026-12-14'
   vendor: pip
@@ -4646,6 +5620,19 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-VW7QEX5J, seen on GitHub: https://github.com/tox-dev/tox/pull/4744
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4hvv-h853-6gpm
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 7.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-4hvv-h853-6gpm
+  notes: Anthropic finding ANT-2026-E3J5VDGP, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-4qx9-mgjw-vxq3
@@ -4676,6 +5663,21 @@
     Anthropic finding ANT-2026-M26EUXLW, seen on GitHub: https://github.com/tox-dev/tox/pull/4731
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-577v-7m83-pq35
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 5.3
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-577v-7m83-pq35
+  notes: >-
+    Anthropic finding ANT-2026-14CHKMQY, ANT-2026-LWJP8RTQ, ANT-2026-TNNGK1HY, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-5qcg-6pgp-m848
   date: '2026-12-14'
   vendor: pip
@@ -4688,6 +5690,46 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-FJ5J0PS2, seen on GitHub: https://github.com/tox-dev/tox/pull/4743
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-67wx-88wj-22fj
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 7.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-67wx-88wj-22fj
+  notes: Anthropic finding ANT-2026-ZGRX1AXO, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-686g-x7hq-qvqf
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 7.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-686g-x7hq-qvqf
+  notes: >-
+    Anthropic finding ANT-2026-HMFWB9WC, ANT-2026-ZW52FQVA, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6x99-5c86-65vm
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 7.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-6x99-5c86-65vm
+  notes: Anthropic finding ANT-2026-AQD4X78B, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-777j-f5p7-gmcr
@@ -4718,6 +5760,19 @@
     Anthropic finding ANT-2026-FHQ4UO6Y, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/995
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-7vh9-8384-6jwq
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 7.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-7vh9-8384-6jwq
+  notes: Anthropic finding ANT-2026-MA00PB4Y, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-8hj9-8rxh-47jx
   date: '2026-12-14'
   vendor: linux
@@ -4730,6 +5785,19 @@
   ghsa_link: >-
     https://github.com/SELinuxProject/selinux/security/advisories/GHSA-8hj9-8rxh-47jx
   notes: Anthropic finding ANT-2026-22DGMGV5, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9346-fcqm-h4vp
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 5.3
+  credit: Discovered by Anthropic | @amitu314 (finder) | @airween (finder)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-9346-fcqm-h4vp
+  notes: Anthropic finding ANT-2026-NWBQA1D3, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-93j9-x5f2-wvwv
@@ -4760,6 +5828,19 @@
   notes: Anthropic finding ANT-2026-MZWYGQZ1, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-9qx2-v93v-6hh8
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 9.1
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-9qx2-v93v-6hh8
+  notes: Anthropic finding ANT-2026-LPTFU4L3, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-9w6f-fhxf-6fmj
   date: '2026-12-14'
   vendor: pip
@@ -4774,6 +5855,45 @@
     Anthropic finding ANT-2026-OL2PZ6FL, seen on GitHub: https://github.com/tox-dev/tox/pull/4740
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-c6wv-j462-v962
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 5.8
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-c6wv-j462-v962
+  notes: Anthropic finding ANT-2026-HBBXSRCH, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-chwp-3pfw-qxhq
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 7.5
+  credit: discovered independently by Anthropic | @tomsommer (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-chwp-3pfw-qxhq
+  notes: Anthropic finding ANT-2026-VFSZ30SR, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-cp56-gqwv-m4vq
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 7.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-cp56-gqwv-m4vq
+  notes: Anthropic finding ANT-2026-CET32LS2, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-cq97-vc9p-w6v6
   date: '2026-12-14'
   vendor: pip
@@ -4786,6 +5906,19 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-P2ZP26PX, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/999
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fh6q-9qf9-qj72
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 5.9
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-fh6q-9qf9-qj72
+  notes: Anthropic finding ANT-2026-HMLU2KL6, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-fjxm-3v4q-mrc4
@@ -4816,6 +5949,60 @@
     Anthropic finding ANT-2026-MOBAXTTW, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/997
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-gqr8-pcqh-5qrg
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 5.3
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-gqr8-pcqh-5qrg
+  notes: Anthropic finding ANT-2026-V9SW8GJ6, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gxgv-4gmx-22mh
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 7.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-gxgv-4gmx-22mh
+  notes: Anthropic finding ANT-2026-FXEEIJBB, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hhp7-5f32-7h29
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 5.3
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-hhp7-5f32-7h29
+  notes: Anthropic finding ANT-2026-UX4175UG, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hp3h-r9fj-3r97
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 8.6
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-hp3h-r9fj-3r97
+  notes: >-
+    Anthropic finding ANT-2026-7GLGYJZA, ANT-2026-BH6UEBBZ, ANT-2026-O8TH9PZC, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-hq95-5vj2-3696
   date: '2026-12-14'
   vendor: pip
@@ -4844,6 +6031,19 @@
     Anthropic finding ANT-2026-UTWRZSFO, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/998
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-j26w-g42c-6wqm
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 6.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-j26w-g42c-6wqm
+  notes: Anthropic finding ANT-2026-HN76FYGC, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-j2m9-v782-2rm8
   date: '2026-12-14'
   vendor: pip
@@ -4856,6 +6056,21 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-88YFEV6K, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/994
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j87m-vm3f-93p4
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 4.0
+  credit: OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-j87m-vm3f-93p4
+  notes: >-
+    Anthropic finding ANT-2026-6QON6BI2, ANT-2026-MNJXNKNW, ANT-2026-Q3MSRVD8, ANT-2026-ZYZ95AMW, seen
+    in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-j8c3-2xqv-cwqp
@@ -4886,6 +6101,19 @@
     Anthropic finding ANT-2026-7GPTK3OK, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/990
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-jfmr-g9mh-q72j
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 5.3
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-jfmr-g9mh-q72j
+  notes: Anthropic finding ANT-2026-894XIXWT, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-jhc3-3926-mg98
   date: '2026-12-14'
   vendor: linux
@@ -4898,6 +6126,34 @@
   ghsa_link: >-
     https://github.com/SELinuxProject/selinux/security/advisories/GHSA-jhc3-3926-mg98
   notes: Anthropic finding ANT-2026-U5WOFLW7, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jwhj-jp4f-rq9j
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 7.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-jwhj-jp4f-rq9j
+  notes: Anthropic finding ANT-2026-QL2KXB42, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-m2x3-5856-wpc4
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 7.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-m2x3-5856-wpc4
+  notes: >-
+    Anthropic finding ANT-2026-8W9WNT92, ANT-2026-TBGMPI8P, ANT-2026-XXAS5ATN, seen in the repository
+    advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-mvfm-5gjj-r5c8
@@ -4928,6 +6184,71 @@
     Anthropic finding ANT-2026-H567PLUS, seen on GitHub: https://github.com/tox-dev/tox/pull/4742
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-p2ph-88xv-4v43
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 7.0
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-p2ph-88xv-4v43
+  notes: Anthropic finding ANT-2026-TPB22JUI, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p77v-w499-wwqp
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 7.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-p77v-w499-wwqp
+  notes: Anthropic finding ANT-2026-N81DMAVL, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pcw6-96vh-8cj4
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 7.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-pcw6-96vh-8cj4
+  notes: Anthropic finding ANT-2026-0QPXS5PX, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-q75x-f9fj-wfrh
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 7.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-q75x-f9fj-wfrh
+  notes: Anthropic finding ANT-2026-1HZI87KE, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-q8jp-jrgg-wq7w
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 8.6
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-q8jp-jrgg-wq7w
+  notes: Anthropic finding ANT-2026-EY2EDGO9, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-q968-v99w-727x
   date: '2026-12-14'
   vendor: pip
@@ -4942,6 +6263,19 @@
     Anthropic finding ANT-2026-H3VKOPV0, seen on GitHub: https://github.com/tox-dev/tox/pull/4736
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-qf32-9h56-9jp3
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 7.5
+  credit: OSS Scanner | @tomsommer (finder)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-qf32-9h56-9jp3
+  notes: Anthropic finding ANT-2026-OUOX89OF, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-qfqh-7fv5-76pp
   date: '2026-12-14'
   vendor: pip
@@ -4954,6 +6288,19 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-KVKLN4FI, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/996
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qj4c-fqw9-v2fj
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 5.3
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-qj4c-fqw9-v2fj
+  notes: Anthropic finding ANT-2026-4QMJTKUJ, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-r26m-gvq5-52fc
@@ -4984,6 +6331,19 @@
   notes: Anthropic finding ANT-2026-4APNIGAN, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-vcj8-7765-996h
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 7.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-vcj8-7765-996h
+  notes: Anthropic finding ANT-2026-XZEBW5XB, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-vf8r-x2gm-5639
   date: '2026-12-14'
   vendor: pip
@@ -4996,6 +6356,19 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-HBI3IMHZ, seen on GitHub: https://github.com/tox-dev/tox/pull/4732
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vgfq-qpqm-wp66
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 5.8
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-vgfq-qpqm-wp66
+  notes: Anthropic finding ANT-2026-X8TU44VG, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-vp38-hmc2-rv5x
@@ -5012,6 +6385,60 @@
     Anthropic finding ANT-2026-8WEMP8V5, seen on GitHub: https://github.com/tox-dev/tox/pull/4730
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-vqfv-73j7-qw33
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 4.8
+  credit: Discovered by Anthropic | @drzobin (finder)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-vqfv-73j7-qw33
+  notes: Anthropic finding ANT-2026-WYMJ0C7G, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-w2c5-99hf-xvc4
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 7.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-w2c5-99hf-xvc4
+  notes: Anthropic finding ANT-2026-AB5XQR5W, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-w3r8-946w-f7c2
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 7.5
+  credit: >-
+    Found by Anthropic's OSS Scanner (ANT-2026-7HZTZS89) and reported independently by @fajxo. | @fajxo
+    (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-w3r8-946w-f7c2
+  notes: Anthropic finding ANT-2026-7HZTZS89, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-w9w4-g8f2-6x2w
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 5.8
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-w9w4-g8f2-6x2w
+  notes: Anthropic finding ANT-2026-DX5X0HJB, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-xch6-xj2j-j6cg
   date: '2026-12-14'
   vendor: linux
@@ -5024,6 +6451,19 @@
   ghsa_link: >-
     https://github.com/SELinuxProject/selinux/security/advisories/GHSA-xch6-xj2j-j6cg
   notes: Anthropic finding ANT-2026-HY4J7JPS, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xf4x-wc54-3v5x
+  date: '2026-12-14'
+  vendor: owasp-modsecurity
+  product: ModSecurity
+  cvss: 5.8
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-xf4x-wc54-3v5x
+  notes: Anthropic finding ANT-2026-6MK7GBUV, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-xr87-55p9-83gf
