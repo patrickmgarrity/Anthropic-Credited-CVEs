@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-49h3-2f2x-9f8x
+date: '2026-12-18'
+vendor: ntop
+product: ntopng
+cvss: 3.1
+credit: Anthropic OSS Scanner | @inanna-malick (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/ntop/ntopng/security/advisories/GHSA-49h3-2f2x-9f8x
+notes: >-
+  Anthropic finding ANT-2026-3CVKWV8V, ANT-2026-3F1HXJXQ, ANT-2026-U2NTW31Z, ANT-2026-XK525I42, seen in
+  the repository advisory
+auto_discovered: true
