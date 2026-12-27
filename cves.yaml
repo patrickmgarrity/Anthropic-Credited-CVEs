@@ -28945,6 +28945,30 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-5mvw-93v2-cm4m
+  date: '2026-11-04'
+  vendor: '@nestjs'
+  product: apollo
+  cvss: 5.9
+  credit: Reported by Anthropic's open-source security scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/nestjs/graphql/security/advisories/GHSA-5mvw-93v2-cm4m
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5xqp-272w-2j3q
+  date: '2026-11-04'
+  vendor: '@nestjs'
+  product: graphql
+  cvss: 4.8
+  credit: Reported by Anthropic's open-source security scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/nestjs/graphql/security/advisories/GHSA-5xqp-272w-2j3q
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-67h6-mp9c-5v57
   date: '2026-11-04'
   vendor: gopacket
@@ -28956,6 +28980,18 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/gopacket/gopacket/security/advisories/GHSA-67h6-mp9c-5v57
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-68rj-86jm-2jwh
+  date: '2026-11-04'
+  vendor: '@nestjs'
+  product: graphql
+  cvss: 5.9
+  credit: Reported by Anthropic's open-source security scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/nestjs/graphql/security/advisories/GHSA-68rj-86jm-2jwh
   notes: null
   auto_discovered: true
 - cve: null
@@ -29043,6 +29079,78 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-8www-f354-mh8p
+  date: '2026-11-04'
+  vendor: '@nestjs'
+  product: graphql
+  cvss: 7.5
+  credit: Reported by Anthropic's open-source security scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/nestjs/graphql/security/advisories/GHSA-8www-f354-mh8p
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9c65-35pp-rvj7
+  date: '2026-11-04'
+  vendor: '@nestjs'
+  product: graphql
+  cvss: 5.3
+  credit: Reported by Anthropic's open-source security scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/nestjs/graphql/security/advisories/GHSA-9c65-35pp-rvj7
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-c658-2mxh-7pqx
+  date: '2026-11-04'
+  vendor: '@nestjs'
+  product: graphql
+  cvss: 7.4
+  credit: Reported by Anthropic's open-source security scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/nestjs/graphql/security/advisories/GHSA-c658-2mxh-7pqx
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-f2pj-v3fc-65xp
+  date: '2026-11-04'
+  vendor: '@nestjs'
+  product: graphql
+  cvss: 7.4
+  credit: Reported by Anthropic's open-source security scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/nestjs/graphql/security/advisories/GHSA-f2pj-v3fc-65xp
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fvxv-c29c-43xc
+  date: '2026-11-04'
+  vendor: '@nestjs'
+  product: apollo
+  cvss: 5.9
+  credit: Reported by Anthropic's open-source security scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/nestjs/graphql/security/advisories/GHSA-fvxv-c29c-43xc
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-m88h-g79w-v5mc
+  date: '2026-11-04'
+  vendor: '@nestjs'
+  product: graphql
+  cvss: 6.5
+  credit: Reported by Anthropic's open-source security scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/nestjs/graphql/security/advisories/GHSA-m88h-g79w-v5mc
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-q2hp-vxv3-87fw
   date: '2026-11-04'
   vendor: tableproapp
@@ -29067,6 +29175,18 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/nestjs/config/security/advisories/GHSA-q989-84g5-qg72
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qcfh-v6vh-p698
+  date: '2026-11-04'
+  vendor: '@nestjs'
+  product: mercurius
+  cvss: 6.5
+  credit: Reported by Anthropic's open-source security scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/nestjs/graphql/security/advisories/GHSA-qcfh-v6vh-p698
   notes: null
   auto_discovered: true
 - cve: null
