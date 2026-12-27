@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-7x2q-68qv-6p8x
+date: '2026-11-19'
+vendor: ruby
+product: ruby
+cvss: null
+credit: Thanks to Stephan Lipp (Ada Logics) and Anthropic for reporting this issue.
+status: published
+cve_link: null
+ghsa_link: https://github.com/ruby/ruby/security/advisories/GHSA-7x2q-68qv-6p8x
+notes: null
+auto_discovered: true
