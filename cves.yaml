@@ -4780,6 +4780,34 @@
     SA-CORE-2026-017 (https://www.drupal.org/sa-core-2026-017), installer reinstall -> site takeover /
     RCE. Exploited in the wild; in CISA KEV 2026-11-24.
   auto_discovered: false
+- cve: CVE-2026-136510
+  ghsa: GHSA-9j2v-p4pj-f4wj
+  date: '2026-11-25'
+  vendor: postgresql-interfaces
+  product: psqlodbc
+  cvss: 4.8
+  credit: OSS Scanner | Found by the OSS Scanner (finding ANT-2026-M78Z248W).
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-136510
+  ghsa_link: >-
+    https://github.com/postgresql-interfaces/psqlodbc/security/advisories/GHSA-9j2v-p4pj-f4wj
+  notes: Anthropic finding ANT-2026-M78Z248W, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-136504
+  ghsa: GHSA-4cgj-r3wg-3rj2
+  date: '2026-11-25'
+  vendor: postgresql-interfaces
+  product: psqlodbc
+  cvss: 5.0
+  credit: >-
+    OSS Scanner | Found by the OSS Scanner (findings ANT-2026-EBDZH2WU and ANT-2026-EFGX2BJ2).
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-136504
+  ghsa_link: >-
+    https://github.com/postgresql-interfaces/psqlodbc/security/advisories/GHSA-4cgj-r3wg-3rj2
+  notes: >-
+    Anthropic finding ANT-2026-EBDZH2WU, ANT-2026-EFGX2BJ2, seen in the repository advisory
+  auto_discovered: true
 - cve: null
   ghsa: GHSA-x8f5-9qx3-7q7m
   date: '2026-11-25'
