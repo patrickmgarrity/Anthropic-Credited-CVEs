@@ -28951,6 +28951,20 @@
   notes: >-
     Anthropic finding ANT-2026-L3YYHYGD, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/670
   auto_discovered: true
+- cve: null
+  ghsa: GHSA-v44v-x8x4-mvcw
+  date: '2026-10-28'
+  vendor: metabase
+  product: metabase
+  cvss: null
+  credit: >-
+    Anthropic security team | Thank you to the researchers and teams whose reports helped improve Metabase’s
+    security, in this and earlier releases:
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/metabase/metabase/security/advisories/GHSA-v44v-x8x4-mvcw
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-77172
   ghsa: null
   date: '2026-10-27'

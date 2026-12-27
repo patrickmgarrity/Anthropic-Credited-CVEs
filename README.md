@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 834**
 
-**GHSAs w/o CVE: 1827**
+**GHSAs w/o CVE: 1828**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -2224,6 +2224,7 @@ This project is maintained on a best effort basis.
 | [GHSA-jmm4-8x35-q6fq](https://github.com/tox-dev/platformdirs/security/advisories/GHSA-jmm4-8x35-q6fq) | 2026-10-28 | pip | platformdirs | 3.3 |  |  | Anthropic finding ANT-2026-UJJM5OMU, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/668 |
 | [GHSA-mmf6-974m-4f43](https://github.com/tox-dev/platformdirs/security/advisories/GHSA-mmf6-974m-4f43) | 2026-10-28 | pip | platformdirs | 3.3 |  |  | Anthropic finding ANT-2026-PUDJWK96, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/667 |
 | [GHSA-rjcv-6975-fwqp](https://github.com/tox-dev/platformdirs/security/advisories/GHSA-rjcv-6975-fwqp) | 2026-10-28 | pip | platformdirs | 2.5 |  |  | Anthropic finding ANT-2026-L3YYHYGD, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/670 |
+| [GHSA-v44v-x8x4-mvcw](https://github.com/metabase/metabase/security/advisories/GHSA-v44v-x8x4-mvcw) | 2026-10-28 | metabase | metabase |  |  |  | Anthropic security team \| Thank you to the researchers and teams whose reports helped improve Metabase’s security, in this and earlier releases: |
 | [CVE-2026-77172](https://www.cve.org/CVERecord?id=CVE-2026-77172) | 2026-10-27 | Nextcloud | Server | 5.3 |  |  | Nicholas Carlini (npc) |
 | [CVE-2026-57191](https://www.cve.org/CVERecord?id=CVE-2026-57191) | Reserved | asterisk | asterisk |  | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-HFGGE6HR) |  | Anthropic |
 | [GHSA-357p-6mjj-f8jr](https://github.com/kohler/hotcrp/security/advisories/GHSA-357p-6mjj-f8jr) | 2026-10-27 | kohler | HotCRP | 5.4 |  |  | Thanks to Milad Nasr at Anthropic for reporting these issues. |
