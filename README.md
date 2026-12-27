@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 734**
 
-**GHSAs w/o CVE: 256**
+**GHSAs w/o CVE: 257**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -347,6 +347,7 @@ This project is maintained on a best effort basis.
 | [GHSA-pp4f-hrw7-q6w3](https://github.com/tox-dev/python-discovery/security/advisories/GHSA-pp4f-hrw7-q6w3) | 2026-11-30 | pip | python-discovery | 6.7 |  |  | @oss-scanner (reporter) Anthropic finding ANT-2026-794CGR4Y, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/290 |
 | [GHSA-w39f-pqpv-9599](https://github.com/tox-dev/python-discovery/security/advisories/GHSA-w39f-pqpv-9599) | 2026-11-30 | pip | python-discovery | 6.7 |  |  | @oss-scanner (reporter) Anthropic finding ANT-2026-NS23L1D8, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/287 |
 | [CVE-2026-132165](https://www.cve.org/CVERecord?id=CVE-2026-132165) | 2026-11-26 | Drupal | Drupal core | 8.1 |  | ✅ | Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-GMRPK0BU \| Tyler Nighswander (tylerni7-ant) SA-CORE-2026-017 (https://www.drupal.org/sa-core-2026-017), installer reinstall -> site takeover / RCE. Exploited in the wild; in CISA KEV 2026-11-24. |
+| [GHSA-x8f5-9qx3-7q7m](https://github.com/theupdateframework/go-tuf/security/advisories/GHSA-x8f5-9qx3-7q7m) | 2026-11-25 | theupdateframework | go-tuf | 5.9 |  |  | Reported by Anthropic's OSS Scanner (ANT-2026-JRE4EQ6Y). \| @oss-scanner (reporter) \| @rdimitrov (remediation_developer) Anthropic finding ANT-2026-JRE4EQ6Y, seen in the repository advisory |
 | [CVE-2026-135393](https://www.cve.org/CVERecord?id=CVE-2026-135393) | 2026-11-24 | github.com | pion/dtls | 6.9 |  |  | @JoTurk (remediation_developer) |
 | [CVE-2026-135392](https://www.cve.org/CVERecord?id=CVE-2026-135392) | 2026-11-24 | github.com | pion/dtls/v3 | 8.7 |  |  | @JoTurk (remediation_developer) |
 | [CVE-2026-135391](https://www.cve.org/CVERecord?id=CVE-2026-135391) | 2026-11-24 | github.com | pion/dtls/v3 | 6.9 |  |  | @JoTurk (remediation_developer) |
