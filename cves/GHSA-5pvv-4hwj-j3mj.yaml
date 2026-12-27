@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-5pvv-4hwj-j3mj
+date: '2026-11-26'
+vendor: aaif-goose
+product: goose
+cvss: null
+credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/aaif-goose/goose/security/advisories/GHSA-5pvv-4hwj-j3mj
+notes: Anthropic finding ANT-2026-2NF7YIAP, seen in the repository advisory
+auto_discovered: true
