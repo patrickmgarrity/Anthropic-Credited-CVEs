@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-9f49-8x56-jmjc
+date: '2026-03-26'
+vendor: cesnet
+product: libyang
+cvss: 6.5
+credit: '@kevin-valerio (reporter)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/CESNET/libyang/security/advisories/GHSA-9f49-8x56-jmjc
+notes: null
+auto_discovered: true
