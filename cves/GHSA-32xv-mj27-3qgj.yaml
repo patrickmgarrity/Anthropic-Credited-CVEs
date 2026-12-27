@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-32xv-mj27-3qgj
+date: '2026-08-07'
+vendor: rust
+product: uu_rm
+cvss: 6.0
+credit: Anthropic Mythos
+status: published
+cve_link: null
+ghsa_link: https://github.com/uutils/coreutils/security/advisories/GHSA-32xv-mj27-3qgj
+notes: null
+auto_discovered: true
