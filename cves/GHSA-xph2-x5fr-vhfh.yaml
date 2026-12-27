@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-xph2-x5fr-vhfh
+date: '2026-12-23'
+vendor: crewjam
+product: saml
+cvss: null
+credit: Reported by Anthropic OSS Scanner (ANT-2026-9IMVBJ7F).
+status: published
+cve_link: null
+ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-xph2-x5fr-vhfh
+notes: Anthropic finding ANT-2026-9IMVBJ7F, seen in the repository advisory
+auto_discovered: true
