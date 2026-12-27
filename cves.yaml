@@ -3545,6 +3545,18 @@
   notes: Anthropic finding ANT-2026-GQSU3SVI, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-8844-jx5x-hc9w
+  date: '2026-12-19'
+  vendor: freerdp
+  product: freerdp
+  cvss: 5.3
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-8844-jx5x-hc9w
+  notes: Anthropic finding ANT-2026-KJMD47H9, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-j9jm-vqf2-324h
   date: '2026-12-19'
   vendor: sni
@@ -3555,6 +3567,30 @@
   cve_link: null
   ghsa_link: https://github.com/sni/thruk/security/advisories/GHSA-j9jm-vqf2-324h
   notes: Anthropic finding ANT-2026-8XHGK03R, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mggw-279c-7cj9
+  date: '2026-12-19'
+  vendor: freerdp
+  product: freerdp
+  cvss: 8.2
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-mggw-279c-7cj9
+  notes: Anthropic finding ANT-2026-YLJOHZVG, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p3pg-j6gw-g889
+  date: '2026-12-19'
+  vendor: freerdp
+  product: freerdp
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-p3pg-j6gw-g889
+  notes: Anthropic finding ANT-2026-BNOWFIPL, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-pcfc-9w5w-m7mr
@@ -3580,6 +3616,19 @@
   ghsa_link: >-
     https://github.com/grindsa/acme2certifier/security/advisories/GHSA-qwg9-pjg6-5rpw
   notes: Anthropic finding ANT-2026-WVBAYA3K, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vfcc-qgxx-x8mh
+  date: '2026-12-19'
+  vendor: freerdp
+  product: freerdp
+  cvss: 7.5
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-vfcc-qgxx-x8mh
+  notes: >-
+    Anthropic finding ANT-2026-15V34ZAP, ANT-2026-B56B73UU, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-vx7c-9cvc-fj89
@@ -12151,6 +12200,18 @@
   notes: Anthropic finding ANT-2026-ABIRBGXF, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-2f2x-cvpp-3636
+  date: '2026-12-07'
+  vendor: freerdp
+  product: freerdp
+  cvss: 7.8
+  credit: Anthropic OSS Scanner | @TristanInSec (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-2f2x-cvpp-3636
+  notes: Anthropic finding ANT-2026-DH0Z6C1N, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-2gx5-2jhj-h754
   date: '2026-12-07'
   vendor: smol-machines
@@ -13115,6 +13176,18 @@
   notes: >-
     Anthropic finding ANT-2026-8UXKDGDM, ANT-2026-H6Z3ZQ22, ANT-2026-KLITYWLG, seen in the repository
     advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-57j3-mvp3-mv9h
+  date: '2026-12-06'
+  vendor: freerdp
+  product: FreeRDP (libwinpr3)
+  cvss: null
+  credit: Anthropic OSS Scanner | @inanna-malick (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-57j3-mvp3-mv9h
+  notes: Anthropic finding ANT-2026-4L09BXL5, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-5q8v-gqv3-jvf5
@@ -14871,6 +14944,18 @@
   notes: Anthropic finding ANT-2026-LASRK8BO, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-8jhq-738h-2cjp
+  date: '2026-12-04'
+  vendor: c
+  product: FreeRDP
+  cvss: 5.9
+  credit: Anthropic OSS Scanner | @seonwook-kim (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-8jhq-738h-2cjp
+  notes: Anthropic finding ANT-2026-7QCIKM4M, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-8m94-mxq7-rgvq
   date: '2026-12-04'
   vendor: libffi
@@ -16385,6 +16470,18 @@
   cve_link: null
   ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-2v8j-j26h-cpx5
   notes: Anthropic finding ANT-2026-8JSRJPSS, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-59wv-c4gf-xchm
+  date: '2026-12-03'
+  vendor: freerdp
+  product: FreeRDP (libfreerdp3)
+  cvss: null
+  credit: Anthropic OSS Scanner | @inanna-malick (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-59wv-c4gf-xchm
+  notes: Anthropic finding ANT-2026-DQDSZE9M, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-8g78-m79h-ch2f
@@ -27773,6 +27870,18 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-9r9q-9r7p-4mr6
+  date: '2026-11-09'
+  vendor: c
+  product: FreeRDP
+  cvss: 6.5
+  credit: Found by Anthropic | @sphl (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-9r9q-9r7p-4mr6
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-g6p7-cx52-hcrj
   date: '2026-11-09'
   vendor: prestashop
@@ -32898,6 +33007,133 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: null
+  ghsa: GHSA-jhxw-3hj9-9hqh
+  date: '2026-09-29'
+  vendor: c
+  product: FreeRDP
+  cvss: null
+  credit: found by Anthropic | @DavidKorczynski (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-jhxw-3hj9-9hqh
+  notes: Anthropic finding ANT-2026-0EBDJ2HV, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qq23-mqmv-pc65
+  date: '2026-09-29'
+  vendor: c
+  product: FreeRDP
+  cvss: null
+  credit: >-
+    Found by Anthropic using Claude to study the security of open-source software, validated manually
+    by Ada Logics. Please credit Claude and Ada Logics in any advisory or release note. | @DavidKorczynski
+    (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-qq23-mqmv-pc65
+  notes: Anthropic finding ANT-2026-D7RY7FA7, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6vjv-4hm3-6698
+  date: '2026-09-28'
+  vendor: c
+  product: FreeRDP
+  cvss: null
+  credit: found by Anthropic | @DavidKorczynski (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-6vjv-4hm3-6698
+  notes: Anthropic finding ANT-2026-EJ1Z5MY5, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-c3rh-2hv6-7hf2
+  date: '2026-09-28'
+  vendor: c
+  product: FreeRDP
+  cvss: null
+  credit: >-
+    Found by Anthropic using Claude to study the security of open-source software, validated manually
+    by Ada Logics. Disclosed under Anthropic's coordinated vulnerability disclosure policy (https://www.anthropic.com/coordinated-vulnerability-disclosure,
+    90 days). Please credit Claude and Ada Logics in a | @DavidKorczynski (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-c3rh-2hv6-7hf2
+  notes: Anthropic finding ANT-2026-XMQQ5K4V, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-grvc-qhhp-7h6m
+  date: '2026-09-28'
+  vendor: c
+  product: FreeRDP
+  cvss: null
+  credit: >-
+    Found by Anthropic using Claude to study the security of open-source software, validated manually
+    by Ada Logics. Please credit Claude and Ada Logics in any advisory. | @DavidKorczynski (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-grvc-qhhp-7h6m
+  notes: Anthropic finding ANT-2026-0H3M36C1, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gvq8-v2fm-ffxv
+  date: '2026-09-28'
+  vendor: c
+  product: FreeRDP
+  cvss: null
+  credit: >-
+    Found by Anthropic using Claude to study the security of open-source software, validated manually
+    by Ada Logics. Please credit Claude and Ada Logics in any advisory. | @DavidKorczynski (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-gvq8-v2fm-ffxv
+  notes: Anthropic finding ANT-2026-BFD51MRM, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-h44v-39x6-9xvg
+  date: '2026-09-28'
+  vendor: c
+  product: FreeRDP
+  cvss: null
+  credit: >-
+    Found by Anthropic using Claude to study the security of open-source software, validated manually
+    by Ada Logics. Handled under Anthropic's coordinated vulnerability disclosure policy (https://www.anthropic.com/coordinated-vulnerability-disclosure,
+    90 days). Please credit Claude and Ada Logics in any | @DavidKorczynski (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-h44v-39x6-9xvg
+  notes: Anthropic finding ANT-2026-RPRG90Z1, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jhv5-m83m-hxhq
+  date: '2026-09-28'
+  vendor: c
+  product: FreeRDP
+  cvss: null
+  credit: >-
+    Found by Anthropic using Claude to study the security of open-source software, validated manually
+    by Ada Logics. Disclosed under Anthropic's coordinated vulnerability disclosure policy (https://www.anthropic.com/coordinated-vulnerability-disclosure,
+    90 days). Please credit Claude and Ada Logics in a | @DavidKorczynski (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-jhv5-m83m-hxhq
+  notes: Anthropic finding ANT-2026-GP8MQ9VN, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jp2r-gm4v-wvq2
+  date: '2026-09-28'
+  vendor: c
+  product: FreeRDP
+  cvss: null
+  credit: >-
+    Found by Anthropic using Claude to study the security of open-source software, validated manually
+    by Ada Logics. Handled under Anthropic's coordinated vulnerability disclosure policy (https://www.anthropic.com/coordinated-vulnerability-disclosure,
+    90 days). Please credit Claude and Ada Logics in any | @DavidKorczynski (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-jp2r-gm4v-wvq2
+  notes: Anthropic finding ANT-2026-JBQWJCSR, seen in the repository advisory
+  auto_discovered: true
 - cve: CVE-2026-94419
   ghsa: null
   date: '2026-09-27'
@@ -36279,6 +36515,18 @@
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-CN7KX43N
   notes: null
   auto_discovered: false
+- cve: null
+  ghsa: GHSA-p6r2-4hgm-m6ff
+  date: '2026-05-12'
+  vendor: c
+  product: FreeRDP
+  cvss: 8.8
+  credit: Anthropic research | @kevin-valerio (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-p6r2-4hgm-m6ff
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-28952
   ghsa: null
   date: '2026-05-11'
