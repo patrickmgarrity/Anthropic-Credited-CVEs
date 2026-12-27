@@ -1709,6 +1709,276 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: null
+  ghsa: GHSA-26f4-f934-rwvx
+  date: '2026-12-16'
+  vendor: gofiber
+  product: fiber
+  cvss: 5.3
+  credit: Reported by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/fiber/security/advisories/GHSA-26f4-f934-rwvx
+  notes: >-
+    Anthropic finding ANT-2026-9EKU5Q4H, ANT-2026-HGUYYX56, ANT-2026-PSYCLWPW, ANT-2026-VN2LHWIU, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2mvw-p5jm-949h
+  date: '2026-12-16'
+  vendor: gofiber
+  product: fiber
+  cvss: 7.5
+  credit: Reported by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/fiber/security/advisories/GHSA-2mvw-p5jm-949h
+  notes: >-
+    Anthropic finding ANT-2026-8MUTLVDQ, ANT-2026-A40YUW67, ANT-2026-LO28VHRA, ANT-2026-ZZTX3HCZ, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2q6j-pvxf-j89p
+  date: '2026-12-16'
+  vendor: gofiber
+  product: fiber
+  cvss: 5.3
+  credit: Reported by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/fiber/security/advisories/GHSA-2q6j-pvxf-j89p
+  notes: Anthropic finding ANT-2026-FNRNGE0T, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3334-mf47-f2h4
+  date: '2026-12-16'
+  vendor: gofiber
+  product: fiber
+  cvss: 7.5
+  credit: Reported by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/fiber/security/advisories/GHSA-3334-mf47-f2h4
+  notes: >-
+    Anthropic finding ANT-2026-JFWV4Y7T, ANT-2026-LKGNCY3M, ANT-2026-U7UK52E9, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3h49-w6xj-f6hp
+  date: '2026-12-16'
+  vendor: gofiber
+  product: fiber
+  cvss: 7.5
+  credit: Reported by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/fiber/security/advisories/GHSA-3h49-w6xj-f6hp
+  notes: >-
+    Anthropic finding ANT-2026-6FRKAX50, ANT-2026-BY7QJFKH, ANT-2026-EQ92PQMQ, ANT-2026-ITH6N5T2, ANT-2026-KBKZ7VQ0,
+    ANT-2026-LNBOUMGP, ANT-2026-SIJ0FT3H, ANT-2026-Z4N84GCJ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-42mx-gc4h-vvq5
+  date: '2026-12-16'
+  vendor: gofiber
+  product: fiber
+  cvss: 6.5
+  credit: Reported by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/fiber/security/advisories/GHSA-42mx-gc4h-vvq5
+  notes: >-
+    Anthropic finding ANT-2026-63YL9BHO, ANT-2026-K7PRF4J3, ANT-2026-QVJE4ZAS, ANT-2026-TYO5QDC3, ANT-2026-VX98JUWM,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4v99-5345-g5qc
+  date: '2026-12-16'
+  vendor: gofiber
+  product: fiber
+  cvss: 5.3
+  credit: Reported by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/fiber/security/advisories/GHSA-4v99-5345-g5qc
+  notes: >-
+    Anthropic finding ANT-2026-FCT89AJA, ANT-2026-MNYZU9XH, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5325-v4fm-h9xx
+  date: '2026-12-16'
+  vendor: gofiber
+  product: fiber
+  cvss: 7.5
+  credit: Reported by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/fiber/security/advisories/GHSA-5325-v4fm-h9xx
+  notes: >-
+    Anthropic finding ANT-2026-6FDAM4PK, ANT-2026-K4F9OSDN, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-857r-97qm-x473
+  date: '2026-12-16'
+  vendor: gofiber
+  product: fiber
+  cvss: 6.5
+  credit: Reported by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/fiber/security/advisories/GHSA-857r-97qm-x473
+  notes: >-
+    Anthropic finding ANT-2026-3RTE5B1J, ANT-2026-5M59WSGX, ANT-2026-IZR1DO5H, ANT-2026-KCMJ0ZN3, ANT-2026-VCU299PM,
+    ANT-2026-VXPOSWS0, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8jjj-rpxg-mcc3
+  date: '2026-12-16'
+  vendor: gofiber
+  product: fiber
+  cvss: 6.5
+  credit: Reported by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/fiber/security/advisories/GHSA-8jjj-rpxg-mcc3
+  notes: >-
+    Anthropic finding ANT-2026-0WXM2K8R, ANT-2026-E9JOXL1W, ANT-2026-F3ZLONDW, ANT-2026-FF9HXDFT, ANT-2026-XYQJJ3VI,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-cjgf-8cgp-v92x
+  date: '2026-12-16'
+  vendor: gofiber
+  product: fiber
+  cvss: 6.5
+  credit: Reported by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/fiber/security/advisories/GHSA-cjgf-8cgp-v92x
+  notes: >-
+    Anthropic finding ANT-2026-0VVKOP2P, ANT-2026-9TWFR9W6, ANT-2026-AS6DJGKW, ANT-2026-B2DXJOAX, ANT-2026-MGTUSFTB,
+    ANT-2026-QJ00KHHA, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-crrj-ccp7-r97x
+  date: '2026-12-16'
+  vendor: gofiber
+  product: fiber
+  cvss: 5.3
+  credit: Reported by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/fiber/security/advisories/GHSA-crrj-ccp7-r97x
+  notes: >-
+    Anthropic finding ANT-2026-MRQZFESR, ANT-2026-O675PNWY, ANT-2026-ZWR9BF7H, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gchj-gxpw-6vx3
+  date: '2026-12-16'
+  vendor: gofiber
+  product: fiber
+  cvss: 8.2
+  credit: Reported by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/fiber/security/advisories/GHSA-gchj-gxpw-6vx3
+  notes: >-
+    Anthropic finding ANT-2026-BDA9SYAD, ANT-2026-N4Z9OGQX, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pj7f-4762-fp3w
+  date: '2026-12-16'
+  vendor: gofiber
+  product: fiber
+  cvss: 3.1
+  credit: Reported by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/fiber/security/advisories/GHSA-pj7f-4762-fp3w
+  notes: >-
+    Anthropic finding ANT-2026-JYAWFX4J, ANT-2026-LV3TFVN0, ANT-2026-LWT18ILZ, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pjf3-2jf3-4gc2
+  date: '2026-12-16'
+  vendor: gofiber
+  product: fiber
+  cvss: 5.3
+  credit: Reported by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/fiber/security/advisories/GHSA-pjf3-2jf3-4gc2
+  notes: >-
+    Anthropic finding ANT-2026-8HBUI3BJ, ANT-2026-NG9CKH4H, ANT-2026-NX34BG5P, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qr9h-hc73-gp79
+  date: '2026-12-16'
+  vendor: gofiber
+  product: fiber
+  cvss: 7.4
+  credit: Reported by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/fiber/security/advisories/GHSA-qr9h-hc73-gp79
+  notes: >-
+    Anthropic finding ANT-2026-A32XMEOW, ANT-2026-G83HPRYH, ANT-2026-LIVVKWY9, ANT-2026-NMM2R9BC, ANT-2026-Z81FOT9D,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rf8j-hqpc-jm58
+  date: '2026-12-16'
+  vendor: gofiber
+  product: fiber
+  cvss: 5.3
+  credit: Reported by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/fiber/security/advisories/GHSA-rf8j-hqpc-jm58
+  notes: Anthropic finding ANT-2026-CM2KRM0L, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-w933-27p2-cg68
+  date: '2026-12-16'
+  vendor: gofiber
+  product: fiber
+  cvss: 7.5
+  credit: Reported by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/fiber/security/advisories/GHSA-w933-27p2-cg68
+  notes: Anthropic finding ANT-2026-M97BEE40, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wcjq-6q9m-ccx6
+  date: '2026-12-16'
+  vendor: gofiber
+  product: fiber
+  cvss: 8.1
+  credit: Reported by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/fiber/security/advisories/GHSA-wcjq-6q9m-ccx6
+  notes: >-
+    Anthropic finding ANT-2026-1FS6QZJ5, ANT-2026-FSB6LDZ5, ANT-2026-J6S0F1QJ, ANT-2026-LERTGXX5, ANT-2026-TVWZ30A9,
+    ANT-2026-W2ISP5B2, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xpfw-gxc2-gmm5
+  date: '2026-12-16'
+  vendor: gofiber
+  product: fiber
+  cvss: 7.5
+  credit: Reported by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/fiber/security/advisories/GHSA-xpfw-gxc2-gmm5
+  notes: >-
+    Anthropic finding ANT-2026-DM0SHBDH, ANT-2026-ZNC28CQF, seen in the repository advisory
+  auto_discovered: true
 - cve: CVE-2026-136450
   ghsa: null
   date: '2026-12-15'
