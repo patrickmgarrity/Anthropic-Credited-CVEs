@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-pxqr-744h-rvvx
+date: '2026-10-30'
+vendor: nuget
+product: HotChocolate.Types
+cvss: 9.1
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-pxqr-744h-rvvx
+notes: null
+auto_discovered: true

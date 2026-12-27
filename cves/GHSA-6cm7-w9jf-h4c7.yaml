@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-6cm7-w9jf-h4c7
+date: '2026-10-30'
+vendor: nuget
+product: HotChocolate.Authorization
+cvss: 7.5
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-6cm7-w9jf-h4c7
+notes: null
+auto_discovered: true

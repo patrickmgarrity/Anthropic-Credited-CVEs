@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-2w8v-pv2q-hp3v
+date: '2026-10-30'
+vendor: nuget
+product: HotChocolate.Types.Analyzers
+cvss: 7.5
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-2w8v-pv2q-hp3v
+notes: null
+auto_discovered: true

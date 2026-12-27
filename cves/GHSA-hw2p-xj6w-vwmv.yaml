@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-hw2p-xj6w-vwmv
+date: '2026-11-12'
+vendor: nuget
+product: HotChocolate.Validation
+cvss: 7.5
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-hw2p-xj6w-vwmv
+notes: null
+auto_discovered: true

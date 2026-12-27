@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-gp6m-f7j7-46wr
+date: '2026-12-02'
+vendor: nuget
+product: HotChocolate.AspNetCore
+cvss: 7.5
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-gp6m-f7j7-46wr
+notes: null
+auto_discovered: true

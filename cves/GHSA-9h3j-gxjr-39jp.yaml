@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-9h3j-gxjr-39jp
+date: '2026-11-12'
+vendor: nuget
+product: HotChocolate.Fusion.AspNetCore
+cvss: 6.5
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-9h3j-gxjr-39jp
+notes: null
+auto_discovered: true

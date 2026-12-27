@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-r984-42rq-c323
+date: '2026-10-30'
+vendor: nuget
+product: HotChocolate.Types
+cvss: 8.2
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-r984-42rq-c323
+notes: null
+auto_discovered: true

@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-g49p-4qhx-q29m
+date: '2026-11-12'
+vendor: nuget
+product: HotChocolate.ApolloFederation
+cvss: 7.5
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-g49p-4qhx-q29m
+notes: null
+auto_discovered: true
