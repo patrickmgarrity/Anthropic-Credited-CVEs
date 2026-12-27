@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-7pw9-jx3p-82cq
+date: '2026-12-07'
+vendor: smol-machines
+product: smolvm
+cvss: null
+credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-7pw9-jx3p-82cq
+notes: Anthropic finding ANT-2026-HU86YLAJ, seen in the repository advisory
+auto_discovered: true

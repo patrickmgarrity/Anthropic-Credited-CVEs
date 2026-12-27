@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-523p-3cc8-7g96
+date: '2026-12-07'
+vendor: smol-machines
+product: smolvm
+cvss: null
+credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-523p-3cc8-7g96
+notes: Anthropic finding ANT-2026-2H9HF5Q2, seen in the repository advisory
+auto_discovered: true

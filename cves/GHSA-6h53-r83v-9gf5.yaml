@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-6h53-r83v-9gf5
+date: '2026-11-24'
+vendor: smol-machines
+product: smolvm
+cvss: null
+credit: oss-scanner | Reported by @oss-scanner. | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-6h53-r83v-9gf5
+notes: null
+auto_discovered: true
