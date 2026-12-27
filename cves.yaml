@@ -31550,6 +31550,18 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: null
+  ghsa: GHSA-8r5f-98ww-c4c5
+  date: '2026-09-05'
+  vendor: rust
+  product: uu_cp
+  cvss: null
+  credit: found by Anthropic | @DavidKorczynski (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/uutils/coreutils/security/advisories/GHSA-8r5f-98ww-c4c5
+  notes: Anthropic finding ANT-2026-86676QR7, seen in the repository advisory
+  auto_discovered: true
 - cve: CVE-2026-14957
   ghsa: null
   date: '2026-09-02'
@@ -31956,6 +31968,42 @@
   cve_link: null
   ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-3jhr-mxmx-38cx
   notes: Anthropic finding ANT-2026-MOMABGYX, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-32xv-mj27-3qgj
+  date: '2026-08-07'
+  vendor: rust
+  product: uu_rm
+  cvss: 6.0
+  credit: Anthropic Mythos
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/uutils/coreutils/security/advisories/GHSA-32xv-mj27-3qgj
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jvc6-vj8m-5q6h
+  date: '2026-08-07'
+  vendor: rust
+  product: uu_chmod
+  cvss: 4.4
+  credit: Anthropic Mythos
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/uutils/coreutils/security/advisories/GHSA-jvc6-vj8m-5q6h
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wf57-9jfx-969p
+  date: '2026-08-07'
+  vendor: rust
+  product: uucore
+  cvss: 4.4
+  credit: Anthropic Mythos
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/uutils/coreutils/security/advisories/GHSA-wf57-9jfx-969p
+  notes: null
   auto_discovered: true
 - cve: CVE-2026-11836
   ghsa: null

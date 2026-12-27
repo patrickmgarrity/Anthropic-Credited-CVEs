@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 835**
 
-**GHSAs w/o CVE: 1831**
+**GHSAs w/o CVE: 1835**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -2431,6 +2431,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-19204](https://www.cve.org/CVERecord?id=CVE-2026-19204) | 2026-09-07 | jetty | jetty.project | 8.7 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-Y9CTVKPP) |  | Anthropic |
 | [CVE-2026-18453](https://www.cve.org/CVERecord?id=CVE-2026-18453) | 2026-09-07 | Red Hat | Red Hat Directory Server 11 | 7.5 |  |  | Red Hat would like to thank Arthur Chan (Ada Logics) and Team (Anthropic) for reporting this issue. |
 | [CVE-2026-18355](https://www.cve.org/CVERecord?id=CVE-2026-18355) | 2026-09-07 | Red Hat | Red Hat Directory Server 11 | 7.5 |  |  | Red Hat would like to thank Adam Korczynski (Ada Logics), Arthur Chan (Ada Logics), David Korczynski (Ada Logics), and Team (Anthropic) for reporting this issue. |
+| [GHSA-8r5f-98ww-c4c5](https://github.com/uutils/coreutils/security/advisories/GHSA-8r5f-98ww-c4c5) | 2026-09-05 | rust | uu_cp |  |  |  | found by Anthropic \| @DavidKorczynski (reporter) Anthropic finding ANT-2026-86676QR7, seen in the repository advisory |
 | [CVE-2026-14957](https://www.cve.org/CVERecord?id=CVE-2026-14957) | 2026-09-02 | The Libreswan Project | libreswan | 7.5 |  |  | Claude (Anthropic) \| Guillaume Winter |
 | [CVE-2026-80590](https://www.cve.org/CVERecord?id=CVE-2026-80590) | 2026-08-28 | Linux | Linux | 8.6 |  |  | Signed-off-by: Xinyang Ge <xinyang@anthropic.com> |
 | [CVE-2026-73513](https://www.cve.org/CVERecord?id=CVE-2026-73513) | 2026-08-26 | envoy proxy | Envoy | 7.5 |  |  | This issue was reported as part of Project Glasswing \| @adisuissa (analyst) \| @phlax (coordinator) |
@@ -2463,6 +2464,9 @@ This project is maintained on a best effort basis.
 | [CVE-2026-18663](https://www.cve.org/CVERecord?id=CVE-2026-18663) | 2026-08-12 | Red Hat | Red Hat Directory Server 11 | 5.9 |  |  | Red Hat would like to thank Adam Korczynski (Ada Logics), Arthur Chan (Ada Logics), David Korczynski (Ada Logics), and Team (Anthropic) for reporting this issue. |
 | [CVE-2026-72746](https://www.cve.org/CVERecord?id=CVE-2026-72746) | Reserved |  |  |  | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-TVG98XT0) |  | Anthropic |
 | [GHSA-3jhr-mxmx-38cx](https://github.com/getgrav/grav/security/advisories/GHSA-3jhr-mxmx-38cx) | 2026-08-10 | getgrav | grav |  |  |  | Discovered by Anthropic \| Originally reported by alham-rizvi. \| @alham-rizvi (reporter) Anthropic finding ANT-2026-MOMABGYX, seen in the repository advisory |
+| [GHSA-32xv-mj27-3qgj](https://github.com/uutils/coreutils/security/advisories/GHSA-32xv-mj27-3qgj) | 2026-08-07 | rust | uu_rm | 6.0 |  |  | Anthropic Mythos |
+| [GHSA-jvc6-vj8m-5q6h](https://github.com/uutils/coreutils/security/advisories/GHSA-jvc6-vj8m-5q6h) | 2026-08-07 | rust | uu_chmod | 4.4 |  |  | Anthropic Mythos |
+| [GHSA-wf57-9jfx-969p](https://github.com/uutils/coreutils/security/advisories/GHSA-wf57-9jfx-969p) | 2026-08-07 | rust | uucore | 4.4 |  |  | Anthropic Mythos |
 | [CVE-2026-11836](https://www.cve.org/CVERecord?id=CVE-2026-11836) | 2026-08-04 | Caliptra | Core ROM | 1.8 |  |  | Alex Matrosov with Claude, Anthropic |
 | [CVE-2026-11835](https://www.cve.org/CVERecord?id=CVE-2026-11835) | 2026-08-04 | Caliptra | Core ROM | 5.6 |  |  | Alex Matrosov with Claude, Anthropic |
 | [CVE-2026-59652](https://www.cve.org/CVERecord?id=CVE-2026-59652) | 2026-08-03 | Legion of the Bouncy Castle Inc. | BC-JAVA | 6.9 |  |  | Alex Gaynor in collaboration with Claude and Anthropic Research |
