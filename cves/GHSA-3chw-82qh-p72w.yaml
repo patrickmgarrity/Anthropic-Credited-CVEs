@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-3chw-82qh-p72w
+date: '2026-11-17'
+vendor: web-auth
+product: webauthn-symfony-bundle
+cvss: 8.1
+credit: Reported by Anthropic | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-3chw-82qh-p72w
+notes: Anthropic finding ANT-2026-XOY615C6, seen in the repository advisory
+auto_discovered: true

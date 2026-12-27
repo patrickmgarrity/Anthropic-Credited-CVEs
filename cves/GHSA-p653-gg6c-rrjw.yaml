@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-p653-gg6c-rrjw
+date: '2026-11-17'
+vendor: web-auth
+product: webauthn-lib
+cvss: 3.7
+credit: Reported by Anthropic
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-p653-gg6c-rrjw
+notes: Anthropic finding ANT-2026-RVA1LOTV, seen in the repository advisory
+auto_discovered: true

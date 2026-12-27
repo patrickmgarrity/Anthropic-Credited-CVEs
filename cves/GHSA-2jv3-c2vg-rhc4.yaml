@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-2jv3-c2vg-rhc4
+date: '2026-11-19'
+vendor: web-auth
+product: webauthn-lib
+cvss: 4.3
+credit: >-
+  Reported by Anthropic's OSS Scanner (ANT-2026-12F5P4J2). | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-2jv3-c2vg-rhc4
+notes: Anthropic finding ANT-2026-12F5P4J2, seen in the repository advisory
+auto_discovered: true
