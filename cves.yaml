@@ -4895,6 +4895,42 @@
     SA-CORE-2026-017 (https://www.drupal.org/sa-core-2026-017), installer reinstall -> site takeover /
     RCE. Exploited in the wild; in CISA KEV 2026-11-24.
   auto_discovered: false
+- cve: null
+  ghsa: GHSA-422j-768j-jmgx
+  date: '2026-11-26'
+  vendor: aaif-goose
+  product: goose
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/aaif-goose/goose/security/advisories/GHSA-422j-768j-jmgx
+  notes: Anthropic finding ANT-2026-EFDSG0LC, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-48cx-gcc2-3hmh
+  date: '2026-11-26'
+  vendor: aaif-goose
+  product: goose
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/aaif-goose/goose/security/advisories/GHSA-48cx-gcc2-3hmh
+  notes: Anthropic finding ANT-2026-5PCSFYL9, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5pvv-4hwj-j3mj
+  date: '2026-11-26'
+  vendor: aaif-goose
+  product: goose
+  cvss: null
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/aaif-goose/goose/security/advisories/GHSA-5pvv-4hwj-j3mj
+  notes: Anthropic finding ANT-2026-2NF7YIAP, seen in the repository advisory
+  auto_discovered: true
 - cve: CVE-2026-136510
   ghsa: GHSA-9j2v-p4pj-f4wj
   date: '2026-11-25'

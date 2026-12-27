@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 738**
 
-**GHSAs w/o CVE: 348**
+**GHSAs w/o CVE: 351**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -431,6 +431,9 @@ This project is maintained on a best effort basis.
 | [GHSA-xp3g-9j9g-432j](https://github.com/python-social-auth/social-core/security/advisories/GHSA-xp3g-9j9g-432j) | 2026-11-27 | pip | social-auth-core | 7.1 |  |  | Discovered by Anthropic Anthropic finding ANT-2026-H8HIDBOH, seen in the repository advisory |
 | [GHSA-xp6r-wxh2-xjhh](https://github.com/python-social-auth/social-core/security/advisories/GHSA-xp6r-wxh2-xjhh) | 2026-11-27 | pip | social-auth-core | 7.4 |  |  | Discovered by Anthropic \| @oss-scanner (reporter) Anthropic finding ANT-2026-I97QSUF9, seen in the repository advisory |
 | [CVE-2026-132165](https://www.cve.org/CVERecord?id=CVE-2026-132165) | 2026-11-26 | Drupal | Drupal core | 8.1 |  | ✅ | Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-GMRPK0BU \| Tyler Nighswander (tylerni7-ant) SA-CORE-2026-017 (https://www.drupal.org/sa-core-2026-017), installer reinstall -> site takeover / RCE. Exploited in the wild; in CISA KEV 2026-11-24. |
+| [GHSA-422j-768j-jmgx](https://github.com/aaif-goose/goose/security/advisories/GHSA-422j-768j-jmgx) | 2026-11-26 | aaif-goose | goose |  |  |  | Anthropic OSS Scanner \| @oss-scanner (reporter) Anthropic finding ANT-2026-EFDSG0LC, seen in the repository advisory |
+| [GHSA-48cx-gcc2-3hmh](https://github.com/aaif-goose/goose/security/advisories/GHSA-48cx-gcc2-3hmh) | 2026-11-26 | aaif-goose | goose |  |  |  | Anthropic OSS Scanner \| @oss-scanner (reporter) Anthropic finding ANT-2026-5PCSFYL9, seen in the repository advisory |
+| [GHSA-5pvv-4hwj-j3mj](https://github.com/aaif-goose/goose/security/advisories/GHSA-5pvv-4hwj-j3mj) | 2026-11-26 | aaif-goose | goose |  |  |  | Anthropic OSS Scanner \| @oss-scanner (reporter) Anthropic finding ANT-2026-2NF7YIAP, seen in the repository advisory |
 | [CVE-2026-136510](https://www.cve.org/CVERecord?id=CVE-2026-136510) | 2026-11-25 | postgresql-interfaces | psqlodbc | 4.8 |  |  | OSS Scanner \| Found by the OSS Scanner (finding ANT-2026-M78Z248W). Anthropic finding ANT-2026-M78Z248W, seen in the repository advisory |
 | [CVE-2026-136504](https://www.cve.org/CVERecord?id=CVE-2026-136504) | 2026-11-25 | postgresql-interfaces | psqlodbc | 5.0 |  |  | OSS Scanner \| Found by the OSS Scanner (findings ANT-2026-EBDZH2WU and ANT-2026-EFGX2BJ2). Anthropic finding ANT-2026-EBDZH2WU, ANT-2026-EFGX2BJ2, seen in the repository advisory |
 | [GHSA-x8f5-9qx3-7q7m](https://github.com/theupdateframework/go-tuf/security/advisories/GHSA-x8f5-9qx3-7q7m) | 2026-11-25 | theupdateframework | go-tuf | 5.9 |  |  | Reported by Anthropic's OSS Scanner (ANT-2026-JRE4EQ6Y). \| @oss-scanner (reporter) \| @rdimitrov (remediation_developer) Anthropic finding ANT-2026-JRE4EQ6Y, seen in the repository advisory |
