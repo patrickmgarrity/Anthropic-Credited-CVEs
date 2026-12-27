@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-rm83-2j6h-p994
+date: '2026-12-22'
+vendor: maven
+product: org.openhab.core.bundles:org.openhab.core.voice
+cvss: null
+credit: Discovered by Anthropic's OSS Scanner (ANT-2026-47WAKFGP, ANT-2026-AFTCE3GU).
+status: published
+cve_link: null
+ghsa_link: https://github.com/openhab/openhab-core/security/advisories/GHSA-rm83-2j6h-p994
+notes: >-
+  Anthropic finding ANT-2026-47WAKFGP, ANT-2026-AFTCE3GU, seen in the repository advisory
+auto_discovered: true

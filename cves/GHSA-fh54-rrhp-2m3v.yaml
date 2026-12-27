@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-fh54-rrhp-2m3v
+date: '2026-12-22'
+vendor: maven
+product: org.openhab.core.bundles:org.openhab.core.ui
+cvss: null
+credit: Discovered by Anthropic's OSS Scanner (ANT-2026-R7XXXJS1).
+status: published
+cve_link: null
+ghsa_link: https://github.com/openhab/openhab-core/security/advisories/GHSA-fh54-rrhp-2m3v
+notes: Anthropic finding ANT-2026-R7XXXJS1, seen in the repository advisory
+auto_discovered: true

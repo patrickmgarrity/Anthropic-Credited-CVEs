@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-fwjx-7wxj-qjcw
+date: '2026-12-22'
+vendor: maven
+product: org.openhab.core.bundles:org.openhab.core.ui.icon
+cvss: null
+credit: >-
+  Discovered by Anthropic's OSS Scanner (ANT-2026-P5XHKCWB, ANT-2026-YKAHTLWK, ANT-2026-J7CMBVIP). | @crattack
+  (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/openhab/openhab-core/security/advisories/GHSA-fwjx-7wxj-qjcw
+notes: >-
+  Anthropic finding ANT-2026-J7CMBVIP, ANT-2026-P5XHKCWB, ANT-2026-YKAHTLWK, seen in the repository advisory
+auto_discovered: true
