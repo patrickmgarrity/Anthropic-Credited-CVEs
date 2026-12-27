@@ -1,0 +1,16 @@
+cve: null
+ghsa: GHSA-jx26-fgqp-q9xg
+date: '2026-12-18'
+vendor: folbricht
+product: routedns
+cvss: 5.9
+credit: >-
+  Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-NTTZPCP1, ANT-2026-BCEDEL6Q, ANT-2026-4GN0ME86
+  and ANT-2026-4ZY6OQW9.
+status: published
+cve_link: null
+ghsa_link: https://github.com/folbricht/routedns/security/advisories/GHSA-jx26-fgqp-q9xg
+notes: >-
+  Anthropic finding ANT-2026-4GN0ME86, ANT-2026-4ZY6OQW9, ANT-2026-BCEDEL6Q, ANT-2026-NTTZPCP1, seen in
+  the repository advisory
+auto_discovered: true

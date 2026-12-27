@@ -1,0 +1,16 @@
+cve: null
+ghsa: GHSA-2gvx-58jh-x325
+date: '2026-12-15'
+vendor: folbricht
+product: routedns
+cvss: 7.5
+credit: >-
+  Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-WCOA30AM, ANT-2026-47VR9ZU1, ANT-2026-QSHUQOM7
+  and ANT-2026-QXS1WCI8.
+status: published
+cve_link: null
+ghsa_link: https://github.com/folbricht/routedns/security/advisories/GHSA-2gvx-58jh-x325
+notes: >-
+  Anthropic finding ANT-2026-47VR9ZU1, ANT-2026-QSHUQOM7, ANT-2026-QXS1WCI8, ANT-2026-WCOA30AM, seen in
+  the repository advisory
+auto_discovered: true

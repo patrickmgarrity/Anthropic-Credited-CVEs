@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-368g-xj5r-c9r9
+date: '2026-12-15'
+vendor: folbricht
+product: routedns
+cvss: 6.6
+credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-WOH3P45H.
+status: published
+cve_link: null
+ghsa_link: https://github.com/folbricht/routedns/security/advisories/GHSA-368g-xj5r-c9r9
+notes: Anthropic finding ANT-2026-WOH3P45H, seen in the repository advisory
+auto_discovered: true

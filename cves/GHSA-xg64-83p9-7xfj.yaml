@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-xg64-83p9-7xfj
+date: '2026-12-19'
+vendor: folbricht
+product: routedns
+cvss: 3.7
+credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-XQF9SJZ4.
+status: published
+cve_link: null
+ghsa_link: https://github.com/folbricht/routedns/security/advisories/GHSA-xg64-83p9-7xfj
+notes: Anthropic finding ANT-2026-XQF9SJZ4, seen in the repository advisory
+auto_discovered: true

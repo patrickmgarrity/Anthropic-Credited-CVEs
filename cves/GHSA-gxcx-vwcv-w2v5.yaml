@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-gxcx-vwcv-w2v5
+date: '2026-12-18'
+vendor: folbricht
+product: routedns
+cvss: 5.9
+credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-63HBAXQA.
+status: published
+cve_link: null
+ghsa_link: https://github.com/folbricht/routedns/security/advisories/GHSA-gxcx-vwcv-w2v5
+notes: Anthropic finding ANT-2026-63HBAXQA, seen in the repository advisory
+auto_discovered: true
