@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-77g6-g2mq-wxw4
+date: '2026-11-04'
+vendor: nuget
+product: OpenTelemetry.Exporter.InfluxDB
+cvss: null
+credit: >-
+  Reported by Anthropic | @oss-scanner (reporter) | @martincostello (remediation_reviewer) | @Kielek (remediation_developer)
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/open-telemetry/opentelemetry-dotnet-contrib/security/advisories/GHSA-77g6-g2mq-wxw4
+notes: Anthropic finding ANT-2026-CEMWJRGP, seen in the repository advisory
+auto_discovered: true

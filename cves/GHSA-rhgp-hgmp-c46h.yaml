@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-rhgp-hgmp-c46h
+date: '2026-12-21'
+vendor: nuget
+product: OpenTelemetry.Instrumentation.Http
+cvss: null
+credit: >-
+  Reported by [Anthropic’s OSS Scanner](https://github.com/anthropics/oss-scanner) as `ANT-2026-BJNFVQIO`.
+  | @Kielek (remediation_developer) | @martincostello (remediation_reviewer)
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/open-telemetry/opentelemetry-dotnet-contrib/security/advisories/GHSA-rhgp-hgmp-c46h
+notes: Anthropic finding ANT-2026-BJNFVQIO, seen in the repository advisory
+auto_discovered: true
