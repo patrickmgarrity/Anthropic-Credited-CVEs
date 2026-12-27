@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-9w45-w2cj-r5hx
 date: '2026-10-28'
-vendor: pip
+vendor: tox-dev
 product: platformdirs
 cvss: 3.3
 credit: ''

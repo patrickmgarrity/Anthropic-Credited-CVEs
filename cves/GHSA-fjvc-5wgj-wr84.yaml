@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-fjvc-5wgj-wr84
 date: '2026-11-12'
-vendor: nuget
+vendor: ChilliCream
 product: HotChocolate.Fusion.Composition
 cvss: 5.9
 credit: '@oss-scanner (reporter)'

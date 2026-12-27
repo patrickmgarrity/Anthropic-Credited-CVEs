@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-jp3q-56pj-mpx7
 date: '2026-11-29'
-vendor: npm
+vendor: fallow-rs
 product: fallow
 cvss: null
 credit: Reported by the Anthropic OSS Scanner team.

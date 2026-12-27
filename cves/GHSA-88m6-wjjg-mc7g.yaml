@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-88m6-wjjg-mc7g
 date: '2026-11-11'
-vendor: maven
+vendor: micronaut-projects
 product: io.micronaut:micronaut-http-server-netty
 cvss: 7.5
 credit: Anthropic OSS Scanner

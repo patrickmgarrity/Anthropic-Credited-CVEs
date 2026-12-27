@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-pghm-vrrx-6p7x
 date: '2026-12-01'
-vendor: pip
+vendor: readthedocs
 product: Read the Docs
 cvss: 8.8
 credit: discovered by Anthropic

@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-fc9f-wpf7-548x
 date: '2026-12-10'
-vendor: pip
+vendor: tox-dev
 product: filelock
 cvss: 2.5
 credit: Anthropic's OSS Scanner, `ANT-2026-QO9TS07I`.

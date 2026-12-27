@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-gr68-p76w-wgjx
 date: '2026-12-06'
-vendor: pip
+vendor: pypa
 product: pipx
 cvss: 2.2
 credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-79UR7T55`.

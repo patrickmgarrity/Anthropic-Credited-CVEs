@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-57px-fj47-cm57
 date: '2026-12-22'
-vendor: maven
+vendor: openhab
 product: org.openhab.core.bundles:org.openhab.core.io.rest.sse
 cvss: null
 credit: >-

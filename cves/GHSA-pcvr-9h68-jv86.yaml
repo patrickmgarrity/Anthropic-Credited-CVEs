@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-pcvr-9h68-jv86
 date: '2026-11-20'
-vendor: pip
+vendor: tox-dev
 product: platformdirs
 cvss: null
 credit: ''

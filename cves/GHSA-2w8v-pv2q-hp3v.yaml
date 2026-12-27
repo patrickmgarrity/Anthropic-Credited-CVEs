@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-2w8v-pv2q-hp3v
 date: '2026-10-30'
-vendor: nuget
+vendor: ChilliCream
 product: HotChocolate.Types.Analyzers
 cvss: 7.5
 credit: '@oss-scanner (reporter)'

@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-q334-qw3j-c38x
 date: '2026-11-11'
-vendor: maven
+vendor: micronaut-projects
 product: io.micronaut.security:micronaut-security-ldap
 cvss: 5.3
 credit: Anthropic OSS Scanner

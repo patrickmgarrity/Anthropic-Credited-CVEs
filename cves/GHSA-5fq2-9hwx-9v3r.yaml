@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-5fq2-9hwx-9v3r
 date: '2026-12-14'
-vendor: pip
+vendor: tox-dev
 product: tox
 cvss: 2.6
 credit: >-

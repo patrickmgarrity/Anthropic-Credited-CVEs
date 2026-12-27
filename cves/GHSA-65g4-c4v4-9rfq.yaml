@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-65g4-c4v4-9rfq
 date: '2026-12-10'
-vendor: rust
+vendor: ZcashFoundation
 product: zebrad
 cvss: 7.5
 credit: >-

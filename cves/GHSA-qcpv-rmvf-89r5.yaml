@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-qcpv-rmvf-89r5
 date: '2026-12-07'
-vendor: pip
+vendor: jupyterlab
 product: jupyterlab
 cvss: null
 credit: >-

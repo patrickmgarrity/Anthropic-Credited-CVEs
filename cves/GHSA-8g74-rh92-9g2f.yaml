@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-8g74-rh92-9g2f
 date: '2026-12-01'
-vendor: pip
+vendor: tox-dev
 product: pipdeptree
 cvss: 3.6
 credit: ''

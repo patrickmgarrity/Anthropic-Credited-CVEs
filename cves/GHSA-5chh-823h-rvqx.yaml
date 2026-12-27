@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-5chh-823h-rvqx
 date: '2026-10-31'
-vendor: pip
+vendor: tox-dev
 product: tox
 cvss: null
 credit: Anthropic OSS Scanner, ANT-2026-DG5LSTFN.

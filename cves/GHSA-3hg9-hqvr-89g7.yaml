@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-3hg9-hqvr-89g7
 date: '2026-12-25'
-vendor: pip
+vendor: tox-dev
 product: turbohtml
 cvss: 7.5
 credit: OSS scanner | OSS scanner, `ANT-2026-Z3FO86PI`.

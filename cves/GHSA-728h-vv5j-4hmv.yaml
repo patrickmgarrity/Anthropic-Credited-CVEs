@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-728h-vv5j-4hmv
 date: '2026-11-21'
-vendor: pip
+vendor: pypa
 product: virtualenv
 cvss: 2.2
 credit: oss-scanner

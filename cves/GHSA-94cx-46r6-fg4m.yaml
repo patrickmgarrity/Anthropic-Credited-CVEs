@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-94cx-46r6-fg4m
 date: '2026-12-01'
-vendor: pip
+vendor: tox-dev
 product: tox
 cvss: 5.0
 credit: '@oss-scanner (reporter)'

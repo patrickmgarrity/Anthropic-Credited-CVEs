@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-3hmx-m5vm-p333
 date: '2026-12-06'
-vendor: pip
+vendor: pypa
 product: pipx
 cvss: 7.5
 credit: >-

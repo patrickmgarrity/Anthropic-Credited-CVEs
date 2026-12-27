@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-pm3w-c8fp-mc5c
 date: '2026-12-06'
-vendor: pip
+vendor: pypa
 product: pipx
 cvss: 6.7
 credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-YL9F8W6H`.

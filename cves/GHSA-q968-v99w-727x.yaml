@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-q968-v99w-727x
 date: '2026-12-14'
-vendor: pip
+vendor: tox-dev
 product: tox
 cvss: 6.3
 credit: ''

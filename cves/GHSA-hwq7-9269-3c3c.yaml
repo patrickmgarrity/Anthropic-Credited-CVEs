@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-hwq7-9269-3c3c
 date: '2026-12-17'
-vendor: maven
+vendor: jupnp
 product: org.jupnp:org.jupnp
 cvss: null
 credit: Anthropic OSS Scanner

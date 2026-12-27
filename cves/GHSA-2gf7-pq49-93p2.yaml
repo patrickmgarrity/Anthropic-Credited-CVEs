@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-2gf7-pq49-93p2
 date: '2026-11-19'
-vendor: rust
+vendor: n0-computer
 product: iroh-relay
 cvss: 7.5
 credit: Found by Anthropic's OSS Scanner (finding ANT-2026-5NEABCX1).

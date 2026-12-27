@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-72qf-5vr9-3pqc
 date: '2026-12-14'
-vendor: pip
+vendor: tox-dev
 product: tox
 cvss: 3.1
 credit: Anthropic's OSS Scanner, `ANT-2026-AC9IBIW1` (related to `ANT-2026-BY55A26Z`).

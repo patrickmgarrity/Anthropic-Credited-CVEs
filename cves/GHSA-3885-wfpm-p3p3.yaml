@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-3885-wfpm-p3p3
 date: '2026-11-11'
-vendor: maven
+vendor: micronaut-projects
 product: io.micronaut.security:micronaut-security-ldap
 cvss: 6.8
 credit: Anthropic OSS Scanner

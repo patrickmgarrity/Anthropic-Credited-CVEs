@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-rjcv-6975-fwqp
 date: '2026-10-28'
-vendor: pip
+vendor: tox-dev
 product: platformdirs
 cvss: 2.5
 credit: ''

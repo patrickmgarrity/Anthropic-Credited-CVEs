@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-fh86-4f7v-vh32
 date: '2026-12-08'
-vendor: maven
+vendor: ArcadeData
 product: com.arcadedb:arcadedb-engine
 cvss: null
 credit: oss-scanner | Reported by oss-scanner. | @oss-scanner (reporter)

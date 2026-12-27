@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-66gc-8236-jj6j
 date: '2026-12-21'
-vendor: nuget
+vendor: open-telemetry
 product: OpenTelemetry.Instrumentation.Wcf
 cvss: null
 credit: >-

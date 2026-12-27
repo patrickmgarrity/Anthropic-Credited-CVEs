@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-5x46-m349-ccgh
 date: '2026-12-02'
-vendor: linux
+vendor: Linux
 product: policycoreutils-newrole
 cvss: null
 credit: >-

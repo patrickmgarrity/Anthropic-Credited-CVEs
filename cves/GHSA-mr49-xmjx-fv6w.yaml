@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-mr49-xmjx-fv6w
 date: '2026-10-31'
-vendor: pip
+vendor: tox-dev
 product: tox
 cvss: null
 credit: ''

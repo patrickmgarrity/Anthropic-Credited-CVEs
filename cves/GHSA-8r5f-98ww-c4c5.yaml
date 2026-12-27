@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-8r5f-98ww-c4c5
 date: '2026-09-05'
-vendor: rust
+vendor: uutils
 product: uu_cp
 cvss: null
 credit: found by Anthropic | @DavidKorczynski (reporter)

@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-4ch2-rc75-f96w
 date: '2026-12-01'
-vendor: pip
+vendor: tox-dev
 product: tox
 cvss: 6.0
 credit: '@oss-scanner (reporter)'

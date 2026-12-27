@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-4p3q-7xqp-44p3
 date: '2026-11-20'
-vendor: pip
+vendor: tox-dev
 product: platformdirs
 cvss: null
 credit: ''

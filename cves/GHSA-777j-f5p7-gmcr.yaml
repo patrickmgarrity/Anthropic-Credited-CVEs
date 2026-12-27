@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-777j-f5p7-gmcr
 date: '2026-12-14'
-vendor: pip
+vendor: tox-dev
 product: tox
 cvss: 3.6
 credit: ''

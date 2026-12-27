@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-6xq4-gr25-qg2x
 date: '2026-11-06'
-vendor: nuget
+vendor: open-telemetry
 product: OpenTelemetry.Instrumentation.AspNetCore
 cvss: null
 credit: >-

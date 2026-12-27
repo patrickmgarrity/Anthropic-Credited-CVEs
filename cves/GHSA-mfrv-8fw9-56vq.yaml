@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-mfrv-8fw9-56vq
 date: '2026-11-11'
-vendor: maven
+vendor: micronaut-projects
 product: io.micronaut:micronaut-http-client-jdk
 cvss: 5.9
 credit: Anthropic OSS Scanner

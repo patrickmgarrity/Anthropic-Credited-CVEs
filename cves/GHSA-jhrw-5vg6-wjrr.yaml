@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-jhrw-5vg6-wjrr
 date: '2026-12-04'
-vendor: rust
+vendor: bytecodealliance
 product: wasmtime-wasi-http
 cvss: 5.3
 credit: '@oss-scanner (reporter)'

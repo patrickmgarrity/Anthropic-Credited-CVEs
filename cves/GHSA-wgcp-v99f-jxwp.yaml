@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-wgcp-v99f-jxwp
 date: '2026-12-06'
-vendor: pip
+vendor: pypa
 product: pipx
 cvss: 6.7
 credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-K64GRZ3O`.

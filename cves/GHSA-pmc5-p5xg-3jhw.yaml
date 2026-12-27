@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-pmc5-p5xg-3jhw
 date: '2026-10-29'
-vendor: pip
+vendor: tox-dev
 product: pipdeptree
 cvss: null
 credit: ''

@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-wf57-9jfx-969p
 date: '2026-08-07'
-vendor: rust
+vendor: uutils
 product: uucore
 cvss: 4.4
 credit: Anthropic Mythos

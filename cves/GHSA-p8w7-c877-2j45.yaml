@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-p8w7-c877-2j45
 date: '2026-11-30'
-vendor: pip
+vendor: tox-dev
 product: python-discovery
 cvss: 2.2
 credit: '@oss-scanner (reporter)'

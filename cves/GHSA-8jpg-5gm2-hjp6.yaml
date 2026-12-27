@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-8jpg-5gm2-hjp6
 date: '2026-11-13'
-vendor: pip
+vendor: WeblateOrg
 product: Weblate
 cvss: 8.8
 credit: >-

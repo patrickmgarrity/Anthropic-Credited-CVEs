@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-828q-59cf-rgp5
 date: '2026-11-03'
-vendor: pip
+vendor: tox-dev
 product: python-discovery
 cvss: 7.0
 credit: ''

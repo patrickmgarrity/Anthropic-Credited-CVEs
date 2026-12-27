@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-468q-j9h6-8gfx
 date: '2026-12-14'
-vendor: pip
+vendor: tox-dev
 product: tox
 cvss: 6.3
 credit: >-

@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-25fg-rr6h-j853
 date: '2026-12-01'
-vendor: pip
+vendor: tox-dev
 product: tox
 cvss: 2.6
 credit: '@oss-scanner (reporter)'

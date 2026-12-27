@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-rw57-vf5m-cw29
 date: '2026-11-11'
-vendor: maven
+vendor: micronaut-projects
 product: io.micronaut.security:micronaut-security
 cvss: 5.5
 credit: Anthropic OSS Scanner

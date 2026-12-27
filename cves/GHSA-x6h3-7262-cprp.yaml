@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-x6h3-7262-cprp
 date: '2026-12-01'
-vendor: pip
+vendor: tox-dev
 product: tox
 cvss: 5.0
 credit: >-

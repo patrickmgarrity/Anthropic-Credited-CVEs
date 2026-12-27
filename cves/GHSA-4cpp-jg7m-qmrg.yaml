@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-4cpp-jg7m-qmrg
 date: '2026-11-11'
-vendor: maven
+vendor: micronaut-projects
 product: io.micronaut.security:micronaut-security-jwt
 cvss: 2.2
 credit: Anthropic OSS Scanner

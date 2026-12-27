@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-77g6-g2mq-wxw4
 date: '2026-11-04'
-vendor: nuget
+vendor: open-telemetry
 product: OpenTelemetry.Exporter.InfluxDB
 cvss: null
 credit: >-

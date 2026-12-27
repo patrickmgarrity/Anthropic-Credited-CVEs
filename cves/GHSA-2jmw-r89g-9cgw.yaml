@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-2jmw-r89g-9cgw
 date: '2026-11-03'
-vendor: pip
+vendor: tox-dev
 product: python-discovery
 cvss: 6.7
 credit: ''

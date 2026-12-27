@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-p8j8-24jp-8gpc
 date: '2026-10-30'
-vendor: nuget
+vendor: ChilliCream
 product: GreenDonut.Data
 cvss: 5.9
 credit: '@oss-scanner (reporter)'

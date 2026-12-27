@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-hj7h-9mr4-fqpp
 date: '2026-11-19'
-vendor: go
+vendor: plgd-dev
 product: go-coap
 cvss: null
 credit: Anthropic OSS Scanner | @oss-scanner (reporter)

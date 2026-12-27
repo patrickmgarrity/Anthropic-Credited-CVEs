@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-7g3h-x6mq-4gr7
 date: '2026-12-06'
-vendor: pip
+vendor: pypa
 product: pipx
 cvss: 7.0
 credit: >-

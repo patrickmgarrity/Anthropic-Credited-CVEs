@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-9mcm-74gr-xwhj
 date: '2026-12-14'
-vendor: linux
+vendor: Linux
 product: 'mcstrans '
 cvss: null
 credit: >-

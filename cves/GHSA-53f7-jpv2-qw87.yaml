@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-53f7-jpv2-qw87
 date: '2026-11-21'
-vendor: pip
+vendor: pypa
 product: virtualenv
 cvss: 6.7
 credit: oss-scanner

@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-jqjg-5x88-g57r
 date: '2026-12-08'
-vendor: maven
+vendor: ArcadeData
 product: com.arcadedb:arcadedb-server
 cvss: null
 credit: oss-scanner | Reported by oss-scanner. | @oss-scanner (reporter)

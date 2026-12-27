@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-5x6r-24vj-xcqf
 date: '2026-12-08'
-vendor: maven
+vendor: ArcadeData
 product: com.arcadedb:arcadedb-engine
 cvss: null
 credit: >-

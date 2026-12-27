@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-586r-289f-7qrg
 date: '2026-10-29'
-vendor: pip
+vendor: pypa
 product: pipx
 cvss: null
 credit: Anthropic's OSS Scanner (oss-scanner@anthropic.com), report ANT-2026-9E0QOHM7.

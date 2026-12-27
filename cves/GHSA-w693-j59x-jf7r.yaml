@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-w693-j59x-jf7r
 date: '2026-12-01'
-vendor: pip
+vendor: tox-dev
 product: tox
 cvss: 6.7
 credit: '@oss-scanner (reporter)'

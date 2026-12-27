@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-5g2v-x779-wr6w
 date: '2026-11-11'
-vendor: maven
+vendor: micronaut-projects
 product: io.micronaut:micronaut-http-server
 cvss: 5.9
 credit: Anthropic OSS Scanner

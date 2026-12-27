@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-f6hw-x3v5-3pqr
 date: '2026-12-01'
-vendor: pip
+vendor: tox-dev
 product: pipdeptree
 cvss: null
 credit: Original report was supplied by Anthropic's OSS Scanner as ANT-2026-FJ9T8ZC3.

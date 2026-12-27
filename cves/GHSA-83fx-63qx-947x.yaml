@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-83fx-63qx-947x
 date: '2026-12-19'
-vendor: pip
+vendor: grindsa
 product: acme2certifier
 cvss: 6.5
 credit: Discovered by Anthropic

@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-qvr7-gm47-pc48
 date: '2026-12-01'
-vendor: pip
+vendor: tox-dev
 product: tox
 cvss: 3.3
 credit: '@oss-scanner (reporter)'

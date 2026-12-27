@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-cj3j-q68f-vxgx
 date: '2026-11-21'
-vendor: pip
+vendor: pypa
 product: virtualenv
 cvss: 6.7
 credit: oss-scanner

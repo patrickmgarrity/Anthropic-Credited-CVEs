@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-fj4g-j5mv-5xhv
 date: '2026-11-21'
-vendor: pip
+vendor: pypa
 product: virtualenv
 cvss: 4.2
 credit: ''

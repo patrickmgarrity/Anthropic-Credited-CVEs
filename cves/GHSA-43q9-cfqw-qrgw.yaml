@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-43q9-cfqw-qrgw
 date: '2026-12-19'
-vendor: rust
+vendor: orion-rs
 product: orion
 cvss: null
 credit: reported by Anthropic

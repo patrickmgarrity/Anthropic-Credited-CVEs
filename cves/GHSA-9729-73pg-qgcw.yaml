@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-9729-73pg-qgcw
 date: '2026-10-31'
-vendor: pip
+vendor: tox-dev
 product: tox
 cvss: null
 credit: ''

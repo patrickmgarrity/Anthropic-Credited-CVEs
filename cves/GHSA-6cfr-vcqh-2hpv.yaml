@@ -1,7 +1,7 @@
 cve: null
 ghsa: GHSA-6cfr-vcqh-2hpv
 date: '2026-10-30'
-vendor: nuget
+vendor: ChilliCream
 product: HotChocolate.AspNetCore
 cvss: 7.5
 credit: '@oss-scanner (reporter)'
