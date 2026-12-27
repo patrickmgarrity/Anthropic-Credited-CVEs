@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-q223-fc7f-xg75
+date: '2026-11-12'
+vendor: '@nestjs'
+product: core
+cvss: null
+credit: Reported by Anthropic's OSS Scanner.
+status: published
+cve_link: null
+ghsa_link: https://github.com/nestjs/nest/security/advisories/GHSA-q223-fc7f-xg75
+notes: null
+auto_discovered: true
