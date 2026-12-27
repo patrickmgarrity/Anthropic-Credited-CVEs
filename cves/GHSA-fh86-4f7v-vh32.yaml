@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-fh86-4f7v-vh32
+date: '2026-12-08'
+vendor: maven
+product: com.arcadedb:arcadedb-engine
+cvss: null
+credit: oss-scanner | Reported by oss-scanner. | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/ArcadeData/arcadedb/security/advisories/GHSA-fh86-4f7v-vh32
+notes: null
+auto_discovered: true

@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-7qc3-49rr-gxcw
+date: '2026-12-08'
+vendor: maven
+product: com.arcadedb:arcadedb-engine
+cvss: null
+credit: oss-scanner | Reported by oss-scanner, shaunpatterson. | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/ArcadeData/arcadedb/security/advisories/GHSA-7qc3-49rr-gxcw
+notes: null
+auto_discovered: true
