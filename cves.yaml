@@ -1450,6 +1450,21 @@
   notes: Anthropic finding ANT-2026-JH4K3KZ1, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-66gc-8236-jj6j
+  date: '2026-12-21'
+  vendor: nuget
+  product: OpenTelemetry.Instrumentation.Wcf
+  cvss: null
+  credit: >-
+    Anthropic's OSS Scanner reported this issue to the OpenTelemetry maintainers as `ANT-2026-FYGXXKXP`.
+    | @Kielek (remediation_developer) | @martincostello (remediation_reviewer)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/open-telemetry/opentelemetry-dotnet-contrib/security/advisories/GHSA-66gc-8236-jj6j
+  notes: Anthropic finding ANT-2026-FYGXXKXP, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-6g2j-2436-v8x8
   date: '2026-12-21'
   vendor: owasp-modsecurity
@@ -2012,6 +2027,21 @@
     Anthropic finding ANT-2026-5RR2000T, ANT-2026-JTQ2ENE0, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-rhgp-hgmp-c46h
+  date: '2026-12-21'
+  vendor: nuget
+  product: OpenTelemetry.Instrumentation.Http
+  cvss: null
+  credit: >-
+    Reported by [Anthropic’s OSS Scanner](https://github.com/anthropics/oss-scanner) as `ANT-2026-BJNFVQIO`.
+    | @Kielek (remediation_developer) | @martincostello (remediation_reviewer)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/open-telemetry/opentelemetry-dotnet-contrib/security/advisories/GHSA-rhgp-hgmp-c46h
+  notes: Anthropic finding ANT-2026-BJNFVQIO, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-rhq8-q449-6r57
   date: '2026-12-21'
   vendor: owasp-modsecurity
@@ -2023,6 +2053,21 @@
   ghsa_link: >-
     https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-rhq8-q449-6r57
   notes: Anthropic finding ANT-2026-M96MRINH, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rxpp-xg4p-r7vr
+  date: '2026-12-21'
+  vendor: nuget
+  product: OpenTelemetry.Instrumentation.AspNet
+  cvss: null
+  credit: >-
+    Anthropic's OSS Scanner reported this issue to the OpenTelemetry maintainers as `ANT-2026-SOZFLO8R`.
+    | @Kielek (remediation_developer) | @martincostello (remediation_reviewer)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/open-telemetry/opentelemetry-dotnet-contrib/security/advisories/GHSA-rxpp-xg4p-r7vr
+  notes: Anthropic finding ANT-2026-SOZFLO8R, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-v36c-6mp3-f3p9
@@ -3936,6 +3981,20 @@
   cve_link: null
   ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-x4p5-3rqr-7g5j
   notes: Anthropic finding ANT-2026-CVQDV01K, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x88w-gr7p-6782
+  date: '2026-12-18'
+  vendor: nuget
+  product: OpenTelemetry.Instrumentation.GrpcCore
+  cvss: null
+  credit: >-
+    OSS Scanner | @martincostello (remediation_developer) | @Kielek (remediation_reviewer)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/open-telemetry/opentelemetry-dotnet-contrib/security/advisories/GHSA-x88w-gr7p-6782
+  notes: Anthropic finding ANT-2026-0G52Z42K, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-xch2-j8qr-7479
@@ -17115,6 +17174,21 @@
   ghsa_link: https://github.com/lima-vm/lima/security/advisories/GHSA-566x-598w-h7w7
   notes: Anthropic finding ANT-2026-4K04QS1D, seen in the repository advisory
   auto_discovered: true
+- cve: null
+  ghsa: GHSA-6xq4-gr25-qg2x
+  date: '2026-11-06'
+  vendor: nuget
+  product: OpenTelemetry.Instrumentation.AspNetCore
+  cvss: null
+  credit: >-
+    Reported by Anthropic | @oss-scanner (reporter) | @martincostello (remediation_developer) | @Kielek
+    (remediation_reviewer) | @pellared (analyst)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/open-telemetry/opentelemetry-dotnet-contrib/security/advisories/GHSA-6xq4-gr25-qg2x
+  notes: Anthropic finding ANT-2026-ZOTT68ZK, seen in the repository advisory
+  auto_discovered: true
 - cve: CVE-2026-76181
   ghsa: null
   date: '2026-11-05'
@@ -17340,6 +17414,21 @@
   ghsa_link: null
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-8FZYKRTH
   notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-77g6-g2mq-wxw4
+  date: '2026-11-04'
+  vendor: nuget
+  product: OpenTelemetry.Exporter.InfluxDB
+  cvss: null
+  credit: >-
+    Reported by Anthropic | @oss-scanner (reporter) | @martincostello (remediation_reviewer) | @Kielek
+    (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/open-telemetry/opentelemetry-dotnet-contrib/security/advisories/GHSA-77g6-g2mq-wxw4
+  notes: Anthropic finding ANT-2026-CEMWJRGP, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-q989-84g5-qg72
