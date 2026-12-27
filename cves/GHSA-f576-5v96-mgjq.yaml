@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-f576-5v96-mgjq
+date: '2026-12-22'
+vendor: maven
+product: org.openhab.core.bundles:org.openhab.core.voice
+cvss: null
+credit: Discovered by Anthropic's OSS Scanner (ANT-2026-8497E99M).
+status: published
+cve_link: null
+ghsa_link: https://github.com/openhab/openhab-core/security/advisories/GHSA-f576-5v96-mgjq
+notes: Anthropic finding ANT-2026-8497E99M, seen in the repository advisory
+auto_discovered: true

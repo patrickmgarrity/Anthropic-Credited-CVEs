@@ -1,0 +1,16 @@
+cve: null
+ghsa: GHSA-7r6v-3m9f-9fqg
+date: '2026-12-22'
+vendor: maven
+product: org.openhab.core.bundles:org.openhab.core.model.lsp
+cvss: null
+credit: >-
+  Discovered by Anthropic's OSS Scanner (ANT-2026-V76HBHHT, ANT-2026-ICDM14NG, ANT-2026-VCFMU1DQ, ANT-2026-U22GNBK3,
+  ANT-2026-FILBSF1Z, ANT-2026-8UAM0Z87, ANT-2026-6SSVD7PS, ANT-2026-MMDZKW4Q).
+status: published
+cve_link: null
+ghsa_link: https://github.com/openhab/openhab-core/security/advisories/GHSA-7r6v-3m9f-9fqg
+notes: >-
+  Anthropic finding ANT-2026-6SSVD7PS, ANT-2026-8UAM0Z87, ANT-2026-FILBSF1Z, ANT-2026-ICDM14NG, ANT-2026-MMDZKW4Q,
+  ANT-2026-U22GNBK3, ANT-2026-V76HBHHT, ANT-2026-VCFMU1DQ, seen in the repository advisory
+auto_discovered: true
