@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-66gc-8236-jj6j
+date: '2026-12-21'
+vendor: nuget
+product: OpenTelemetry.Instrumentation.Wcf
+cvss: null
+credit: >-
+  Anthropic's OSS Scanner reported this issue to the OpenTelemetry maintainers as `ANT-2026-FYGXXKXP`.
+  | @Kielek (remediation_developer) | @martincostello (remediation_reviewer)
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/open-telemetry/opentelemetry-dotnet-contrib/security/advisories/GHSA-66gc-8236-jj6j
+notes: Anthropic finding ANT-2026-FYGXXKXP, seen in the repository advisory
+auto_discovered: true
