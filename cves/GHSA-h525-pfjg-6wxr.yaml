@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-h525-pfjg-6wxr
+date: '2026-10-17'
+vendor: jhaals
+product: yopass
+cvss: null
+credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-H3B67P9H.
+status: published
+cve_link: null
+ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-h525-pfjg-6wxr
+notes: Anthropic finding ANT-2026-H3B67P9H, seen in the repository advisory
+auto_discovered: true
