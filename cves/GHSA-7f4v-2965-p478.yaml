@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-7f4v-2965-p478
+date: '2026-12-17'
+vendor: cpan-authors
+product: Template-Toolkit
+cvss: null
+credit: OSS Scanner
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/cpan-authors/Template2/security/advisories/GHSA-7f4v-2965-p478
+notes: Anthropic finding ANT-2026-YRTJ2H3G, seen in the repository advisory
+auto_discovered: true
