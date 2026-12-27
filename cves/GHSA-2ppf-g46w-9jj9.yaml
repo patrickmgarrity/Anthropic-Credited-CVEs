@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-2ppf-g46w-9jj9
+date: '2026-12-02'
+vendor: dunglas
+product: mercure
+cvss: 6.5
+credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-MXV1SQ8O.
+status: published
+cve_link: null
+ghsa_link: https://github.com/dunglas/mercure/security/advisories/GHSA-2ppf-g46w-9jj9
+notes: Anthropic finding ANT-2026-MXV1SQ8O, seen in the repository advisory
+auto_discovered: true

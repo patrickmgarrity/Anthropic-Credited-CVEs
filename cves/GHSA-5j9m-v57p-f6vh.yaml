@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-5j9m-v57p-f6vh
+date: '2026-12-02'
+vendor: dunglas
+product: mercure
+cvss: 6.5
+credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-JE5VGN27.
+status: published
+cve_link: null
+ghsa_link: https://github.com/dunglas/mercure/security/advisories/GHSA-5j9m-v57p-f6vh
+notes: Anthropic finding ANT-2026-JE5VGN27, seen in the repository advisory
+auto_discovered: true

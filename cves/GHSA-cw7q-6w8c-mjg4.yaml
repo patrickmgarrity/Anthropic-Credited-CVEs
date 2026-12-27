@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-cw7q-6w8c-mjg4
+date: '2026-12-02'
+vendor: dunglas
+product: mercure
+cvss: 5.4
+credit: >-
+  Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-9SB3THSX. Discovered by Anthropic's
+  OSS Scanner, as vulnerability ANT-2026-7PFJ7DPT.
+status: published
+cve_link: null
+ghsa_link: https://github.com/dunglas/mercure/security/advisories/GHSA-cw7q-6w8c-mjg4
+notes: >-
+  Anthropic finding ANT-2026-7PFJ7DPT, ANT-2026-9SB3THSX, seen in the repository advisory
+auto_discovered: true

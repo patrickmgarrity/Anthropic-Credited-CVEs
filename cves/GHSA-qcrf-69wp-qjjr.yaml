@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-qcrf-69wp-qjjr
+date: '2026-12-02'
+vendor: dunglas
+product: mercure
+cvss: 7.5
+credit: >-
+  Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-I9HHNKNW. Discovered by Anthropic's
+  OSS Scanner, as vulnerability ANT-2026-D9U0HHVX.
+status: published
+cve_link: null
+ghsa_link: https://github.com/dunglas/mercure/security/advisories/GHSA-qcrf-69wp-qjjr
+notes: >-
+  Anthropic finding ANT-2026-D9U0HHVX, ANT-2026-I9HHNKNW, seen in the repository advisory
+auto_discovered: true
