@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 780**
 
-**GHSAs w/o CVE: 1157**
+**GHSAs w/o CVE: 1162**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -1460,6 +1460,11 @@ This project is maintained on a best effort basis.
 | [GHSA-x3mf-p8wj-698g](https://github.com/tox-dev/tox/security/advisories/GHSA-x3mf-p8wj-698g) | 2026-10-31 | pip | tox |  |  |  | Anthropic finding ANT-2026-8G5VGAL6, seen on GitHub: https://github.com/tox-dev/tox/pull/4292 |
 | [GHSA-x4p5-qwgx-4v9x](https://github.com/tox-dev/tox/security/advisories/GHSA-x4p5-qwgx-4v9x) | 2026-10-31 | pip | tox |  |  |  | Anthropic finding ANT-2026-NXLEM0Q7, seen on GitHub: https://github.com/tox-dev/tox/pull/4271 |
 | [CVE-2026-119378](https://www.cve.org/CVERecord?id=CVE-2026-119378) | 2026-10-30 | SQLite | SQLite | 6.8 |  |  | Claude and Ada Logics \| Abraxas Labs \| Dan Kennedy |
+| [GHSA-27pc-rm86-68pq](https://github.com/go-jose/go-jose/security/advisories/GHSA-27pc-rm86-68pq) | 2026-10-30 | go-jose | go-jose |  |  |  | Found via [oss-scanner](https://red.anthropic.com/oss-scanner/). |
+| [GHSA-c67m-wr4h-2ccg](https://github.com/go-jose/go-jose/security/advisories/GHSA-c67m-wr4h-2ccg) | 2026-10-30 | go-jose | go-jose |  |  |  | Found via [oss-scanner](https://red.anthropic.com/oss-scanner/). |
+| [GHSA-p9j4-2j95-j4rv](https://github.com/go-jose/go-jose/security/advisories/GHSA-p9j4-2j95-j4rv) | 2026-10-30 | go-jose | go-jose |  |  |  | Found via [oss-scanner](https://red.anthropic.com/oss-scanner/). |
+| [GHSA-r39w-98wm-9pp6](https://github.com/go-jose/go-jose/security/advisories/GHSA-r39w-98wm-9pp6) | 2026-10-30 | go-jose | go-jose |  |  |  | Found via [oss-scanner](https://red.anthropic.com/oss-scanner/). |
+| [GHSA-v6h2-qj3f-2h6v](https://github.com/go-jose/go-jose/security/advisories/GHSA-v6h2-qj3f-2h6v) | 2026-10-30 | go-jose | go-jose |  |  |  | Found via [oss-scanner](https://red.anthropic.com/oss-scanner/). |
 | [CVE-2026-118782](https://www.cve.org/CVERecord?id=CVE-2026-118782) | 2026-10-29 | npm | node-forge | 7.5 |  |  |  |
 | [GHSA-36c6-ghc8-7r85](https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-36c6-ghc8-7r85) | 2026-10-29 | pip | pipdeptree |  |  |  | Anthropic finding ANT-2026-XYJTX7TF, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/782 |
 | [GHSA-42xh-2xjj-jxvf](https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-42xh-2xjj-jxvf) | 2026-10-29 | pip | pipdeptree |  |  |  | Anthropic finding ANT-2026-CMROQDYA, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/787 |

@@ -18541,6 +18541,66 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: null
+  ghsa: GHSA-27pc-rm86-68pq
+  date: '2026-10-30'
+  vendor: go-jose
+  product: go-jose
+  cvss: null
+  credit: Found via [oss-scanner](https://red.anthropic.com/oss-scanner/).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/go-jose/go-jose/security/advisories/GHSA-27pc-rm86-68pq
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-c67m-wr4h-2ccg
+  date: '2026-10-30'
+  vendor: go-jose
+  product: go-jose
+  cvss: null
+  credit: Found via [oss-scanner](https://red.anthropic.com/oss-scanner/).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/go-jose/go-jose/security/advisories/GHSA-c67m-wr4h-2ccg
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p9j4-2j95-j4rv
+  date: '2026-10-30'
+  vendor: go-jose
+  product: go-jose
+  cvss: null
+  credit: Found via [oss-scanner](https://red.anthropic.com/oss-scanner/).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/go-jose/go-jose/security/advisories/GHSA-p9j4-2j95-j4rv
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r39w-98wm-9pp6
+  date: '2026-10-30'
+  vendor: go-jose
+  product: go-jose
+  cvss: null
+  credit: Found via [oss-scanner](https://red.anthropic.com/oss-scanner/).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/go-jose/go-jose/security/advisories/GHSA-r39w-98wm-9pp6
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-v6h2-qj3f-2h6v
+  date: '2026-10-30'
+  vendor: go-jose
+  product: go-jose
+  cvss: null
+  credit: Found via [oss-scanner](https://red.anthropic.com/oss-scanner/).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/go-jose/go-jose/security/advisories/GHSA-v6h2-qj3f-2h6v
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-118782
   ghsa: GHSA-jc66-7q78-782g
   date: '2026-10-29'
