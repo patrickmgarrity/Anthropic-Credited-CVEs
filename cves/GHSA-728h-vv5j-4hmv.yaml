@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-728h-vv5j-4hmv
+date: '2026-11-21'
+vendor: pip
+product: virtualenv
+cvss: 2.2
+credit: oss-scanner
+status: published
+cve_link: null
+ghsa_link: https://github.com/pypa/virtualenv/security/advisories/GHSA-728h-vv5j-4hmv
+notes: Anthropic finding ANT-2026-KCAY5STH, seen in the repository advisory
+auto_discovered: true
