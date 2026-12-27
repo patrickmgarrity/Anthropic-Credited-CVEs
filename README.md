@@ -3,9 +3,9 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 742**
+**CVEs: 779**
 
-**GHSAs w/o CVE: 1076**
+**GHSAs w/o CVE: 1085**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -366,10 +366,56 @@ This project is maintained on a best effort basis.
 | [GHSA-xfp4-3547-4gwc](https://github.com/plgd-dev/go-coap/security/advisories/GHSA-xfp4-3547-4gwc) | 2026-12-18 | plgd-dev | go-coap |  |  |  | Anthropic OSS Scanner Anthropic finding ANT-2026-N9H9PPT7, seen in the repository advisory |
 | [GHSA-xw6h-h586-jgrj](https://github.com/plgd-dev/go-coap/security/advisories/GHSA-xw6h-h586-jgrj) | 2026-12-18 | plgd-dev | go-coap |  |  |  | Anthropic OSS Scanner Anthropic finding ANT-2026-3POLVDIR, seen in the repository advisory |
 | [GHSA-xwwj-76h2-mf22](https://github.com/plgd-dev/go-coap/security/advisories/GHSA-xwwj-76h2-mf22) | 2026-12-18 | plgd-dev | go-coap |  |  |  | Anthropic OSS Scanner Anthropic finding ANT-2026-XPVPAVH5, seen in the repository advisory |
+| [CVE-2026-155684](https://www.cve.org/CVERecord?id=CVE-2026-155684) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-DX90U4U3, seen in the repository advisory |
+| [CVE-2026-155624](https://www.cve.org/CVERecord?id=CVE-2026-155624) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-H3HBSBVH, seen in the repository advisory |
+| [CVE-2026-155623](https://www.cve.org/CVERecord?id=CVE-2026-155623) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-W709EMCT, seen in the repository advisory |
+| [CVE-2026-155620](https://www.cve.org/CVERecord?id=CVE-2026-155620) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-ESQ8A82L, seen in the repository advisory |
+| [CVE-2026-155618](https://www.cve.org/CVERecord?id=CVE-2026-155618) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-Z0WAHI2K, seen in the repository advisory |
+| [CVE-2026-155617](https://www.cve.org/CVERecord?id=CVE-2026-155617) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-L2XTHLCH, seen in the repository advisory |
+| [CVE-2026-155616](https://www.cve.org/CVERecord?id=CVE-2026-155616) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-ULK2PYX1, seen in the repository advisory |
+| [CVE-2026-155615](https://www.cve.org/CVERecord?id=CVE-2026-155615) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-GX5DB1KZ, seen in the repository advisory |
+| [CVE-2026-155614](https://www.cve.org/CVERecord?id=CVE-2026-155614) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-AHF1OBA1, seen in the repository advisory |
+| [CVE-2026-155613](https://www.cve.org/CVERecord?id=CVE-2026-155613) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-NCDB6F3H, seen in the repository advisory |
+| [CVE-2026-155612](https://www.cve.org/CVERecord?id=CVE-2026-155612) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-OL5PL2B0, seen in the repository advisory |
+| [CVE-2026-155611](https://www.cve.org/CVERecord?id=CVE-2026-155611) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-3N9U2G1M, seen in the repository advisory |
+| [CVE-2026-155609](https://www.cve.org/CVERecord?id=CVE-2026-155609) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-IFVMTMTT, seen in the repository advisory |
+| [CVE-2026-155608](https://www.cve.org/CVERecord?id=CVE-2026-155608) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-VNJ494Z7, seen in the repository advisory |
+| [CVE-2026-155607](https://www.cve.org/CVERecord?id=CVE-2026-155607) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-88MPMQE4, seen in the repository advisory |
+| [CVE-2026-155606](https://www.cve.org/CVERecord?id=CVE-2026-155606) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-2H29S2S4, seen in the repository advisory |
+| [CVE-2026-155605](https://www.cve.org/CVERecord?id=CVE-2026-155605) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-VVVJCTVD, seen in the repository advisory |
+| [CVE-2026-155603](https://www.cve.org/CVERecord?id=CVE-2026-155603) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-M4DUI2ZM, seen in the repository advisory |
+| [CVE-2026-155602](https://www.cve.org/CVERecord?id=CVE-2026-155602) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-LN4KKCEM, seen in the repository advisory |
+| [CVE-2026-155601](https://www.cve.org/CVERecord?id=CVE-2026-155601) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-UGOD1XDQ, seen in the repository advisory |
+| [CVE-2026-155600](https://www.cve.org/CVERecord?id=CVE-2026-155600) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-QJMLF6HH, seen in the repository advisory |
+| [CVE-2026-155567](https://www.cve.org/CVERecord?id=CVE-2026-155567) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-24796ZM6, seen in the repository advisory |
+| [CVE-2026-155564](https://www.cve.org/CVERecord?id=CVE-2026-155564) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-UM3J261E, seen in the repository advisory |
+| [CVE-2026-155560](https://www.cve.org/CVERecord?id=CVE-2026-155560) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-ZQ52RQ80, seen in the repository advisory |
+| [CVE-2026-155557](https://www.cve.org/CVERecord?id=CVE-2026-155557) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-TPKYB8YL, seen in the repository advisory |
+| [CVE-2026-155556](https://www.cve.org/CVERecord?id=CVE-2026-155556) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-HOZW2JH3, seen in the repository advisory |
+| [CVE-2026-155554](https://www.cve.org/CVERecord?id=CVE-2026-155554) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-4L8KZ20N, seen in the repository advisory |
+| [CVE-2026-155553](https://www.cve.org/CVERecord?id=CVE-2026-155553) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-QMQDP6GE, seen in the repository advisory |
+| [CVE-2026-155552](https://www.cve.org/CVERecord?id=CVE-2026-155552) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-J6IJ94OS, seen in the repository advisory |
+| [CVE-2026-155551](https://www.cve.org/CVERecord?id=CVE-2026-155551) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-N2C27VN8, seen in the repository advisory |
+| [CVE-2026-155550](https://www.cve.org/CVERecord?id=CVE-2026-155550) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-NK154HH0, seen in the repository advisory |
+| [CVE-2026-155549](https://www.cve.org/CVERecord?id=CVE-2026-155549) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-8MYUP4VG, seen in the repository advisory |
+| [CVE-2026-155548](https://www.cve.org/CVERecord?id=CVE-2026-155548) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-IKNY91FR, seen in the repository advisory |
+| [CVE-2026-155547](https://www.cve.org/CVERecord?id=CVE-2026-155547) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-C5TR40YN, seen in the repository advisory |
+| [CVE-2026-155546](https://www.cve.org/CVERecord?id=CVE-2026-155546) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-ILS6BNYL, seen in the repository advisory |
+| [CVE-2026-155545](https://www.cve.org/CVERecord?id=CVE-2026-155545) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-CT54PB1L, seen in the repository advisory |
+| [CVE-2026-155543](https://www.cve.org/CVERecord?id=CVE-2026-155543) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-SCTRN8BF, seen in the repository advisory |
 | [CVE-2026-154269](https://www.cve.org/CVERecord?id=CVE-2026-154269) | 2026-12-17 | Drupal | Drupal core | 5.3 |  | ✅ | Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-A0G3R7C7, ANT-2026-5W3IZJDE, and ANT-2026-6Q59KHDW. SA-CORE-2026-020 (https://www.drupal.org/sa-core-2026-020), JSON:API module information disclosure (insufficient access checks on restricted data). Drupal risk: Critical 17/25. Exploited in the wild per advisory. Affected: <10.6.24, >=11.0.0 <11.4.15, >=11.5.0 <11.5.1, >=12.0.0 <12.0.1. |
 | [CVE-2026-152654](https://www.cve.org/CVERecord?id=CVE-2026-152654) | 2026-12-17 | SonicWall | SMA1000 | 9.8 |  | ✅ | Vlad Stolyarov, Defense Threats at Anthropic |
 | [CVE-2026-143945](https://www.cve.org/CVERecord?id=CVE-2026-143945) | 2026-12-17 | nodejs | node | 9.8 |  | ✅ | Tyler Nighswander in collaboration with Claude and Anthropic Research \| RafaelGSS \| anonrig \| legendecas \| marco-ippolito \| mcollina \| richardlau \| ruyadorno \| UlisesGascon \| aduh95 |
 | [CVE-2026-128988](https://www.cve.org/CVERecord?id=CVE-2026-128988) | 2026-12-17 | PHP Group | PHP | 9.2 |  |  | Kangjun Heo \| Manuel Fernandez \| haoxiang Yan \| Adam Korcz (Ada Logics / Anthropic) \| Artem Ukrainskiy \| Nithissh \| Leizhen Zhang \| DshtAnger \| Kushal Khemka \| Akira \| Jakub Zelenka \| Jakub Zelenka \| Arnaud Le Blanc \| Ilia Alshanetsky |
+| [GHSA-2c4g-765f-jmq2](https://github.com/cpan-authors/Template2/security/advisories/GHSA-2c4g-765f-jmq2) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-3TPSPO09, seen in the repository advisory |
+| [GHSA-7f4v-2965-p478](https://github.com/cpan-authors/Template2/security/advisories/GHSA-7f4v-2965-p478) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-YRTJ2H3G, seen in the repository advisory |
+| [GHSA-c3mx-4mqr-v9w2](https://github.com/cpan-authors/Template2/security/advisories/GHSA-c3mx-4mqr-v9w2) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-6JLD6QDO, seen in the repository advisory |
+| [GHSA-cjhm-389j-72rh](https://github.com/cpan-authors/Template2/security/advisories/GHSA-cjhm-389j-72rh) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-T4I7PY6D, seen in the repository advisory |
+| [GHSA-jwvx-h5mx-wfc8](https://github.com/cpan-authors/Template2/security/advisories/GHSA-jwvx-h5mx-wfc8) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-I7O3RREL, seen in the repository advisory |
+| [GHSA-q69r-g675-m78m](https://github.com/cpan-authors/Template2/security/advisories/GHSA-q69r-g675-m78m) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-2SMJ1XCE, seen in the repository advisory |
+| [GHSA-whhm-pm88-c24p](https://github.com/cpan-authors/Template2/security/advisories/GHSA-whhm-pm88-c24p) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-GYZFMVBJ, seen in the repository advisory |
+| [GHSA-x5h9-43rf-9mp7](https://github.com/cpan-authors/Template2/security/advisories/GHSA-x5h9-43rf-9mp7) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-IAUW641M, seen in the repository advisory |
+| [GHSA-x9pm-fx2q-3xj8](https://github.com/cpan-authors/Template2/security/advisories/GHSA-x9pm-fx2q-3xj8) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-X99CE6A3, seen in the repository advisory |
 | [CVE-2026-154165](https://www.cve.org/CVERecord?id=CVE-2026-154165) | 2026-12-16 | libexpat | libexpat | 8.8 |  |  | Bartłomiej Dmitruk of Striga.ai \| Thai Duong of Calif.io in collaboration with Anthropic \| Ion Tereshenko \| Myagmartseren (team Kheshig) \| Sebastian Pipping |
 | [CVE-2026-153407](https://www.cve.org/CVERecord?id=CVE-2026-153407) | 2026-12-16 | Symfony | symfony/ux-live-component | 6.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |
 | [CVE-2026-152734](https://www.cve.org/CVERecord?id=CVE-2026-152734) | 2026-12-16 | Symfony | symfony/ux-live-component | 2.3 |  |  | Anthropic OSS Scanner \| Nicolas Grekas |

@@ -3985,6 +3985,487 @@
   ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-xwwj-76h2-mf22
   notes: Anthropic finding ANT-2026-XPVPAVH5, seen in the repository advisory
   auto_discovered: true
+- cve: CVE-2026-155684
+  ghsa: GHSA-rjxc-9fvq-794q
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155684
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-rjxc-9fvq-794q
+  notes: Anthropic finding ANT-2026-DX90U4U3, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155624
+  ghsa: GHSA-xj42-3qfr-f8v3
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155624
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-xj42-3qfr-f8v3
+  notes: Anthropic finding ANT-2026-H3HBSBVH, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155623
+  ghsa: GHSA-xh5m-3p64-h3rj
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155623
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-xh5m-3p64-h3rj
+  notes: Anthropic finding ANT-2026-W709EMCT, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155620
+  ghsa: GHSA-x3p9-9jm9-5grp
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155620
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-x3p9-9jm9-5grp
+  notes: Anthropic finding ANT-2026-ESQ8A82L, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155618
+  ghsa: GHSA-wh88-w5gg-xhpj
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155618
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-wh88-w5gg-xhpj
+  notes: Anthropic finding ANT-2026-Z0WAHI2K, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155617
+  ghsa: GHSA-wc32-rfvm-c9q9
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155617
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-wc32-rfvm-c9q9
+  notes: Anthropic finding ANT-2026-L2XTHLCH, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155616
+  ghsa: GHSA-w2v4-hv3v-gcqc
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155616
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-w2v4-hv3v-gcqc
+  notes: Anthropic finding ANT-2026-ULK2PYX1, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155615
+  ghsa: GHSA-r776-vqq6-mhgc
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155615
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-r776-vqq6-mhgc
+  notes: Anthropic finding ANT-2026-GX5DB1KZ, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155614
+  ghsa: GHSA-r5r5-3w5x-x8vg
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155614
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-r5r5-3w5x-x8vg
+  notes: Anthropic finding ANT-2026-AHF1OBA1, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155613
+  ghsa: GHSA-qf3r-6w6p-79vf
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155613
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-qf3r-6w6p-79vf
+  notes: Anthropic finding ANT-2026-NCDB6F3H, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155612
+  ghsa: GHSA-qc69-f5q8-7fq5
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155612
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-qc69-f5q8-7fq5
+  notes: Anthropic finding ANT-2026-OL5PL2B0, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155611
+  ghsa: GHSA-q95v-7fh4-gwqc
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155611
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-q95v-7fh4-gwqc
+  notes: Anthropic finding ANT-2026-3N9U2G1M, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155609
+  ghsa: GHSA-q4g8-wv85-6xrc
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155609
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-q4g8-wv85-6xrc
+  notes: Anthropic finding ANT-2026-IFVMTMTT, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155608
+  ghsa: GHSA-p8j5-3qcc-92w2
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155608
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-p8j5-3qcc-92w2
+  notes: Anthropic finding ANT-2026-VNJ494Z7, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155607
+  ghsa: GHSA-mwhq-j2w2-qv59
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155607
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-mwhq-j2w2-qv59
+  notes: Anthropic finding ANT-2026-88MPMQE4, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155606
+  ghsa: GHSA-mjjc-rj22-3r9q
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155606
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-mjjc-rj22-3r9q
+  notes: Anthropic finding ANT-2026-2H29S2S4, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155605
+  ghsa: GHSA-jxpg-wpfc-wgcx
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155605
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-jxpg-wpfc-wgcx
+  notes: Anthropic finding ANT-2026-VVVJCTVD, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155603
+  ghsa: GHSA-jj4c-pxm7-24cw
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155603
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-jj4c-pxm7-24cw
+  notes: Anthropic finding ANT-2026-M4DUI2ZM, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155602
+  ghsa: GHSA-hc49-8gjx-5g8m
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155602
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-hc49-8gjx-5g8m
+  notes: Anthropic finding ANT-2026-LN4KKCEM, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155601
+  ghsa: GHSA-gc4q-76xh-8568
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155601
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-gc4q-76xh-8568
+  notes: Anthropic finding ANT-2026-UGOD1XDQ, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155600
+  ghsa: GHSA-g4cf-9p8w-8536
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155600
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-g4cf-9p8w-8536
+  notes: Anthropic finding ANT-2026-QJMLF6HH, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155567
+  ghsa: GHSA-fmc3-frh9-p276
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155567
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-fmc3-frh9-p276
+  notes: Anthropic finding ANT-2026-24796ZM6, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155564
+  ghsa: GHSA-f25m-rhf2-qw23
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155564
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-f25m-rhf2-qw23
+  notes: Anthropic finding ANT-2026-UM3J261E, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155560
+  ghsa: GHSA-9g7h-grfp-667w
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155560
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-9g7h-grfp-667w
+  notes: Anthropic finding ANT-2026-ZQ52RQ80, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155557
+  ghsa: GHSA-8hmm-cj78-822p
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155557
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-8hmm-cj78-822p
+  notes: Anthropic finding ANT-2026-TPKYB8YL, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155556
+  ghsa: GHSA-8373-2hvw-wg7w
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155556
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-8373-2hvw-wg7w
+  notes: Anthropic finding ANT-2026-HOZW2JH3, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155554
+  ghsa: GHSA-746p-x5x2-r4wx
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155554
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-746p-x5x2-r4wx
+  notes: Anthropic finding ANT-2026-4L8KZ20N, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155553
+  ghsa: GHSA-6r47-wc8g-3qjv
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155553
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-6r47-wc8g-3qjv
+  notes: Anthropic finding ANT-2026-QMQDP6GE, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155552
+  ghsa: GHSA-64c6-qh9h-92j5
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155552
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-64c6-qh9h-92j5
+  notes: Anthropic finding ANT-2026-J6IJ94OS, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155551
+  ghsa: GHSA-5p7c-r7cm-5pjm
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155551
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-5p7c-r7cm-5pjm
+  notes: Anthropic finding ANT-2026-N2C27VN8, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155550
+  ghsa: GHSA-5f92-hvgr-6m4x
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155550
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-5f92-hvgr-6m4x
+  notes: Anthropic finding ANT-2026-NK154HH0, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155549
+  ghsa: GHSA-43f3-qr9f-qr93
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155549
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-43f3-qr9f-qr93
+  notes: Anthropic finding ANT-2026-8MYUP4VG, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155548
+  ghsa: GHSA-3grm-5c22-8f5c
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155548
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-3grm-5c22-8f5c
+  notes: Anthropic finding ANT-2026-IKNY91FR, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155547
+  ghsa: GHSA-2vqr-wq3m-f39c
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155547
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-2vqr-wq3m-f39c
+  notes: Anthropic finding ANT-2026-C5TR40YN, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155546
+  ghsa: GHSA-2h6x-322w-4pvj
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155546
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-2h6x-322w-4pvj
+  notes: Anthropic finding ANT-2026-ILS6BNYL, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155545
+  ghsa: GHSA-2g93-wm27-9xh9
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155545
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-2g93-wm27-9xh9
+  notes: Anthropic finding ANT-2026-CT54PB1L, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155543
+  ghsa: GHSA-2958-9jwr-62mw
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155543
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-2958-9jwr-62mw
+  notes: Anthropic finding ANT-2026-SCTRN8BF, seen in the repository advisory
+  auto_discovered: true
 - cve: CVE-2026-154269
   ghsa: null
   date: '2026-12-17'
@@ -4048,6 +4529,123 @@
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-128988
   ghsa_link: null
   notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2c4g-765f-jmq2
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-2c4g-765f-jmq2
+  notes: Anthropic finding ANT-2026-3TPSPO09, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7f4v-2965-p478
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-7f4v-2965-p478
+  notes: Anthropic finding ANT-2026-YRTJ2H3G, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-c3mx-4mqr-v9w2
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-c3mx-4mqr-v9w2
+  notes: Anthropic finding ANT-2026-6JLD6QDO, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-cjhm-389j-72rh
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-cjhm-389j-72rh
+  notes: Anthropic finding ANT-2026-T4I7PY6D, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jwvx-h5mx-wfc8
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-jwvx-h5mx-wfc8
+  notes: Anthropic finding ANT-2026-I7O3RREL, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-q69r-g675-m78m
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-q69r-g675-m78m
+  notes: Anthropic finding ANT-2026-2SMJ1XCE, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-whhm-pm88-c24p
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-whhm-pm88-c24p
+  notes: Anthropic finding ANT-2026-GYZFMVBJ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x5h9-43rf-9mp7
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-x5h9-43rf-9mp7
+  notes: Anthropic finding ANT-2026-IAUW641M, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x9pm-fx2q-3xj8
+  date: '2026-12-17'
+  vendor: cpan-authors
+  product: Template-Toolkit
+  cvss: null
+  credit: OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/cpan-authors/Template2/security/advisories/GHSA-x9pm-fx2q-3xj8
+  notes: Anthropic finding ANT-2026-X99CE6A3, seen in the repository advisory
   auto_discovered: true
 - cve: CVE-2026-154165
   ghsa: null
