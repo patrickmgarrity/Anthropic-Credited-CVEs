@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 835**
 
-**GHSAs w/o CVE: 1852**
+**GHSAs w/o CVE: 1856**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -844,10 +844,13 @@ This project is maintained on a best effort basis.
 | [CVE-2026-97050](https://www.cve.org/CVERecord?id=CVE-2026-97050) | 2026-12-10 | Go standard library | encoding/json | 7.5 |  |  | Anthropic and Ada Logics |
 | [CVE-2026-97048](https://www.cve.org/CVERecord?id=CVE-2026-97048) | 2026-12-10 | Go standard library | mime/multipart | 7.5 |  |  | Anthropic and Ada Logics |
 | [GHSA-2chc-cxmr-j4p3](https://github.com/TryGhost/Ghost/security/advisories/GHSA-2chc-cxmr-j4p3) | 2026-12-10 | npm | ghost | 8.8 |  |  | Discovered by Anthropic Anthropic finding ANT-2026-A1MZLBZ9, seen in the repository advisory |
+| [GHSA-64rh-c68m-hq57](https://github.com/ZcashFoundation/zebra/security/advisories/GHSA-64rh-c68m-hq57) | 2026-12-10 | rust | zebrad | 7.5 |  |  | OSS scanner \| Reported by the OSS scanner (@oss-scanner), finding ANT-2026-3ONHQZSA, with a reproducer. \| @oss-scanner (reporter) \| @mpguerra (coordinator) \| @conradoplg (remediation_reviewer) Anthropic finding ANT-2026-3ONHQZSA, seen in the repository advisory |
+| [GHSA-65g4-c4v4-9rfq](https://github.com/ZcashFoundation/zebra/security/advisories/GHSA-65g4-c4v4-9rfq) | 2026-12-10 | rust | zebrad | 7.5 |  |  | OSS scanner \| Reported by the OSS scanner (@oss-scanner), finding ANT-2026-EUJTND64, with a reproducer against an unmodified `zebrad` and a proposed fix. \| @oss-scanner (reporter) \| @mpguerra (coordinator) \| @conradoplg (remediation_reviewer) Anthropic finding ANT-2026-EUJTND64, seen in the repository advisory |
 | [GHSA-6c98-5j4p-f69x](https://github.com/pypa/virtualenv/security/advisories/GHSA-6c98-5j4p-f69x) | 2026-12-10 | pip | virtualenv | 3.1 |  |  | Anthropic finding ANT-2026-AEJDURNH, seen on GitHub: https://github.com/pypa/virtualenv/pull/3783 |
 | [GHSA-9p4q-fw28-pgx8](https://github.com/TryGhost/Ghost/security/advisories/GHSA-9p4q-fw28-pgx8) | 2026-12-10 | npm | ghost | 7.2 |  |  | Discovered by Anthropic Anthropic finding ANT-2026-D7X72DVD, seen in the repository advisory |
 | [GHSA-fc9f-wpf7-548x](https://github.com/tox-dev/filelock/security/advisories/GHSA-fc9f-wpf7-548x) | 2026-12-10 | pip | filelock | 2.5 |  |  | Anthropic's OSS Scanner, `ANT-2026-QO9TS07I`. Anthropic finding ANT-2026-QO9TS07I, seen in the repository advisory |
 | [GHSA-g4rv-qg34-mh56](https://github.com/TryGhost/Ghost/security/advisories/GHSA-g4rv-qg34-mh56) | 2026-12-10 | npm | ghost | 8.2 |  |  | Discovered by Anthropic Anthropic finding ANT-2026-XMPRAQBR, seen in the repository advisory |
+| [GHSA-pp38-3hgc-wcc3](https://github.com/ZcashFoundation/zebra/security/advisories/GHSA-pp38-3hgc-wcc3) | 2026-12-10 | rust | zebrad | 5.3 |  |  | OSS scanner \| Reported by the OSS scanner (@oss-scanner), finding ANT-2026-474VNJX6, with measurements and a proposed fix. \| @oss-scanner (reporter) \| @conradoplg (remediation_reviewer) \| @mpguerra (coordinator) Anthropic finding ANT-2026-474VNJX6, seen in the repository advisory |
 | [GHSA-q4hr-cp7f-fcwh](https://github.com/TryGhost/Ghost/security/advisories/GHSA-q4hr-cp7f-fcwh) | 2026-12-10 | npm | ghost | 6.5 |  |  | Discovered by Anthropic Anthropic finding ANT-2026-5IETMK7V, seen in the repository advisory |
 | [GHSA-q8x5-5vj8-hpr9](https://github.com/pypa/virtualenv/security/advisories/GHSA-q8x5-5vj8-hpr9) | 2026-12-10 | pip | virtualenv | 6.7 |  |  | Anthropic finding ANT-2026-ZMOCG7SF, seen on GitHub: https://github.com/pypa/virtualenv/pull/3784 |
 | [CVE-2026-144283](https://www.cve.org/CVERecord?id=CVE-2026-144283) | 2026-12-09 | nodejs | node | 5.9 |  |  | Chris Rohlf in collaboration with Claude and Anthropic Research \| ShogunPanda \| aduh95 |
@@ -2563,6 +2566,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-55076](https://www.cve.org/CVERecord?id=CVE-2026-55076) | 2026-07-06 | github.com | coder/coder/v2 | 7.4 |  |  |  |
 | [CVE-2026-55075](https://www.cve.org/CVERecord?id=CVE-2026-55075) | 2026-07-06 | github.com | coder/coder/v2 | 7.4 |  |  |  |
 | [CVE-2026-27775](https://www.cve.org/CVERecord?id=CVE-2026-27775) | 2026-07-03 | Gitea | Gitea Open Source Git Server | 8.8 |  |  | adrian-doyensec |
+| [GHSA-x6v8-c2xp-928m](https://github.com/ZcashFoundation/zebra/security/advisories/GHSA-x6v8-c2xp-928m) | 2026-07-03 | rust | zebra-rpc | 5.3 |  |  | Reported by the Mythos (Anthropic CVD) audit, via Taylor Hornby (finding 155RKT4Y), with an accurate root-cause analysis and reproduction. \| @mpguerra (coordinator) \| @defuse (reporter) \| @oxarbitrage (remediation_developer) \| @upbqdn (remediation_reviewer) |
 | [GHSA-44h9-v855-6rj3](https://github.com/CESNET/libyang/security/advisories/GHSA-44h9-v855-6rj3) | 2026-07-02 | cesnet | libyang |  | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-573F8CSS) |  | Anthropic |
 | [CVE-2026-20215](https://www.cve.org/CVERecord?id=CVE-2026-20215) | 2026-07-01 | Cisco | Cisco Secure Endpoint | 7.5 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-8DRZW7VM) |  | Anthropic |
 | [CVE-2026-20214](https://www.cve.org/CVERecord?id=CVE-2026-20214) | 2026-07-01 | Cisco | Cisco Secure Endpoint | 7.5 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-Z477W54M) |  | Anthropic |

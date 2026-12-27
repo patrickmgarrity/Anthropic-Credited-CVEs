@@ -10366,6 +10366,35 @@
   notes: Anthropic finding ANT-2026-A1MZLBZ9, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-64rh-c68m-hq57
+  date: '2026-12-10'
+  vendor: rust
+  product: zebrad
+  cvss: 7.5
+  credit: >-
+    OSS scanner | Reported by the OSS scanner (@oss-scanner), finding ANT-2026-3ONHQZSA, with a reproducer.
+    | @oss-scanner (reporter) | @mpguerra (coordinator) | @conradoplg (remediation_reviewer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/ZcashFoundation/zebra/security/advisories/GHSA-64rh-c68m-hq57
+  notes: Anthropic finding ANT-2026-3ONHQZSA, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-65g4-c4v4-9rfq
+  date: '2026-12-10'
+  vendor: rust
+  product: zebrad
+  cvss: 7.5
+  credit: >-
+    OSS scanner | Reported by the OSS scanner (@oss-scanner), finding ANT-2026-EUJTND64, with a reproducer
+    against an unmodified `zebrad` and a proposed fix. | @oss-scanner (reporter) | @mpguerra (coordinator)
+    | @conradoplg (remediation_reviewer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/ZcashFoundation/zebra/security/advisories/GHSA-65g4-c4v4-9rfq
+  notes: Anthropic finding ANT-2026-EUJTND64, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-6c98-5j4p-f69x
   date: '2026-12-10'
   vendor: pip
@@ -10414,6 +10443,20 @@
   cve_link: null
   ghsa_link: https://github.com/TryGhost/Ghost/security/advisories/GHSA-g4rv-qg34-mh56
   notes: Anthropic finding ANT-2026-XMPRAQBR, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pp38-3hgc-wcc3
+  date: '2026-12-10'
+  vendor: rust
+  product: zebrad
+  cvss: 5.3
+  credit: >-
+    OSS scanner | Reported by the OSS scanner (@oss-scanner), finding ANT-2026-474VNJX6, with measurements
+    and a proposed fix. | @oss-scanner (reporter) | @conradoplg (remediation_reviewer) | @mpguerra (coordinator)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/ZcashFoundation/zebra/security/advisories/GHSA-pp38-3hgc-wcc3
+  notes: Anthropic finding ANT-2026-474VNJX6, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-q4hr-cp7f-fcwh
@@ -33227,6 +33270,21 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-27775
   ghsa_link: https://github.com/advisories/GHSA-649p-mmhf-85c7
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x6v8-c2xp-928m
+  date: '2026-07-03'
+  vendor: rust
+  product: zebra-rpc
+  cvss: 5.3
+  credit: >-
+    Reported by the Mythos (Anthropic CVD) audit, via Taylor Hornby (finding 155RKT4Y), with an accurate
+    root-cause analysis and reproduction. | @mpguerra (coordinator) | @defuse (reporter) | @oxarbitrage
+    (remediation_developer) | @upbqdn (remediation_reviewer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/ZcashFoundation/zebra/security/advisories/GHSA-x6v8-c2xp-928m
   notes: null
   auto_discovered: true
 - cve: null
