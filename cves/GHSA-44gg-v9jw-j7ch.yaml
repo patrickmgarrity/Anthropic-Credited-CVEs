@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-44gg-v9jw-j7ch
+date: '2026-12-21'
+vendor: owasp-modsecurity
+product: libmodsecurity3
+cvss: 5.3
+credit: Discovered by Anthropic
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-44gg-v9jw-j7ch
+notes: Anthropic finding ANT-2026-HKE82R7T, seen in the repository advisory
+auto_discovered: true

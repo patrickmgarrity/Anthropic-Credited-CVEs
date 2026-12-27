@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-m2x3-5856-wpc4
+date: '2026-12-14'
+vendor: owasp-modsecurity
+product: ModSecurity
+cvss: 7.5
+credit: Discovered by Anthropic
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-m2x3-5856-wpc4
+notes: >-
+  Anthropic finding ANT-2026-8W9WNT92, ANT-2026-TBGMPI8P, ANT-2026-XXAS5ATN, seen in the repository advisory
+auto_discovered: true

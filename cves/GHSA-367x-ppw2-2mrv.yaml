@@ -1,0 +1,16 @@
+cve: null
+ghsa: GHSA-367x-ppw2-2mrv
+date: '2026-12-14'
+vendor: owasp-modsecurity
+product: ModSecurity
+cvss: 5.8
+credit: Discovered by Anthropic
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-367x-ppw2-2mrv
+notes: >-
+  Anthropic finding ANT-2026-2DDMSYAS, ANT-2026-7SO0XNCZ, ANT-2026-AV11G956, ANT-2026-H8TXT41S, ANT-2026-IK6IIWBO,
+  ANT-2026-KOVU7FP2, ANT-2026-S3UFPT68, ANT-2026-TK6G1VB2, ANT-2026-WFF80RHB, ANT-2026-WZAZ4DYY, seen
+  in the repository advisory
+auto_discovered: true

@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-8xhq-p394-q6fp
+date: '2026-12-21'
+vendor: owasp-modsecurity
+product: mod_security2
+cvss: 3.7
+credit: Discovered by Anthropic
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-8xhq-p394-q6fp
+notes: >-
+  Anthropic finding ANT-2026-KJGN1XWI, ANT-2026-Q34CN67N, seen in the repository advisory
+auto_discovered: true

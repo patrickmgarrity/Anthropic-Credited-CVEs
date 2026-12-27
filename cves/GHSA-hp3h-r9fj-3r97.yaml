@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-hp3h-r9fj-3r97
+date: '2026-12-14'
+vendor: owasp-modsecurity
+product: ModSecurity
+cvss: 8.6
+credit: Discovered by Anthropic
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-hp3h-r9fj-3r97
+notes: >-
+  Anthropic finding ANT-2026-7GLGYJZA, ANT-2026-BH6UEBBZ, ANT-2026-O8TH9PZC, seen in the repository advisory
+auto_discovered: true

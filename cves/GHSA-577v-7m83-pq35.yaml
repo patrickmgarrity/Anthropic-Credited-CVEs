@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-577v-7m83-pq35
+date: '2026-12-14'
+vendor: owasp-modsecurity
+product: ModSecurity
+cvss: 5.3
+credit: Discovered by Anthropic
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-577v-7m83-pq35
+notes: >-
+  Anthropic finding ANT-2026-14CHKMQY, ANT-2026-LWJP8RTQ, ANT-2026-TNNGK1HY, seen in the repository advisory
+auto_discovered: true

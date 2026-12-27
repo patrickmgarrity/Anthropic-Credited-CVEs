@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-j26w-g42c-6wqm
+date: '2026-12-14'
+vendor: owasp-modsecurity
+product: ModSecurity
+cvss: 6.5
+credit: Discovered by Anthropic
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-j26w-g42c-6wqm
+notes: Anthropic finding ANT-2026-HN76FYGC, seen in the repository advisory
+auto_discovered: true

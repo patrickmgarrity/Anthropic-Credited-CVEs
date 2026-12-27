@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-6xv7-6fhc-jqxq
+date: '2026-12-21'
+vendor: owasp-modsecurity
+product: mod_security2
+cvss: 5.3
+credit: Discovered by Anthropic
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-6xv7-6fhc-jqxq
+notes: >-
+  Anthropic finding ANT-2026-9T28XL2Y, ANT-2026-I6GKEP0G, seen in the repository advisory
+auto_discovered: true
