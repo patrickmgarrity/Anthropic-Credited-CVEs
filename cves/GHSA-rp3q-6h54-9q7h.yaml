@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-rp3q-6h54-9q7h
+date: '2026-12-17'
+vendor: dunglas
+product: frankenphp
+cvss: 3.7
+credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-I3HHREHC.
+status: published
+cve_link: null
+ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-rp3q-6h54-9q7h
+notes: Anthropic finding ANT-2026-I3HHREHC, seen in the repository advisory
+auto_discovered: true

@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-hg2f-3j3f-v3r3
+date: '2026-12-03'
+vendor: dunglas
+product: frankenphp
+cvss: 4.8
+credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-AUWBXOST.
+status: published
+cve_link: null
+ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-hg2f-3j3f-v3r3
+notes: Anthropic finding ANT-2026-AUWBXOST, seen in the repository advisory
+auto_discovered: true

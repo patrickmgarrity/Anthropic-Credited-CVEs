@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-qvv6-x7vg-cj95
+date: '2026-12-24'
+vendor: dunglas
+product: frankenphp
+cvss: 5.9
+credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-6PWT1A0U.
+status: published
+cve_link: null
+ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-qvv6-x7vg-cj95
+notes: Anthropic finding ANT-2026-6PWT1A0U, seen in the repository advisory
+auto_discovered: true

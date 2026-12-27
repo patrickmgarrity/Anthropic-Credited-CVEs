@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-5359-vg53-5464
+date: '2026-11-05'
+vendor: dunglas
+product: frankenphp
+cvss: 5.9
+credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-CDG8FSAB.
+status: published
+cve_link: null
+ghsa_link: https://github.com/php/frankenphp/security/advisories/GHSA-5359-vg53-5464
+notes: Anthropic finding ANT-2026-CDG8FSAB, seen in the repository advisory
+auto_discovered: true
