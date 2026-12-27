@@ -12078,6 +12078,18 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-25g2-h7vx-hf2j
+  date: '2026-12-04'
+  vendor: pip
+  product: weblate
+  cvss: 9.9
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-25g2-h7vx-hf2j
+  notes: Anthropic finding ANT-2026-5AVALARP, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-26w4-x7cp-hqrf
   date: '2026-12-04'
   vendor: libffi
@@ -12103,6 +12115,18 @@
   notes: Anthropic finding ANT-2026-0NILIRLA, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-2cqx-hmjg-rqrp
+  date: '2026-12-04'
+  vendor: pip
+  product: weblate
+  cvss: 9.9
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-2cqx-hmjg-rqrp
+  notes: Anthropic finding ANT-2026-Y9NU65SP, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-2px9-vcxp-8vvf
   date: '2026-12-04'
   vendor: libffi
@@ -12113,6 +12137,18 @@
   cve_link: null
   ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-2px9-vcxp-8vvf
   notes: Anthropic finding ANT-2026-7VPXMJQI, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2qwr-8wpq-2wj4
+  date: '2026-12-04'
+  vendor: pip
+  product: weblate
+  cvss: 7.1
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-2qwr-8wpq-2wj4
+  notes: Anthropic finding ANT-2026-RNTER5ZN, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-2v7v-5fcf-3c6m
@@ -12128,6 +12164,18 @@
   ghsa_link: https://github.com/jupyterlab/jupyterlab/security/advisories/GHSA-2v7v-5fcf-3c6m
   notes: >-
     Anthropic finding ANT-2026-23WR1PY3, ANT-2026-BN798KLI, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2w5j-5wvq-5jv2
+  date: '2026-12-04'
+  vendor: pip
+  product: weblate
+  cvss: 8.6
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-2w5j-5wvq-5jv2
+  notes: Anthropic finding ANT-2026-NEU9IQL5, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-2w65-gj86-pqc2
@@ -12244,6 +12292,18 @@
     Anthropic finding ANT-2026-BN798KLI, ANT-2026-YW6GXQ16, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-3jgm-jv66-g8m7
+  date: '2026-12-04'
+  vendor: pip
+  product: weblate
+  cvss: 7.4
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-3jgm-jv66-g8m7
+  notes: Anthropic finding ANT-2026-E50FBG17, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-3m9m-888v-4275
   date: '2026-12-04'
   vendor: web-auth
@@ -12255,6 +12315,30 @@
   ghsa_link: >-
     https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-3m9m-888v-4275
   notes: Anthropic finding ANT-2026-U4HB42VM, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3mh2-r2mm-qfw2
+  date: '2026-12-04'
+  vendor: pip
+  product: weblate
+  cvss: 7.7
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-3mh2-r2mm-qfw2
+  notes: Anthropic finding ANT-2026-GE21V5V5, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3p2m-2m88-7v36
+  date: '2026-12-04'
+  vendor: pip
+  product: weblate
+  cvss: 7.7
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-3p2m-2m88-7v36
+  notes: Anthropic finding ANT-2026-8N4VZL36, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-3w86-2w25-m799
@@ -12473,6 +12557,18 @@
     advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-5x67-f429-vv38
+  date: '2026-12-04'
+  vendor: pip
+  product: weblate
+  cvss: 7.5
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-5x67-f429-vv38
+  notes: Anthropic finding ANT-2026-BJ27UU02, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-629w-8cx8-mwcf
   date: '2026-12-04'
   vendor: pip
@@ -12485,6 +12581,18 @@
   cve_link: null
   ghsa_link: https://github.com/jupyterlab/jupyterlab/security/advisories/GHSA-629w-8cx8-mwcf
   notes: Anthropic finding ANT-2026-70UXKX5E, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-64qp-c38c-f332
+  date: '2026-12-04'
+  vendor: pip
+  product: weblate
+  cvss: 7.5
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-64qp-c38c-f332
+  notes: Anthropic finding ANT-2026-PZ0H1VKD, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-658h-m3hx-82cw
@@ -12522,6 +12630,18 @@
   ghsa_link: >-
     https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-68w3-gjjh-vrrc
   notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-69f2-q489-x2r9
+  date: '2026-12-04'
+  vendor: pip
+  product: weblate
+  cvss: 7.5
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-69f2-q489-x2r9
+  notes: Anthropic finding ANT-2026-JOXZKA70, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-6f38-8qp3-g7gf
@@ -12596,6 +12716,18 @@
   cve_link: null
   ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-73rr-g5cx-9vv5
   notes: Anthropic finding ANT-2026-F0VZ57W1, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-75m7-cqq4-3f28
+  date: '2026-12-04'
+  vendor: pip
+  product: weblate
+  cvss: 7.7
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-75m7-cqq4-3f28
+  notes: Anthropic finding ANT-2026-ORJW1ZDD, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-77cv-g7wq-956w
@@ -12687,6 +12819,18 @@
   notes: Anthropic finding ANT-2026-7CXJTO19, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-87j6-xrwj-hjgg
+  date: '2026-12-04'
+  vendor: pip
+  product: weblate
+  cvss: 8.8
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-87j6-xrwj-hjgg
+  notes: Anthropic finding ANT-2026-LASRK8BO, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-8m94-mxq7-rgvq
   date: '2026-12-04'
   vendor: libffi
@@ -12723,6 +12867,30 @@
   notes: Anthropic finding ANT-2026-R7CLFMVR, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-99rv-fcxp-896g
+  date: '2026-12-04'
+  vendor: pip
+  product: weblate
+  cvss: 7.5
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-99rv-fcxp-896g
+  notes: Anthropic finding ANT-2026-L8VE6SOO, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9rcj-39q5-pw5w
+  date: '2026-12-04'
+  vendor: pip
+  product: weblate
+  cvss: 7.5
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-9rcj-39q5-pw5w
+  notes: Anthropic finding ANT-2026-A6PV45PI, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-9wrh-rc32-f9pr
   date: '2026-12-04'
   vendor: web-token
@@ -12735,6 +12903,18 @@
   ghsa_link: >-
     https://github.com/web-token/jwt-framework/security/advisories/GHSA-9wrh-rc32-f9pr
   notes: Anthropic finding ANT-2026-9DOF57KL, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-c4fm-5gmg-5hh4
+  date: '2026-12-04'
+  vendor: pip
+  product: weblate
+  cvss: 7.5
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-c4fm-5gmg-5hh4
+  notes: Anthropic finding ANT-2026-RJK4PKJT, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-c53h-r358-jq5p
@@ -12771,6 +12951,30 @@
   cve_link: null
   ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-crmr-jj5p-g9m9
   notes: Anthropic finding ANT-2026-455D3EW3, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-cvx5-6w2v-q89q
+  date: '2026-12-04'
+  vendor: pip
+  product: weblate
+  cvss: 8.5
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-cvx5-6w2v-q89q
+  notes: Anthropic finding ANT-2026-UKGVYJVQ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-cw43-h3r8-2jvx
+  date: '2026-12-04'
+  vendor: pip
+  product: weblate
+  cvss: 8.2
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-cw43-h3r8-2jvx
+  notes: Anthropic finding ANT-2026-NEU9IQL5, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-f3jp-x8mp-pf7g
@@ -12850,6 +13054,18 @@
   notes: Anthropic finding ANT-2026-ODX9IE8A, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-g979-5j2x-vw8f
+  date: '2026-12-04'
+  vendor: pip
+  product: weblate
+  cvss: 9.9
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-g979-5j2x-vw8f
+  notes: Anthropic finding ANT-2026-60IEMR74, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-gh7f-rmhg-8xfp
   date: '2026-12-04'
   vendor: libffi
@@ -12899,6 +13115,18 @@
   notes: Anthropic finding ANT-2026-NAB2BPJU, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-h758-37x9-44x6
+  date: '2026-12-04'
+  vendor: pip
+  product: weblate
+  cvss: 7.7
+  credit: Anthropic OSS Scanner | Reported by alex-pat on HackerOne. | @alex-sc (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-h758-37x9-44x6
+  notes: Anthropic finding ANT-2026-KF6JLMZI, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-h8mr-643h-pxv2
   date: '2026-12-04'
   vendor: libffi
@@ -12909,6 +13137,18 @@
   cve_link: null
   ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-h8mr-643h-pxv2
   notes: Anthropic finding ANT-2026-A9KLCS64, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hfw4-5gf8-xhq2
+  date: '2026-12-04'
+  vendor: pip
+  product: weblate
+  cvss: 8.1
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-hfw4-5gf8-xhq2
+  notes: Anthropic finding ANT-2026-6BIPOTRA, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-hp5q-cm98-8mcj
@@ -12924,6 +13164,19 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-hv6g-cghq-4hq5
+  date: '2026-12-04'
+  vendor: pip
+  product: weblate
+  cvss: 7.7
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-hv6g-cghq-4hq5
+  notes: >-
+    Anthropic finding ANT-2026-TX5CPDCD, ANT-2026-YLFLRKM6, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-j448-7jm3-3646
   date: '2026-12-04'
   vendor: libffi
@@ -12934,6 +13187,18 @@
   cve_link: null
   ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-j448-7jm3-3646
   notes: Anthropic finding ANT-2026-60C1RSDW, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j4r4-5469-xp94
+  date: '2026-12-04'
+  vendor: pip
+  product: weblate
+  cvss: 9.9
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-j4r4-5469-xp94
+  notes: Anthropic finding ANT-2026-PZCSUPWW, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-j5wr-9gx4-wfvp
@@ -13033,6 +13298,18 @@
   notes: Anthropic finding ANT-2026-0TXSCE9C, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-m2gg-9w64-rr42
+  date: '2026-12-04'
+  vendor: pip
+  product: weblate
+  cvss: 7.5
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-m2gg-9w64-rr42
+  notes: Anthropic finding ANT-2026-6TEIPPPJ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-m52w-cccm-qw7c
   date: '2026-12-04'
   vendor: rust
@@ -13094,6 +13371,18 @@
   notes: Anthropic finding ANT-2026-95XI90HA, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-mg6c-fp92-jqwr
+  date: '2026-12-04'
+  vendor: pip
+  product: weblate
+  cvss: 8.1
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-mg6c-fp92-jqwr
+  notes: Anthropic finding ANT-2026-M5RELEPS, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-mj95-3cxf-vh6w
   date: '2026-12-04'
   vendor: libffi
@@ -13133,6 +13422,18 @@
   cve_link: null
   ghsa_link: https://github.com/jupyterlab/jupyterlab/security/advisories/GHSA-mv93-4788-vq8f
   notes: Anthropic finding ANT-2026-A0T87SO8, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mxcg-c35c-9f88
+  date: '2026-12-04'
+  vendor: pip
+  product: weblate
+  cvss: 9.9
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-mxcg-c35c-9f88
+  notes: Anthropic finding ANT-2026-Y77E0V9V, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-p254-mv9f-8qjr
@@ -13233,6 +13534,18 @@
   ghsa_link: >-
     https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-pv4f-cfmc-gph7
   notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-q2qw-67p8-jww4
+  date: '2026-12-04'
+  vendor: pip
+  product: weblate
+  cvss: 9.9
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-q2qw-67p8-jww4
+  notes: Anthropic finding ANT-2026-NEP6905N, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-q9m4-8x8q-7j2h
@@ -13346,6 +13659,18 @@
   notes: Anthropic finding ANT-2026-DJ6CAYP0, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-rhmr-3gp7-qwpw
+  date: '2026-12-04'
+  vendor: pip
+  product: weblate
+  cvss: 7.1
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-rhmr-3gp7-qwpw
+  notes: Anthropic finding ANT-2026-CAB1W1MA, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-rp3f-3774-6cw8
   date: '2026-12-04'
   vendor: libffi
@@ -13408,6 +13733,19 @@
   notes: Anthropic finding ANT-2026-PPYH8VOU, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-v6xp-fpm3-94gw
+  date: '2026-12-04'
+  vendor: pip
+  product: weblate
+  cvss: 7.5
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-v6xp-fpm3-94gw
+  notes: >-
+    Anthropic finding ANT-2026-KK37YBZS, ANT-2026-XRK5BS9V, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-v76c-39fq-2w52
   date: '2026-12-04'
   vendor: maven
@@ -13419,6 +13757,18 @@
   ghsa_link: >-
     https://github.com/micronaut-projects/micronaut-security/security/advisories/GHSA-v76c-39fq-2w52
   notes: Anthropic finding ANT-2026-MVT3PXK0, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vfh8-59j4-ffqw
+  date: '2026-12-04'
+  vendor: pip
+  product: weblate
+  cvss: 9.9
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-vfh8-59j4-ffqw
+  notes: Anthropic finding ANT-2026-GBATFBX4, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-vhp7-44f9-gp2g
@@ -13588,6 +13938,18 @@
   notes: Anthropic finding ANT-2026-VB6VT6UE, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-x9pv-6fm2-qx44
+  date: '2026-12-04'
+  vendor: pip
+  product: weblate
+  cvss: 9.9
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-x9pv-6fm2-qx44
+  notes: Anthropic finding ANT-2026-OG9U7F3N, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-xj53-6vp8-fg9v
   date: '2026-12-04'
   vendor: web-auth
@@ -13599,6 +13961,18 @@
   ghsa_link: >-
     https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-xj53-6vp8-fg9v
   notes: Anthropic finding ANT-2026-HW8N5JAE, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xx65-rc27-664c
+  date: '2026-12-04'
+  vendor: pip
+  product: weblate
+  cvss: 7.7
+  credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-xx65-rc27-664c
+  notes: Anthropic finding ANT-2026-XTW1C0XE, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-xxmg-fqfm-rc76
@@ -14252,6 +14626,19 @@
   notes: Anthropic finding ANT-2026-RAW8PF0H, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-7qrr-jxg4-qm23
+  date: '2026-12-02'
+  vendor: nuget
+  product: HotChocolate.Authorization
+  cvss: 5.9
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-7qrr-jxg4-qm23
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-7wv5-qfrr-wx45
   date: '2026-12-02'
   vendor: linux
@@ -14292,6 +14679,19 @@
   ghsa_link: >-
     https://github.com/SELinuxProject/selinux/security/advisories/GHSA-9x35-cppw-pxhv
   notes: Anthropic finding ANT-2026-3TVPWB98, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-cphv-5gcw-h4c6
+  date: '2026-12-02'
+  vendor: nuget
+  product: HotChocolate.AspNetCore
+  cvss: 7.5
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-cphv-5gcw-h4c6
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-cqg4-pmjx-7g5x
@@ -14347,6 +14747,45 @@
   ghsa_link: >-
     https://github.com/SELinuxProject/selinux/security/advisories/GHSA-fqvm-r5xf-5g32
   notes: Anthropic finding ANT-2026-KUJ6DR10, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g268-83g5-4vxw
+  date: '2026-12-02'
+  vendor: nuget
+  product: HotChocolate.AspNetCore
+  cvss: 7.5
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-g268-83g5-4vxw
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gp6m-f7j7-46wr
+  date: '2026-12-02'
+  vendor: nuget
+  product: HotChocolate.AspNetCore
+  cvss: 7.5
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-gp6m-f7j7-46wr
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gv3f-vccx-f644
+  date: '2026-12-02'
+  vendor: nuget
+  product: HotChocolate.AspNetCore
+  cvss: 7.5
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-gv3f-vccx-f644
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-hghw-8gfj-4rp7
@@ -14415,6 +14854,19 @@
   notes: Anthropic finding ANT-2026-1K5EOJ7J, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-q2px-7f9g-m4f2
+  date: '2026-12-02'
+  vendor: nuget
+  product: HotChocolate.AspNetCore
+  cvss: 7.5
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-q2px-7f9g-m4f2
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-qcrf-69wp-qjjr
   date: '2026-12-02'
   vendor: dunglas
@@ -14442,6 +14894,19 @@
   ghsa_link: >-
     https://github.com/SELinuxProject/selinux/security/advisories/GHSA-r2v7-vcw3-q989
   notes: Anthropic finding ANT-2026-I2JZURRB, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r34h-r74c-39xx
+  date: '2026-12-02'
+  vendor: nuget
+  product: HotChocolate.AspNetCore
+  cvss: 7.5
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-r34h-r74c-39xx
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-r6x4-p3xh-v976
@@ -14482,6 +14947,19 @@
   ghsa_link: >-
     https://github.com/SELinuxProject/selinux/security/advisories/GHSA-v55f-vjm7-gvrf
   notes: Anthropic finding ANT-2026-J8Z4MCZ1, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wvpj-6h6p-pmr3
+  date: '2026-12-02'
+  vendor: nuget
+  product: HotChocolate.Data
+  cvss: 7.5
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-wvpj-6h6p-pmr3
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-xmgc-7fjx-c8mg
@@ -16339,6 +16817,43 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-535p-q4f5-hc5c
+  date: '2026-11-25'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-CAESEGCR).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-535p-q4f5-hc5c
+  notes: Anthropic finding ANT-2026-CAESEGCR, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-53vw-qqf5-hw58
+  date: '2026-11-25'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-SPHTG2IB, ANT-2026-QKS497LR).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-53vw-qqf5-hw58
+  notes: >-
+    Anthropic finding ANT-2026-QKS497LR, ANT-2026-SPHTG2IB, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-62mf-c42h-rr8h
+  date: '2026-11-25'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-HVDZCH9Z).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-62mf-c42h-rr8h
+  notes: Anthropic finding ANT-2026-HVDZCH9Z, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-63v8-jq78-cmg3
   date: '2026-11-25'
   vendor: easycorp
@@ -16362,6 +16877,18 @@
   cve_link: null
   ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-64xf-g9qc-vf93
   notes: Anthropic finding ANT-2026-9KYPNLY7, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-68qm-j78c-xpxx
+  date: '2026-11-25'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-17SZOMLE).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-68qm-j78c-xpxx
+  notes: Anthropic finding ANT-2026-17SZOMLE, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-76jh-g582-v8x4
@@ -16388,6 +16915,18 @@
   notes: Anthropic finding ANT-2026-FSNDWSWJ, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-c76m-5vv2-6cmh
+  date: '2026-11-25'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-P88D64T9).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-c76m-5vv2-6cmh
+  notes: Anthropic finding ANT-2026-P88D64T9, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-f45x-cg8q-3q9w
   date: '2026-11-25'
   vendor: libffi
@@ -16398,6 +16937,18 @@
   cve_link: null
   ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-f45x-cg8q-3q9w
   notes: Anthropic finding ANT-2026-H865DG8Z, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-f4c2-g57p-vcx9
+  date: '2026-11-25'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-NWYBFWVE).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-f4c2-g57p-vcx9
+  notes: Anthropic finding ANT-2026-NWYBFWVE, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-f7rw-7wx5-3c54
@@ -16411,6 +16962,30 @@
   ghsa_link: >-
     https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-f7rw-7wx5-3c54
   notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-f839-hcfg-jjpw
+  date: '2026-11-25'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-05QQVX30).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-f839-hcfg-jjpw
+  notes: Anthropic finding ANT-2026-05QQVX30, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fhgv-f82r-jm2p
+  date: '2026-11-25'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-BSSHGH5T).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-fhgv-f82r-jm2p
+  notes: Anthropic finding ANT-2026-BSSHGH5T, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-h72x-jh3r-wmqj
@@ -16477,6 +17052,18 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-m5v2-xm86-jpw7
+  date: '2026-11-25'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-CORMF72D).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-m5v2-xm86-jpw7
+  notes: Anthropic finding ANT-2026-CORMF72D, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-p8c7-j6j7-h7vg
   date: '2026-11-25'
   vendor: libffi
@@ -16511,6 +17098,19 @@
   cve_link: null
   ghsa_link: https://github.com/freenet/freenet-core/security/advisories/GHSA-pvx4-hw6f-mcvx
   notes: Anthropic finding ANT-2026-LP7G4V6F, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-q3hm-3pg3-x54r
+  date: '2026-11-25'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-KV2NTX6M, ANT-2026-DD7CFVXU).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-q3hm-3pg3-x54r
+  notes: >-
+    Anthropic finding ANT-2026-DD7CFVXU, ANT-2026-KV2NTX6M, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-qgq7-fxgw-wrp4
@@ -16661,6 +17261,18 @@
   cve_link: null
   ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-xh8m-x7vg-ww5m
   notes: Anthropic finding ANT-2026-ZUY08AZM, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xhgq-grcm-qmrr
+  date: '2026-11-25'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-P3RVVGXR).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-xhgq-grcm-qmrr
+  notes: Anthropic finding ANT-2026-P3RVVGXR, seen in the repository advisory
   auto_discovered: true
 - cve: CVE-2026-135393
   ghsa: GHSA-qpgj-64qg-5m4r
@@ -21780,6 +22392,113 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-655x-rwmw-vcv8
+  date: '2026-11-13'
+  vendor: pip
+  product: Weblate
+  cvss: 7.6
+  credit: >-
+    oss-scanner | Reported by [oss-scanner](https://github.com/oss-scanner), [sejankhan01](https://github.com/sejankhan01).
+    | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-655x-rwmw-vcv8
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6hph-c9x9-4mcv
+  date: '2026-11-13'
+  vendor: pip
+  product: Weblate
+  cvss: 9.1
+  credit: >-
+    oss-scanner | Reported by [oss-scanner](https://github.com/oss-scanner). | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-6hph-c9x9-4mcv
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8jpg-5gm2-hjp6
+  date: '2026-11-13'
+  vendor: pip
+  product: Weblate
+  cvss: 8.8
+  credit: >-
+    oss-scanner | Reported by [mask0ff](https://hackerone.com/mask0ff), [oss-scanner](https://github.com/oss-scanner).
+    | @nijel (remediation_developer) | @Shawky0-0 (reporter) | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-8jpg-5gm2-hjp6
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-946j-ggg5-f8jh
+  date: '2026-11-13'
+  vendor: pip
+  product: Weblate
+  cvss: 8.7
+  credit: >-
+    oss-scanner | Reported by [oss-scanner](https://github.com/oss-scanner). | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-946j-ggg5-f8jh
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-h5qc-9ccp-2jpr
+  date: '2026-11-13'
+  vendor: pip
+  product: Weblate
+  cvss: 7.2
+  credit: >-
+    oss-scanner | Reported by [miauuu](https://hackerone.com/miauuu), [oss-scanner](https://github.com/oss-scanner).
+    | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-h5qc-9ccp-2jpr
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-m92w-33gf-q3mj
+  date: '2026-11-13'
+  vendor: pip
+  product: Weblate
+  cvss: 7.5
+  credit: >-
+    oss-scanner | Reported by [oss-scanner](https://github.com/oss-scanner). | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-m92w-33gf-q3mj
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rg57-5c8r-3p43
+  date: '2026-11-13'
+  vendor: pip
+  product: Weblate
+  cvss: 9.1
+  credit: >-
+    oss-scanner | Reported by [oss-scanner](https://github.com/oss-scanner). | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-rg57-5c8r-3p43
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vhp4-8r2v-8q7w
+  date: '2026-11-13'
+  vendor: pip
+  product: Weblate
+  cvss: 7.5
+  credit: >-
+    oss-scanner | Reported by [oss-scanner](https://github.com/oss-scanner). | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-vhp4-8r2v-8q7w
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-w6h8-55ch-5h4h
   date: '2026-11-13'
   vendor: '@cdxgen'
@@ -22130,6 +22849,136 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-2h5v-w3x7-36jc
+  date: '2026-11-12'
+  vendor: nuget
+  product: HotChocolate.Fusion.AspNetCore
+  cvss: 5.9
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-2h5v-w3x7-36jc
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7w29-ggx6-29wc
+  date: '2026-11-12'
+  vendor: nuget
+  product: HotChocolate.Authorization
+  cvss: 6.5
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-7w29-ggx6-29wc
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-83jr-94v4-5rf3
+  date: '2026-11-12'
+  vendor: nuget
+  product: HotChocolate.ApolloFederation
+  cvss: 8.2
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-83jr-94v4-5rf3
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9h3j-gxjr-39jp
+  date: '2026-11-12'
+  vendor: nuget
+  product: HotChocolate.Fusion.AspNetCore
+  cvss: 6.5
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-9h3j-gxjr-39jp
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fjrp-86cr-cr73
+  date: '2026-11-12'
+  vendor: nuget
+  product: HotChocolate.Validation
+  cvss: 7.5
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-fjrp-86cr-cr73
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fjvc-5wgj-wr84
+  date: '2026-11-12'
+  vendor: nuget
+  product: HotChocolate.Fusion.Composition
+  cvss: 5.9
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-fjvc-5wgj-wr84
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g49p-4qhx-q29m
+  date: '2026-11-12'
+  vendor: nuget
+  product: HotChocolate.ApolloFederation
+  cvss: 7.5
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-g49p-4qhx-q29m
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hw2p-xj6w-vwmv
+  date: '2026-11-12'
+  vendor: nuget
+  product: HotChocolate.Validation
+  cvss: 7.5
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-hw2p-xj6w-vwmv
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jfr5-6969-5q72
+  date: '2026-11-12'
+  vendor: nuget
+  product: HotChocolate.AspNetCore
+  cvss: 7.5
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-jfr5-6969-5q72
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jrhg-qc42-wqvw
+  date: '2026-11-12'
+  vendor: nuget
+  product: HotChocolate.Types
+  cvss: 7.5
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-jrhg-qc42-wqvw
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-mmhh-p37m-v88f
   date: '2026-11-12'
   vendor: pip
@@ -22143,6 +22992,84 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-FL8Q9RKM, seen on GitHub: https://github.com/python-social-auth/social-docs/pull/621
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mrh7-c823-rg58
+  date: '2026-11-12'
+  vendor: nuget
+  product: HotChocolate.Caching
+  cvss: 5.9
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-mrh7-c823-rg58
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mvc4-cr9x-273f
+  date: '2026-11-12'
+  vendor: nuget
+  product: HotChocolate.Types
+  cvss: 6.5
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-mvc4-cr9x-273f
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qfcm-85pq-g95p
+  date: '2026-11-12'
+  vendor: nuget
+  product: HotChocolate.ApolloFederation
+  cvss: 8.1
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-qfcm-85pq-g95p
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qrx6-xqcq-pwhh
+  date: '2026-11-12'
+  vendor: nuget
+  product: HotChocolate.Validation
+  cvss: 7.5
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-qrx6-xqcq-pwhh
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rmjg-vrrq-fxcp
+  date: '2026-11-12'
+  vendor: nuget
+  product: HotChocolate.Caching
+  cvss: 5.9
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-rmjg-vrrq-fxcp
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x5xr-hpjp-f34h
+  date: '2026-11-12'
+  vendor: nuget
+  product: HotChocolate.Types
+  cvss: 7.5
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-x5xr-hpjp-f34h
+  notes: null
   auto_discovered: true
 - cve: CVE-2026-123875
   ghsa: null
@@ -24763,6 +25690,58 @@
     Anthropic finding ANT-2026-XJHQS1ML, seen on GitHub: https://github.com/tox-dev/tox/pull/4272
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-3rxf-jpgc-hwpv
+  date: '2026-10-31'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-Y69QQ2NV, ANT-2026-BZSTD7UK).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-3rxf-jpgc-hwpv
+  notes: >-
+    Anthropic finding ANT-2026-BZSTD7UK, ANT-2026-Y69QQ2NV, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3x2v-6jqq-7gq8
+  date: '2026-10-31'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: >-
+    Discovered by Anthropic's OSS Scanner (ANT-2026-A5ZKZZ29, ANT-2026-Z9QB16E0, ANT-2026-1AM7W8WV).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-3x2v-6jqq-7gq8
+  notes: >-
+    Anthropic finding ANT-2026-1AM7W8WV, ANT-2026-A5ZKZZ29, ANT-2026-Z9QB16E0, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4j79-3c34-cjvp
+  date: '2026-10-31'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-M89ZGP1V).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-4j79-3c34-cjvp
+  notes: Anthropic finding ANT-2026-M89ZGP1V, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4qvf-3fr5-mpq8
+  date: '2026-10-31'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-BSAT03KM).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-4qvf-3fr5-mpq8
+  notes: Anthropic finding ANT-2026-BSAT03KM, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-5chh-823h-rvqx
   date: '2026-10-31'
   vendor: pip
@@ -24773,6 +25752,18 @@
   cve_link: null
   ghsa_link: https://github.com/tox-dev/tox/security/advisories/GHSA-5chh-823h-rvqx
   notes: Anthropic finding ANT-2026-DG5LSTFN, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5fpx-q3r6-qx4h
+  date: '2026-10-31'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-K8SA0DQN).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-5fpx-q3r6-qx4h
+  notes: Anthropic finding ANT-2026-K8SA0DQN, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-5jgm-g6gm-3vmh
@@ -24787,6 +25778,33 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-M3GRDGDD, seen on GitHub: https://github.com/tox-dev/tox/pull/4295
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-679v-ch4q-94qm
+  date: '2026-10-31'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-PJPOY9MC).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-679v-ch4q-94qm
+  notes: Anthropic finding ANT-2026-PJPOY9MC, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6c4v-4wrv-3559
+  date: '2026-10-31'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: >-
+    Discovered by Anthropic's OSS Scanner (ANT-2026-F8WSR5D2, ANT-2026-WHJNW9W9, ANT-2026-PHHDKDBI).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-6c4v-4wrv-3559
+  notes: >-
+    Anthropic finding ANT-2026-F8WSR5D2, ANT-2026-PHHDKDBI, ANT-2026-WHJNW9W9, seen in the repository
+    advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-7f7x-fhfv-qmxf
@@ -24815,6 +25833,21 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-VTD521Y3, seen on GitHub: https://github.com/tox-dev/tox/pull/4268
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-86m3-293g-fmp6
+  date: '2026-10-31'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: >-
+    Discovered by Anthropic's OSS Scanner (ANT-2026-JMJVILN2, ANT-2026-5K6AGDBQ, ANT-2026-OABPDEVA).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-86m3-293g-fmp6
+  notes: >-
+    Anthropic finding ANT-2026-5K6AGDBQ, ANT-2026-JMJVILN2, ANT-2026-OABPDEVA, seen in the repository
+    advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-8fvh-mrv4-2vmc
@@ -24859,6 +25892,19 @@
     Anthropic finding ANT-2026-0XX9ARST, seen on GitHub: https://github.com/tox-dev/tox/pull/4283
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-8rhf-56h6-j77w
+  date: '2026-10-31'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-FV1GDO30, ANT-2026-NCD1TUMY).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-8rhf-56h6-j77w
+  notes: >-
+    Anthropic finding ANT-2026-FV1GDO30, ANT-2026-NCD1TUMY, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-8v3m-2q48-jqgm
   date: '2026-10-31'
   vendor: pip
@@ -24887,6 +25933,18 @@
     Anthropic finding ANT-2026-BTGRA21M, seen on GitHub: https://github.com/tox-dev/tox/pull/4281
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-c7qj-q265-q6q7
+  date: '2026-10-31'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-44IYIGNC).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-c7qj-q265-q6q7
+  notes: Anthropic finding ANT-2026-44IYIGNC, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-cjxv-534p-mvj6
   date: '2026-10-31'
   vendor: pip
@@ -24911,6 +25969,54 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-J1B54ZKJ, seen on GitHub: https://github.com/tox-dev/tox/pull/4296
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fhg3-xwwr-cq26
+  date: '2026-10-31'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-KH22PYHY).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-fhg3-xwwr-cq26
+  notes: Anthropic finding ANT-2026-KH22PYHY, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fwvh-rmx5-4j2w
+  date: '2026-10-31'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-LM3R69G3).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-fwvh-rmx5-4j2w
+  notes: Anthropic finding ANT-2026-LM3R69G3, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gjx7-95hg-x969
+  date: '2026-10-31'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-W7PWSBH5).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-gjx7-95hg-x969
+  notes: Anthropic finding ANT-2026-W7PWSBH5, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gm9r-xmhp-p55q
+  date: '2026-10-31'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-9CGIBKCA).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-gm9r-xmhp-p55q
+  notes: Anthropic finding ANT-2026-9CGIBKCA, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-gw7r-p3h7-jw38
@@ -24941,6 +26047,31 @@
     Anthropic finding ANT-2026-G9GXXTYN, seen on GitHub: https://github.com/tox-dev/tox/pull/4286
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-j9j4-qq25-7m54
+  date: '2026-10-31'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: Discovered by Anthropic | Originally reported by rng70. | @rng70 (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-j9j4-qq25-7m54
+  notes: >-
+    Anthropic finding ANT-2026-CNOAVXII, ANT-2026-HR4TBNEV, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jc8q-6vcj-4x25
+  date: '2026-10-31'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-B6SJN1LE).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-jc8q-6vcj-4x25
+  notes: Anthropic finding ANT-2026-B6SJN1LE, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-m2m6-2fw4-vpm2
   date: '2026-10-31'
   vendor: pip
@@ -24953,6 +26084,31 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-L86CEC6H, seen on GitHub: https://github.com/tox-dev/tox/pull/4285
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-m2mr-hhjj-p3v2
+  date: '2026-10-31'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-X8T29AR1).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-m2mr-hhjj-p3v2
+  notes: Anthropic finding ANT-2026-X8T29AR1, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mh59-vjm5-j5rc
+  date: '2026-10-31'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-LNMJZU8F).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-mh59-vjm5-j5rc
+  notes: >-
+    Anthropic finding ANT-2026-JDO40R3K, ANT-2026-LNMJZU8F, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-mjp6-jfrp-mw63
@@ -24981,6 +26137,21 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-T286I4M0, seen on GitHub: https://github.com/tox-dev/tox/pull/4277
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mxwr-773q-23xw
+  date: '2026-10-31'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: >-
+    Discovered by Anthropic's OSS Scanner (ANT-2026-QFPA37QT, ANT-2026-5H3YQ3WM, ANT-2026-SHNZNOI3).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-mxwr-773q-23xw
+  notes: >-
+    Anthropic finding ANT-2026-5H3YQ3WM, ANT-2026-QFPA37QT, ANT-2026-SHNZNOI3, seen in the repository
+    advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-p46q-v223-x95x
@@ -25023,6 +26194,18 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-4SQTH0JG, seen on GitHub: https://github.com/tox-dev/tox/pull/4262
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qrp6-34rp-q6mr
+  date: '2026-10-31'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-Z8GAVL6B).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-qrp6-34rp-q6mr
+  notes: Anthropic finding ANT-2026-Z8GAVL6B, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-r863-vr4m-5g4r
@@ -25081,6 +26264,18 @@
     Anthropic finding ANT-2026-GWQ8RBX8, seen on GitHub: https://github.com/tox-dev/tox/pull/4294
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-rxcr-hmmj-6j2c
+  date: '2026-10-31'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-4P0O5Z6I).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-rxcr-hmmj-6j2c
+  notes: Anthropic finding ANT-2026-4P0O5Z6I, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-rxj7-gg7g-p94h
   date: '2026-10-31'
   vendor: pip
@@ -25093,6 +26288,18 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-L4LYQNXT, seen on GitHub: https://github.com/tox-dev/tox/pull/4261
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-v6jh-qc33-h6gf
+  date: '2026-10-31'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner (ANT-2026-H452L6V9).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-v6jh-qc33-h6gf
+  notes: Anthropic finding ANT-2026-H452L6V9, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-x3mf-p8wj-698g
@@ -25135,6 +26342,19 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-22xh-p7rr-c3vp
+  date: '2026-10-30'
+  vendor: nuget
+  product: HotChocolate.Validation
+  cvss: 9.1
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-22xh-p7rr-c3vp
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-27pc-rm86-68pq
   date: '2026-10-30'
   vendor: go-jose
@@ -25144,6 +26364,58 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/go-jose/go-jose/security/advisories/GHSA-27pc-rm86-68pq
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2w8v-pv2q-hp3v
+  date: '2026-10-30'
+  vendor: nuget
+  product: HotChocolate.Types.Analyzers
+  cvss: 7.5
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-2w8v-pv2q-hp3v
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6cfr-vcqh-2hpv
+  date: '2026-10-30'
+  vendor: nuget
+  product: HotChocolate.AspNetCore
+  cvss: 7.5
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-6cfr-vcqh-2hpv
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6cm7-w9jf-h4c7
+  date: '2026-10-30'
+  vendor: nuget
+  product: HotChocolate.Authorization
+  cvss: 7.5
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-6cm7-w9jf-h4c7
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8r7w-f22p-qfhh
+  date: '2026-10-30'
+  vendor: nuget
+  product: HotChocolate.Types
+  cvss: 9.1
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-8r7w-f22p-qfhh
   notes: null
   auto_discovered: true
 - cve: null
@@ -25159,6 +26431,71 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-fwgc-rh6f-782r
+  date: '2026-10-30'
+  vendor: nuget
+  product: HotChocolate.Types
+  cvss: 7.0
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-fwgc-rh6f-782r
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g485-r83w-3cxj
+  date: '2026-10-30'
+  vendor: nuget
+  product: HotChocolate.Validation
+  cvss: 9.1
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-g485-r83w-3cxj
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gr4r-3ch9-gjvj
+  date: '2026-10-30'
+  vendor: nuget
+  product: HotChocolate.AspNetCore.Pipeline
+  cvss: 5.9
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-gr4r-3ch9-gjvj
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j5vg-mqw8-p958
+  date: '2026-10-30'
+  vendor: nuget
+  product: HotChocolate.Validation
+  cvss: 9.1
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-j5vg-mqw8-p958
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p8j8-24jp-8gpc
+  date: '2026-10-30'
+  vendor: nuget
+  product: GreenDonut.Data
+  cvss: 5.9
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-p8j8-24jp-8gpc
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-p9j4-2j95-j4rv
   date: '2026-10-30'
   vendor: go-jose
@@ -25168,6 +26505,19 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/go-jose/go-jose/security/advisories/GHSA-p9j4-2j95-j4rv
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pxqr-744h-rvvx
+  date: '2026-10-30'
+  vendor: nuget
+  product: HotChocolate.Types
+  cvss: 9.1
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-pxqr-744h-rvvx
   notes: null
   auto_discovered: true
 - cve: null
@@ -25183,6 +26533,19 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-r984-42rq-c323
+  date: '2026-10-30'
+  vendor: nuget
+  product: HotChocolate.Types
+  cvss: 8.2
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-r984-42rq-c323
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-v6h2-qj3f-2h6v
   date: '2026-10-30'
   vendor: go-jose
@@ -25192,6 +26555,32 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/go-jose/go-jose/security/advisories/GHSA-v6h2-qj3f-2h6v
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vgwv-8ww5-pwv6
+  date: '2026-10-30'
+  vendor: nuget
+  product: HotChocolate.Authorization
+  cvss: 7.5
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-vgwv-8ww5-pwv6
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xj23-p564-9h29
+  date: '2026-10-30'
+  vendor: nuget
+  product: HotChocolate.Authorization
+  cvss: 8.2
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-xj23-p564-9h29
   notes: null
   auto_discovered: true
 - cve: CVE-2026-118782
@@ -28851,6 +30240,19 @@
   ghsa_link: null
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-TVG98XT0
   notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3jhr-mxmx-38cx
+  date: '2026-08-10'
+  vendor: getgrav
+  product: grav
+  cvss: null
+  credit: >-
+    Discovered by Anthropic | Originally reported by alham-rizvi. | @alham-rizvi (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-3jhr-mxmx-38cx
+  notes: Anthropic finding ANT-2026-MOMABGYX, seen in the repository advisory
   auto_discovered: true
 - cve: CVE-2026-11836
   ghsa: null
