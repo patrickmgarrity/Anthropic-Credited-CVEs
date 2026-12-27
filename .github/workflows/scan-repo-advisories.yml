@@ -1,0 +1,79 @@
+name: Scan OSS Scanner projects' repository advisories
+
+# Lists the published *repository* security advisories of every project
+# enrolled in github.com/anthropics/oss-scanner (plus repos already linked from
+# cves/ and keywords.yaml `advisory_repos`). Most OSS Scanner findings are
+# published only there, never in GitHub's global advisory database, so
+# scan_ghsas.py cannot see them. Opens one candidate PR per repo.
+# New enrolments are picked up automatically: the project list is re-read
+# from anthropics/oss-scanner on every run.
+
+on:
+  schedule:
+    - cron: "41 6 * * *"   # daily, 06:41 UTC
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only print what would be proposed (no PRs, no state)"
+        type: boolean
+        default: false
+      max_prs:
+        description: "Max candidate PRs to open this run (one per repo)"
+        required: false
+        default: "25"
+
+concurrency:
+  group: scan-repo-advisories
+  cancel-in-progress: false
+
+permissions:
+  contents: write       # push candidate branches, commit state
+  pull-requests: write  # open candidate PRs
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install pyyaml
+
+      - name: Configure git
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Scan repository advisories
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}       # gh pr create in this repo
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          SEARCH_TOKEN: ${{ secrets.ANT_SEARCH_TOKEN }}   # read ~600 other repos' advisories
+          REPO_ADV_MAX_PRS: ${{ inputs.max_prs || '25' }}
+        run: |
+          if [[ "${{ inputs.dry_run }}" == "true" ]]; then
+            python .github/scripts/scan_repo_advisories.py --dry-run
+          else
+            python .github/scripts/scan_repo_advisories.py
+          fi
+
+      - name: Commit state changes (if any)
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          if [[ -n "$(git status --porcelain state/)" ]]; then
+            git add state/
+            git commit -m "chore(state): update repo advisory scan state [skip ci]"
+            # Other scanners push state to main too; this file is only ours,
+            # so rebasing onto theirs never conflicts.
+            git pull --rebase origin main
+            git push
+          else
+            echo "No state changes to commit."
+          fi

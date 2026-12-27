@@ -51,3 +51,11 @@ keywords:
 github_usernames:
   - agaynor
   - carlini
+  # Anthropic's OSS Scanner reporting account (github.com/oss-scanner): files
+  # private vulnerability reports and is kept in the advisory's credits.
+  - oss-scanner
+
+# Extra repositories (owner/repo) whose *repository* advisories
+# scan_repo_advisories.py should list, on top of every project enrolled in
+# github.com/anthropics/oss-scanner and every repo already linked from cves/.
+advisory_repos: []
