@@ -11492,6 +11492,45 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-2ppf-g46w-9jj9
+  date: '2026-12-02'
+  vendor: dunglas
+  product: mercure
+  cvss: 6.5
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-MXV1SQ8O.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/dunglas/mercure/security/advisories/GHSA-2ppf-g46w-9jj9
+  notes: Anthropic finding ANT-2026-MXV1SQ8O, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2xqh-6298-gj5c
+  date: '2026-12-02'
+  vendor: dunglas
+  product: mercure
+  cvss: 5.9
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-EL26MYGM.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/dunglas/mercure/security/advisories/GHSA-2xqh-6298-gj5c
+  notes: Anthropic finding ANT-2026-EL26MYGM, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3x23-68w2-896q
+  date: '2026-12-02'
+  vendor: dunglas
+  product: mercure
+  cvss: 4.3
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-6NYJX8CY. Discovered by Anthropic's
+    OSS Scanner, as vulnerability ANT-2026-P5LMBMN0.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/dunglas/mercure/security/advisories/GHSA-3x23-68w2-896q
+  notes: >-
+    Anthropic finding ANT-2026-6NYJX8CY, ANT-2026-P5LMBMN0, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-46pq-h6jh-ffhq
   date: '2026-12-02'
   vendor: linux
@@ -11534,6 +11573,18 @@
   notes: Anthropic finding ANT-2026-PK9WI1MS, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-5j9m-v57p-f6vh
+  date: '2026-12-02'
+  vendor: dunglas
+  product: mercure
+  cvss: 6.5
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-JE5VGN27.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/dunglas/mercure/security/advisories/GHSA-5j9m-v57p-f6vh
+  notes: Anthropic finding ANT-2026-JE5VGN27, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-5rfp-8wvg-3w6q
   date: '2026-12-02'
   vendor: linux
@@ -11574,6 +11625,34 @@
   ghsa_link: >-
     https://github.com/SELinuxProject/selinux/security/advisories/GHSA-634v-6r3g-q866
   notes: Anthropic finding ANT-2026-B1FWTCW2, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-65rj-8f2v-m5g4
+  date: '2026-12-02'
+  vendor: dunglas
+  product: mercure
+  cvss: 7.5
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-4QJHJA57.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/dunglas/mercure/security/advisories/GHSA-65rj-8f2v-m5g4
+  notes: Anthropic finding ANT-2026-4QJHJA57, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-67jq-5q8f-jmgr
+  date: '2026-12-02'
+  vendor: dunglas
+  product: mercure
+  cvss: 7.5
+  credit: "Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-PB89SOMX. Discovered by Anthropic's\
+    \ OSS Scanner, as vulnerability ANT-2026-5Z3T97LV. Discovered by Anthropic's OSS Scanner, as vulnerability\
+    \ ANT-2026-E4DQPFNH. Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-GL70PM59. "
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/dunglas/mercure/security/advisories/GHSA-67jq-5q8f-jmgr
+  notes: >-
+    Anthropic finding ANT-2026-5Z3T97LV, ANT-2026-E1P4ZAPB, ANT-2026-E4DQPFNH, ANT-2026-GL70PM59, ANT-2026-PB89SOMX,
+    seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-6f25-hvjj-7gx9
@@ -11646,6 +11725,33 @@
     Anthropic finding ANT-2026-ICMR2D2C, ANT-2026-SXX9TOQQ, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-cqv7-w268-p9c3
+  date: '2026-12-02'
+  vendor: dunglas
+  product: mercure
+  cvss: 5.3
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-UNYYG2OG.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/dunglas/mercure/security/advisories/GHSA-cqv7-w268-p9c3
+  notes: Anthropic finding ANT-2026-UNYYG2OG, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-cw7q-6w8c-mjg4
+  date: '2026-12-02'
+  vendor: dunglas
+  product: mercure
+  cvss: 5.4
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-9SB3THSX. Discovered by Anthropic's
+    OSS Scanner, as vulnerability ANT-2026-7PFJ7DPT.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/dunglas/mercure/security/advisories/GHSA-cw7q-6w8c-mjg4
+  notes: >-
+    Anthropic finding ANT-2026-7PFJ7DPT, ANT-2026-9SB3THSX, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-fqvm-r5xf-5g32
   date: '2026-12-02'
   vendor: linux
@@ -11658,6 +11764,18 @@
   ghsa_link: >-
     https://github.com/SELinuxProject/selinux/security/advisories/GHSA-fqvm-r5xf-5g32
   notes: Anthropic finding ANT-2026-KUJ6DR10, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hghw-8gfj-4rp7
+  date: '2026-12-02'
+  vendor: dunglas
+  product: mercure
+  cvss: 7.5
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-Y42HA1FI.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/dunglas/mercure/security/advisories/GHSA-hghw-8gfj-4rp7
+  notes: Anthropic finding ANT-2026-Y42HA1FI, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-jp6w-f7r5-mrjc
@@ -11673,6 +11791,33 @@
   notes: Anthropic finding ANT-2026-QM195KJN, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-p2f7-8293-4xm5
+  date: '2026-12-02'
+  vendor: dunglas
+  product: mercure
+  cvss: 7.5
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-RV70BGEK. Discovered by Anthropic's
+    OSS Scanner, as vulnerability ANT-2026-3I55SWNZ.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/dunglas/mercure/security/advisories/GHSA-p2f7-8293-4xm5
+  notes: >-
+    Anthropic finding ANT-2026-3I55SWNZ, ANT-2026-RV70BGEK, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p333-8q9m-78p5
+  date: '2026-12-02'
+  vendor: dunglas
+  product: mercure
+  cvss: 3.1
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-WEVNRMB2.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/dunglas/mercure/security/advisories/GHSA-p333-8q9m-78p5
+  notes: Anthropic finding ANT-2026-WEVNRMB2, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-p7vf-vhh6-xqcc
   date: '2026-12-02'
   vendor: linux
@@ -11685,6 +11830,21 @@
   ghsa_link: >-
     https://github.com/SELinuxProject/selinux/security/advisories/GHSA-p7vf-vhh6-xqcc
   notes: Anthropic finding ANT-2026-1K5EOJ7J, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qcrf-69wp-qjjr
+  date: '2026-12-02'
+  vendor: dunglas
+  product: mercure
+  cvss: 7.5
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-I9HHNKNW. Discovered by Anthropic's
+    OSS Scanner, as vulnerability ANT-2026-D9U0HHVX.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/dunglas/mercure/security/advisories/GHSA-qcrf-69wp-qjjr
+  notes: >-
+    Anthropic finding ANT-2026-D9U0HHVX, ANT-2026-I9HHNKNW, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-r2v7-vcw3-q989
@@ -11713,6 +11873,18 @@
   ghsa_link: >-
     https://github.com/SELinuxProject/selinux/security/advisories/GHSA-r6x4-p3xh-v976
   notes: Anthropic finding ANT-2026-HU8VQC8B, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r82r-f2cw-mv9r
+  date: '2026-12-02'
+  vendor: dunglas
+  product: mercure
+  cvss: 5.4
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-EYYOWSW7.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/dunglas/mercure/security/advisories/GHSA-r82r-f2cw-mv9r
+  notes: Anthropic finding ANT-2026-EYYOWSW7, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-v55f-vjm7-gvrf
