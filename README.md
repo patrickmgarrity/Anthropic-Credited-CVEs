@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 780**
 
-**GHSAs w/o CVE: 1162**
+**GHSAs w/o CVE: 1169**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -649,6 +649,13 @@ This project is maintained on a best effort basis.
 | [CVE-2026-110801](https://www.cve.org/CVERecord?id=CVE-2026-110801) | 2026-12-08 | github.com | zitadel/zitadel | 9.1 |  |  | @Ibonok (reporter) \| @livio-a (remediation_reviewer) \| @IAM-marco (coordinator) \| @AdamKorcz (reporter) |
 | [CVE-2026-110796](https://www.cve.org/CVERecord?id=CVE-2026-110796) | 2026-12-08 | github.com | zitadel/zitadel | 9.3 |  |  | @Ibonok (reporter) \| @IAM-marco (coordinator) \| @lucasdodgson (reporter) \| @livio-a (remediation_reviewer) \| @dkonis (reporter) \| @FerasTr (reporter) \| @pelegw (reporter) \| @AdamKorcz (reporter) |
 | [GHSA-3j9g-mpfq-47pc](https://github.com/advisories/GHSA-3j9g-mpfq-47pc) | 2026-12-08 | @wbce-d9 | api | 6.5 |  |  |  |
+| [GHSA-5fh2-98ff-q6h4](https://github.com/ArcadeData/arcadedb/security/advisories/GHSA-5fh2-98ff-q6h4) | 2026-12-08 | maven | com.arcadedb:arcadedb-bolt |  |  |  | oss-scanner \| Reported by oss-scanner, ruispereira. \| @oss-scanner (reporter) |
+| [GHSA-5x6r-24vj-xcqf](https://github.com/ArcadeData/arcadedb/security/advisories/GHSA-5x6r-24vj-xcqf) | 2026-12-08 | maven | com.arcadedb:arcadedb-engine |  |  |  | oss-scanner \| Reported by oss-scanner, arpitjain099, MitexiW, ruispereira. \| @oss-scanner (reporter) \| @MitexiW (reporter) |
+| [GHSA-7qc3-49rr-gxcw](https://github.com/ArcadeData/arcadedb/security/advisories/GHSA-7qc3-49rr-gxcw) | 2026-12-08 | maven | com.arcadedb:arcadedb-engine |  |  |  | oss-scanner \| Reported by oss-scanner, shaunpatterson. \| @oss-scanner (reporter) |
+| [GHSA-fh86-4f7v-vh32](https://github.com/ArcadeData/arcadedb/security/advisories/GHSA-fh86-4f7v-vh32) | 2026-12-08 | maven | com.arcadedb:arcadedb-engine |  |  |  | oss-scanner \| Reported by oss-scanner. \| @oss-scanner (reporter) |
+| [GHSA-fhhm-2gph-285x](https://github.com/ArcadeData/arcadedb/security/advisories/GHSA-fhhm-2gph-285x) | 2026-12-08 | maven | com.arcadedb:arcadedb-engine |  |  |  | oss-scanner \| Reported by oss-scanner, shaunpatterson. \| @oss-scanner (reporter) |
+| [GHSA-jqjg-5x88-g57r](https://github.com/ArcadeData/arcadedb/security/advisories/GHSA-jqjg-5x88-g57r) | 2026-12-08 | maven | com.arcadedb:arcadedb-server |  |  |  | oss-scanner \| Reported by oss-scanner. \| @oss-scanner (reporter) |
+| [GHSA-rh68-xw7c-42pm](https://github.com/ArcadeData/arcadedb/security/advisories/GHSA-rh68-xw7c-42pm) | 2026-12-08 | maven | com.arcadedb:arcadedb-engine |  |  |  | oss-scanner \| Reported by oss-scanner, ruispereira. \| @oss-scanner (reporter) |
 | [CVE-2026-123984](https://www.cve.org/CVERecord?id=CVE-2026-123984) | 2026-12-07 | HP Inc. | HP Linux Imaging and Printing Software (HPLIP) | 6.8 |  |  | Calif.io in collaboration with Anthropic |
 | [CVE-2026-123979](https://www.cve.org/CVERecord?id=CVE-2026-123979) | 2026-12-07 | HP Inc. | HP Linux Imaging and Printing Software (HPLIP) | 8.7 |  |  | Calif.io in collaboration with Anthropic |
 | [CVE-2026-123978](https://www.cve.org/CVERecord?id=CVE-2026-123978) | 2026-12-07 | HP Inc. | HP Linux Imaging and Printing Software (HPLIP) | 6.9 |  |  | Calif.io in collaboration with Anthropic |
