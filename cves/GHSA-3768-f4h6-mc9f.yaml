@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-3768-f4h6-mc9f
+date: '2026-12-04'
+vendor: libffi
+product: libffi
+cvss: null
+credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-3768-f4h6-mc9f
+notes: Anthropic finding ANT-2026-JB36T3X0, seen in the repository advisory
+auto_discovered: true

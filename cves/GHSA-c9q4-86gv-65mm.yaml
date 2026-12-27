@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-c9q4-86gv-65mm
+date: '2026-12-04'
+vendor: libffi
+product: libffi
+cvss: null
+credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-c9q4-86gv-65mm
+notes: Anthropic finding ANT-2026-I55QRT8R, seen in the repository advisory
+auto_discovered: true

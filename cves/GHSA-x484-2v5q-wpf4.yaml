@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-x484-2v5q-wpf4
+date: '2026-12-04'
+vendor: libffi
+product: libffi
+cvss: null
+credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-x484-2v5q-wpf4
+notes: Anthropic finding ANT-2026-2IGP68TG, seen in the repository advisory
+auto_discovered: true

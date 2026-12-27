@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-2xrh-7r9c-rwmf
+date: '2026-11-25'
+vendor: libffi
+product: libffi
+cvss: null
+credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-2xrh-7r9c-rwmf
+notes: Anthropic finding ANT-2026-HDYD8KG6, seen in the repository advisory
+auto_discovered: true

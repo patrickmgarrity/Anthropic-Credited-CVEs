@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-h6m9-v87c-hv9x
+date: '2026-12-04'
+vendor: libffi
+product: libffi
+cvss: null
+credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-h6m9-v87c-hv9x
+notes: Anthropic finding ANT-2026-NAB2BPJU, seen in the repository advisory
+auto_discovered: true

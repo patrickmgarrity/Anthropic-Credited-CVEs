@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-73rr-g5cx-9vv5
+date: '2026-12-04'
+vendor: libffi
+product: libffi
+cvss: null
+credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-73rr-g5cx-9vv5
+notes: Anthropic finding ANT-2026-F0VZ57W1, seen in the repository advisory
+auto_discovered: true

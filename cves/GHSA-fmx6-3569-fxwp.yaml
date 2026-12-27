@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-fmx6-3569-fxwp
+date: '2026-12-04'
+vendor: libffi
+product: libffi
+cvss: null
+credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-fmx6-3569-fxwp
+notes: Anthropic finding ANT-2026-9655RWDF, seen in the repository advisory
+auto_discovered: true
