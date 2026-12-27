@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-jfh9-36q7-42cw
+date: '2026-11-29'
+vendor: '@fallow-cli'
+product: fallow-cov
+cvss: null
+credit: Reported by the Anthropic OSS Scanner team.
+status: published
+cve_link: null
+ghsa_link: https://github.com/fallow-rs/fallow/security/advisories/GHSA-jfh9-36q7-42cw
+notes: null
+auto_discovered: true
