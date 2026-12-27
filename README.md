@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 835**
 
-**GHSAs w/o CVE: 1846**
+**GHSAs w/o CVE: 1852**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -1347,6 +1347,12 @@ This project is maintained on a best effort basis.
 | [GHSA-r2fh-h8qq-x5pf](https://github.com/stacklok/toolhive/security/advisories/GHSA-r2fh-h8qq-x5pf) | 2026-11-30 | stacklok | toolhive | 6.8 |  |  | Found by Anthropic \| @oss-scanner (reporter) \| @rdimitrov (remediation_developer) \| @ChrisJBurns (remediation_reviewer) Anthropic finding ANT-2026-S5WGT1MO, seen in the repository advisory |
 | [GHSA-w35h-j57v-qf63](https://github.com/stacklok/toolhive/security/advisories/GHSA-w35h-j57v-qf63) | 2026-11-30 | stacklok | toolhive | 5.9 |  |  | Found by Anthropic \| @oss-scanner (reporter) \| @rdimitrov (remediation_developer) \| @ChrisJBurns (remediation_reviewer) Anthropic finding ANT-2026-TA0S4PSB, seen in the repository advisory |
 | [GHSA-w39f-pqpv-9599](https://github.com/tox-dev/python-discovery/security/advisories/GHSA-w39f-pqpv-9599) | 2026-11-30 | pip | python-discovery | 6.7 |  |  | @oss-scanner (reporter) Anthropic finding ANT-2026-NS23L1D8, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/287 |
+| [GHSA-8r6x-fr3p-gc4r](https://github.com/fallow-rs/fallow/security/advisories/GHSA-8r6x-fr3p-gc4r) | 2026-11-29 | npm | fallow |  |  |  | Reported by the Anthropic OSS Scanner team. |
+| [GHSA-jfh9-36q7-42cw](https://github.com/fallow-rs/fallow/security/advisories/GHSA-jfh9-36q7-42cw) | 2026-11-29 | @fallow-cli | fallow-cov |  |  |  | Reported by the Anthropic OSS Scanner team. |
+| [GHSA-jp3q-56pj-mpx7](https://github.com/fallow-rs/fallow/security/advisories/GHSA-jp3q-56pj-mpx7) | 2026-11-29 | npm | fallow |  |  |  | Reported by the Anthropic OSS Scanner team. |
+| [GHSA-q3wx-334g-2vx7](https://github.com/fallow-rs/fallow/security/advisories/GHSA-q3wx-334g-2vx7) | 2026-11-29 | npm | fallow |  |  |  | Reported by the Anthropic OSS Scanner team. |
+| [GHSA-xjwp-5543-h24c](https://github.com/fallow-rs/fallow/security/advisories/GHSA-xjwp-5543-h24c) | 2026-11-29 | npm | fallow |  |  |  | Reported by the Anthropic OSS Scanner team. |
+| [GHSA-xr9x-5v9j-hjm9](https://github.com/fallow-rs/fallow/security/advisories/GHSA-xr9x-5v9j-hjm9) | 2026-11-29 | npm | fallow |  |  |  | Reported by the Anthropic OSS Scanner team. |
 | [GHSA-55rq-957v-cqc2](https://github.com/filamentphp/filament/security/advisories/GHSA-55rq-957v-cqc2) | 2026-11-28 | filament | filament | 5.3 |  |  | Discovered by Anthropic \| @oss-scanner (reporter) \| @danharrin (coordinator) Anthropic finding ANT-2026-9Z2QKVW1, seen in the repository advisory |
 | [GHSA-f8rw-5vfc-g5x5](https://github.com/filamentphp/filament/security/advisories/GHSA-f8rw-5vfc-g5x5) | 2026-11-28 | filament | filament | 3.1 |  |  | Discovered by Anthropic \| @oss-scanner (reporter) \| @danharrin (coordinator) Anthropic finding ANT-2026-LVBS0I7Q, seen in the repository advisory |
 | [GHSA-fmr3-x9wj-2j25](https://github.com/filamentphp/filament/security/advisories/GHSA-fmr3-x9wj-2j25) | 2026-11-28 | filament | actions | 6.1 |  |  | Discovered by Anthropic \| @oss-scanner (reporter) \| @danharrin (coordinator) Anthropic finding ANT-2026-93L8KKAG, seen in the repository advisory |

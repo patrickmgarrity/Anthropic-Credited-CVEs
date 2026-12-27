@@ -16804,6 +16804,78 @@
     Anthropic finding ANT-2026-NS23L1D8, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/287
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-8r6x-fr3p-gc4r
+  date: '2026-11-29'
+  vendor: npm
+  product: fallow
+  cvss: null
+  credit: Reported by the Anthropic OSS Scanner team.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/fallow-rs/fallow/security/advisories/GHSA-8r6x-fr3p-gc4r
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jfh9-36q7-42cw
+  date: '2026-11-29'
+  vendor: '@fallow-cli'
+  product: fallow-cov
+  cvss: null
+  credit: Reported by the Anthropic OSS Scanner team.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/fallow-rs/fallow/security/advisories/GHSA-jfh9-36q7-42cw
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jp3q-56pj-mpx7
+  date: '2026-11-29'
+  vendor: npm
+  product: fallow
+  cvss: null
+  credit: Reported by the Anthropic OSS Scanner team.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/fallow-rs/fallow/security/advisories/GHSA-jp3q-56pj-mpx7
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-q3wx-334g-2vx7
+  date: '2026-11-29'
+  vendor: npm
+  product: fallow
+  cvss: null
+  credit: Reported by the Anthropic OSS Scanner team.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/fallow-rs/fallow/security/advisories/GHSA-q3wx-334g-2vx7
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xjwp-5543-h24c
+  date: '2026-11-29'
+  vendor: npm
+  product: fallow
+  cvss: null
+  credit: Reported by the Anthropic OSS Scanner team.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/fallow-rs/fallow/security/advisories/GHSA-xjwp-5543-h24c
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xr9x-5v9j-hjm9
+  date: '2026-11-29'
+  vendor: npm
+  product: fallow
+  cvss: null
+  credit: Reported by the Anthropic OSS Scanner team.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/fallow-rs/fallow/security/advisories/GHSA-xr9x-5v9j-hjm9
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-55rq-957v-cqc2
   date: '2026-11-28'
   vendor: filament
