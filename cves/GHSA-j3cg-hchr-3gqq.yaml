@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-j3cg-hchr-3gqq
+date: '2026-12-07'
+vendor: npm
+product: emdash
+cvss: 5.4
+credit: >-
+  Reported by techcomthanh. Independently discovered by [Anthropic's OSS Scanner](https://red.anthropic.com/oss-scanner/),
+  as vulnerability ANT-2026-JOCCES26.
+status: published
+cve_link: null
+ghsa_link: https://github.com/emdash-cms/emdash/security/advisories/GHSA-j3cg-hchr-3gqq
+notes: Anthropic finding ANT-2026-JOCCES26, seen in the repository advisory
+auto_discovered: true

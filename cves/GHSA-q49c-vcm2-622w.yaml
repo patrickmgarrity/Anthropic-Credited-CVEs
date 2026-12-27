@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-q49c-vcm2-622w
+date: '2026-12-07'
+vendor: npm
+product: emdash
+cvss: 6.8
+credit: >-
+  Reported by michaeljauk. Independently discovered by [Anthropic's OSS Scanner](https://red.anthropic.com/oss-scanner/),
+  as vulnerability ANT-2026-X3MTGV4V. | @michaeljauk (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/emdash-cms/emdash/security/advisories/GHSA-q49c-vcm2-622w
+notes: Anthropic finding ANT-2026-X3MTGV4V, seen in the repository advisory
+auto_discovered: true

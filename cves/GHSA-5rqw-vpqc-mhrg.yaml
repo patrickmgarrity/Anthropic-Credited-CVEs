@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-5rqw-vpqc-mhrg
+date: '2026-12-07'
+vendor: npm
+product: emdash
+cvss: 6.4
+credit: >-
+  Reported by kgittyup. Independently discovered by [Anthropic's OSS Scanner](https://red.anthropic.com/oss-scanner/),
+  as vulnerabilities ANT-2026-OJ82CVI4 and ANT-2026-P554M2XN. | @kgittyup (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/emdash-cms/emdash/security/advisories/GHSA-5rqw-vpqc-mhrg
+notes: >-
+  Anthropic finding ANT-2026-OJ82CVI4, ANT-2026-P554M2XN, seen in the repository advisory
+auto_discovered: true
