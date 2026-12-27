@@ -10,16 +10,10 @@
 keywords:
   # Organizations
   - Anthropic
-  - Calif.io
-  - Doyensec
-  - Ada Logics
-  - Trail of Bits
-  - Ophion Security
   - Glasswing
 
   # Email domains (catches credits formatted as "<user@anthropic.com>")
   - anthropic.com
-  - doyensec.com
 
   # Anthropic finding/reference IDs, e.g. "ANT-2026-22436" (Security Team) or
   # "ANT-2026-RKC48J5B" (OSS Scanner). Advisories often cite these.
