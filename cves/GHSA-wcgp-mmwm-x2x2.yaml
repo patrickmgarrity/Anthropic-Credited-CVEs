@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-wcgp-mmwm-x2x2
+date: '2026-11-11'
+vendor: maven
+product: io.micronaut:micronaut-http-server-netty
+cvss: 4.8
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/micronaut-projects/micronaut-core/security/advisories/GHSA-wcgp-mmwm-x2x2
+notes: >-
+  Anthropic finding ANT-2026-19DYR270, ANT-2026-B30UOVDU, ANT-2026-F8T5LR27, ANT-2026-MPLGPXWD, seen in
+  the repository advisory
+auto_discovered: true

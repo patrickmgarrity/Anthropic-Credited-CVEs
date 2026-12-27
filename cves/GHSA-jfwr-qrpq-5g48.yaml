@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-jfwr-qrpq-5g48
+date: '2026-11-11'
+vendor: maven
+product: io.micronaut:micronaut-http-server-netty
+cvss: 5.3
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/micronaut-projects/micronaut-core/security/advisories/GHSA-jfwr-qrpq-5g48
+notes: >-
+  Anthropic finding ANT-2026-ALSTCWHB, ANT-2026-H7RCOT70, ANT-2026-MU7M0URL, ANT-2026-R9GGLE4J, seen in
+  the repository advisory
+auto_discovered: true

@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-c79q-p83r-9vpm
+date: '2026-11-11'
+vendor: maven
+product: io.micronaut:micronaut-http-server
+cvss: 4.2
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/micronaut-projects/micronaut-core/security/advisories/GHSA-c79q-p83r-9vpm
+notes: Anthropic finding ANT-2026-YSWJ6FJN, seen in the repository advisory
+auto_discovered: true

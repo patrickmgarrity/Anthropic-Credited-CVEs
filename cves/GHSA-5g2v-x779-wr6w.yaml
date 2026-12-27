@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-5g2v-x779-wr6w
+date: '2026-11-11'
+vendor: maven
+product: io.micronaut:micronaut-http-server
+cvss: 5.9
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/micronaut-projects/micronaut-core/security/advisories/GHSA-5g2v-x779-wr6w
+notes: >-
+  Anthropic finding ANT-2026-8T2OOKIO, ANT-2026-AG4NOG97, ANT-2026-DPNN0FMX, ANT-2026-N2VYX5CK, seen in
+  the repository advisory
+auto_discovered: true

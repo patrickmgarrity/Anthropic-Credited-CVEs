@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-hgj7-52cp-647p
+date: '2026-11-11'
+vendor: maven
+product: io.micronaut:micronaut-http-server-netty
+cvss: 7.5
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/micronaut-projects/micronaut-core/security/advisories/GHSA-hgj7-52cp-647p
+notes: >-
+  Anthropic finding ANT-2026-046468UT, ANT-2026-2JZ6QDCN, ANT-2026-3QYEN7SD, seen in the repository advisory
+auto_discovered: true

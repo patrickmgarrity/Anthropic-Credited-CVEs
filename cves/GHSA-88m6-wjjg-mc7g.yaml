@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-88m6-wjjg-mc7g
+date: '2026-11-11'
+vendor: maven
+product: io.micronaut:micronaut-http-server-netty
+cvss: 7.5
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/micronaut-projects/micronaut-core/security/advisories/GHSA-88m6-wjjg-mc7g
+notes: >-
+  Anthropic finding ANT-2026-1T66YLO7, ANT-2026-7DH0MW2P, ANT-2026-C0H9DFH8, ANT-2026-HMEM9M78, ANT-2026-IIH9WM0Q,
+  ANT-2026-WD263BXQ, seen in the repository advisory
+auto_discovered: true

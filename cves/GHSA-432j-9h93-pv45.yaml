@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-432j-9h93-pv45
+date: '2026-11-11'
+vendor: maven
+product: io.micronaut:micronaut-http-server-netty
+cvss: 4.2
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/micronaut-projects/micronaut-core/security/advisories/GHSA-432j-9h93-pv45
+notes: >-
+  Anthropic finding ANT-2026-FBEUMCW1, ANT-2026-SIBK3FLG, ANT-2026-SMSHCRRQ, seen in the repository advisory
+auto_discovered: true
