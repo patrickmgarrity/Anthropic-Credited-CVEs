@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-jc6j-46g2-xwqc
+date: '2026-11-08'
+vendor: web-token
+product: jwt-library
+cvss: null
+credit: >-
+  Reported by Anthropic's OSS Scanner (ANT-2026-H0WISIVW). | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/web-token/jwt-framework/security/advisories/GHSA-jc6j-46g2-xwqc
+notes: Anthropic finding ANT-2026-H0WISIVW, seen in the repository advisory
+auto_discovered: true
