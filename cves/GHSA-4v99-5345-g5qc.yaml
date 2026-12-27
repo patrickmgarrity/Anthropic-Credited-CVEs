@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-4v99-5345-g5qc
+date: '2026-12-16'
+vendor: gofiber
+product: fiber
+cvss: 5.3
+credit: Reported by Anthropic
+status: published
+cve_link: null
+ghsa_link: https://github.com/gofiber/fiber/security/advisories/GHSA-4v99-5345-g5qc
+notes: >-
+  Anthropic finding ANT-2026-FCT89AJA, ANT-2026-MNYZU9XH, seen in the repository advisory
+auto_discovered: true
