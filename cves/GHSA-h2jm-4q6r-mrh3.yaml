@@ -1,0 +1,16 @@
+cve: null
+ghsa: GHSA-h2jm-4q6r-mrh3
+date: '2026-11-22'
+vendor: radareorg
+product: radare2
+cvss: 5.5
+credit: >-
+  Anthropic OSS Scanner | The fix commit message references an automated scan identifier, `OSS-SCAN -
+  ANT-2026-S82R830Q`. No GitHub login for the reporter or finder could be verified from the commit, its
+  message, or any linked issue or pull request, so the `credits` field attributes only the remediation
+  to the committer (`ra
+status: published
+cve_link: null
+ghsa_link: https://github.com/radareorg/radare2/security/advisories/GHSA-h2jm-4q6r-mrh3
+notes: Anthropic finding ANT-2026-S82R830Q, seen in the repository advisory
+auto_discovered: true

@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-8h85-6843-vxq8
+date: '2026-11-17'
+vendor: radareorg
+product: radare2
+cvss: 3.3
+credit: >-
+  Anthropic OSS Scanner | - Found by an automated scan referenced in the fix commit as OSS-SCAN - ANT-2026-83PKRPSG.
+  No GitHub login for the finder could be verified, so the credits field is empty. - Fix and regression
+  test by pancake (GitHub `radare`), credited here as fix author only, not as finder.
+status: published
+cve_link: null
+ghsa_link: https://github.com/radareorg/radare2/security/advisories/GHSA-8h85-6843-vxq8
+notes: Anthropic finding ANT-2026-83PKRPSG, seen in the repository advisory
+auto_discovered: true

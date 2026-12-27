@@ -1,0 +1,16 @@
+cve: null
+ghsa: GHSA-45x8-www4-jg65
+date: '2026-11-22'
+vendor: radareorg
+product: radare2
+cvss: 3.3
+credit: >-
+  Anthropic OSS Scanner | - Found by an automated scan, recorded in the fix commit message as `OSS-SCAN
+  - ANT-2026-NNSGKGSE` (https://github.com/radareorg/radare2/commit/3f9faf26715bedbb46e5e38d58e6b40098030020).
+  - The fix was written by pancake. - I could not link the finder to a GitHub login, so the credits field
+  is empty.
+status: published
+cve_link: null
+ghsa_link: https://github.com/radareorg/radare2/security/advisories/GHSA-45x8-www4-jg65
+notes: Anthropic finding ANT-2026-NNSGKGSE, seen in the repository advisory
+auto_discovered: true

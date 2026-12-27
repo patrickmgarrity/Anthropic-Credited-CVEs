@@ -1,0 +1,16 @@
+cve: null
+ghsa: GHSA-5v7h-p6vh-22q9
+date: '2026-11-22'
+vendor: radareorg
+product: radare2
+cvss: 3.3
+credit: >-
+  Anthropic OSS Scanner | - Found by an automated scan: **OSS-SCAN - ANT-2026-F2MX7LU4**, as cited in
+  the fix commit message. The scan rated it low, CWE-125, against commit `3f7b70a89ef13e367b63791c21782ad57edbca4b`.
+  No GitHub account for an individual finder could be identified, so no finder or reporter is listed in
+  the cre
+status: published
+cve_link: null
+ghsa_link: https://github.com/radareorg/radare2/security/advisories/GHSA-5v7h-p6vh-22q9
+notes: Anthropic finding ANT-2026-F2MX7LU4, seen in the repository advisory
+auto_discovered: true
