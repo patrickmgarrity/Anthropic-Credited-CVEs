@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-m52w-cccm-qw7c
+date: '2026-12-04'
+vendor: rust
+product: wasmtime
+cvss: null
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-m52w-cccm-qw7c
+notes: null
+auto_discovered: true
