@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 862**
+**CVEs: 864**
 
 **GHSAs w/o CVE: 2024**
 
@@ -2050,6 +2050,8 @@ This project is maintained on a best effort basis.
 | [CVE-2026-120150](https://www.cve.org/CVERecord?id=CVE-2026-120150) | 2026-11-12 | n/a | PostgreSQL | 8.8 |  |  | The PostgreSQL project thanks Claude and Ada Logics for reporting this problem. |
 | [CVE-2026-120033](https://www.cve.org/CVERecord?id=CVE-2026-120033) | 2026-11-12 | frrouting | frrouting | 6.0 |  |  | Srinivasan Koona Lokabiraman <srinivasan@nexthop.ai> (not reported as security issue) \| Anthropic OSS-scanner (re-report, ANT-2026-GSLEN9XB) |
 | [CVE-2026-119101](https://www.cve.org/CVERecord?id=CVE-2026-119101) | 2026-11-12 | opencontainers | runc | 7.9 |  |  | Giuseppe Scrivano (@giuseppe) submitted crun to [Anthropic's OSS Scanner](https://github.com/anthropics/oss-scanner), which found the issue. The root cause is in CRIU, while runc and crun now refuse such mount keys, so they are protected even with an unpatched CRIU. \| @kolyshkin (coordinator) |
+| [CVE-2026-118771](https://www.cve.org/CVERecord?id=CVE-2026-118771) | 2026-11-12 | randombit | botan |  |  |  | OSS-Scanner \| Independently reported by \| @smaeljaish771 (reporter) \| @KeenSecurityLab (sponsor) Anthropic finding ANT-2026-5QKEFF4F, seen in the repository advisory |
+| [CVE-2026-118770](https://www.cve.org/CVERecord?id=CVE-2026-118770) | 2026-11-12 | randombit | botan |  |  |  | Found by Anthropic's OSS-Scanner service (id ANT-2026-4PMK7FYH) Anthropic finding ANT-2026-4PMK7FYH, seen in the repository advisory |
 | [CVE-2026-116326](https://www.cve.org/CVERecord?id=CVE-2026-116326) | 2026-11-12 | n/a | PostgreSQL | 8.8 |  |  | The PostgreSQL project thanks Dwij Mehta, Ngoc Trần, and Anthropic OSS program for reporting this problem. |
 | [CVE-2026-116325](https://www.cve.org/CVERecord?id=CVE-2026-116325) | 2026-11-12 | n/a | PostgreSQL | 8.0 |  |  | The PostgreSQL project thanks Anthropic OSS program for reporting this problem. |
 | [CVE-2026-116323](https://www.cve.org/CVERecord?id=CVE-2026-116323) | 2026-11-12 | n/a | PostgreSQL | 8.8 |  |  | The PostgreSQL project thanks Anthropic OSS program for reporting this problem. |

@@ -26475,6 +26475,31 @@
   ghsa_link: https://github.com/opencontainers/runc/security/advisories/GHSA-g2c3-j8g3-7gpw
   notes: null
   auto_discovered: true
+- cve: CVE-2026-118771
+  ghsa: GHSA-cjj7-c2c6-7cpr
+  date: '2026-11-12'
+  vendor: randombit
+  product: botan
+  cvss: null
+  credit: >-
+    OSS-Scanner | Independently reported by | @smaeljaish771 (reporter) | @KeenSecurityLab (sponsor)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-118771
+  ghsa_link: https://github.com/randombit/botan/security/advisories/GHSA-cjj7-c2c6-7cpr
+  notes: Anthropic finding ANT-2026-5QKEFF4F, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-118770
+  ghsa: GHSA-pqfx-qmjr-j659
+  date: '2026-11-12'
+  vendor: randombit
+  product: botan
+  cvss: null
+  credit: Found by Anthropic's OSS-Scanner service (id ANT-2026-4PMK7FYH)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-118770
+  ghsa_link: https://github.com/randombit/botan/security/advisories/GHSA-pqfx-qmjr-j659
+  notes: Anthropic finding ANT-2026-4PMK7FYH, seen in the repository advisory
+  auto_discovered: true
 - cve: CVE-2026-116326
   ghsa: null
   date: '2026-11-12'
