@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-jvv2-3q4c-rjxr
+date: '2026-12-18'
+vendor: plgd-dev
+product: go-coap
+cvss: null
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-jvv2-3q4c-rjxr
+notes: Anthropic finding ANT-2026-OC9DBRWF, seen in the repository advisory
+auto_discovered: true

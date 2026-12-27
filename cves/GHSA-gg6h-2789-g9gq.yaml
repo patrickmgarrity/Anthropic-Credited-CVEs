@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-gg6h-2789-g9gq
+date: '2026-12-18'
+vendor: plgd-dev
+product: go-coap
+cvss: null
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-gg6h-2789-g9gq
+notes: Anthropic finding ANT-2026-COA1RN9R, seen in the repository advisory
+auto_discovered: true
