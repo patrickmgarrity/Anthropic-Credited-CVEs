@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 780**
 
-**GHSAs w/o CVE: 1147**
+**GHSAs w/o CVE: 1150**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -1404,15 +1404,18 @@ This project is maintained on a best effort basis.
 | [CVE-2026-59267](https://www.cve.org/CVERecord?id=CVE-2026-59267) | 2026-11-04 | Apache Software Foundation | Apache OpenOffice | 5.8 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-8FZYKRTH) |  | Trail of Bits, in collaboration with Anthropic |
 | [GHSA-77g6-g2mq-wxw4](https://github.com/open-telemetry/opentelemetry-dotnet-contrib/security/advisories/GHSA-77g6-g2mq-wxw4) | 2026-11-04 | nuget | OpenTelemetry.Exporter.InfluxDB |  |  |  | Reported by Anthropic \| @oss-scanner (reporter) \| @martincostello (remediation_reviewer) \| @Kielek (remediation_developer) Anthropic finding ANT-2026-CEMWJRGP, seen in the repository advisory |
 | [GHSA-q989-84g5-qg72](https://github.com/nestjs/config/security/advisories/GHSA-q989-84g5-qg72) | 2026-11-04 | @nestjs | config |  |  |  | Reported through Anthropic's OSS Scanner. |
+| [GHSA-2f9c-7xj7-gh55](https://github.com/better-auth/better-auth/security/advisories/GHSA-2f9c-7xj7-gh55) | 2026-11-03 | npm | better-auth | 4.8 |  |  | The accented address problem was discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-Y7X5RTID. \| @ebadfd (reporter) Anthropic finding ANT-2026-Y7X5RTID, seen in the repository advisory |
 | [GHSA-2jmw-r89g-9cgw](https://github.com/tox-dev/python-discovery/security/advisories/GHSA-2jmw-r89g-9cgw) | 2026-11-03 | pip | python-discovery | 6.7 |  |  | Anthropic finding ANT-2026-T96K7JXU, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/206 |
 | [GHSA-4g3x-jm5r-x4qp](https://github.com/tox-dev/python-discovery/security/advisories/GHSA-4g3x-jm5r-x4qp) | 2026-11-03 | pip | python-discovery | 6.7 |  |  | Anthropic finding ANT-2026-YKKUJR8L, seen on GitHub: https://github.com/tox-dev/python-discovery/issues/202 |
 | [GHSA-6f2v-wgxq-cjgm](https://github.com/tox-dev/python-discovery/security/advisories/GHSA-6f2v-wgxq-cjgm) | 2026-11-03 | pip | python-discovery | 6.7 |  |  | Anthropic finding ANT-2026-CM0QSLVR, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/210 |
 | [GHSA-828q-59cf-rgp5](https://github.com/tox-dev/python-discovery/security/advisories/GHSA-828q-59cf-rgp5) | 2026-11-03 | pip | python-discovery | 7.0 |  |  | Anthropic finding ANT-2026-XQVCZ8E5, seen on GitHub: https://github.com/tox-dev/python-discovery/issues/200 |
 | [GHSA-82vc-9vh8-c844](https://github.com/tox-dev/python-discovery/security/advisories/GHSA-82vc-9vh8-c844) | 2026-11-03 | pip | python-discovery | 6.7 |  |  | Anthropic finding ANT-2026-LHUOM9M1, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/213 |
 | [GHSA-8qjg-m544-m2r9](https://github.com/tox-dev/python-discovery/security/advisories/GHSA-8qjg-m544-m2r9) | 2026-11-03 | pip | python-discovery | 6.7 |  |  | Anthropic finding ANT-2026-TKSZQ34K, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/205 |
+| [GHSA-9p5w-h4pr-fcrc](https://github.com/better-auth/better-auth/security/advisories/GHSA-9p5w-h4pr-fcrc) | 2026-11-03 | @better-auth | electron | 8.1 |  |  | The server secret problem was discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-R8Z0P3MG. A related path through anonymous sign-in was discovered by the same scanner, as vulnerability ANT-2026-DDHILQ2X. \| @octane-security-team (reporter) \| @shbhmantil (finder) Anthropic finding ANT-2026-DDHILQ2X, ANT-2026-R8Z0P3MG, seen in the repository advisory |
 | [GHSA-c9vx-gr9v-mw7f](https://github.com/tox-dev/python-discovery/security/advisories/GHSA-c9vx-gr9v-mw7f) | 2026-11-03 | pip | python-discovery | 2.5 |  |  | Anthropic finding ANT-2026-HK25S1M7, seen on GitHub: https://github.com/tox-dev/python-discovery/issues/194 |
 | [GHSA-fhwm-j4g4-mgcj](https://github.com/tox-dev/python-discovery/security/advisories/GHSA-fhwm-j4g4-mgcj) | 2026-11-03 | pip | python-discovery | 4.4 |  |  | Anthropic finding ANT-2026-0JRI1J0P, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/211 |
 | [GHSA-fp4v-735f-2cpw](https://github.com/tox-dev/python-discovery/security/advisories/GHSA-fp4v-735f-2cpw) | 2026-11-03 | pip | python-discovery | 4.4 |  |  | Anthropic finding ANT-2026-VGW4GWQT, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/214 |
+| [GHSA-g95c-wqvr-8c3j](https://github.com/better-auth/better-auth/security/advisories/GHSA-g95c-wqvr-8c3j) | 2026-11-03 | npm | better-auth | 6.8 |  |  | Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-938BEJ5J. Anthropic finding ANT-2026-938BEJ5J, seen in the repository advisory |
 | [GHSA-gcrp-r23f-7vc6](https://github.com/tox-dev/python-discovery/security/advisories/GHSA-gcrp-r23f-7vc6) | 2026-11-03 | pip | python-discovery | 6.7 |  |  | Anthropic finding ANT-2026-KHIWVYIK, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/208 |
 | [GHSA-gh83-4x8h-mw58](https://github.com/tox-dev/python-discovery/security/advisories/GHSA-gh83-4x8h-mw58) | 2026-11-03 | pip | python-discovery | 6.7 |  |  | Anthropic finding ANT-2026-NWCJ24KD, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/212 |
 | [GHSA-jc2v-76fw-vpp4](https://github.com/tox-dev/python-discovery/security/advisories/GHSA-jc2v-76fw-vpp4) | 2026-11-03 | pip | python-discovery | 6.7 |  |  | Anthropic finding ANT-2026-24EEPSBF, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/207 |

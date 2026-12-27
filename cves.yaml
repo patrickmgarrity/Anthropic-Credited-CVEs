@@ -17758,6 +17758,21 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-2f9c-7xj7-gh55
+  date: '2026-11-03'
+  vendor: npm
+  product: better-auth
+  cvss: 4.8
+  credit: >-
+    The accented address problem was discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-Y7X5RTID.
+    | @ebadfd (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/better-auth/better-auth/security/advisories/GHSA-2f9c-7xj7-gh55
+  notes: Anthropic finding ANT-2026-Y7X5RTID, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-2jmw-r89g-9cgw
   date: '2026-11-03'
   vendor: pip
@@ -17848,6 +17863,23 @@
     Anthropic finding ANT-2026-TKSZQ34K, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/205
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-9p5w-h4pr-fcrc
+  date: '2026-11-03'
+  vendor: '@better-auth'
+  product: electron
+  cvss: 8.1
+  credit: >-
+    The server secret problem was discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-R8Z0P3MG.
+    A related path through anonymous sign-in was discovered by the same scanner, as vulnerability ANT-2026-DDHILQ2X.
+    | @octane-security-team (reporter) | @shbhmantil (finder)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/better-auth/better-auth/security/advisories/GHSA-9p5w-h4pr-fcrc
+  notes: >-
+    Anthropic finding ANT-2026-DDHILQ2X, ANT-2026-R8Z0P3MG, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-c9vx-gr9v-mw7f
   date: '2026-11-03'
   vendor: pip
@@ -17891,6 +17923,19 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-VGW4GWQT, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/214
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g95c-wqvr-8c3j
+  date: '2026-11-03'
+  vendor: npm
+  product: better-auth
+  cvss: 6.8
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-938BEJ5J.
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/better-auth/better-auth/security/advisories/GHSA-g95c-wqvr-8c3j
+  notes: Anthropic finding ANT-2026-938BEJ5J, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-gcrp-r23f-7vc6
