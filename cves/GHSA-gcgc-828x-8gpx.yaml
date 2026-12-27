@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-gcgc-828x-8gpx
+date: '2026-10-17'
+vendor: jhaals
+product: yopass
+cvss: null
+credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-WKMLNL5Z.
+status: published
+cve_link: null
+ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-gcgc-828x-8gpx
+notes: Anthropic finding ANT-2026-WKMLNL5Z, seen in the repository advisory
+auto_discovered: true

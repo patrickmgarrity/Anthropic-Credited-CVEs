@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-65wg-22g4-gw53
+date: '2026-10-17'
+vendor: jhaals
+product: yopass
+cvss: null
+credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-B3QUPQBQ.
+status: published
+cve_link: null
+ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-65wg-22g4-gw53
+notes: Anthropic finding ANT-2026-B3QUPQBQ, seen in the repository advisory
+auto_discovered: true

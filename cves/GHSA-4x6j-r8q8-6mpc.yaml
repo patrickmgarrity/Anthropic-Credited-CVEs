@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-4x6j-r8q8-6mpc
+date: '2026-10-17'
+vendor: jhaals
+product: yopass
+cvss: null
+credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-CXQNQUUN.
+status: published
+cve_link: null
+ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-4x6j-r8q8-6mpc
+notes: Anthropic finding ANT-2026-CXQNQUUN, seen in the repository advisory
+auto_discovered: true
