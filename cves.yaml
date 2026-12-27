@@ -9591,6 +9591,18 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-q5wq-qfpc-x3pf
+  date: '2026-12-16'
+  vendor: '@nestjs'
+  product: microservices
+  cvss: 6.5
+  credit: Reported by Anthropic's OSS Scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/nestjs/nest/security/advisories/GHSA-q5wq-qfpc-x3pf
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-qr9h-hc73-gp79
   date: '2026-12-16'
   vendor: gofiber
@@ -26532,6 +26544,18 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-c8fr-c7pf-58pf
+  date: '2026-11-12'
+  vendor: '@nestjs'
+  product: platform-express
+  cvss: null
+  credit: Reported by Anthropic's OSS Scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/nestjs/nest/security/advisories/GHSA-c8fr-c7pf-58pf
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-fjrp-86cr-cr73
   date: '2026-11-12'
   vendor: nuget
@@ -26571,6 +26595,18 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-h94v-c5rc-3pxm
+  date: '2026-11-12'
+  vendor: '@nestjs'
+  product: platform-fastify
+  cvss: null
+  credit: Reported by Anthropic's OSS Scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/nestjs/nest/security/advisories/GHSA-h94v-c5rc-3pxm
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-hw2p-xj6w-vwmv
   date: '2026-11-12'
   vendor: nuget
@@ -26597,6 +26633,18 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-jgpx-8x6j-fcpf
+  date: '2026-11-12'
+  vendor: '@nestjs'
+  product: common
+  cvss: null
+  credit: Reported by Anthropic's OSS Scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/nestjs/nest/security/advisories/GHSA-jgpx-8x6j-fcpf
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-jrhg-qc42-wqvw
   date: '2026-11-12'
   vendor: nuget
@@ -26607,6 +26655,18 @@
   cve_link: null
   ghsa_link: >-
     https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-jrhg-qc42-wqvw
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-m25w-q28w-j8fp
+  date: '2026-11-12'
+  vendor: '@nestjs'
+  product: platform-ws
+  cvss: null
+  credit: Reported by Anthropic's OSS Scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/nestjs/nest/security/advisories/GHSA-m25w-q28w-j8fp
   notes: null
   auto_discovered: true
 - cve: null
@@ -26648,6 +26708,30 @@
   cve_link: null
   ghsa_link: >-
     https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-mvc4-cr9x-273f
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pqx8-96w4-q4w8
+  date: '2026-11-12'
+  vendor: '@nestjs'
+  product: websockets
+  cvss: null
+  credit: Reported by Anthropic's OSS Scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/nestjs/nest/security/advisories/GHSA-pqx8-96w4-q4w8
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-q223-fc7f-xg75
+  date: '2026-11-12'
+  vendor: '@nestjs'
+  product: core
+  cvss: null
+  credit: Reported by Anthropic's OSS Scanner.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/nestjs/nest/security/advisories/GHSA-q223-fc7f-xg75
   notes: null
   auto_discovered: true
 - cve: null

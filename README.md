@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 856**
 
-**GHSAs w/o CVE: 1993**
+**GHSAs w/o CVE: 2000**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -798,6 +798,7 @@ This project is maintained on a best effort basis.
 | [GHSA-pj7f-4762-fp3w](https://github.com/gofiber/fiber/security/advisories/GHSA-pj7f-4762-fp3w) | 2026-12-16 | gofiber | fiber | 3.1 |  |  | Reported by Anthropic Anthropic finding ANT-2026-JYAWFX4J, ANT-2026-LV3TFVN0, ANT-2026-LWT18ILZ, seen in the repository advisory |
 | [GHSA-pjf3-2jf3-4gc2](https://github.com/gofiber/fiber/security/advisories/GHSA-pjf3-2jf3-4gc2) | 2026-12-16 | gofiber | fiber | 5.3 |  |  | Reported by Anthropic Anthropic finding ANT-2026-8HBUI3BJ, ANT-2026-NG9CKH4H, ANT-2026-NX34BG5P, seen in the repository advisory |
 | [GHSA-q2jg-g3f5-w2fg](https://github.com/corazawaf/coraza/security/advisories/GHSA-q2jg-g3f5-w2fg) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
+| [GHSA-q5wq-qfpc-x3pf](https://github.com/nestjs/nest/security/advisories/GHSA-q5wq-qfpc-x3pf) | 2026-12-16 | @nestjs | microservices | 6.5 |  |  | Reported by Anthropic's OSS Scanner. |
 | [GHSA-qr9h-hc73-gp79](https://github.com/gofiber/fiber/security/advisories/GHSA-qr9h-hc73-gp79) | 2026-12-16 | gofiber | fiber | 7.4 |  |  | Reported by Anthropic Anthropic finding ANT-2026-A32XMEOW, ANT-2026-G83HPRYH, ANT-2026-LIVVKWY9, ANT-2026-NMM2R9BC, ANT-2026-Z81FOT9D, seen in the repository advisory |
 | [GHSA-r64r-wccr-rx49](https://github.com/corazawaf/coraza/security/advisories/GHSA-r64r-wccr-rx49) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-r67q-cf5h-r4j9](https://github.com/corazawaf/coraza/security/advisories/GHSA-r67q-cf5h-r4j9) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
@@ -2054,15 +2055,21 @@ This project is maintained on a best effort basis.
 | [GHSA-7w29-ggx6-29wc](https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-7w29-ggx6-29wc) | 2026-11-12 | nuget | HotChocolate.Authorization | 6.5 |  |  | @oss-scanner (reporter) |
 | [GHSA-83jr-94v4-5rf3](https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-83jr-94v4-5rf3) | 2026-11-12 | nuget | HotChocolate.ApolloFederation | 8.2 |  |  | @oss-scanner (reporter) |
 | [GHSA-9h3j-gxjr-39jp](https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-9h3j-gxjr-39jp) | 2026-11-12 | nuget | HotChocolate.Fusion.AspNetCore | 6.5 |  |  | @oss-scanner (reporter) |
+| [GHSA-c8fr-c7pf-58pf](https://github.com/nestjs/nest/security/advisories/GHSA-c8fr-c7pf-58pf) | 2026-11-12 | @nestjs | platform-express |  |  |  | Reported by Anthropic's OSS Scanner. |
 | [GHSA-fjrp-86cr-cr73](https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-fjrp-86cr-cr73) | 2026-11-12 | nuget | HotChocolate.Validation | 7.5 |  |  | @oss-scanner (reporter) |
 | [GHSA-fjvc-5wgj-wr84](https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-fjvc-5wgj-wr84) | 2026-11-12 | nuget | HotChocolate.Fusion.Composition | 5.9 |  |  | @oss-scanner (reporter) |
 | [GHSA-g49p-4qhx-q29m](https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-g49p-4qhx-q29m) | 2026-11-12 | nuget | HotChocolate.ApolloFederation | 7.5 |  |  | @oss-scanner (reporter) |
+| [GHSA-h94v-c5rc-3pxm](https://github.com/nestjs/nest/security/advisories/GHSA-h94v-c5rc-3pxm) | 2026-11-12 | @nestjs | platform-fastify |  |  |  | Reported by Anthropic's OSS Scanner. |
 | [GHSA-hw2p-xj6w-vwmv](https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-hw2p-xj6w-vwmv) | 2026-11-12 | nuget | HotChocolate.Validation | 7.5 |  |  | @oss-scanner (reporter) |
 | [GHSA-jfr5-6969-5q72](https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-jfr5-6969-5q72) | 2026-11-12 | nuget | HotChocolate.AspNetCore | 7.5 |  |  | @oss-scanner (reporter) |
+| [GHSA-jgpx-8x6j-fcpf](https://github.com/nestjs/nest/security/advisories/GHSA-jgpx-8x6j-fcpf) | 2026-11-12 | @nestjs | common |  |  |  | Reported by Anthropic's OSS Scanner. |
 | [GHSA-jrhg-qc42-wqvw](https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-jrhg-qc42-wqvw) | 2026-11-12 | nuget | HotChocolate.Types | 7.5 |  |  | @oss-scanner (reporter) |
+| [GHSA-m25w-q28w-j8fp](https://github.com/nestjs/nest/security/advisories/GHSA-m25w-q28w-j8fp) | 2026-11-12 | @nestjs | platform-ws |  |  |  | Reported by Anthropic's OSS Scanner. |
 | [GHSA-mmhh-p37m-v88f](https://github.com/python-social-auth/social-app-django/security/advisories/GHSA-mmhh-p37m-v88f) | 2026-11-12 | pip | social-auth-app-django |  |  |  | @oss-scanner (reporter) Anthropic finding ANT-2026-FL8Q9RKM, seen on GitHub: https://github.com/python-social-auth/social-docs/pull/621 |
 | [GHSA-mrh7-c823-rg58](https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-mrh7-c823-rg58) | 2026-11-12 | nuget | HotChocolate.Caching | 5.9 |  |  | @oss-scanner (reporter) |
 | [GHSA-mvc4-cr9x-273f](https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-mvc4-cr9x-273f) | 2026-11-12 | nuget | HotChocolate.Types | 6.5 |  |  | @oss-scanner (reporter) |
+| [GHSA-pqx8-96w4-q4w8](https://github.com/nestjs/nest/security/advisories/GHSA-pqx8-96w4-q4w8) | 2026-11-12 | @nestjs | websockets |  |  |  | Reported by Anthropic's OSS Scanner. |
+| [GHSA-q223-fc7f-xg75](https://github.com/nestjs/nest/security/advisories/GHSA-q223-fc7f-xg75) | 2026-11-12 | @nestjs | core |  |  |  | Reported by Anthropic's OSS Scanner. |
 | [GHSA-qfcm-85pq-g95p](https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-qfcm-85pq-g95p) | 2026-11-12 | nuget | HotChocolate.ApolloFederation | 8.1 |  |  | @oss-scanner (reporter) |
 | [GHSA-qrx6-xqcq-pwhh](https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-qrx6-xqcq-pwhh) | 2026-11-12 | nuget | HotChocolate.Validation | 7.5 |  |  | @oss-scanner (reporter) |
 | [GHSA-rmjg-vrrq-fxcp](https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-rmjg-vrrq-fxcp) | 2026-11-12 | nuget | HotChocolate.Caching | 5.9 |  |  | @oss-scanner (reporter) |
