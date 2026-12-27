@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-74x4-25mg-8545
+date: '2026-12-06'
+vendor: pip
+product: pipx
+cvss: 2.2
+credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-60U04EJS`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-74x4-25mg-8545
+notes: Anthropic finding ANT-2026-60U04EJS, seen in the repository advisory
+auto_discovered: true

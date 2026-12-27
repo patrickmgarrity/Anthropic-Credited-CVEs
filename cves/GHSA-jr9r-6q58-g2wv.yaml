@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-jr9r-6q58-g2wv
+date: '2026-12-06'
+vendor: pip
+product: pipx
+cvss: 2.2
+credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-32FQC1ZZ`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-jr9r-6q58-g2wv
+notes: Anthropic finding ANT-2026-32FQC1ZZ, seen in the repository advisory
+auto_discovered: true

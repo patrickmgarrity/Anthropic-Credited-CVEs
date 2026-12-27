@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-fgxr-2xfm-rg76
+date: '2026-12-06'
+vendor: pip
+product: pipx
+cvss: 3.3
+credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-C108ONQU`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-fgxr-2xfm-rg76
+notes: Anthropic finding ANT-2026-C108ONQU, seen in the repository advisory
+auto_discovered: true

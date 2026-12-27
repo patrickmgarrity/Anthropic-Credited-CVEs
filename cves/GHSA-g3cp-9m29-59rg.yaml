@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-g3cp-9m29-59rg
+date: '2026-12-06'
+vendor: pip
+product: pipx
+cvss: 3.3
+credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-TY25Z49K`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-g3cp-9m29-59rg
+notes: Anthropic finding ANT-2026-TY25Z49K, seen in the repository advisory
+auto_discovered: true

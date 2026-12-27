@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-mwmv-6chq-j6xv
+date: '2026-12-06'
+vendor: pip
+product: pipx
+cvss: 6.0
+credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-II0A71OG`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-mwmv-6chq-j6xv
+notes: Anthropic finding ANT-2026-II0A71OG, seen in the repository advisory
+auto_discovered: true

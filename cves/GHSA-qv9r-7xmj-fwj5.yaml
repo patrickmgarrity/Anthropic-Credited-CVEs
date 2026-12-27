@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-qv9r-7xmj-fwj5
+date: '2026-12-06'
+vendor: pip
+product: pipx
+cvss: 2.2
+credit: OSS Scanner | OSS Scanner reported this under `ANT-2026-J9L9N4Y9`.
+status: published
+cve_link: null
+ghsa_link: https://github.com/pypa/pipx/security/advisories/GHSA-qv9r-7xmj-fwj5
+notes: Anthropic finding ANT-2026-J9L9N4Y9, seen in the repository advisory
+auto_discovered: true
