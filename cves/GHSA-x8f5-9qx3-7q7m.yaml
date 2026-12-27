@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-x8f5-9qx3-7q7m
+date: '2026-11-25'
+vendor: theupdateframework
+product: go-tuf
+cvss: 5.9
+credit: >-
+  Reported by Anthropic's OSS Scanner (ANT-2026-JRE4EQ6Y). | @oss-scanner (reporter) | @rdimitrov (remediation_developer)
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/theupdateframework/go-tuf/security/advisories/GHSA-x8f5-9qx3-7q7m
+notes: Anthropic finding ANT-2026-JRE4EQ6Y, seen in the repository advisory
+auto_discovered: true
