@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-5x6r-24vj-xcqf
+date: '2026-12-08'
+vendor: maven
+product: com.arcadedb:arcadedb-engine
+cvss: null
+credit: >-
+  oss-scanner | Reported by oss-scanner, arpitjain099, MitexiW, ruispereira. | @oss-scanner (reporter)
+  | @MitexiW (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/ArcadeData/arcadedb/security/advisories/GHSA-5x6r-24vj-xcqf
+notes: null
+auto_discovered: true
