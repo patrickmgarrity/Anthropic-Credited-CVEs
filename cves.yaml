@@ -31550,6 +31550,19 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-73513
+  ghsa: GHSA-jjmm-fw8p-crpw
+  date: '2026-08-26'
+  vendor: envoy proxy
+  product: Envoy
+  cvss: 7.5
+  credit: >-
+    This issue was reported as part of Project Glasswing | @adisuissa (analyst) | @phlax (coordinator)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-73513
+  ghsa_link: https://github.com/envoyproxy/envoy/security/advisories/GHSA-jjmm-fw8p-crpw
+  notes: null
+  auto_discovered: true
 - cve: null
   ghsa: GHSA-8fxq-53rx-ph5f
   date: '2026-08-20'
