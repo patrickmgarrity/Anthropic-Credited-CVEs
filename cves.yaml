@@ -13,6 +13,1027 @@
     Anthropic finding ANT-2026-H81LRF3W, seen on GitHub: https://github.com/cookiecutter/cookiecutter-django/pull/7018
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-234r-vm4j-mg87
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 7.5
+  credit: OSS scanner | OSS scanner, `ANT-2026-7TTDECQU` and `ANT-2026-1YPTHLSW`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-234r-vm4j-mg87
+  notes: >-
+    Anthropic finding ANT-2026-1YPTHLSW, ANT-2026-7TTDECQU, ANT-2026-H44UEETG, ANT-2026-S3IY0WUL, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-23fr-2p6m-hcvq
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.3
+  credit: OSS scanner | OSS scanner, `ANT-2026-1XCGKAZY` and `ANT-2026-JH9KA0CK`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-23fr-2p6m-hcvq
+  notes: >-
+    Anthropic finding ANT-2026-1XCGKAZY, ANT-2026-AQ5Y1SID, ANT-2026-CE91SI40, ANT-2026-JH9KA0CK, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-23w7-wjpx-f2qx
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 3.7
+  credit: OSS scanner | OSS scanner, `ANT-2026-CFFVOJT8`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-23w7-wjpx-f2qx
+  notes: Anthropic finding ANT-2026-CFFVOJT8, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2cxv-p72r-x5qg
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 3.7
+  credit: OSS scanner | OSS scanner, `ANT-2026-IKTT7YB6`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-2cxv-p72r-x5qg
+  notes: >-
+    Anthropic finding ANT-2026-G4EX0WS8, ANT-2026-IKTT7YB6, ANT-2026-JALJJYSK, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2j5p-mg9x-rvw9
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 3.7
+  credit: OSS scanner | OSS scanner, `ANT-2026-ACWVCIQN`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-2j5p-mg9x-rvw9
+  notes: >-
+    Anthropic finding ANT-2026-ACWVCIQN, ANT-2026-TVK0JQ1U, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2q35-9chw-pf69
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 3.7
+  credit: OSS scanner | OSS scanner, `ANT-2026-XJ4M25RX`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-2q35-9chw-pf69
+  notes: >-
+    Anthropic finding ANT-2026-HQ39R6EA, ANT-2026-TEL669M7, ANT-2026-XJ4M25RX, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-34fp-p3g9-h3hj
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 7.5
+  credit: OSS scanner | OSS scanner, `ANT-2026-TGE0NPMB`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-34fp-p3g9-h3hj
+  notes: >-
+    Anthropic finding ANT-2026-3CKQH2YH, ANT-2026-DXZZYU65, ANT-2026-DZRXPXF7, ANT-2026-G4PEK502, ANT-2026-TGE0NPMB,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-38mg-p3jx-c525
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 7.5
+  credit: OSS scanner | OSS scanner, `ANT-2026-WW41CS2N` and `ANT-2026-H9Y9AVLK`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-38mg-p3jx-c525
+  notes: >-
+    Anthropic finding ANT-2026-2NHS97MK, ANT-2026-H9Y9AVLK, ANT-2026-WW41CS2N, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3ghc-p5rv-95rw
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.3
+  credit: OSS scanner | OSS scanner, `ANT-2026-PRF4VLC0`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-3ghc-p5rv-95rw
+  notes: >-
+    Anthropic finding ANT-2026-JKWIQGBJ, ANT-2026-PRF4VLC0, ANT-2026-WZ68LHJX, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3hg9-hqvr-89g7
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 7.5
+  credit: OSS scanner | OSS scanner, `ANT-2026-Z3FO86PI`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-3hg9-hqvr-89g7
+  notes: >-
+    Anthropic finding ANT-2026-1BYEIMLE, ANT-2026-31C0VQEL, ANT-2026-L97H82ZJ, ANT-2026-Z3FO86PI, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-47m3-ggg4-pcxm
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 7.5
+  credit: OSS scanner | OSS scanner, `ANT-2026-HBA9V928`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-47m3-ggg4-pcxm
+  notes: >-
+    Anthropic finding ANT-2026-DQOI67ZV, ANT-2026-H4NKRNQ8, ANT-2026-HBA9V928, ANT-2026-OTSOFNBL, ANT-2026-U8QD56TJ,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-48r2-5335-x994
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.9
+  credit: OSS scanner | OSS scanner, `ANT-2026-31NG0GHT`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-48r2-5335-x994
+  notes: Anthropic finding ANT-2026-31NG0GHT, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-49qj-ffh6-554c
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.3
+  credit: OSS scanner | OSS scanner, `ANT-2026-A2KPFOR7`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-49qj-ffh6-554c
+  notes: Anthropic finding ANT-2026-A2KPFOR7, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4fxh-6jcg-g865
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.3
+  credit: OSS scanner | OSS scanner, `ANT-2026-PYXZTDEQ`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-4fxh-6jcg-g865
+  notes: >-
+    Anthropic finding ANT-2026-2OP1IUY0, ANT-2026-PYXZTDEQ, ANT-2026-SN94V65J, ANT-2026-SRQA4IKO, ANT-2026-TCAZDEND,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5454-h94r-485c
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.9
+  credit: OSS scanner | OSS scanner, `ANT-2026-W3LJHW9J`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-5454-h94r-485c
+  notes: >-
+    Anthropic finding ANT-2026-J5EZPRNT, ANT-2026-W3LJHW9J, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-57rh-h3fh-xr7v
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.3
+  credit: OSS scanner | OSS scanner, `ANT-2026-TNCY2389`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-57rh-h3fh-xr7v
+  notes: >-
+    Anthropic finding ANT-2026-0138DDP2, ANT-2026-TNCY2389, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5c36-cc5f-hpqg
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 3.7
+  credit: OSS scanner | OSS scanner, `ANT-2026-DXZZYU65` and `ANT-2026-1SWCGO1T`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-5c36-cc5f-hpqg
+  notes: >-
+    Anthropic finding ANT-2026-1SWCGO1T, ANT-2026-90Q5W2JA, ANT-2026-DXZZYU65, ANT-2026-JALJJYSK, ANT-2026-TGE0NPMB,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5q3g-59pp-wq8v
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.3
+  credit: OSS scanner | OSS scanner, `ANT-2026-TCAZDEND` and `ANT-2026-LF6XMGQD`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-5q3g-59pp-wq8v
+  notes: >-
+    Anthropic finding ANT-2026-LF6XMGQD, ANT-2026-PYXZTDEQ, ANT-2026-SN94V65J, ANT-2026-SRQA4IKO, ANT-2026-TCAZDEND,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5r79-jcqw-6qw4
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.3
+  credit: OSS scanner | OSS scanner, `ANT-2026-N1U521VS`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-5r79-jcqw-6qw4
+  notes: >-
+    Anthropic finding ANT-2026-69NIN52E, ANT-2026-N1U521VS, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6c34-h585-7r8r
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.3
+  credit: OSS scanner | OSS scanner, `ANT-2026-J06HARMJ`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-6c34-h585-7r8r
+  notes: >-
+    Anthropic finding ANT-2026-42YPD6WS, ANT-2026-J06HARMJ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6ff7-qr3q-7crg
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 3.7
+  credit: OSS scanner | OSS scanner, `ANT-2026-QSIIVA78`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-6ff7-qr3q-7crg
+  notes: Anthropic finding ANT-2026-QSIIVA78, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6gj2-cg73-8792
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.9
+  credit: OSS scanner | OSS scanner, `ANT-2026-FA0A9PWI`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-6gj2-cg73-8792
+  notes: >-
+    Anthropic finding ANT-2026-FA0A9PWI, ANT-2026-FWNLQ9HS, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6gpw-x4w7-39m4
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 7.5
+  credit: OSS scanner | OSS scanner, `ANT-2026-2F22BAGI`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-6gpw-x4w7-39m4
+  notes: Anthropic finding ANT-2026-2F22BAGI, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6q5h-rxfx-w6ww
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.3
+  credit: OSS scanner | OSS scanner, `ANT-2026-QZV4MATY`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-6q5h-rxfx-w6ww
+  notes: >-
+    Anthropic finding ANT-2026-BSIRY0Y5, ANT-2026-GA00VNHD, ANT-2026-QZV4MATY, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-87g4-74hp-4c87
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 7.5
+  credit: OSS scanner | OSS scanner, `ANT-2026-JIVCUTX0`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-87g4-74hp-4c87
+  notes: >-
+    Anthropic finding ANT-2026-7Z3AXOPB, ANT-2026-JIVCUTX0, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8cm4-qmpv-wh3m
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.3
+  credit: OSS scanner | OSS scanner, `ANT-2026-5CSJ07GP`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-8cm4-qmpv-wh3m
+  notes: >-
+    Anthropic finding ANT-2026-2WR2F84Z, ANT-2026-5CSJ07GP, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8f5w-h253-w432
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 7.5
+  credit: OSS scanner | OSS scanner, `ANT-2026-901M9BP9`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-8f5w-h253-w432
+  notes: >-
+    Anthropic finding ANT-2026-0MSECGOS, ANT-2026-901M9BP9, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8fcw-pqvq-c5v2
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 3.7
+  credit: OSS scanner | OSS scanner, `ANT-2026-WFUED9JJ`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-8fcw-pqvq-c5v2
+  notes: Anthropic finding ANT-2026-WFUED9JJ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8fgq-pqqf-5mhv
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 8.2
+  credit: OSS scanner | OSS scanner, `ANT-2026-KPZZDZGR`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-8fgq-pqqf-5mhv
+  notes: >-
+    Anthropic finding ANT-2026-KPZZDZGR, ANT-2026-S5HYJ70M, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8mcg-cvj4-4fq9
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 7.5
+  credit: OSS scanner | OSS scanner, `ANT-2026-WRT74RYX`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-8mcg-cvj4-4fq9
+  notes: Anthropic finding ANT-2026-WRT74RYX, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-98jq-8q25-438r
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.3
+  credit: OSS scanner | OSS scanner, `ANT-2026-1DJIWEYL`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-98jq-8q25-438r
+  notes: >-
+    Anthropic finding ANT-2026-1DJIWEYL, ANT-2026-OJPAPMUX, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9mj8-qxqg-mw3g
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 3.7
+  credit: OSS scanner | OSS scanner, `ANT-2026-LG1293HM`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-9mj8-qxqg-mw3g
+  notes: Anthropic finding ANT-2026-LG1293HM, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9q26-mxvr-vp86
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.3
+  credit: OSS scanner | OSS scanner, `ANT-2026-QSAAC36S`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-9q26-mxvr-vp86
+  notes: >-
+    Anthropic finding ANT-2026-JH62MVHM, ANT-2026-OOTLAU8L, ANT-2026-QSAAC36S, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-cm4c-v25w-jcp8
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.3
+  credit: OSS scanner | OSS scanner, `ANT-2026-OJPAPMUX`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-cm4c-v25w-jcp8
+  notes: >-
+    Anthropic finding ANT-2026-1DJIWEYL, ANT-2026-OJPAPMUX, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-f46x-6g2m-cxpf
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.3
+  credit: OSS scanner | OSS scanner, `ANT-2026-7Z3AXOPB`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-f46x-6g2m-cxpf
+  notes: >-
+    Anthropic finding ANT-2026-3FJMYELS, ANT-2026-7Z3AXOPB, ANT-2026-JIVCUTX0, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-f4cf-vv4m-w5hx
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.3
+  credit: OSS scanner | OSS scanner, `ANT-2026-YC6RTZND`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-f4cf-vv4m-w5hx
+  notes: >-
+    Anthropic finding ANT-2026-AQ5Y1SID, ANT-2026-YC6RTZND, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-f4v7-34px-hmr4
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 7.5
+  credit: OSS scanner | OSS scanner, `ANT-2026-GREQELOD`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-f4v7-34px-hmr4
+  notes: >-
+    Anthropic finding ANT-2026-9FZ19527, ANT-2026-F631NIPL, ANT-2026-GREQELOD, ANT-2026-OC1Z4O97, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-f89h-p9rw-2w48
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.9
+  credit: OSS scanner | OSS scanner, `ANT-2026-9JGC6B98`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-f89h-p9rw-2w48
+  notes: Anthropic finding ANT-2026-9JGC6B98, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-ffmg-32mx-m5gq
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 3.7
+  credit: OSS scanner | OSS scanner, `ANT-2026-CEBHQ5XU` and `ANT-2026-CZER6WAC`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-ffmg-32mx-m5gq
+  notes: >-
+    Anthropic finding ANT-2026-CEBHQ5XU, ANT-2026-CZER6WAC, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fhqj-gp3h-7vr4
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.3
+  credit: OSS scanner | OSS scanner, `ANT-2026-F631NIPL`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-fhqj-gp3h-7vr4
+  notes: >-
+    Anthropic finding ANT-2026-9FZ19527, ANT-2026-F631NIPL, ANT-2026-GREQELOD, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fhxv-hvrw-594f
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.3
+  credit: OSS scanner | OSS scanner, `ANT-2026-BSIRY0Y5`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-fhxv-hvrw-594f
+  notes: >-
+    Anthropic finding ANT-2026-BSIRY0Y5, ANT-2026-GA00VNHD, ANT-2026-QZV4MATY, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fxgx-gmrc-9mm5
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.9
+  credit: OSS scanner | OSS scanner, `ANT-2026-DIQFHRSV`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-fxgx-gmrc-9mm5
+  notes: >-
+    Anthropic finding ANT-2026-13NG74MG, ANT-2026-BCNJJW2L, ANT-2026-DIQFHRSV, ANT-2026-NLJAPYCW, ANT-2026-TUJUC5EV,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g464-6rx7-f9cq
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 7.5
+  credit: OSS scanner | OSS scanner, `ANT-2026-G4PEK502`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-g464-6rx7-f9cq
+  notes: >-
+    Anthropic finding ANT-2026-08XRPQ74, ANT-2026-G4PEK502, ANT-2026-TGE0NPMB, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gv5w-wr9v-rgg4
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 8.2
+  credit: OSS scanner | OSS scanner, `ANT-2026-L2WN9YD6`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-gv5w-wr9v-rgg4
+  notes: Anthropic finding ANT-2026-L2WN9YD6, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gwf2-whm7-6mcg
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 7.5
+  credit: >-
+    OSS scanner | OSS scanner, `ANT-2026-HQ39R6EA`, `ANT-2026-SCIBFEQQ` and `ANT-2026-RXBF5N14`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-gwf2-whm7-6mcg
+  notes: >-
+    Anthropic finding ANT-2026-G4EX0WS8, ANT-2026-HQ39R6EA, ANT-2026-RXBF5N14, ANT-2026-SCIBFEQQ, ANT-2026-TEL669M7,
+    ANT-2026-XJ4M25RX, ANT-2026-ZLTG8T90, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hcrf-74mc-8xmw
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 3.7
+  credit: OSS scanner | OSS scanner, `ANT-2026-3FJMYELS`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-hcrf-74mc-8xmw
+  notes: >-
+    Anthropic finding ANT-2026-3FJMYELS, ANT-2026-7Z3AXOPB, ANT-2026-TEL669M7, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hqvf-6x26-88g5
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 7.5
+  credit: OSS scanner | OSS scanner, `ANT-2026-Z4KIUOYI`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-hqvf-6x26-88g5
+  notes: >-
+    Anthropic finding ANT-2026-AQ5Y1SID, ANT-2026-FZXGYJ4M, ANT-2026-PRPFKS07, ANT-2026-Z4KIUOYI, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hrxj-cwx2-722c
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.9
+  credit: OSS scanner | OSS scanner, `ANT-2026-ZLTG8T90`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-hrxj-cwx2-722c
+  notes: >-
+    Anthropic finding ANT-2026-HH29KXM6, ANT-2026-HQ39R6EA, ANT-2026-ZLTG8T90, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jfg4-xgg9-p7v7
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.9
+  credit: OSS scanner | OSS scanner, `ANT-2026-E161WQYG` and `ANT-2026-T4NK9FBV`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-jfg4-xgg9-p7v7
+  notes: >-
+    Anthropic finding ANT-2026-E161WQYG, ANT-2026-R52WSJ37, ANT-2026-T4NK9FBV, ANT-2026-W8F8FKIQ, ANT-2026-Z664DBVT,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jg6r-mq2f-6vj5
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.3
+  credit: OSS scanner | OSS scanner, `ANT-2026-H44UEETG`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-jg6r-mq2f-6vj5
+  notes: >-
+    Anthropic finding ANT-2026-7TTDECQU, ANT-2026-H44UEETG, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jp27-9hv9-cr4h
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 7.5
+  credit: OSS scanner | OSS scanner, `ANT-2026-9FZ19527`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-jp27-9hv9-cr4h
+  notes: >-
+    Anthropic finding ANT-2026-9FZ19527, ANT-2026-F631NIPL, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jvgj-58w7-8g5g
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 7.5
+  credit: OSS scanner | OSS scanner, `ANT-2026-OJBKQ824`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-jvgj-58w7-8g5g
+  notes: >-
+    Anthropic finding ANT-2026-8HTE0KYH, ANT-2026-AY8O3643, ANT-2026-OJBKQ824, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mmpx-rcm4-6mv3
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 6.5
+  credit: OSS scanner | OSS scanner, `ANT-2026-OTSOFNBL`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-mmpx-rcm4-6mv3
+  notes: >-
+    Anthropic finding ANT-2026-AY8O3643, ANT-2026-DQOI67ZV, ANT-2026-H4NKRNQ8, ANT-2026-HBA9V928, ANT-2026-OTSOFNBL,
+    ANT-2026-U8QD56TJ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mrqf-hpg5-h2j9
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 3.7
+  credit: OSS scanner | OSS scanner, `ANT-2026-NRZ9VYKB`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-mrqf-hpg5-h2j9
+  notes: Anthropic finding ANT-2026-NRZ9VYKB, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mwrj-h9cf-2326
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.3
+  credit: OSS scanner | OSS scanner, `ANT-2026-IZ9CYYT4`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-mwrj-h9cf-2326
+  notes: >-
+    Anthropic finding ANT-2026-IZ9CYYT4, ANT-2026-W2V80SFO, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p366-574f-h9xq
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 3.7
+  credit: OSS scanner | OSS scanner, `ANT-2026-TVK0JQ1U`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-p366-574f-h9xq
+  notes: >-
+    Anthropic finding ANT-2026-3CKQH2YH, ANT-2026-ACWVCIQN, ANT-2026-TVK0JQ1U, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p69g-gmpx-2rvg
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 7.5
+  credit: >-
+    OSS scanner | OSS scanner, `ANT-2026-13NG74MG`, `ANT-2026-TUJUC5EV` and `ANT-2026-NLJAPYCW`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-p69g-gmpx-2rvg
+  notes: >-
+    Anthropic finding ANT-2026-13NG74MG, ANT-2026-8L2AHDYD, ANT-2026-DIQFHRSV, ANT-2026-NLJAPYCW, ANT-2026-TD2P13XY,
+    ANT-2026-TUJUC5EV, ANT-2026-YIYLX5XN, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p6h8-965f-7h9q
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 8.2
+  credit: OSS scanner | OSS scanner, `ANT-2026-90Q5W2JA`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-p6h8-965f-7h9q
+  notes: >-
+    Anthropic finding ANT-2026-90Q5W2JA, ANT-2026-DXZZYU65, ANT-2026-DZRXPXF7, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pr69-84j6-j2j4
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 3.7
+  credit: OSS scanner | OSS scanner, `ANT-2026-HH29KXM6`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-pr69-84j6-j2j4
+  notes: >-
+    Anthropic finding ANT-2026-HH29KXM6, ANT-2026-XJ4M25RX, ANT-2026-ZLTG8T90, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pw83-8mc7-q9qw
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.3
+  credit: OSS scanner | OSS scanner, `ANT-2026-W2V80SFO`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-pw83-8mc7-q9qw
+  notes: >-
+    Anthropic finding ANT-2026-IZ9CYYT4, ANT-2026-W2V80SFO, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-q5fq-p29c-6q7g
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 3.7
+  credit: OSS scanner | OSS scanner, `ANT-2026-0138DDP2`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-q5fq-p29c-6q7g
+  notes: >-
+    Anthropic finding ANT-2026-0138DDP2, ANT-2026-TNCY2389, ANT-2026-UH12FLUL, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-q98g-6fpr-xhm5
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.3
+  credit: OSS scanner | OSS scanner, `ANT-2026-08XRPQ74`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-q98g-6fpr-xhm5
+  notes: >-
+    Anthropic finding ANT-2026-08XRPQ74, ANT-2026-G4PEK502, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qfqm-2r2f-wcxv
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 6.5
+  credit: OSS scanner | OSS scanner, `ANT-2026-G3R0R6ZH`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-qfqm-2r2f-wcxv
+  notes: >-
+    Anthropic finding ANT-2026-G3R0R6ZH, ANT-2026-I7K7ZA4G, ANT-2026-QU9MOIEI, ANT-2026-TULTSCIP, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r5rx-j6j4-7r4m
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 3.7
+  credit: OSS scanner | OSS scanner, `ANT-2026-R52WSJ37`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-r5rx-j6j4-7r4m
+  notes: >-
+    Anthropic finding ANT-2026-E161WQYG, ANT-2026-GA00VNHD, ANT-2026-R52WSJ37, ANT-2026-Z664DBVT, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r9vw-97r8-wf6g
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 7.5
+  credit: OSS scanner | OSS scanner, `ANT-2026-GA00VNHD`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-r9vw-97r8-wf6g
+  notes: >-
+    Anthropic finding ANT-2026-2OP1IUY0, ANT-2026-BSIRY0Y5, ANT-2026-COKSYORY, ANT-2026-CU5M8538, ANT-2026-EW19BZ68,
+    ANT-2026-GA00VNHD, ANT-2026-PCR6AYPT, ANT-2026-QZV4MATY, ANT-2026-R52WSJ37, ANT-2026-W8F8FKIQ, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rwwc-mphr-532w
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.3
+  credit: OSS scanner | OSS scanner, `ANT-2026-DZRXPXF7`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-rwwc-mphr-532w
+  notes: >-
+    Anthropic finding ANT-2026-90Q5W2JA, ANT-2026-DZRXPXF7, ANT-2026-TGE0NPMB, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-v3f9-9wqc-8gfx
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 3.7
+  credit: OSS scanner | OSS scanner, `ANT-2026-M9REN9HR`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-v3f9-9wqc-8gfx
+  notes: >-
+    Anthropic finding ANT-2026-J5EZPRNT, ANT-2026-M9REN9HR, ANT-2026-WDM70EOG, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-v42p-vf3g-6235
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 7.4
+  credit: OSS scanner | OSS scanner, `ANT-2026-LJUAKWSG`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-v42p-vf3g-6235
+  notes: Anthropic finding ANT-2026-LJUAKWSG, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-v7pj-2r4c-vv5m
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 3.7
+  credit: OSS scanner | OSS scanner, `ANT-2026-3CKQH2YH`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-v7pj-2r4c-vv5m
+  notes: >-
+    Anthropic finding ANT-2026-3CKQH2YH, ANT-2026-TGE0NPMB, ANT-2026-TVK0JQ1U, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-v9mr-vvw6-mr48
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 7.5
+  credit: OSS scanner | OSS scanner, `ANT-2026-HDX8ZLVW`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-v9mr-vvw6-mr48
+  notes: Anthropic finding ANT-2026-HDX8ZLVW, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vf6f-q2q6-57rf
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 8.2
+  credit: OSS scanner | OSS scanner, `ANT-2026-WZ68LHJX`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-vf6f-q2q6-57rf
+  notes: >-
+    Anthropic finding ANT-2026-JKWIQGBJ, ANT-2026-PRF4VLC0, ANT-2026-WZ68LHJX, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vh86-h77g-cr2g
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 3.7
+  credit: OSS scanner | OSS scanner, `ANT-2026-Z664DBVT`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-vh86-h77g-cr2g
+  notes: >-
+    Anthropic finding ANT-2026-E161WQYG, ANT-2026-T4NK9FBV, ANT-2026-Z664DBVT, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vhhh-hjp3-w553
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.9
+  credit: OSS scanner | OSS scanner, `ANT-2026-ANI0LYFT`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-vhhh-hjp3-w553
+  notes: Anthropic finding ANT-2026-ANI0LYFT, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vpmc-4h35-h7m5
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 7.5
+  credit: OSS scanner | OSS scanner, `ANT-2026-SN94V65J`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-vpmc-4h35-h7m5
+  notes: >-
+    Anthropic finding ANT-2026-PYXZTDEQ, ANT-2026-SN94V65J, ANT-2026-TCAZDEND, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vwrx-22c4-f63w
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.9
+  credit: >-
+    OSS scanner | OSS scanner, `ANT-2026-AQ5Y1SID`, `ANT-2026-TEL669M7`, `ANT-2026-PRPFKS07`, `ANT-2026-WYKUZRIB`,
+    `ANT-2026-FZXGYJ4M`, `ANT-2026-I9RJWGNP`, `ANT-2026-J5EZPRNT`, `ANT-2026-TD2P13XY` and `ANT-2026-8L2AHDYD`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-vwrx-22c4-f63w
+  notes: >-
+    Anthropic finding ANT-2026-1XCGKAZY, ANT-2026-8L2AHDYD, ANT-2026-AQ5Y1SID, ANT-2026-FZXGYJ4M, ANT-2026-H9Y9AVLK,
+    ANT-2026-I9RJWGNP, ANT-2026-J5EZPRNT, ANT-2026-JH9KA0CK, ANT-2026-PRPFKS07, ANT-2026-TD2P13XY, ANT-2026-TEL669M7,
+    ANT-2026-WYKUZRIB, ANT-2026-YC6RTZND, ANT-2026-Z4KIUOYI, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-w44m-322r-gw4f
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 8.2
+  credit: OSS scanner | OSS scanner, `ANT-2026-DH0FASNA`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-w44m-322r-gw4f
+  notes: Anthropic finding ANT-2026-DH0FASNA, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-w47r-ph52-62r9
   date: '2026-12-25'
   vendor: we-amp
@@ -35,6 +1056,128 @@
     ANT-2026-PNXXWG19, ANT-2026-PP35BJTP, ANT-2026-Q1VEJW0C, ANT-2026-RSMK2ZZA, ANT-2026-SZALX7QE, ANT-2026-TNT44LUO,
     ANT-2026-W072D7VR, ANT-2026-W9OE5I91, ANT-2026-XJD8D58K, ANT-2026-YCEK8E4Y, ANT-2026-YMRGNBXG, ANT-2026-YVMTP7DM,
     ANT-2026-ZGOG3B1J, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-w69j-27rw-327m
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.3
+  credit: OSS scanner | OSS scanner, `ANT-2026-OOTLAU8L`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-w69j-27rw-327m
+  notes: >-
+    Anthropic finding ANT-2026-JH62MVHM, ANT-2026-OOTLAU8L, ANT-2026-QSAAC36S, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wj9c-c279-v4fr
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.3
+  credit: OSS scanner | OSS scanner, `ANT-2026-2OP1IUY0`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-wj9c-c279-v4fr
+  notes: >-
+    Anthropic finding ANT-2026-2OP1IUY0, ANT-2026-COKSYORY, ANT-2026-GA00VNHD, ANT-2026-PYXZTDEQ, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wqfr-9p73-7q4m
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 7.5
+  credit: OSS scanner | OSS scanner, `ANT-2026-2WR2F84Z`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-wqfr-9p73-7q4m
+  notes: >-
+    Anthropic finding ANT-2026-2WR2F84Z, ANT-2026-5CSJ07GP, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-ww8m-5j95-8m5h
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 7.5
+  credit: OSS scanner | OSS scanner, `ANT-2026-SU9A9WDH`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-ww8m-5j95-8m5h
+  notes: >-
+    Anthropic finding ANT-2026-SRQA4IKO, ANT-2026-SU9A9WDH, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x288-xf9c-6gc9
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.3
+  credit: OSS scanner | OSS scanner, `ANT-2026-COKSYORY`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-x288-xf9c-6gc9
+  notes: >-
+    Anthropic finding ANT-2026-2OP1IUY0, ANT-2026-COKSYORY, ANT-2026-GA00VNHD, ANT-2026-TCAZDEND, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x5xw-f235-qfrx
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 7.7
+  credit: OSS scanner | OSS scanner, `ANT-2026-31C0VQEL`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-x5xw-f235-qfrx
+  notes: >-
+    Anthropic finding ANT-2026-31C0VQEL, ANT-2026-L97H82ZJ, ANT-2026-Z3FO86PI, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x8q9-2qvx-w45f
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.3
+  credit: OSS scanner | OSS scanner, `ANT-2026-W8F8FKIQ`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-x8q9-2qvx-w45f
+  notes: >-
+    Anthropic finding ANT-2026-GA00VNHD, ANT-2026-PCR6AYPT, ANT-2026-W8F8FKIQ, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x98c-rpj9-wr92
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.3
+  credit: OSS scanner | OSS scanner, `ANT-2026-K33X13RE`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-x98c-rpj9-wr92
+  notes: >-
+    Anthropic finding ANT-2026-G4PEK502, ANT-2026-K33X13RE, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xmrc-w92h-mq57
+  date: '2026-12-25'
+  vendor: pip
+  product: turbohtml
+  cvss: 5.3
+  credit: OSS scanner | OSS scanner, `ANT-2026-OC1Z4O97`.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-xmrc-w92h-mq57
+  notes: >-
+    Anthropic finding ANT-2026-GREQELOD, ANT-2026-OC1Z4O97, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-597j-c234-fgmw
@@ -5938,6 +7081,22 @@
   notes: >-
     Anthropic finding ANT-2026-5FWSIIT0, seen on GitHub: https://github.com/pytest-dev/pytest-env/pull/335
   auto_discovered: true
+- cve: null
+  ghsa: GHSA-fqv6-6r8w-prff
+  date: '2026-11-17'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-U2RW464B` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-fqv6-6r8w-prff
+  notes: >-
+    Anthropic finding ANT-2026-0JR28F70, ANT-2026-0PKXFHYH, ANT-2026-95MJJ0SQ, ANT-2026-A7RZ7N9U, ANT-2026-BKGIGZ68,
+    ANT-2026-CUZ3HS9J, ANT-2026-EZ9QDCGD, ANT-2026-FYH2O92B, ANT-2026-H0QF7C1I, ANT-2026-IBDOALZF, ANT-2026-MK9NXDAD,
+    ANT-2026-P1756SEK, ANT-2026-QTPGYMRV, ANT-2026-SX71Y6UC, ANT-2026-T4E5UZZD, ANT-2026-U2RW464B, ANT-2026-UAIW5X86,
+    seen in the repository advisory
+  auto_discovered: true
 - cve: CVE-2026-106535
   ghsa: null
   date: '2026-11-16'
@@ -6096,6 +7255,2217 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-237x-rchw-whjg
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-2TQT8OLF` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-237x-rchw-whjg
+  notes: Anthropic finding ANT-2026-2TQT8OLF, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2567-9rhp-65f2
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-E3CQUFYS` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-2567-9rhp-65f2
+  notes: >-
+    Anthropic finding ANT-2026-3GT9JLYB, ANT-2026-97PTNAH2, ANT-2026-9AK1D4QW, ANT-2026-A331GV1L, ANT-2026-B9WQUHL3,
+    ANT-2026-C71D7FRS, ANT-2026-E0PIDQ4K, ANT-2026-E3CQUFYS, ANT-2026-RCEHBM4S, ANT-2026-RX96WHHG, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-25hw-w358-r3mv
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-1QTFVJAW` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-25hw-w358-r3mv
+  notes: >-
+    Anthropic finding ANT-2026-15AVVDQA, ANT-2026-1HVXL3PS, ANT-2026-1QTFVJAW, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-25jr-gwch-w5mm
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-K3FSFSNT` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-25jr-gwch-w5mm
+  notes: >-
+    Anthropic finding ANT-2026-2SD60TMG, ANT-2026-3NCZAMI8, ANT-2026-BFY40T3K, ANT-2026-D3SY8QJR, ANT-2026-GJNOQSHN,
+    ANT-2026-K3FSFSNT, ANT-2026-K5V2OFAM, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-25v4-fmr6-6w7p
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-6PUFGDS4` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-25v4-fmr6-6w7p
+  notes: >-
+    Anthropic finding ANT-2026-0N3G872I, ANT-2026-1MRXFKFA, ANT-2026-2B8C5GW4, ANT-2026-2Q09FCPF, ANT-2026-39DW53W0,
+    ANT-2026-39EXKR7V, ANT-2026-3JA6YC5O, ANT-2026-4Z8PLUK6, ANT-2026-6PUFGDS4, ANT-2026-BOLFUXP1, ANT-2026-HOO69PBW,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-28xq-c4p7-rwf4
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-RCEHBM4S` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-28xq-c4p7-rwf4
+  notes: >-
+    Anthropic finding ANT-2026-3GT9JLYB, ANT-2026-97PTNAH2, ANT-2026-9AK1D4QW, ANT-2026-A331GV1L, ANT-2026-B9WQUHL3,
+    ANT-2026-C71D7FRS, ANT-2026-E0PIDQ4K, ANT-2026-E3CQUFYS, ANT-2026-HRIDG5YJ, ANT-2026-I8T0CKLZ, ANT-2026-ILS20FYK,
+    ANT-2026-IOVVDV6A, ANT-2026-J0NKW2TO, ANT-2026-JIJKUX5Q, ANT-2026-K9692DF8, ANT-2026-KUNVILSA, ANT-2026-NG2D42OS,
+    ANT-2026-QUSWPQO7, ANT-2026-RCEHBM4S, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2998-3fg3-mh53
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-U4VKQJU7` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-2998-3fg3-mh53
+  notes: >-
+    Anthropic finding ANT-2026-04W6G575, ANT-2026-1GQSPM6C, ANT-2026-1KZT4T10, ANT-2026-1QVLZQEA, ANT-2026-4XX7DICO,
+    ANT-2026-7B4N4FQG, ANT-2026-7KWPRIEF, ANT-2026-AZZSVK76, ANT-2026-BKGIGZ68, ANT-2026-BV50PHWL, ANT-2026-ECXR84SE,
+    ANT-2026-MK9NXDAD, ANT-2026-PP1SDOVA, ANT-2026-PSFOY75T, ANT-2026-PUWO6LUU, ANT-2026-QC69YEW6, ANT-2026-RVYSILBY,
+    ANT-2026-T749ICQR, ANT-2026-U4VKQJU7, ANT-2026-U64QIGB6, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-29xx-4vg2-g62r
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-PP1SDOVA` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-29xx-4vg2-g62r
+  notes: >-
+    Anthropic finding ANT-2026-04W6G575, ANT-2026-1GQSPM6C, ANT-2026-1KZT4T10, ANT-2026-1QVLZQEA, ANT-2026-4XX7DICO,
+    ANT-2026-7B4N4FQG, ANT-2026-7KWPRIEF, ANT-2026-AZZSVK76, ANT-2026-BV50PHWL, ANT-2026-ECXR84SE, ANT-2026-PP1SDOVA,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2g9w-qfm7-8ch8
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-89N8OOC0` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-2g9w-qfm7-8ch8
+  notes: >-
+    Anthropic finding ANT-2026-2TQT8OLF, ANT-2026-3Q18906W, ANT-2026-4VYYJ0TE, ANT-2026-56WCBHW6, ANT-2026-5O18JHWE,
+    ANT-2026-5OMRKJ90, ANT-2026-6L26LJO4, ANT-2026-7N3J2QPB, ANT-2026-8179KWFA, ANT-2026-89N8OOC0, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2grp-76hr-8fg5
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-GTW2DDRK` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-2grp-76hr-8fg5
+  notes: >-
+    Anthropic finding ANT-2026-0EZBJFCJ, ANT-2026-4SDTP16F, ANT-2026-4UEC5YO5, ANT-2026-6U1JICJG, ANT-2026-7SMS4JD9,
+    ANT-2026-GN5IBQZF, ANT-2026-GTW2DDRK, ANT-2026-QA55NXKE, ANT-2026-UJNJGHQX, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2qf6-rhfh-q5j8
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-W51O1EFR` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-2qf6-rhfh-q5j8
+  notes: >-
+    Anthropic finding ANT-2026-3I22A95V, ANT-2026-7A8J9WM2, ANT-2026-ADCT115A, ANT-2026-CUPXN1GX, ANT-2026-FN4PLNQI,
+    ANT-2026-FWR0YN6U, ANT-2026-H1KZYJMX, ANT-2026-KTN96IE4, ANT-2026-L5B2JUC3, ANT-2026-NN41LY1L, ANT-2026-R0BFLZKR,
+    ANT-2026-TNITLGWV, ANT-2026-UPW63QSL, ANT-2026-W22MW53I, ANT-2026-W51O1EFR, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2x47-g72c-vpc7
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-QDMNY3FD` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-2x47-g72c-vpc7
+  notes: >-
+    Anthropic finding ANT-2026-0N3G872I, ANT-2026-1MRXFKFA, ANT-2026-2B8C5GW4, ANT-2026-2Q09FCPF, ANT-2026-39DW53W0,
+    ANT-2026-39EXKR7V, ANT-2026-3JA6YC5O, ANT-2026-4Z8PLUK6, ANT-2026-6PUFGDS4, ANT-2026-82Z8OGXR, ANT-2026-AD0MKHIJ,
+    ANT-2026-BOLFUXP1, ANT-2026-C3EN02RT, ANT-2026-D0JM3FQT, ANT-2026-E1S9CSPJ, ANT-2026-E6THA9F4, ANT-2026-EG8J0KGF,
+    ANT-2026-ELKOZEHT, ANT-2026-HOO69PBW, ANT-2026-IOVVDV6A, ANT-2026-KURYVPTP, ANT-2026-KZFAO38D, ANT-2026-NE48O0XZ,
+    ANT-2026-OZ3SAZEG, ANT-2026-PBJZ0S3H, ANT-2026-PH8W1EPC, ANT-2026-PIYMQ2ZX, ANT-2026-PQVRTD1O, ANT-2026-QDMNY3FD,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-32fj-6v93-r6x2
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-P6P1M0EA` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-32fj-6v93-r6x2
+  notes: >-
+    Anthropic finding ANT-2026-0EZBJFCJ, ANT-2026-4SDTP16F, ANT-2026-4UEC5YO5, ANT-2026-6U1JICJG, ANT-2026-7SMS4JD9,
+    ANT-2026-GN5IBQZF, ANT-2026-GTW2DDRK, ANT-2026-IA0G5C54, ANT-2026-L84LTV9Y, ANT-2026-NDA73DH0, ANT-2026-P6P1M0EA,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-36xg-qh6v-5p7j
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-AD0MKHIJ` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-36xg-qh6v-5p7j
+  notes: >-
+    Anthropic finding ANT-2026-0N3G872I, ANT-2026-1MRXFKFA, ANT-2026-2B8C5GW4, ANT-2026-2Q09FCPF, ANT-2026-39DW53W0,
+    ANT-2026-39EXKR7V, ANT-2026-3JA6YC5O, ANT-2026-4Z8PLUK6, ANT-2026-6PUFGDS4, ANT-2026-82Z8OGXR, ANT-2026-AD0MKHIJ,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-376m-6ph8-p9m4
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-6VT88FAH` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-376m-6ph8-p9m4
+  notes: >-
+    Anthropic finding ANT-2026-0A544YNI, ANT-2026-2QEC3JTH, ANT-2026-6VT88FAH, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-38rq-pr3m-r5hc
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-0EZBJFCJ` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-38rq-pr3m-r5hc
+  notes: >-
+    Anthropic finding ANT-2026-0EZBJFCJ, ANT-2026-MGGPLO4P, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3fvw-cx9m-66f4
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-3GT9JLYB` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-3fvw-cx9m-66f4
+  notes: >-
+    Anthropic finding ANT-2026-3GT9JLYB, ANT-2026-RCEHBM4S, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3h2x-8855-4464
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-KBI88BYB` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-3h2x-8855-4464
+  notes: >-
+    Anthropic finding ANT-2026-2TQT8OLF, ANT-2026-3Q18906W, ANT-2026-4VYYJ0TE, ANT-2026-56WCBHW6, ANT-2026-5O18JHWE,
+    ANT-2026-5OMRKJ90, ANT-2026-6L26LJO4, ANT-2026-7N3J2QPB, ANT-2026-8179KWFA, ANT-2026-89N8OOC0, ANT-2026-AQICO59P,
+    ANT-2026-BSQ8RAVH, ANT-2026-C9F73DMA, ANT-2026-ER27PHUX, ANT-2026-EZQHTXY0, ANT-2026-F7D7K9YF, ANT-2026-FMPUWPL5,
+    ANT-2026-GNTXT803, ANT-2026-ID3ORJS9, ANT-2026-IDXNVZ0J, ANT-2026-IG6QC0L0, ANT-2026-KBI88BYB, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3m4w-qjfw-gf2g
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-RMV8CHPO` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-3m4w-qjfw-gf2g
+  notes: >-
+    Anthropic finding ANT-2026-3GT9JLYB, ANT-2026-97PTNAH2, ANT-2026-9AK1D4QW, ANT-2026-A331GV1L, ANT-2026-B9WQUHL3,
+    ANT-2026-C71D7FRS, ANT-2026-E0PIDQ4K, ANT-2026-E3CQUFYS, ANT-2026-HRIDG5YJ, ANT-2026-I8T0CKLZ, ANT-2026-ILS20FYK,
+    ANT-2026-J0NKW2TO, ANT-2026-JIJKUX5Q, ANT-2026-K9692DF8, ANT-2026-KUNVILSA, ANT-2026-KURYVPTP, ANT-2026-NG2D42OS,
+    ANT-2026-QUSWPQO7, ANT-2026-RCEHBM4S, ANT-2026-RMV8CHPO, ANT-2026-TV9J0Y3V, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3pp2-9pjv-r352
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-BV50PHWL` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-3pp2-9pjv-r352
+  notes: >-
+    Anthropic finding ANT-2026-04W6G575, ANT-2026-1GQSPM6C, ANT-2026-1KZT4T10, ANT-2026-1QVLZQEA, ANT-2026-4XX7DICO,
+    ANT-2026-7B4N4FQG, ANT-2026-7KWPRIEF, ANT-2026-AZZSVK76, ANT-2026-BV50PHWL, ANT-2026-DM2K15Z3, ANT-2026-G91WNSGQ,
+    ANT-2026-SJC28MSO, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3q6m-hv5f-r5f9
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-NN41LY1L` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-3q6m-hv5f-r5f9
+  notes: >-
+    Anthropic finding ANT-2026-3I22A95V, ANT-2026-7A8J9WM2, ANT-2026-ADCT115A, ANT-2026-CUPXN1GX, ANT-2026-FN4PLNQI,
+    ANT-2026-FWR0YN6U, ANT-2026-H1KZYJMX, ANT-2026-KTN96IE4, ANT-2026-L5B2JUC3, ANT-2026-NN41LY1L, ANT-2026-R0BFLZKR,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-43qf-grp4-vvq4
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-1GQSPM6C` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-43qf-grp4-vvq4
+  notes: >-
+    Anthropic finding ANT-2026-04W6G575, ANT-2026-1GQSPM6C, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-44c8-cf49-xhrm
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-4SDTP16F` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-44c8-cf49-xhrm
+  notes: >-
+    Anthropic finding ANT-2026-0EZBJFCJ, ANT-2026-4SDTP16F, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-476h-9m2p-wgcf
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-UPQFP1OX` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-476h-9m2p-wgcf
+  notes: >-
+    Anthropic finding ANT-2026-0R7YDM66, ANT-2026-250UL70J, ANT-2026-2OTQ5W3A, ANT-2026-3A98YY4U, ANT-2026-C81HBR97,
+    ANT-2026-T0G4LNIA, ANT-2026-UPQFP1OX, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4848-5268-c97p
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-GYCMFVIS` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-4848-5268-c97p
+  notes: >-
+    Anthropic finding ANT-2026-0A544YNI, ANT-2026-2QEC3JTH, ANT-2026-6VT88FAH, ANT-2026-7S4Q8VVD, ANT-2026-801SOMLH,
+    ANT-2026-A5XPSFWY, ANT-2026-AJ776NXY, ANT-2026-C0H5HRPI, ANT-2026-D57N3PF8, ANT-2026-FL6P8FTR, ANT-2026-FR6FQ4KD,
+    ANT-2026-GYCMFVIS, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4cq9-qcc9-r9jc
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-CUZ3HS9J` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-4cq9-qcc9-r9jc
+  notes: >-
+    Anthropic finding ANT-2026-0JR28F70, ANT-2026-0PKXFHYH, ANT-2026-95MJJ0SQ, ANT-2026-A7RZ7N9U, ANT-2026-BKGIGZ68,
+    ANT-2026-CUZ3HS9J, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4j56-2hfv-2rwm
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-R3WX6FUU` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-4j56-2hfv-2rwm
+  notes: >-
+    Anthropic finding ANT-2026-2SD60TMG, ANT-2026-3NCZAMI8, ANT-2026-BFY40T3K, ANT-2026-D3SY8QJR, ANT-2026-GJNOQSHN,
+    ANT-2026-K3FSFSNT, ANT-2026-K5V2OFAM, ANT-2026-MGGPLO4P, ANT-2026-R3WX6FUU, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4jvp-cw99-6r2w
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-R0BFLZKR` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-4jvp-cw99-6r2w
+  notes: >-
+    Anthropic finding ANT-2026-3I22A95V, ANT-2026-7A8J9WM2, ANT-2026-ADCT115A, ANT-2026-CUPXN1GX, ANT-2026-FN4PLNQI,
+    ANT-2026-FWR0YN6U, ANT-2026-H1KZYJMX, ANT-2026-KTN96IE4, ANT-2026-L5B2JUC3, ANT-2026-NN41LY1L, ANT-2026-R0BFLZKR,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4m5q-9qw8-q3hj
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-6U1JICJG` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-4m5q-9qw8-q3hj
+  notes: >-
+    Anthropic finding ANT-2026-0EZBJFCJ, ANT-2026-4SDTP16F, ANT-2026-4UEC5YO5, ANT-2026-6U1JICJG, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4p5c-6hqp-pwcw
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-K9692DF8` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-4p5c-6hqp-pwcw
+  notes: >-
+    Anthropic finding ANT-2026-3GT9JLYB, ANT-2026-97PTNAH2, ANT-2026-9AK1D4QW, ANT-2026-A331GV1L, ANT-2026-B9WQUHL3,
+    ANT-2026-C71D7FRS, ANT-2026-E0PIDQ4K, ANT-2026-E3CQUFYS, ANT-2026-HRIDG5YJ, ANT-2026-I8T0CKLZ, ANT-2026-ILS20FYK,
+    ANT-2026-J0NKW2TO, ANT-2026-JIJKUX5Q, ANT-2026-K9692DF8, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4r2f-jhvx-53xv
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-D3SY8QJR` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-4r2f-jhvx-53xv
+  notes: >-
+    Anthropic finding ANT-2026-2SD60TMG, ANT-2026-3NCZAMI8, ANT-2026-BFY40T3K, ANT-2026-D3SY8QJR, ANT-2026-GJNOQSHN,
+    ANT-2026-K5V2OFAM, ANT-2026-R3WX6FUU, ANT-2026-Y4XA8VMD, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4vp5-fgxp-4cjv
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-CUPXN1GX` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-4vp5-fgxp-4cjv
+  notes: >-
+    Anthropic finding ANT-2026-3I22A95V, ANT-2026-7A8J9WM2, ANT-2026-ADCT115A, ANT-2026-CUPXN1GX, ANT-2026-H1KZYJMX,
+    ANT-2026-KTN96IE4, ANT-2026-NN41LY1L, ANT-2026-R0BFLZKR, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4w89-2c7f-376f
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-7A8J9WM2` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-4w89-2c7f-376f
+  notes: >-
+    Anthropic finding ANT-2026-3I22A95V, ANT-2026-7A8J9WM2, ANT-2026-KTN96IE4, ANT-2026-TNITLGWV, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4whc-f6hj-f57p
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-IOVVDV6A` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-4whc-f6hj-f57p
+  notes: >-
+    Anthropic finding ANT-2026-0N3G872I, ANT-2026-1MRXFKFA, ANT-2026-2B8C5GW4, ANT-2026-2Q09FCPF, ANT-2026-39DW53W0,
+    ANT-2026-39EXKR7V, ANT-2026-3JA6YC5O, ANT-2026-4Z8PLUK6, ANT-2026-6PUFGDS4, ANT-2026-82Z8OGXR, ANT-2026-97PTNAH2,
+    ANT-2026-AD0MKHIJ, ANT-2026-B9WQUHL3, ANT-2026-BOLFUXP1, ANT-2026-C3EN02RT, ANT-2026-D0JM3FQT, ANT-2026-E1S9CSPJ,
+    ANT-2026-E6THA9F4, ANT-2026-EG8J0KGF, ANT-2026-ELKOZEHT, ANT-2026-HOO69PBW, ANT-2026-HSMNM0FY, ANT-2026-IOVVDV6A,
+    ANT-2026-KUNVILSA, ANT-2026-OZ3SAZEG, ANT-2026-RCEHBM4S, ANT-2026-RX96WHHG, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-527p-7pfm-6q7g
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-I6PL5N00` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-527p-7pfm-6q7g
+  notes: >-
+    Anthropic finding ANT-2026-02ESM0UN, ANT-2026-0DUA2M27, ANT-2026-1FD1OS1A, ANT-2026-1TW2UZTI, ANT-2026-1ZOV9ZY0,
+    ANT-2026-258BMJAM, ANT-2026-9TF2D5H9, ANT-2026-DM2K15Z3, ANT-2026-F9NTNQ7P, ANT-2026-H10OIZMW, ANT-2026-HSMNM0FY,
+    ANT-2026-I6PL5N00, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-548p-2jg4-94wf
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-YKONJB48` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-548p-2jg4-94wf
+  notes: >-
+    Anthropic finding ANT-2026-0R7YDM66, ANT-2026-250UL70J, ANT-2026-2OTQ5W3A, ANT-2026-3A98YY4U, ANT-2026-C81HBR97,
+    ANT-2026-FGWL2HOA, ANT-2026-G91WNSGQ, ANT-2026-HHT7Z8ZC, ANT-2026-JPYRIZKW, ANT-2026-K1VU49UU, ANT-2026-Q27TWIWR,
+    ANT-2026-T0G4LNIA, ANT-2026-T0P9RX6F, ANT-2026-U2OH3LZM, ANT-2026-UHI730VW, ANT-2026-UJHJYLW5, ANT-2026-UPQFP1OX,
+    ANT-2026-VTF2FZQ1, ANT-2026-VUHE1W9M, ANT-2026-Y8E1WKEA, ANT-2026-YKONJB48, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-57hg-797q-pgmg
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-JIJKUX5Q` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-57hg-797q-pgmg
+  notes: >-
+    Anthropic finding ANT-2026-3GT9JLYB, ANT-2026-97PTNAH2, ANT-2026-9AK1D4QW, ANT-2026-A331GV1L, ANT-2026-B9WQUHL3,
+    ANT-2026-C71D7FRS, ANT-2026-E0PIDQ4K, ANT-2026-E3CQUFYS, ANT-2026-HRIDG5YJ, ANT-2026-I8T0CKLZ, ANT-2026-ILS20FYK,
+    ANT-2026-J0NKW2TO, ANT-2026-JIJKUX5Q, ANT-2026-NG2D42OS, ANT-2026-TA7AMR6B, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-59w8-6g5q-qh7f
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-PH8W1EPC` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-59w8-6g5q-qh7f
+  notes: >-
+    Anthropic finding ANT-2026-0N3G872I, ANT-2026-1MRXFKFA, ANT-2026-2B8C5GW4, ANT-2026-2Q09FCPF, ANT-2026-39DW53W0,
+    ANT-2026-39EXKR7V, ANT-2026-3JA6YC5O, ANT-2026-4Z8PLUK6, ANT-2026-6PUFGDS4, ANT-2026-82Z8OGXR, ANT-2026-AD0MKHIJ,
+    ANT-2026-BOLFUXP1, ANT-2026-C3EN02RT, ANT-2026-D0JM3FQT, ANT-2026-E1S9CSPJ, ANT-2026-E6THA9F4, ANT-2026-EG8J0KGF,
+    ANT-2026-ELKOZEHT, ANT-2026-HOO69PBW, ANT-2026-IOVVDV6A, ANT-2026-KURYVPTP, ANT-2026-KZFAO38D, ANT-2026-NE48O0XZ,
+    ANT-2026-OZ3SAZEG, ANT-2026-PBJZ0S3H, ANT-2026-PH8W1EPC, ANT-2026-UJHJYLW5, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5fp3-w9g3-h6h2
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-FN4PLNQI` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-5fp3-w9g3-h6h2
+  notes: >-
+    Anthropic finding ANT-2026-3I22A95V, ANT-2026-7A8J9WM2, ANT-2026-ADCT115A, ANT-2026-CUPXN1GX, ANT-2026-FN4PLNQI,
+    ANT-2026-L5B2JUC3, ANT-2026-TNITLGWV, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5jjr-pr73-q7h5
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-FN771YFQ` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-5jjr-pr73-q7h5
+  notes: >-
+    Anthropic finding ANT-2026-15AVVDQA, ANT-2026-1HVXL3PS, ANT-2026-1QTFVJAW, ANT-2026-34BY8WWZ, ANT-2026-79RPVWF6,
+    ANT-2026-C0N16TI0, ANT-2026-FN771YFQ, ANT-2026-QAR2X6B9, ANT-2026-YG229DF7, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5mrr-qwhp-c967
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-T4E5UZZD` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-5mrr-qwhp-c967
+  notes: >-
+    Anthropic finding ANT-2026-0JR28F70, ANT-2026-0PKXFHYH, ANT-2026-95MJJ0SQ, ANT-2026-A7RZ7N9U, ANT-2026-BKGIGZ68,
+    ANT-2026-CUZ3HS9J, ANT-2026-EZ9QDCGD, ANT-2026-FYH2O92B, ANT-2026-H0QF7C1I, ANT-2026-IBDOALZF, ANT-2026-MD1KHS3B,
+    ANT-2026-MK9NXDAD, ANT-2026-QD9U0JEI, ANT-2026-SX71Y6UC, ANT-2026-T4E5UZZD, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5vj7-q957-q64w
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-5O18JHWE` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-5vj7-q957-q64w
+  notes: >-
+    Anthropic finding ANT-2026-2TQT8OLF, ANT-2026-3Q18906W, ANT-2026-4VYYJ0TE, ANT-2026-56WCBHW6, ANT-2026-5O18JHWE,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5vrw-rgxq-678c
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-ZO7YHPLX` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-5vrw-rgxq-678c
+  notes: >-
+    Anthropic finding ANT-2026-0N3G872I, ANT-2026-1MRXFKFA, ANT-2026-2B8C5GW4, ANT-2026-2Q09FCPF, ANT-2026-39DW53W0,
+    ANT-2026-39EXKR7V, ANT-2026-3JA6YC5O, ANT-2026-4Z8PLUK6, ANT-2026-6PUFGDS4, ANT-2026-82Z8OGXR, ANT-2026-AD0MKHIJ,
+    ANT-2026-BOLFUXP1, ANT-2026-C3EN02RT, ANT-2026-D0JM3FQT, ANT-2026-E1S9CSPJ, ANT-2026-E6THA9F4, ANT-2026-EG8J0KGF,
+    ANT-2026-ELKOZEHT, ANT-2026-HOO69PBW, ANT-2026-IOVVDV6A, ANT-2026-KURYVPTP, ANT-2026-KZFAO38D, ANT-2026-NE48O0XZ,
+    ANT-2026-OZ3SAZEG, ANT-2026-PBJZ0S3H, ANT-2026-PH8W1EPC, ANT-2026-PIYMQ2ZX, ANT-2026-PQVRTD1O, ANT-2026-QDMNY3FD,
+    ANT-2026-RHIQAXUQ, ANT-2026-SY68I7TL, ANT-2026-U64QIGB6, ANT-2026-UY8DCIDD, ANT-2026-YG229DF7, ANT-2026-YMTDKDG0,
+    ANT-2026-ZO7YHPLX, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-62cf-6hm7-qxc9
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-0N3G872I` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-62cf-6hm7-qxc9
+  notes: >-
+    Anthropic finding ANT-2026-0N3G872I, ANT-2026-3IE18XQQ, ANT-2026-82Z8OGXR, ANT-2026-HSMNM0FY, ANT-2026-I8T0CKLZ,
+    ANT-2026-IOVVDV6A, ANT-2026-PBJZ0S3H, ANT-2026-YMTDKDG0, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-648j-62h8-pqw5
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-VGFHWOEK` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-648j-62h8-pqw5
+  notes: >-
+    Anthropic finding ANT-2026-02ESM0UN, ANT-2026-0DUA2M27, ANT-2026-1FD1OS1A, ANT-2026-1TW2UZTI, ANT-2026-1ZOV9ZY0,
+    ANT-2026-258BMJAM, ANT-2026-9TF2D5H9, ANT-2026-DM2K15Z3, ANT-2026-F9NTNQ7P, ANT-2026-H10OIZMW, ANT-2026-HSMNM0FY,
+    ANT-2026-I6PL5N00, ANT-2026-IYETYCLO, ANT-2026-KXO4RZCO, ANT-2026-N2TJ9XUR, ANT-2026-NGJE55WO, ANT-2026-NL7D4MJJ,
+    ANT-2026-NTR5UIM5, ANT-2026-OVO0ST2A, ANT-2026-QUEMMOAZ, ANT-2026-QWLSGIXZ, ANT-2026-SJC28MSO, ANT-2026-VGFHWOEK,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-64fh-fggg-qgxf
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-RX96WHHG` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-64fh-fggg-qgxf
+  notes: >-
+    Anthropic finding ANT-2026-3GT9JLYB, ANT-2026-97PTNAH2, ANT-2026-9AK1D4QW, ANT-2026-A331GV1L, ANT-2026-B9WQUHL3,
+    ANT-2026-C71D7FRS, ANT-2026-E0PIDQ4K, ANT-2026-E3CQUFYS, ANT-2026-HRIDG5YJ, ANT-2026-HSMNM0FY, ANT-2026-I8T0CKLZ,
+    ANT-2026-ILS20FYK, ANT-2026-IOVVDV6A, ANT-2026-J0NKW2TO, ANT-2026-JIJKUX5Q, ANT-2026-K9692DF8, ANT-2026-KUNVILSA,
+    ANT-2026-NG2D42OS, ANT-2026-QUSWPQO7, ANT-2026-RCEHBM4S, ANT-2026-RMV8CHPO, ANT-2026-RX96WHHG, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6527-65qw-hm6j
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-W22MW53I` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-6527-65qw-hm6j
+  notes: >-
+    Anthropic finding ANT-2026-3I22A95V, ANT-2026-7A8J9WM2, ANT-2026-ADCT115A, ANT-2026-CUPXN1GX, ANT-2026-FN4PLNQI,
+    ANT-2026-FWR0YN6U, ANT-2026-H1KZYJMX, ANT-2026-KTN96IE4, ANT-2026-L5B2JUC3, ANT-2026-NN41LY1L, ANT-2026-R0BFLZKR,
+    ANT-2026-TNITLGWV, ANT-2026-UPW63QSL, ANT-2026-W22MW53I, ANT-2026-W51O1EFR, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-695w-wqxh-x6j3
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-XONBJTT4` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-695w-wqxh-x6j3
+  notes: >-
+    Anthropic finding ANT-2026-2TQT8OLF, ANT-2026-3Q18906W, ANT-2026-4VYYJ0TE, ANT-2026-56WCBHW6, ANT-2026-5O18JHWE,
+    ANT-2026-5OMRKJ90, ANT-2026-6L26LJO4, ANT-2026-7N3J2QPB, ANT-2026-8179KWFA, ANT-2026-89N8OOC0, ANT-2026-AQICO59P,
+    ANT-2026-BSQ8RAVH, ANT-2026-C9F73DMA, ANT-2026-ER27PHUX, ANT-2026-EZQHTXY0, ANT-2026-F7D7K9YF, ANT-2026-FMPUWPL5,
+    ANT-2026-GNTXT803, ANT-2026-ID3ORJS9, ANT-2026-IDXNVZ0J, ANT-2026-IG6QC0L0, ANT-2026-KBI88BYB, ANT-2026-LYZIOIDU,
+    ANT-2026-MHJJ7W0F, ANT-2026-P9FIBFB8, ANT-2026-PTFGCIZG, ANT-2026-RKYIRC0D, ANT-2026-SGJU6VRD, ANT-2026-SXNMDL09,
+    ANT-2026-W51B3FJO, ANT-2026-WSCZ8KE2, ANT-2026-X2MYM1RQ, ANT-2026-XONBJTT4, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6979-h39c-435p
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-NG2D42OS` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-6979-h39c-435p
+  notes: >-
+    Anthropic finding ANT-2026-3GT9JLYB, ANT-2026-97PTNAH2, ANT-2026-9AK1D4QW, ANT-2026-A331GV1L, ANT-2026-B9WQUHL3,
+    ANT-2026-C71D7FRS, ANT-2026-E0PIDQ4K, ANT-2026-E3CQUFYS, ANT-2026-HRIDG5YJ, ANT-2026-I8T0CKLZ, ANT-2026-ILS20FYK,
+    ANT-2026-J0NKW2TO, ANT-2026-JIJKUX5Q, ANT-2026-K9692DF8, ANT-2026-KUNVILSA, ANT-2026-NG2D42OS, ANT-2026-TA7AMR6B,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6crf-h7fr-2v4h
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-4UEC5YO5` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-6crf-h7fr-2v4h
+  notes: >-
+    Anthropic finding ANT-2026-0EZBJFCJ, ANT-2026-4SDTP16F, ANT-2026-4UEC5YO5, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6g38-5j5r-2jmr
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-0PKXFHYH` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-6g38-5j5r-2jmr
+  notes: >-
+    Anthropic finding ANT-2026-0JR28F70, ANT-2026-0PKXFHYH, ANT-2026-C3EN02RT, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6grh-48m2-gffp
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-UAIW5X86` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-6grh-48m2-gffp
+  notes: >-
+    Anthropic finding ANT-2026-0JR28F70, ANT-2026-0PKXFHYH, ANT-2026-95MJJ0SQ, ANT-2026-A7RZ7N9U, ANT-2026-BKGIGZ68,
+    ANT-2026-CUZ3HS9J, ANT-2026-EZ9QDCGD, ANT-2026-FYH2O92B, ANT-2026-H0QF7C1I, ANT-2026-IBDOALZF, ANT-2026-MK9NXDAD,
+    ANT-2026-P1756SEK, ANT-2026-QTPGYMRV, ANT-2026-SX71Y6UC, ANT-2026-T4E5UZZD, ANT-2026-UAIW5X86, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6h5g-vmpx-9hvh
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-ELKOZEHT` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-6h5g-vmpx-9hvh
+  notes: >-
+    Anthropic finding ANT-2026-0N3G872I, ANT-2026-1MRXFKFA, ANT-2026-2B8C5GW4, ANT-2026-2Q09FCPF, ANT-2026-39DW53W0,
+    ANT-2026-39EXKR7V, ANT-2026-3JA6YC5O, ANT-2026-4Z8PLUK6, ANT-2026-6PUFGDS4, ANT-2026-82Z8OGXR, ANT-2026-AD0MKHIJ,
+    ANT-2026-BOLFUXP1, ANT-2026-C3EN02RT, ANT-2026-D0JM3FQT, ANT-2026-E1S9CSPJ, ANT-2026-E6THA9F4, ANT-2026-EG8J0KGF,
+    ANT-2026-ELKOZEHT, ANT-2026-UY8DCIDD, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6hq5-45q3-fj39
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-0A544YNI` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-6hq5-45q3-fj39
+  notes: >-
+    Anthropic finding ANT-2026-0A544YNI, ANT-2026-WTA34PI3, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6xj9-jfpw-7rjp
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-AZZSVK76` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-6xj9-jfpw-7rjp
+  notes: >-
+    Anthropic finding ANT-2026-04W6G575, ANT-2026-1GQSPM6C, ANT-2026-1KZT4T10, ANT-2026-1QVLZQEA, ANT-2026-4XX7DICO,
+    ANT-2026-6CDMBYUC, ANT-2026-7B4N4FQG, ANT-2026-7KWPRIEF, ANT-2026-AZZSVK76, ANT-2026-G91WNSGQ, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-765m-jqrw-mc42
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-KZFAO38D` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-765m-jqrw-mc42
+  notes: >-
+    Anthropic finding ANT-2026-0N3G872I, ANT-2026-1MRXFKFA, ANT-2026-2B8C5GW4, ANT-2026-2Q09FCPF, ANT-2026-39DW53W0,
+    ANT-2026-39EXKR7V, ANT-2026-3JA6YC5O, ANT-2026-4Z8PLUK6, ANT-2026-6PUFGDS4, ANT-2026-82Z8OGXR, ANT-2026-AD0MKHIJ,
+    ANT-2026-BOLFUXP1, ANT-2026-C3EN02RT, ANT-2026-D0JM3FQT, ANT-2026-E1S9CSPJ, ANT-2026-E6THA9F4, ANT-2026-EG8J0KGF,
+    ANT-2026-ELKOZEHT, ANT-2026-HOO69PBW, ANT-2026-IOVVDV6A, ANT-2026-KURYVPTP, ANT-2026-KZFAO38D, ANT-2026-PQVRTD1O,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-76pv-6473-32mh
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-ECXR84SE` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-76pv-6473-32mh
+  notes: >-
+    Anthropic finding ANT-2026-04W6G575, ANT-2026-1GQSPM6C, ANT-2026-1KZT4T10, ANT-2026-1QVLZQEA, ANT-2026-4XX7DICO,
+    ANT-2026-7B4N4FQG, ANT-2026-7KWPRIEF, ANT-2026-AZZSVK76, ANT-2026-BV50PHWL, ANT-2026-ECXR84SE, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7g23-82gm-w2j3
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-HOO69PBW` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-7g23-82gm-w2j3
+  notes: >-
+    Anthropic finding ANT-2026-0N3G872I, ANT-2026-1MRXFKFA, ANT-2026-2B8C5GW4, ANT-2026-2Q09FCPF, ANT-2026-39DW53W0,
+    ANT-2026-39EXKR7V, ANT-2026-3JA6YC5O, ANT-2026-4Z8PLUK6, ANT-2026-6PUFGDS4, ANT-2026-82Z8OGXR, ANT-2026-AD0MKHIJ,
+    ANT-2026-BOLFUXP1, ANT-2026-C3EN02RT, ANT-2026-D0JM3FQT, ANT-2026-E1S9CSPJ, ANT-2026-E6THA9F4, ANT-2026-EG8J0KGF,
+    ANT-2026-ELKOZEHT, ANT-2026-HOO69PBW, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7g5p-v4xw-qrjq
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-RKYIRC0D` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-7g5p-v4xw-qrjq
+  notes: >-
+    Anthropic finding ANT-2026-2TQT8OLF, ANT-2026-3Q18906W, ANT-2026-4VYYJ0TE, ANT-2026-56WCBHW6, ANT-2026-5O18JHWE,
+    ANT-2026-5OMRKJ90, ANT-2026-6L26LJO4, ANT-2026-7N3J2QPB, ANT-2026-8179KWFA, ANT-2026-89N8OOC0, ANT-2026-AQICO59P,
+    ANT-2026-BSQ8RAVH, ANT-2026-C0N16TI0, ANT-2026-C9F73DMA, ANT-2026-ER27PHUX, ANT-2026-EZQHTXY0, ANT-2026-F7D7K9YF,
+    ANT-2026-FMPUWPL5, ANT-2026-GNTXT803, ANT-2026-ID3ORJS9, ANT-2026-IDXNVZ0J, ANT-2026-IG6QC0L0, ANT-2026-KBI88BYB,
+    ANT-2026-LYZIOIDU, ANT-2026-MHJJ7W0F, ANT-2026-P9FIBFB8, ANT-2026-PTFGCIZG, ANT-2026-RKYIRC0D, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7hj3-5xqm-crqg
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-KUNVILSA` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-7hj3-5xqm-crqg
+  notes: >-
+    Anthropic finding ANT-2026-3GT9JLYB, ANT-2026-97PTNAH2, ANT-2026-9AK1D4QW, ANT-2026-A331GV1L, ANT-2026-B9WQUHL3,
+    ANT-2026-C71D7FRS, ANT-2026-E0PIDQ4K, ANT-2026-E3CQUFYS, ANT-2026-HRIDG5YJ, ANT-2026-I8T0CKLZ, ANT-2026-ILS20FYK,
+    ANT-2026-IOVVDV6A, ANT-2026-J0NKW2TO, ANT-2026-JIJKUX5Q, ANT-2026-K9692DF8, ANT-2026-KUNVILSA, ANT-2026-SY68I7TL,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7q9x-rrp5-385q
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-UY8DCIDD` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-7q9x-rrp5-385q
+  notes: >-
+    Anthropic finding ANT-2026-0N3G872I, ANT-2026-1MRXFKFA, ANT-2026-2B8C5GW4, ANT-2026-2Q09FCPF, ANT-2026-39DW53W0,
+    ANT-2026-39EXKR7V, ANT-2026-3JA6YC5O, ANT-2026-4Z8PLUK6, ANT-2026-6PUFGDS4, ANT-2026-82Z8OGXR, ANT-2026-AD0MKHIJ,
+    ANT-2026-BOLFUXP1, ANT-2026-C3EN02RT, ANT-2026-D0JM3FQT, ANT-2026-E1S9CSPJ, ANT-2026-E6THA9F4, ANT-2026-EG8J0KGF,
+    ANT-2026-ELKOZEHT, ANT-2026-HOO69PBW, ANT-2026-IOVVDV6A, ANT-2026-KURYVPTP, ANT-2026-KZFAO38D, ANT-2026-NE48O0XZ,
+    ANT-2026-OZ3SAZEG, ANT-2026-PBJZ0S3H, ANT-2026-PH8W1EPC, ANT-2026-PIYMQ2ZX, ANT-2026-PQVRTD1O, ANT-2026-QDMNY3FD,
+    ANT-2026-RHIQAXUQ, ANT-2026-SY68I7TL, ANT-2026-U64QIGB6, ANT-2026-UY8DCIDD, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7w54-vgfg-p8m5
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-D0JM3FQT` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-7w54-vgfg-p8m5
+  notes: >-
+    Anthropic finding ANT-2026-0N3G872I, ANT-2026-1MRXFKFA, ANT-2026-2B8C5GW4, ANT-2026-2Q09FCPF, ANT-2026-39DW53W0,
+    ANT-2026-39EXKR7V, ANT-2026-3JA6YC5O, ANT-2026-4Z8PLUK6, ANT-2026-6PUFGDS4, ANT-2026-82Z8OGXR, ANT-2026-AD0MKHIJ,
+    ANT-2026-BOLFUXP1, ANT-2026-C3EN02RT, ANT-2026-D0JM3FQT, ANT-2026-OZ3SAZEG, ANT-2026-PIYMQ2ZX, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-84p9-rc9x-cwf8
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-NGJE55WO` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-84p9-rc9x-cwf8
+  notes: >-
+    Anthropic finding ANT-2026-02ESM0UN, ANT-2026-0DUA2M27, ANT-2026-1FD1OS1A, ANT-2026-1TW2UZTI, ANT-2026-1ZOV9ZY0,
+    ANT-2026-258BMJAM, ANT-2026-9TF2D5H9, ANT-2026-DM2K15Z3, ANT-2026-F9NTNQ7P, ANT-2026-H10OIZMW, ANT-2026-HSMNM0FY,
+    ANT-2026-I6PL5N00, ANT-2026-IYETYCLO, ANT-2026-KXO4RZCO, ANT-2026-N2TJ9XUR, ANT-2026-NGJE55WO, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-84x5-29c3-7grc
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-97PTNAH2` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-84x5-29c3-7grc
+  notes: >-
+    Anthropic finding ANT-2026-3GT9JLYB, ANT-2026-97PTNAH2, ANT-2026-9AK1D4QW, ANT-2026-IOVVDV6A, ANT-2026-SY68I7TL,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8cw5-wc79-h885
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-SJC28MSO` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-8cw5-wc79-h885
+  notes: >-
+    Anthropic finding ANT-2026-02ESM0UN, ANT-2026-0DUA2M27, ANT-2026-1FD1OS1A, ANT-2026-1TW2UZTI, ANT-2026-1ZOV9ZY0,
+    ANT-2026-258BMJAM, ANT-2026-9TF2D5H9, ANT-2026-BV50PHWL, ANT-2026-DM2K15Z3, ANT-2026-F9NTNQ7P, ANT-2026-H10OIZMW,
+    ANT-2026-HSMNM0FY, ANT-2026-I6PL5N00, ANT-2026-IYETYCLO, ANT-2026-KXO4RZCO, ANT-2026-N2TJ9XUR, ANT-2026-NGJE55WO,
+    ANT-2026-NL7D4MJJ, ANT-2026-NTR5UIM5, ANT-2026-OVO0ST2A, ANT-2026-QUEMMOAZ, ANT-2026-QWLSGIXZ, ANT-2026-SJC28MSO,
+    ANT-2026-VGFHWOEK, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8fvv-89vw-v522
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-11B8JQ5S` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-8fvv-89vw-v522
+  notes: >-
+    Anthropic finding ANT-2026-11B8JQ5S, ANT-2026-6CDMBYUC, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8hqv-w92x-fxhc
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-6CDMBYUC` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-8hqv-w92x-fxhc
+  notes: >-
+    Anthropic finding ANT-2026-11B8JQ5S, ANT-2026-1H55XTBF, ANT-2026-1W5TQ78C, ANT-2026-2DP8L35Y, ANT-2026-3IE18XQQ,
+    ANT-2026-6CDMBYUC, ANT-2026-AZZSVK76, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8rm6-jw32-m8vf
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-HHT7Z8ZC` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-8rm6-jw32-m8vf
+  notes: >-
+    Anthropic finding ANT-2026-0R7YDM66, ANT-2026-250UL70J, ANT-2026-2OTQ5W3A, ANT-2026-3A98YY4U, ANT-2026-C81HBR97,
+    ANT-2026-FGWL2HOA, ANT-2026-G91WNSGQ, ANT-2026-HHT7Z8ZC, ANT-2026-UPQFP1OX, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8rxx-x55c-pghp
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-OZ3SAZEG` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-8rxx-x55c-pghp
+  notes: >-
+    Anthropic finding ANT-2026-0N3G872I, ANT-2026-1MRXFKFA, ANT-2026-2B8C5GW4, ANT-2026-2Q09FCPF, ANT-2026-39DW53W0,
+    ANT-2026-39EXKR7V, ANT-2026-3JA6YC5O, ANT-2026-4Z8PLUK6, ANT-2026-6PUFGDS4, ANT-2026-82Z8OGXR, ANT-2026-AD0MKHIJ,
+    ANT-2026-BOLFUXP1, ANT-2026-C3EN02RT, ANT-2026-D0JM3FQT, ANT-2026-E1S9CSPJ, ANT-2026-E6THA9F4, ANT-2026-EG8J0KGF,
+    ANT-2026-ELKOZEHT, ANT-2026-HOO69PBW, ANT-2026-IOVVDV6A, ANT-2026-KURYVPTP, ANT-2026-KZFAO38D, ANT-2026-NE48O0XZ,
+    ANT-2026-OZ3SAZEG, ANT-2026-PIYMQ2ZX, ANT-2026-YMTDKDG0, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-938p-946v-ggqh
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-WSCZ8KE2` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-938p-946v-ggqh
+  notes: >-
+    Anthropic finding ANT-2026-2TQT8OLF, ANT-2026-3Q18906W, ANT-2026-4VYYJ0TE, ANT-2026-56WCBHW6, ANT-2026-5O18JHWE,
+    ANT-2026-5OMRKJ90, ANT-2026-6L26LJO4, ANT-2026-7N3J2QPB, ANT-2026-8179KWFA, ANT-2026-89N8OOC0, ANT-2026-AQICO59P,
+    ANT-2026-BSQ8RAVH, ANT-2026-C9F73DMA, ANT-2026-ER27PHUX, ANT-2026-EZQHTXY0, ANT-2026-F7D7K9YF, ANT-2026-FMPUWPL5,
+    ANT-2026-GNTXT803, ANT-2026-ID3ORJS9, ANT-2026-IDXNVZ0J, ANT-2026-IG6QC0L0, ANT-2026-KBI88BYB, ANT-2026-LYZIOIDU,
+    ANT-2026-MHJJ7W0F, ANT-2026-P9FIBFB8, ANT-2026-PTFGCIZG, ANT-2026-RKYIRC0D, ANT-2026-SGJU6VRD, ANT-2026-SXNMDL09,
+    ANT-2026-W51B3FJO, ANT-2026-WSCZ8KE2, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-938x-9rw8-9h4p
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-YHLOE6E6` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-938x-9rw8-9h4p
+  notes: >-
+    Anthropic finding ANT-2026-2TQT8OLF, ANT-2026-3Q18906W, ANT-2026-4VYYJ0TE, ANT-2026-56WCBHW6, ANT-2026-5O18JHWE,
+    ANT-2026-5OMRKJ90, ANT-2026-6L26LJO4, ANT-2026-7N3J2QPB, ANT-2026-8179KWFA, ANT-2026-89N8OOC0, ANT-2026-AQICO59P,
+    ANT-2026-BSQ8RAVH, ANT-2026-C9F73DMA, ANT-2026-ER27PHUX, ANT-2026-EZQHTXY0, ANT-2026-F7D7K9YF, ANT-2026-FMPUWPL5,
+    ANT-2026-GNTXT803, ANT-2026-ID3ORJS9, ANT-2026-IDXNVZ0J, ANT-2026-IG6QC0L0, ANT-2026-KBI88BYB, ANT-2026-LYZIOIDU,
+    ANT-2026-MHJJ7W0F, ANT-2026-P9FIBFB8, ANT-2026-PTFGCIZG, ANT-2026-RKYIRC0D, ANT-2026-SGJU6VRD, ANT-2026-SXNMDL09,
+    ANT-2026-W51B3FJO, ANT-2026-WSCZ8KE2, ANT-2026-X2MYM1RQ, ANT-2026-XONBJTT4, ANT-2026-YHLOE6E6, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-945h-rw6p-p39q
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-IA0G5C54` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-945h-rw6p-p39q
+  notes: >-
+    Anthropic finding ANT-2026-0EZBJFCJ, ANT-2026-4SDTP16F, ANT-2026-4UEC5YO5, ANT-2026-6U1JICJG, ANT-2026-7SMS4JD9,
+    ANT-2026-GN5IBQZF, ANT-2026-GTW2DDRK, ANT-2026-IA0G5C54, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-95q2-m9f8-4gxw
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-ER27PHUX` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-95q2-m9f8-4gxw
+  notes: >-
+    Anthropic finding ANT-2026-2TQT8OLF, ANT-2026-3Q18906W, ANT-2026-4VYYJ0TE, ANT-2026-56WCBHW6, ANT-2026-5O18JHWE,
+    ANT-2026-5OMRKJ90, ANT-2026-6L26LJO4, ANT-2026-7N3J2QPB, ANT-2026-8179KWFA, ANT-2026-89N8OOC0, ANT-2026-AQICO59P,
+    ANT-2026-BSQ8RAVH, ANT-2026-C9F73DMA, ANT-2026-ER27PHUX, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-969w-qm2v-r7q8
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-FMPUWPL5` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-969w-qm2v-r7q8
+  notes: >-
+    Anthropic finding ANT-2026-2TQT8OLF, ANT-2026-3Q18906W, ANT-2026-4VYYJ0TE, ANT-2026-56WCBHW6, ANT-2026-5O18JHWE,
+    ANT-2026-5OMRKJ90, ANT-2026-6L26LJO4, ANT-2026-7N3J2QPB, ANT-2026-8179KWFA, ANT-2026-89N8OOC0, ANT-2026-AQICO59P,
+    ANT-2026-BSQ8RAVH, ANT-2026-C9F73DMA, ANT-2026-ER27PHUX, ANT-2026-EZQHTXY0, ANT-2026-F7D7K9YF, ANT-2026-FMPUWPL5,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-96w7-7xrq-354m
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-A7RZ7N9U` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-96w7-7xrq-354m
+  notes: >-
+    Anthropic finding ANT-2026-0JR28F70, ANT-2026-0PKXFHYH, ANT-2026-95MJJ0SQ, ANT-2026-A7RZ7N9U, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-97m3-q3cj-wrxv
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-X1TKDM9J` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-97m3-q3cj-wrxv
+  notes: >-
+    Anthropic finding ANT-2026-11B8JQ5S, ANT-2026-1H55XTBF, ANT-2026-1W5TQ78C, ANT-2026-2DP8L35Y, ANT-2026-3IE18XQQ,
+    ANT-2026-6CDMBYUC, ANT-2026-92KYFF83, ANT-2026-D6B61EBB, ANT-2026-EUY7TJP9, ANT-2026-GIXL2B6R, ANT-2026-S0ANWQA1,
+    ANT-2026-TBMTU9F3, ANT-2026-V0MM6POS, ANT-2026-W7SEC7OD, ANT-2026-X1TKDM9J, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-99m4-7q8p-pj42
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-V0MM6POS` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-99m4-7q8p-pj42
+  notes: >-
+    Anthropic finding ANT-2026-11B8JQ5S, ANT-2026-1H55XTBF, ANT-2026-1W5TQ78C, ANT-2026-2DP8L35Y, ANT-2026-3IE18XQQ,
+    ANT-2026-6CDMBYUC, ANT-2026-92KYFF83, ANT-2026-D6B61EBB, ANT-2026-EUY7TJP9, ANT-2026-GIXL2B6R, ANT-2026-S0ANWQA1,
+    ANT-2026-TBMTU9F3, ANT-2026-V0MM6POS, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-99qq-w3mv-g4qf
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-ADCT115A` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-99qq-w3mv-g4qf
+  notes: >-
+    Anthropic finding ANT-2026-3I22A95V, ANT-2026-7A8J9WM2, ANT-2026-ADCT115A, ANT-2026-UPW63QSL, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9mrq-hvgp-c5vx
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-1FD1OS1A` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-9mrq-hvgp-c5vx
+  notes: >-
+    Anthropic finding ANT-2026-02ESM0UN, ANT-2026-0DUA2M27, ANT-2026-1FD1OS1A, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9rpv-9jcm-9q9f
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-A5XPSFWY` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-9rpv-9jcm-9q9f
+  notes: >-
+    Anthropic finding ANT-2026-0A544YNI, ANT-2026-2QEC3JTH, ANT-2026-6VT88FAH, ANT-2026-7S4Q8VVD, ANT-2026-801SOMLH,
+    ANT-2026-A5XPSFWY, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9v8g-h88c-7cp2
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-TA7AMR6B` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-9v8g-h88c-7cp2
+  notes: >-
+    Anthropic finding ANT-2026-3GT9JLYB, ANT-2026-97PTNAH2, ANT-2026-9AK1D4QW, ANT-2026-A331GV1L, ANT-2026-B9WQUHL3,
+    ANT-2026-C71D7FRS, ANT-2026-E0PIDQ4K, ANT-2026-E3CQUFYS, ANT-2026-HRIDG5YJ, ANT-2026-I8T0CKLZ, ANT-2026-ILS20FYK,
+    ANT-2026-J0NKW2TO, ANT-2026-JIJKUX5Q, ANT-2026-K9692DF8, ANT-2026-KUNVILSA, ANT-2026-NG2D42OS, ANT-2026-QUSWPQO7,
+    ANT-2026-RCEHBM4S, ANT-2026-RMV8CHPO, ANT-2026-RX96WHHG, ANT-2026-TA7AMR6B, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9vjm-x7h4-qhcv
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-56WCBHW6` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-9vjm-x7h4-qhcv
+  notes: >-
+    Anthropic finding ANT-2026-2TQT8OLF, ANT-2026-3Q18906W, ANT-2026-4VYYJ0TE, ANT-2026-56WCBHW6, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-c2h6-54cg-w793
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-D6B61EBB` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-c2h6-54cg-w793
+  notes: >-
+    Anthropic finding ANT-2026-11B8JQ5S, ANT-2026-1H55XTBF, ANT-2026-1W5TQ78C, ANT-2026-2DP8L35Y, ANT-2026-3IE18XQQ,
+    ANT-2026-6CDMBYUC, ANT-2026-92KYFF83, ANT-2026-D6B61EBB, ANT-2026-GIXL2B6R, ANT-2026-W7SEC7OD, ANT-2026-X1TKDM9J,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-c49c-hjr6-vgpm
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-0JR28F70` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-c49c-hjr6-vgpm
+  notes: Anthropic finding ANT-2026-0JR28F70, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-c52c-h82v-6896
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-MD1KHS3B` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-c52c-h82v-6896
+  notes: >-
+    Anthropic finding ANT-2026-15AVVDQA, ANT-2026-1HVXL3PS, ANT-2026-1QTFVJAW, ANT-2026-34BY8WWZ, ANT-2026-79RPVWF6,
+    ANT-2026-95MJJ0SQ, ANT-2026-C0N16TI0, ANT-2026-FN771YFQ, ANT-2026-FP0XS5EQ, ANT-2026-K74OFTWY, ANT-2026-MD1KHS3B,
+    ANT-2026-SX71Y6UC, ANT-2026-T4E5UZZD, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-c7m5-6rx2-f3w2
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-Y8E1WKEA` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-c7m5-6rx2-f3w2
+  notes: >-
+    Anthropic finding ANT-2026-0R7YDM66, ANT-2026-250UL70J, ANT-2026-2OTQ5W3A, ANT-2026-3A98YY4U, ANT-2026-C81HBR97,
+    ANT-2026-FGWL2HOA, ANT-2026-G91WNSGQ, ANT-2026-HHT7Z8ZC, ANT-2026-JPYRIZKW, ANT-2026-K1VU49UU, ANT-2026-Q27TWIWR,
+    ANT-2026-T0G4LNIA, ANT-2026-T0P9RX6F, ANT-2026-U2OH3LZM, ANT-2026-UHI730VW, ANT-2026-UJHJYLW5, ANT-2026-UPQFP1OX,
+    ANT-2026-VTF2FZQ1, ANT-2026-VUHE1W9M, ANT-2026-Y8E1WKEA, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-c9pm-w7hp-wrc2
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-TV9J0Y3V` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-c9pm-w7hp-wrc2
+  notes: >-
+    Anthropic finding ANT-2026-3GT9JLYB, ANT-2026-97PTNAH2, ANT-2026-9AK1D4QW, ANT-2026-A331GV1L, ANT-2026-B9WQUHL3,
+    ANT-2026-C71D7FRS, ANT-2026-E0PIDQ4K, ANT-2026-E3CQUFYS, ANT-2026-HRIDG5YJ, ANT-2026-I8T0CKLZ, ANT-2026-ILS20FYK,
+    ANT-2026-J0NKW2TO, ANT-2026-JIJKUX5Q, ANT-2026-K9692DF8, ANT-2026-KUNVILSA, ANT-2026-NG2D42OS, ANT-2026-QUSWPQO7,
+    ANT-2026-RCEHBM4S, ANT-2026-RMV8CHPO, ANT-2026-RX96WHHG, ANT-2026-TA7AMR6B, ANT-2026-TV9J0Y3V, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-ccjm-p6gj-c8gg
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-C9F73DMA` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-ccjm-p6gj-c8gg
+  notes: >-
+    Anthropic finding ANT-2026-2TQT8OLF, ANT-2026-3Q18906W, ANT-2026-4VYYJ0TE, ANT-2026-56WCBHW6, ANT-2026-5O18JHWE,
+    ANT-2026-5OMRKJ90, ANT-2026-6L26LJO4, ANT-2026-7N3J2QPB, ANT-2026-8179KWFA, ANT-2026-89N8OOC0, ANT-2026-AQICO59P,
+    ANT-2026-BSQ8RAVH, ANT-2026-C9F73DMA, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-cggx-6f5r-fq79
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-NTR5UIM5` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-cggx-6f5r-fq79
+  notes: >-
+    Anthropic finding ANT-2026-02ESM0UN, ANT-2026-0DUA2M27, ANT-2026-1FD1OS1A, ANT-2026-1TW2UZTI, ANT-2026-1ZOV9ZY0,
+    ANT-2026-258BMJAM, ANT-2026-9TF2D5H9, ANT-2026-DM2K15Z3, ANT-2026-F9NTNQ7P, ANT-2026-H10OIZMW, ANT-2026-HSMNM0FY,
+    ANT-2026-I6PL5N00, ANT-2026-IYETYCLO, ANT-2026-KXO4RZCO, ANT-2026-N2TJ9XUR, ANT-2026-NGJE55WO, ANT-2026-NL7D4MJJ,
+    ANT-2026-NTR5UIM5, ANT-2026-PIYMQ2ZX, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-cqx8-h722-5wcg
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-EZ9QDCGD` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-cqx8-h722-5wcg
+  notes: >-
+    Anthropic finding ANT-2026-0JR28F70, ANT-2026-0PKXFHYH, ANT-2026-95MJJ0SQ, ANT-2026-A7RZ7N9U, ANT-2026-BKGIGZ68,
+    ANT-2026-CUZ3HS9J, ANT-2026-EZ9QDCGD, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-crc4-c86v-hvfq
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-EZQHTXY0` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-crc4-c86v-hvfq
+  notes: >-
+    Anthropic finding ANT-2026-2TQT8OLF, ANT-2026-3Q18906W, ANT-2026-4VYYJ0TE, ANT-2026-56WCBHW6, ANT-2026-5O18JHWE,
+    ANT-2026-5OMRKJ90, ANT-2026-6L26LJO4, ANT-2026-7N3J2QPB, ANT-2026-8179KWFA, ANT-2026-89N8OOC0, ANT-2026-AQICO59P,
+    ANT-2026-BSQ8RAVH, ANT-2026-C9F73DMA, ANT-2026-ER27PHUX, ANT-2026-EZQHTXY0, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-cx4h-f7x4-xxvh
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-MHJJ7W0F` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-cx4h-f7x4-xxvh
+  notes: >-
+    Anthropic finding ANT-2026-2TQT8OLF, ANT-2026-3Q18906W, ANT-2026-4VYYJ0TE, ANT-2026-56WCBHW6, ANT-2026-5O18JHWE,
+    ANT-2026-5OMRKJ90, ANT-2026-6L26LJO4, ANT-2026-7N3J2QPB, ANT-2026-8179KWFA, ANT-2026-89N8OOC0, ANT-2026-AQICO59P,
+    ANT-2026-BSQ8RAVH, ANT-2026-C9F73DMA, ANT-2026-ER27PHUX, ANT-2026-EZQHTXY0, ANT-2026-F7D7K9YF, ANT-2026-FMPUWPL5,
+    ANT-2026-GNTXT803, ANT-2026-ID3ORJS9, ANT-2026-IDXNVZ0J, ANT-2026-IG6QC0L0, ANT-2026-KBI88BYB, ANT-2026-LYZIOIDU,
+    ANT-2026-MHJJ7W0F, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-f4pq-jr4f-4w2r
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-K5V2OFAM` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-f4pq-jr4f-4w2r
+  notes: >-
+    Anthropic finding ANT-2026-2SD60TMG, ANT-2026-3NCZAMI8, ANT-2026-BFY40T3K, ANT-2026-D3SY8QJR, ANT-2026-GJNOQSHN,
+    ANT-2026-K3FSFSNT, ANT-2026-K5V2OFAM, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-f67m-5p55-w3mg
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-ILS20FYK` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-f67m-5p55-w3mg
+  notes: >-
+    Anthropic finding ANT-2026-3GT9JLYB, ANT-2026-97PTNAH2, ANT-2026-9AK1D4QW, ANT-2026-A331GV1L, ANT-2026-B9WQUHL3,
+    ANT-2026-C71D7FRS, ANT-2026-E0PIDQ4K, ANT-2026-E3CQUFYS, ANT-2026-HRIDG5YJ, ANT-2026-I8T0CKLZ, ANT-2026-ILS20FYK,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-f6v7-2hgj-86hq
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-QD9U0JEI` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-f6v7-2hgj-86hq
+  notes: >-
+    Anthropic finding ANT-2026-0H0FOR8S, ANT-2026-49XNPT7D, ANT-2026-8HJIRIG4, ANT-2026-95MJJ0SQ, ANT-2026-GZX3BLBF,
+    ANT-2026-J73H80EJ, ANT-2026-JV3DKKNK, ANT-2026-PAWWQRE6, ANT-2026-QD9U0JEI, ANT-2026-SX71Y6UC, ANT-2026-T4E5UZZD,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-f996-67h3-p3hq
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-2B8C5GW4` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-f996-67h3-p3hq
+  notes: >-
+    Anthropic finding ANT-2026-0N3G872I, ANT-2026-1MRXFKFA, ANT-2026-2B8C5GW4, ANT-2026-39EXKR7V, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fcjg-vgr6-6x8m
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-VHWFTQFJ` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-fcjg-vgr6-6x8m
+  notes: >-
+    Anthropic finding ANT-2026-0EZBJFCJ, ANT-2026-4SDTP16F, ANT-2026-4UEC5YO5, ANT-2026-6U1JICJG, ANT-2026-7SMS4JD9,
+    ANT-2026-GN5IBQZF, ANT-2026-GTW2DDRK, ANT-2026-IA0G5C54, ANT-2026-L84LTV9Y, ANT-2026-NDA73DH0, ANT-2026-P6P1M0EA,
+    ANT-2026-QAR2X6B9, ANT-2026-QKPM9M1X, ANT-2026-VHWFTQFJ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-ffg6-5rhr-6wm3
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-G91WNSGQ` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-ffg6-5rhr-6wm3
+  notes: >-
+    Anthropic finding ANT-2026-0R7YDM66, ANT-2026-1KZT4T10, ANT-2026-250UL70J, ANT-2026-2OTQ5W3A, ANT-2026-3A98YY4U,
+    ANT-2026-AZZSVK76, ANT-2026-BV50PHWL, ANT-2026-C81HBR97, ANT-2026-FGWL2HOA, ANT-2026-G91WNSGQ, ANT-2026-HHT7Z8ZC,
+    ANT-2026-T749ICQR, ANT-2026-UPQFP1OX, ANT-2026-XUG9BKUJ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fmc7-p6px-xgq6
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-NL7D4MJJ` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-fmc7-p6px-xgq6
+  notes: >-
+    Anthropic finding ANT-2026-02ESM0UN, ANT-2026-0DUA2M27, ANT-2026-1FD1OS1A, ANT-2026-1TW2UZTI, ANT-2026-1ZOV9ZY0,
+    ANT-2026-258BMJAM, ANT-2026-9TF2D5H9, ANT-2026-DM2K15Z3, ANT-2026-F9NTNQ7P, ANT-2026-H10OIZMW, ANT-2026-HSMNM0FY,
+    ANT-2026-I6PL5N00, ANT-2026-IYETYCLO, ANT-2026-KXO4RZCO, ANT-2026-N2TJ9XUR, ANT-2026-NGJE55WO, ANT-2026-NL7D4MJJ,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-frp9-rpmr-f36q
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-GIXL2B6R` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-frp9-rpmr-f36q
+  notes: >-
+    Anthropic finding ANT-2026-11B8JQ5S, ANT-2026-1H55XTBF, ANT-2026-1W5TQ78C, ANT-2026-2DP8L35Y, ANT-2026-3IE18XQQ,
+    ANT-2026-6CDMBYUC, ANT-2026-92KYFF83, ANT-2026-D6B61EBB, ANT-2026-EUY7TJP9, ANT-2026-GIXL2B6R, ANT-2026-ZVJM1KPV,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fw5h-9w7g-rpxf
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-B9WQUHL3` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-fw5h-9w7g-rpxf
+  notes: >-
+    Anthropic finding ANT-2026-3GT9JLYB, ANT-2026-97PTNAH2, ANT-2026-9AK1D4QW, ANT-2026-A331GV1L, ANT-2026-B9WQUHL3,
+    ANT-2026-E3CQUFYS, ANT-2026-ILS20FYK, ANT-2026-IOVVDV6A, ANT-2026-RCEHBM4S, ANT-2026-RX96WHHG, ANT-2026-SY68I7TL,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fx6w-g3x8-4qfh
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-GNTXT803` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-fx6w-g3x8-4qfh
+  notes: >-
+    Anthropic finding ANT-2026-2TQT8OLF, ANT-2026-3Q18906W, ANT-2026-4VYYJ0TE, ANT-2026-56WCBHW6, ANT-2026-5O18JHWE,
+    ANT-2026-5OMRKJ90, ANT-2026-6L26LJO4, ANT-2026-7N3J2QPB, ANT-2026-8179KWFA, ANT-2026-89N8OOC0, ANT-2026-AQICO59P,
+    ANT-2026-BSQ8RAVH, ANT-2026-C9F73DMA, ANT-2026-ER27PHUX, ANT-2026-EZQHTXY0, ANT-2026-F7D7K9YF, ANT-2026-FMPUWPL5,
+    ANT-2026-GNTXT803, ANT-2026-H10OIZMW, ANT-2026-PIYMQ2ZX, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g4p2-pjpg-9pcf
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-YG229DF7` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-g4p2-pjpg-9pcf
+  notes: >-
+    Anthropic finding ANT-2026-0N3G872I, ANT-2026-1MRXFKFA, ANT-2026-2B8C5GW4, ANT-2026-2Q09FCPF, ANT-2026-39DW53W0,
+    ANT-2026-39EXKR7V, ANT-2026-3JA6YC5O, ANT-2026-4Z8PLUK6, ANT-2026-6PUFGDS4, ANT-2026-82Z8OGXR, ANT-2026-AD0MKHIJ,
+    ANT-2026-BOLFUXP1, ANT-2026-C3EN02RT, ANT-2026-D0JM3FQT, ANT-2026-E1S9CSPJ, ANT-2026-E6THA9F4, ANT-2026-EG8J0KGF,
+    ANT-2026-ELKOZEHT, ANT-2026-FN771YFQ, ANT-2026-HOO69PBW, ANT-2026-IOVVDV6A, ANT-2026-KURYVPTP, ANT-2026-KZFAO38D,
+    ANT-2026-NE48O0XZ, ANT-2026-OZ3SAZEG, ANT-2026-PBJZ0S3H, ANT-2026-PH8W1EPC, ANT-2026-PIYMQ2ZX, ANT-2026-PQVRTD1O,
+    ANT-2026-QDMNY3FD, ANT-2026-RHIQAXUQ, ANT-2026-SY68I7TL, ANT-2026-U64QIGB6, ANT-2026-UJHJYLW5, ANT-2026-UY8DCIDD,
+    ANT-2026-YG229DF7, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g6r9-fvhq-j65p
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-1ZOV9ZY0` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-g6r9-fvhq-j65p
+  notes: >-
+    Anthropic finding ANT-2026-02ESM0UN, ANT-2026-0DUA2M27, ANT-2026-1FD1OS1A, ANT-2026-1TW2UZTI, ANT-2026-1ZOV9ZY0,
+    ANT-2026-KXO4RZCO, ANT-2026-NTR5UIM5, ANT-2026-QUEMMOAZ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g7x8-mf4m-39mv
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-W51B3FJO` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-g7x8-mf4m-39mv
+  notes: >-
+    Anthropic finding ANT-2026-2TQT8OLF, ANT-2026-3Q18906W, ANT-2026-4VYYJ0TE, ANT-2026-56WCBHW6, ANT-2026-5O18JHWE,
+    ANT-2026-5OMRKJ90, ANT-2026-6L26LJO4, ANT-2026-7N3J2QPB, ANT-2026-8179KWFA, ANT-2026-89N8OOC0, ANT-2026-AQICO59P,
+    ANT-2026-BSQ8RAVH, ANT-2026-C9F73DMA, ANT-2026-ER27PHUX, ANT-2026-EZQHTXY0, ANT-2026-F7D7K9YF, ANT-2026-FMPUWPL5,
+    ANT-2026-GNTXT803, ANT-2026-ID3ORJS9, ANT-2026-IDXNVZ0J, ANT-2026-IG6QC0L0, ANT-2026-KBI88BYB, ANT-2026-LYZIOIDU,
+    ANT-2026-MHJJ7W0F, ANT-2026-P9FIBFB8, ANT-2026-PTFGCIZG, ANT-2026-RKYIRC0D, ANT-2026-SGJU6VRD, ANT-2026-SXNMDL09,
+    ANT-2026-W51B3FJO, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gw9f-m9c2-4xfv
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-0DUA2M27` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-gw9f-m9c2-4xfv
+  notes: >-
+    Anthropic finding ANT-2026-02ESM0UN, ANT-2026-0DUA2M27, ANT-2026-1FD1OS1A, ANT-2026-1ZOV9ZY0, ANT-2026-KXO4RZCO,
+    ANT-2026-NTR5UIM5, ANT-2026-QUEMMOAZ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-h59g-h8f2-8c26
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-LYZIOIDU` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-h59g-h8f2-8c26
+  notes: >-
+    Anthropic finding ANT-2026-2TQT8OLF, ANT-2026-3Q18906W, ANT-2026-4VYYJ0TE, ANT-2026-56WCBHW6, ANT-2026-5O18JHWE,
+    ANT-2026-5OMRKJ90, ANT-2026-6L26LJO4, ANT-2026-7N3J2QPB, ANT-2026-8179KWFA, ANT-2026-89N8OOC0, ANT-2026-AQICO59P,
+    ANT-2026-BSQ8RAVH, ANT-2026-C9F73DMA, ANT-2026-ER27PHUX, ANT-2026-EZQHTXY0, ANT-2026-F7D7K9YF, ANT-2026-FMPUWPL5,
+    ANT-2026-GNTXT803, ANT-2026-ID3ORJS9, ANT-2026-IDXNVZ0J, ANT-2026-IG6QC0L0, ANT-2026-KBI88BYB, ANT-2026-LYZIOIDU,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-h5jj-7fhr-57j6
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-PBJZ0S3H` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-h5jj-7fhr-57j6
+  notes: >-
+    Anthropic finding ANT-2026-0N3G872I, ANT-2026-1MRXFKFA, ANT-2026-2B8C5GW4, ANT-2026-2Q09FCPF, ANT-2026-39DW53W0,
+    ANT-2026-39EXKR7V, ANT-2026-3JA6YC5O, ANT-2026-4Z8PLUK6, ANT-2026-6PUFGDS4, ANT-2026-82Z8OGXR, ANT-2026-AD0MKHIJ,
+    ANT-2026-BOLFUXP1, ANT-2026-C3EN02RT, ANT-2026-D0JM3FQT, ANT-2026-E1S9CSPJ, ANT-2026-E6THA9F4, ANT-2026-EG8J0KGF,
+    ANT-2026-ELKOZEHT, ANT-2026-HOO69PBW, ANT-2026-IOVVDV6A, ANT-2026-KURYVPTP, ANT-2026-KZFAO38D, ANT-2026-NE48O0XZ,
+    ANT-2026-OZ3SAZEG, ANT-2026-PBJZ0S3H, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-h73j-px7j-9r4v
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-H0QF7C1I` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-h73j-px7j-9r4v
+  notes: >-
+    Anthropic finding ANT-2026-0JR28F70, ANT-2026-0PKXFHYH, ANT-2026-95MJJ0SQ, ANT-2026-A7RZ7N9U, ANT-2026-BKGIGZ68,
+    ANT-2026-CUZ3HS9J, ANT-2026-EZ9QDCGD, ANT-2026-FYH2O92B, ANT-2026-H0QF7C1I, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-h82m-532c-2ph5
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-PTFGCIZG` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-h82m-532c-2ph5
+  notes: >-
+    Anthropic finding ANT-2026-2TQT8OLF, ANT-2026-3Q18906W, ANT-2026-4VYYJ0TE, ANT-2026-56WCBHW6, ANT-2026-5O18JHWE,
+    ANT-2026-5OMRKJ90, ANT-2026-6L26LJO4, ANT-2026-7N3J2QPB, ANT-2026-8179KWFA, ANT-2026-89N8OOC0, ANT-2026-AQICO59P,
+    ANT-2026-BSQ8RAVH, ANT-2026-C9F73DMA, ANT-2026-ER27PHUX, ANT-2026-EZQHTXY0, ANT-2026-F7D7K9YF, ANT-2026-FMPUWPL5,
+    ANT-2026-GNTXT803, ANT-2026-ID3ORJS9, ANT-2026-IDXNVZ0J, ANT-2026-IG6QC0L0, ANT-2026-KBI88BYB, ANT-2026-LYZIOIDU,
+    ANT-2026-MHJJ7W0F, ANT-2026-P9FIBFB8, ANT-2026-PTFGCIZG, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-h97x-67h4-7gqx
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-BSQ8RAVH` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-h97x-67h4-7gqx
+  notes: >-
+    Anthropic finding ANT-2026-2TQT8OLF, ANT-2026-3Q18906W, ANT-2026-4VYYJ0TE, ANT-2026-56WCBHW6, ANT-2026-5O18JHWE,
+    ANT-2026-5OMRKJ90, ANT-2026-6L26LJO4, ANT-2026-7N3J2QPB, ANT-2026-8179KWFA, ANT-2026-89N8OOC0, ANT-2026-AQICO59P,
+    ANT-2026-BSQ8RAVH, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hgpp-mp28-237p
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-E0PIDQ4K` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-hgpp-mp28-237p
+  notes: >-
+    Anthropic finding ANT-2026-3GT9JLYB, ANT-2026-97PTNAH2, ANT-2026-9AK1D4QW, ANT-2026-A331GV1L, ANT-2026-B9WQUHL3,
+    ANT-2026-C71D7FRS, ANT-2026-E0PIDQ4K, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hq88-w472-8725
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-W7SEC7OD` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-hq88-w472-8725
+  notes: >-
+    Anthropic finding ANT-2026-11B8JQ5S, ANT-2026-1H55XTBF, ANT-2026-1W5TQ78C, ANT-2026-2DP8L35Y, ANT-2026-3IE18XQQ,
+    ANT-2026-6CDMBYUC, ANT-2026-92KYFF83, ANT-2026-D6B61EBB, ANT-2026-EUY7TJP9, ANT-2026-GIXL2B6R, ANT-2026-S0ANWQA1,
+    ANT-2026-TBMTU9F3, ANT-2026-V0MM6POS, ANT-2026-W7SEC7OD, ANT-2026-X1TKDM9J, ANT-2026-ZN04ULP9, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hwmv-9phr-r6hj
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-15AVVDQA` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-hwmv-9phr-r6hj
+  notes: >-
+    Anthropic finding ANT-2026-15AVVDQA, ANT-2026-34BY8WWZ, ANT-2026-MD1KHS3B, ANT-2026-NLOGPXWU, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j64x-5cgw-354r
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-FWR0YN6U` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-j64x-5cgw-354r
+  notes: >-
+    Anthropic finding ANT-2026-3I22A95V, ANT-2026-7A8J9WM2, ANT-2026-ADCT115A, ANT-2026-CUPXN1GX, ANT-2026-FN4PLNQI,
+    ANT-2026-FWR0YN6U, ANT-2026-UPW63QSL, ANT-2026-W51O1EFR, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j682-fw9m-vgr7
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-FR6FQ4KD` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-j682-fw9m-vgr7
+  notes: >-
+    Anthropic finding ANT-2026-0A544YNI, ANT-2026-2QEC3JTH, ANT-2026-6VT88FAH, ANT-2026-7S4Q8VVD, ANT-2026-801SOMLH,
+    ANT-2026-A5XPSFWY, ANT-2026-AJ776NXY, ANT-2026-C0H5HRPI, ANT-2026-D57N3PF8, ANT-2026-FL6P8FTR, ANT-2026-FR6FQ4KD,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jgf7-hg33-r224
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-P9FIBFB8` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-jgf7-hg33-r224
+  notes: >-
+    Anthropic finding ANT-2026-2TQT8OLF, ANT-2026-3Q18906W, ANT-2026-4VYYJ0TE, ANT-2026-56WCBHW6, ANT-2026-5O18JHWE,
+    ANT-2026-5OMRKJ90, ANT-2026-6L26LJO4, ANT-2026-7N3J2QPB, ANT-2026-8179KWFA, ANT-2026-89N8OOC0, ANT-2026-AQICO59P,
+    ANT-2026-BSQ8RAVH, ANT-2026-C9F73DMA, ANT-2026-ER27PHUX, ANT-2026-EZQHTXY0, ANT-2026-F7D7K9YF, ANT-2026-FMPUWPL5,
+    ANT-2026-GNTXT803, ANT-2026-ID3ORJS9, ANT-2026-IDXNVZ0J, ANT-2026-IG6QC0L0, ANT-2026-KBI88BYB, ANT-2026-LYZIOIDU,
+    ANT-2026-MHJJ7W0F, ANT-2026-P9FIBFB8, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-m35m-rg87-j63h
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-04W6G575` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-m35m-rg87-j63h
+  notes: Anthropic finding ANT-2026-04W6G575, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-m6qh-fqrg-q3cx
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-GJNOQSHN` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-m6qh-fqrg-q3cx
+  notes: >-
+    Anthropic finding ANT-2026-2SD60TMG, ANT-2026-3NCZAMI8, ANT-2026-BFY40T3K, ANT-2026-D3SY8QJR, ANT-2026-GJNOQSHN,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-m9cc-6h78-cxx8
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-UPW63QSL` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-m9cc-6h78-cxx8
+  notes: >-
+    Anthropic finding ANT-2026-3I22A95V, ANT-2026-7A8J9WM2, ANT-2026-ADCT115A, ANT-2026-CUPXN1GX, ANT-2026-FN4PLNQI,
+    ANT-2026-FWR0YN6U, ANT-2026-H1KZYJMX, ANT-2026-KTN96IE4, ANT-2026-L5B2JUC3, ANT-2026-NN41LY1L, ANT-2026-R0BFLZKR,
+    ANT-2026-TNITLGWV, ANT-2026-UPW63QSL, ANT-2026-W51O1EFR, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mfv9-5jf9-267h
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-HRIDG5YJ` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-mfv9-5jf9-267h
+  notes: >-
+    Anthropic finding ANT-2026-3GT9JLYB, ANT-2026-97PTNAH2, ANT-2026-9AK1D4QW, ANT-2026-A331GV1L, ANT-2026-B9WQUHL3,
+    ANT-2026-C71D7FRS, ANT-2026-E0PIDQ4K, ANT-2026-E3CQUFYS, ANT-2026-HRIDG5YJ, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mj2x-882g-pgg4
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-TNITLGWV` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-mj2x-882g-pgg4
+  notes: >-
+    Anthropic finding ANT-2026-3I22A95V, ANT-2026-7A8J9WM2, ANT-2026-ADCT115A, ANT-2026-CUPXN1GX, ANT-2026-FN4PLNQI,
+    ANT-2026-FWR0YN6U, ANT-2026-H1KZYJMX, ANT-2026-KTN96IE4, ANT-2026-L5B2JUC3, ANT-2026-NN41LY1L, ANT-2026-R0BFLZKR,
+    ANT-2026-TNITLGWV, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mjqx-qgq2-xq86
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-QUEMMOAZ` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-mjqx-qgq2-xq86
+  notes: >-
+    Anthropic finding ANT-2026-02ESM0UN, ANT-2026-0DUA2M27, ANT-2026-1FD1OS1A, ANT-2026-1TW2UZTI, ANT-2026-1ZOV9ZY0,
+    ANT-2026-258BMJAM, ANT-2026-79RPVWF6, ANT-2026-9TF2D5H9, ANT-2026-DM2K15Z3, ANT-2026-F9NTNQ7P, ANT-2026-H10OIZMW,
+    ANT-2026-HSMNM0FY, ANT-2026-I6PL5N00, ANT-2026-IYETYCLO, ANT-2026-KXO4RZCO, ANT-2026-N2TJ9XUR, ANT-2026-NGJE55WO,
+    ANT-2026-NL7D4MJJ, ANT-2026-NTR5UIM5, ANT-2026-OVO0ST2A, ANT-2026-QUEMMOAZ, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mx73-q4qw-8p22
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-UQHI4MXY` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-mx73-q4qw-8p22
+  notes: >-
+    Anthropic finding ANT-2026-15AVVDQA, ANT-2026-1HVXL3PS, ANT-2026-1QTFVJAW, ANT-2026-34BY8WWZ, ANT-2026-79RPVWF6,
+    ANT-2026-C0N16TI0, ANT-2026-FN771YFQ, ANT-2026-FP0XS5EQ, ANT-2026-K74OFTWY, ANT-2026-MD1KHS3B, ANT-2026-NLOGPXWU,
+    ANT-2026-QA55NXKE, ANT-2026-UJNJGHQX, ANT-2026-UQHI4MXY, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p25g-3m34-3847
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-ID3ORJS9` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-p25g-3m34-3847
+  notes: >-
+    Anthropic finding ANT-2026-2TQT8OLF, ANT-2026-3Q18906W, ANT-2026-4VYYJ0TE, ANT-2026-56WCBHW6, ANT-2026-5O18JHWE,
+    ANT-2026-5OMRKJ90, ANT-2026-6L26LJO4, ANT-2026-7N3J2QPB, ANT-2026-8179KWFA, ANT-2026-89N8OOC0, ANT-2026-AQICO59P,
+    ANT-2026-BSQ8RAVH, ANT-2026-C9F73DMA, ANT-2026-ER27PHUX, ANT-2026-EZQHTXY0, ANT-2026-F7D7K9YF, ANT-2026-FMPUWPL5,
+    ANT-2026-GNTXT803, ANT-2026-ID3ORJS9, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p29p-69fr-33xc
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-I8T0CKLZ` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-p29p-69fr-33xc
+  notes: >-
+    Anthropic finding ANT-2026-0N3G872I, ANT-2026-3GT9JLYB, ANT-2026-97PTNAH2, ANT-2026-9AK1D4QW, ANT-2026-A331GV1L,
+    ANT-2026-B9WQUHL3, ANT-2026-C71D7FRS, ANT-2026-E0PIDQ4K, ANT-2026-E3CQUFYS, ANT-2026-HRIDG5YJ, ANT-2026-I8T0CKLZ,
+    ANT-2026-RMV8CHPO, ANT-2026-TV9J0Y3V, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p3gm-787m-3583
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-7SMS4JD9` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-p3gm-787m-3583
+  notes: >-
+    Anthropic finding ANT-2026-0EZBJFCJ, ANT-2026-4SDTP16F, ANT-2026-4UEC5YO5, ANT-2026-6U1JICJG, ANT-2026-7SMS4JD9,
+    ANT-2026-MGGPLO4P, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p7pf-q936-qx2q
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-1FR7XSPX` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-p7pf-q936-qx2q
+  notes: Anthropic finding ANT-2026-1FR7XSPX, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p7w2-8p32-p4q4
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-H1KZYJMX` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-p7w2-8p32-p4q4
+  notes: >-
+    Anthropic finding ANT-2026-3I22A95V, ANT-2026-7A8J9WM2, ANT-2026-ADCT115A, ANT-2026-CUPXN1GX, ANT-2026-FN4PLNQI,
+    ANT-2026-FWR0YN6U, ANT-2026-H1KZYJMX, ANT-2026-KTN96IE4, ANT-2026-R0BFLZKR, ANT-2026-TNITLGWV, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p8f5-9p3w-qf32
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-6L26LJO4` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-p8f5-9p3w-qf32
+  notes: >-
+    Anthropic finding ANT-2026-2TQT8OLF, ANT-2026-3Q18906W, ANT-2026-4VYYJ0TE, ANT-2026-56WCBHW6, ANT-2026-5O18JHWE,
+    ANT-2026-5OMRKJ90, ANT-2026-6L26LJO4, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p8mx-m74h-pj86
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-1TW2UZTI` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-p8mx-m74h-pj86
+  notes: >-
+    Anthropic finding ANT-2026-02ESM0UN, ANT-2026-0DUA2M27, ANT-2026-1FD1OS1A, ANT-2026-1TW2UZTI, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pc92-rcfg-ch7v
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-PSFOY75T` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-pc92-rcfg-ch7v
+  notes: >-
+    Anthropic finding ANT-2026-04W6G575, ANT-2026-1GQSPM6C, ANT-2026-1KZT4T10, ANT-2026-1QVLZQEA, ANT-2026-4XX7DICO,
+    ANT-2026-7B4N4FQG, ANT-2026-7KWPRIEF, ANT-2026-AZZSVK76, ANT-2026-BV50PHWL, ANT-2026-ECXR84SE, ANT-2026-PP1SDOVA,
+    ANT-2026-PSFOY75T, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pch8-3rr9-9vgx
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-801SOMLH` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-pch8-3rr9-9vgx
+  notes: >-
+    Anthropic finding ANT-2026-0A544YNI, ANT-2026-2QEC3JTH, ANT-2026-6VT88FAH, ANT-2026-7S4Q8VVD, ANT-2026-801SOMLH,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pmjf-pppp-738v
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-IBDOALZF` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-pmjf-pppp-738v
+  notes: >-
+    Anthropic finding ANT-2026-0JR28F70, ANT-2026-0PKXFHYH, ANT-2026-95MJJ0SQ, ANT-2026-A7RZ7N9U, ANT-2026-BKGIGZ68,
+    ANT-2026-CUZ3HS9J, ANT-2026-EZ9QDCGD, ANT-2026-FYH2O92B, ANT-2026-H0QF7C1I, ANT-2026-IBDOALZF, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-q3c6-2wwp-8q9v
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-L5B2JUC3` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-q3c6-2wwp-8q9v
+  notes: >-
+    Anthropic finding ANT-2026-3I22A95V, ANT-2026-7A8J9WM2, ANT-2026-ADCT115A, ANT-2026-CUPXN1GX, ANT-2026-FN4PLNQI,
+    ANT-2026-FWR0YN6U, ANT-2026-H1KZYJMX, ANT-2026-KTN96IE4, ANT-2026-L5B2JUC3, ANT-2026-UPW63QSL, ANT-2026-W22MW53I,
+    ANT-2026-W51O1EFR, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-q5r6-f3m3-mwcp
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-L20ZOUU2` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-q5r6-f3m3-mwcp
+  notes: >-
+    Anthropic finding ANT-2026-0A544YNI, ANT-2026-2QEC3JTH, ANT-2026-6VT88FAH, ANT-2026-7S4Q8VVD, ANT-2026-801SOMLH,
+    ANT-2026-A5XPSFWY, ANT-2026-AJ776NXY, ANT-2026-C0H5HRPI, ANT-2026-D57N3PF8, ANT-2026-FL6P8FTR, ANT-2026-FR6FQ4KD,
+    ANT-2026-GYCMFVIS, ANT-2026-I7TI4ALC, ANT-2026-L20ZOUU2, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-q76v-crfr-66xj
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-XUG9BKUJ` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-q76v-crfr-66xj
+  notes: >-
+    Anthropic finding ANT-2026-04W6G575, ANT-2026-1GQSPM6C, ANT-2026-1KZT4T10, ANT-2026-1QVLZQEA, ANT-2026-4XX7DICO,
+    ANT-2026-7B4N4FQG, ANT-2026-7KWPRIEF, ANT-2026-AZZSVK76, ANT-2026-BV50PHWL, ANT-2026-ECXR84SE, ANT-2026-G91WNSGQ,
+    ANT-2026-PP1SDOVA, ANT-2026-PSFOY75T, ANT-2026-PUWO6LUU, ANT-2026-QC69YEW6, ANT-2026-RVYSILBY, ANT-2026-T749ICQR,
+    ANT-2026-U4VKQJU7, ANT-2026-ULCU3X8N, ANT-2026-WTA34PI3, ANT-2026-XUG9BKUJ, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-q7cc-f6w2-m2vg
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-KXO4RZCO` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-q7cc-f6w2-m2vg
+  notes: >-
+    Anthropic finding ANT-2026-02ESM0UN, ANT-2026-0DUA2M27, ANT-2026-1FD1OS1A, ANT-2026-1TW2UZTI, ANT-2026-1ZOV9ZY0,
+    ANT-2026-258BMJAM, ANT-2026-9TF2D5H9, ANT-2026-DM2K15Z3, ANT-2026-F9NTNQ7P, ANT-2026-H10OIZMW, ANT-2026-HSMNM0FY,
+    ANT-2026-I6PL5N00, ANT-2026-IYETYCLO, ANT-2026-KXO4RZCO, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-q88r-mxp5-84gp
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-MGGPLO4P` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-q88r-mxp5-84gp
+  notes: >-
+    Anthropic finding ANT-2026-0EZBJFCJ, ANT-2026-2SD60TMG, ANT-2026-3NCZAMI8, ANT-2026-7SMS4JD9, ANT-2026-BFY40T3K,
+    ANT-2026-D3SY8QJR, ANT-2026-GJNOQSHN, ANT-2026-GN5IBQZF, ANT-2026-K3FSFSNT, ANT-2026-K5V2OFAM, ANT-2026-MGGPLO4P,
+    ANT-2026-QAR2X6B9, ANT-2026-WH880C9B, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qm9c-j2h5-9wqw
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-MK9NXDAD` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-qm9c-j2h5-9wqw
+  notes: >-
+    Anthropic finding ANT-2026-0JR28F70, ANT-2026-0PKXFHYH, ANT-2026-95MJJ0SQ, ANT-2026-A7RZ7N9U, ANT-2026-BKGIGZ68,
+    ANT-2026-CUZ3HS9J, ANT-2026-EZ9QDCGD, ANT-2026-FYH2O92B, ANT-2026-H0QF7C1I, ANT-2026-IBDOALZF, ANT-2026-MK9NXDAD,
+    ANT-2026-U4VKQJU7, ANT-2026-U64QIGB6, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qvm9-fxf3-rf62
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-FYH2O92B` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-qvm9-fxf3-rf62
+  notes: >-
+    Anthropic finding ANT-2026-0JR28F70, ANT-2026-0PKXFHYH, ANT-2026-95MJJ0SQ, ANT-2026-A7RZ7N9U, ANT-2026-BKGIGZ68,
+    ANT-2026-CUZ3HS9J, ANT-2026-EZ9QDCGD, ANT-2026-FYH2O92B, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r6ph-2vgh-gr32
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-4Z8PLUK6` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-r6ph-2vgh-gr32
+  notes: >-
+    Anthropic finding ANT-2026-0N3G872I, ANT-2026-1MRXFKFA, ANT-2026-2B8C5GW4, ANT-2026-2Q09FCPF, ANT-2026-39DW53W0,
+    ANT-2026-39EXKR7V, ANT-2026-3JA6YC5O, ANT-2026-4Z8PLUK6, ANT-2026-ELKOZEHT, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r9hh-cx65-2867
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-F9NTNQ7P` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-r9hh-cx65-2867
+  notes: >-
+    Anthropic finding ANT-2026-02ESM0UN, ANT-2026-0DUA2M27, ANT-2026-1FD1OS1A, ANT-2026-1TW2UZTI, ANT-2026-1ZOV9ZY0,
+    ANT-2026-258BMJAM, ANT-2026-9TF2D5H9, ANT-2026-DM2K15Z3, ANT-2026-F9NTNQ7P, ANT-2026-NL7D4MJJ, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rcmw-gp25-f9rm
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-79RPVWF6` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-rcmw-gp25-f9rm
+  notes: >-
+    Anthropic finding ANT-2026-15AVVDQA, ANT-2026-1HVXL3PS, ANT-2026-1QTFVJAW, ANT-2026-34BY8WWZ, ANT-2026-79RPVWF6,
+    ANT-2026-MD1KHS3B, ANT-2026-QUEMMOAZ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rv72-4rf8-rwq2
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-PIYMQ2ZX` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-rv72-4rf8-rwq2
+  notes: >-
+    Anthropic finding ANT-2026-0N3G872I, ANT-2026-1MRXFKFA, ANT-2026-2B8C5GW4, ANT-2026-2Q09FCPF, ANT-2026-39DW53W0,
+    ANT-2026-39EXKR7V, ANT-2026-3JA6YC5O, ANT-2026-4Z8PLUK6, ANT-2026-5OMRKJ90, ANT-2026-6PUFGDS4, ANT-2026-7N3J2QPB,
+    ANT-2026-82Z8OGXR, ANT-2026-AD0MKHIJ, ANT-2026-BOLFUXP1, ANT-2026-C3EN02RT, ANT-2026-D0JM3FQT, ANT-2026-E1S9CSPJ,
+    ANT-2026-E6THA9F4, ANT-2026-EG8J0KGF, ANT-2026-ELKOZEHT, ANT-2026-GNTXT803, ANT-2026-H10OIZMW, ANT-2026-HOO69PBW,
+    ANT-2026-IOVVDV6A, ANT-2026-KURYVPTP, ANT-2026-KZFAO38D, ANT-2026-NE48O0XZ, ANT-2026-NTR5UIM5, ANT-2026-OZ3SAZEG,
+    ANT-2026-PBJZ0S3H, ANT-2026-PH8W1EPC, ANT-2026-PIYMQ2ZX, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-rv8v-p9hj-m22f
   date: '2026-11-16'
   vendor: pip
@@ -6110,6 +9480,131 @@
     Anthropic finding ANT-2026-0MSECGOS, seen on GitHub: https://github.com/tox-dev/turbohtml/issues/2760
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-rx2j-c8jx-rgc3
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-VTF2FZQ1` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-rx2j-c8jx-rgc3
+  notes: >-
+    Anthropic finding ANT-2026-0R7YDM66, ANT-2026-250UL70J, ANT-2026-2OTQ5W3A, ANT-2026-3A98YY4U, ANT-2026-C81HBR97,
+    ANT-2026-FGWL2HOA, ANT-2026-G91WNSGQ, ANT-2026-HHT7Z8ZC, ANT-2026-JPYRIZKW, ANT-2026-K1VU49UU, ANT-2026-Q27TWIWR,
+    ANT-2026-T0G4LNIA, ANT-2026-T0P9RX6F, ANT-2026-U2OH3LZM, ANT-2026-UHI730VW, ANT-2026-UJHJYLW5, ANT-2026-UPQFP1OX,
+    ANT-2026-VTF2FZQ1, ANT-2026-VUHE1W9M, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rxh7-x2cj-9vh5
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-D57N3PF8` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-rxh7-x2cj-9vh5
+  notes: >-
+    Anthropic finding ANT-2026-0A544YNI, ANT-2026-2QEC3JTH, ANT-2026-6VT88FAH, ANT-2026-7S4Q8VVD, ANT-2026-801SOMLH,
+    ANT-2026-A5XPSFWY, ANT-2026-AJ776NXY, ANT-2026-C0H5HRPI, ANT-2026-D57N3PF8, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-v7w9-g8gg-4xw3
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-1KZT4T10` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-v7w9-g8gg-4xw3
+  notes: >-
+    Anthropic finding ANT-2026-04W6G575, ANT-2026-1GQSPM6C, ANT-2026-1KZT4T10, ANT-2026-G91WNSGQ, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-v96j-8cr9-jmvg
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-X2MYM1RQ` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-v96j-8cr9-jmvg
+  notes: >-
+    Anthropic finding ANT-2026-2TQT8OLF, ANT-2026-3Q18906W, ANT-2026-4VYYJ0TE, ANT-2026-56WCBHW6, ANT-2026-5O18JHWE,
+    ANT-2026-5OMRKJ90, ANT-2026-6L26LJO4, ANT-2026-7N3J2QPB, ANT-2026-8179KWFA, ANT-2026-89N8OOC0, ANT-2026-AQICO59P,
+    ANT-2026-BSQ8RAVH, ANT-2026-C9F73DMA, ANT-2026-ER27PHUX, ANT-2026-EZQHTXY0, ANT-2026-F7D7K9YF, ANT-2026-FMPUWPL5,
+    ANT-2026-GNTXT803, ANT-2026-ID3ORJS9, ANT-2026-IDXNVZ0J, ANT-2026-IG6QC0L0, ANT-2026-KBI88BYB, ANT-2026-LYZIOIDU,
+    ANT-2026-MHJJ7W0F, ANT-2026-P9FIBFB8, ANT-2026-PTFGCIZG, ANT-2026-RKYIRC0D, ANT-2026-SGJU6VRD, ANT-2026-SXNMDL09,
+    ANT-2026-W51B3FJO, ANT-2026-WSCZ8KE2, ANT-2026-X2MYM1RQ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vccm-w7pf-767q
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-F7D7K9YF` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-vccm-w7pf-767q
+  notes: >-
+    Anthropic finding ANT-2026-2TQT8OLF, ANT-2026-3Q18906W, ANT-2026-4VYYJ0TE, ANT-2026-56WCBHW6, ANT-2026-5O18JHWE,
+    ANT-2026-5OMRKJ90, ANT-2026-6L26LJO4, ANT-2026-7N3J2QPB, ANT-2026-8179KWFA, ANT-2026-89N8OOC0, ANT-2026-AQICO59P,
+    ANT-2026-BSQ8RAVH, ANT-2026-C9F73DMA, ANT-2026-ER27PHUX, ANT-2026-EZQHTXY0, ANT-2026-F7D7K9YF, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vcgx-fp4r-7fpm
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-HSMNM0FY` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-vcgx-fp4r-7fpm
+  notes: >-
+    Anthropic finding ANT-2026-02ESM0UN, ANT-2026-0DUA2M27, ANT-2026-0N3G872I, ANT-2026-1FD1OS1A, ANT-2026-1TW2UZTI,
+    ANT-2026-1ZOV9ZY0, ANT-2026-258BMJAM, ANT-2026-34BY8WWZ, ANT-2026-9TF2D5H9, ANT-2026-DM2K15Z3, ANT-2026-F9NTNQ7P,
+    ANT-2026-H10OIZMW, ANT-2026-HSMNM0FY, ANT-2026-IOVVDV6A, ANT-2026-RX96WHHG, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vg3v-crwx-vv5p
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-QAR2X6B9` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-vg3v-crwx-vv5p
+  notes: >-
+    Anthropic finding ANT-2026-0EZBJFCJ, ANT-2026-4SDTP16F, ANT-2026-4UEC5YO5, ANT-2026-6U1JICJG, ANT-2026-7SMS4JD9,
+    ANT-2026-FN771YFQ, ANT-2026-GN5IBQZF, ANT-2026-GTW2DDRK, ANT-2026-IA0G5C54, ANT-2026-L84LTV9Y, ANT-2026-MGGPLO4P,
+    ANT-2026-NDA73DH0, ANT-2026-P6P1M0EA, ANT-2026-QAR2X6B9, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vmj6-2h4f-cf8m
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-DM2K15Z3` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-vmj6-2h4f-cf8m
+  notes: >-
+    Anthropic finding ANT-2026-02ESM0UN, ANT-2026-0DUA2M27, ANT-2026-1FD1OS1A, ANT-2026-1TW2UZTI, ANT-2026-1ZOV9ZY0,
+    ANT-2026-258BMJAM, ANT-2026-9TF2D5H9, ANT-2026-BV50PHWL, ANT-2026-DM2K15Z3, ANT-2026-SJC28MSO, ANT-2026-VGFHWOEK,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-vmpg-j965-p82x
   date: '2026-11-16'
   vendor: pip
@@ -6122,6 +9617,323 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-YK4DXXY3, seen on GitHub: https://github.com/tox-dev/turbohtml/issues/2821
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vq3h-82qm-7w69
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-FGWL2HOA` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-vq3h-82qm-7w69
+  notes: >-
+    Anthropic finding ANT-2026-0R7YDM66, ANT-2026-250UL70J, ANT-2026-2OTQ5W3A, ANT-2026-3A98YY4U, ANT-2026-C81HBR97,
+    ANT-2026-FGWL2HOA, ANT-2026-K1VU49UU, ANT-2026-UPQFP1OX, ANT-2026-YKONJB48, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vxrr-v3px-744f
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-P1756SEK` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-vxrr-v3px-744f
+  notes: >-
+    Anthropic finding ANT-2026-0JR28F70, ANT-2026-0PKXFHYH, ANT-2026-95MJJ0SQ, ANT-2026-A7RZ7N9U, ANT-2026-BKGIGZ68,
+    ANT-2026-CUZ3HS9J, ANT-2026-EZ9QDCGD, ANT-2026-FYH2O92B, ANT-2026-H0QF7C1I, ANT-2026-IBDOALZF, ANT-2026-MK9NXDAD,
+    ANT-2026-P1756SEK, ANT-2026-SX71Y6UC, ANT-2026-T4E5UZZD, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-w36x-wqc3-32cf
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-KTN96IE4` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-w36x-wqc3-32cf
+  notes: >-
+    Anthropic finding ANT-2026-3I22A95V, ANT-2026-7A8J9WM2, ANT-2026-ADCT115A, ANT-2026-CUPXN1GX, ANT-2026-FN4PLNQI,
+    ANT-2026-FWR0YN6U, ANT-2026-H1KZYJMX, ANT-2026-KTN96IE4, ANT-2026-NN41LY1L, ANT-2026-R0BFLZKR, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-w3cc-5xm6-7262
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-QUSWPQO7` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-w3cc-5xm6-7262
+  notes: >-
+    Anthropic finding ANT-2026-3GT9JLYB, ANT-2026-97PTNAH2, ANT-2026-9AK1D4QW, ANT-2026-A331GV1L, ANT-2026-B9WQUHL3,
+    ANT-2026-C71D7FRS, ANT-2026-E0PIDQ4K, ANT-2026-E3CQUFYS, ANT-2026-HRIDG5YJ, ANT-2026-I8T0CKLZ, ANT-2026-ILS20FYK,
+    ANT-2026-J0NKW2TO, ANT-2026-JIJKUX5Q, ANT-2026-K9692DF8, ANT-2026-KUNVILSA, ANT-2026-NG2D42OS, ANT-2026-QUSWPQO7,
+    ANT-2026-WQ2UBRC9, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-w6x5-6cgj-3fcx
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-ZVJM1KPV` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-w6x5-6cgj-3fcx
+  notes: >-
+    Anthropic finding ANT-2026-11B8JQ5S, ANT-2026-1H55XTBF, ANT-2026-1W5TQ78C, ANT-2026-2DP8L35Y, ANT-2026-3IE18XQQ,
+    ANT-2026-6CDMBYUC, ANT-2026-92KYFF83, ANT-2026-D6B61EBB, ANT-2026-EUY7TJP9, ANT-2026-GIXL2B6R, ANT-2026-S0ANWQA1,
+    ANT-2026-TBMTU9F3, ANT-2026-V0MM6POS, ANT-2026-W7SEC7OD, ANT-2026-X1TKDM9J, ANT-2026-ZN04ULP9, ANT-2026-ZVJM1KPV,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-w738-4mf4-grvq
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-2SD60TMG` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-w738-4mf4-grvq
+  notes: >-
+    Anthropic finding ANT-2026-2SD60TMG, ANT-2026-MGGPLO4P, ANT-2026-WKOXEMSO, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wch8-jr4p-cqqq
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-4VYYJ0TE` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-wch8-jr4p-cqqq
+  notes: >-
+    Anthropic finding ANT-2026-2TQT8OLF, ANT-2026-3Q18906W, ANT-2026-4VYYJ0TE, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wfr4-jjqc-m44j
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-QKPM9M1X` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-wfr4-jjqc-m44j
+  notes: >-
+    Anthropic finding ANT-2026-0EZBJFCJ, ANT-2026-4SDTP16F, ANT-2026-4UEC5YO5, ANT-2026-6U1JICJG, ANT-2026-7SMS4JD9,
+    ANT-2026-GN5IBQZF, ANT-2026-GTW2DDRK, ANT-2026-IA0G5C54, ANT-2026-L84LTV9Y, ANT-2026-NDA73DH0, ANT-2026-P6P1M0EA,
+    ANT-2026-QAR2X6B9, ANT-2026-QKPM9M1X, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wpq7-38x6-vh3w
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-OVUDPT9C` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-wpq7-38x6-vh3w
+  notes: >-
+    Anthropic finding ANT-2026-0EZBJFCJ, ANT-2026-4SDTP16F, ANT-2026-4UEC5YO5, ANT-2026-6U1JICJG, ANT-2026-7SMS4JD9,
+    ANT-2026-GN5IBQZF, ANT-2026-GTW2DDRK, ANT-2026-IA0G5C54, ANT-2026-L84LTV9Y, ANT-2026-NDA73DH0, ANT-2026-OVUDPT9C,
+    ANT-2026-P6P1M0EA, ANT-2026-QAR2X6B9, ANT-2026-QKPM9M1X, ANT-2026-VHWFTQFJ, ANT-2026-WH880C9B, ANT-2026-Y2R6T0LB,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wxx5-5pg6-532p
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-YZMIYJJK` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-wxx5-5pg6-532p
+  notes: >-
+    Anthropic finding ANT-2026-0JR28F70, ANT-2026-0PKXFHYH, ANT-2026-95MJJ0SQ, ANT-2026-A7RZ7N9U, ANT-2026-BKGIGZ68,
+    ANT-2026-CUZ3HS9J, ANT-2026-EZ9QDCGD, ANT-2026-FYH2O92B, ANT-2026-H0QF7C1I, ANT-2026-IBDOALZF, ANT-2026-MK9NXDAD,
+    ANT-2026-P1756SEK, ANT-2026-QTPGYMRV, ANT-2026-SX71Y6UC, ANT-2026-T4E5UZZD, ANT-2026-U2RW464B, ANT-2026-UAIW5X86,
+    ANT-2026-YZMIYJJK, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x2qc-hrqg-2x8f
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-3I22A95V` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-x2qc-hrqg-2x8f
+  notes: >-
+    Anthropic finding ANT-2026-3I22A95V, ANT-2026-ADCT115A, ANT-2026-W22MW53I, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x4jc-96fx-ggfj
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-WKOXEMSO` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-x4jc-96fx-ggfj
+  notes: >-
+    Anthropic finding ANT-2026-2SD60TMG, ANT-2026-3NCZAMI8, ANT-2026-BFY40T3K, ANT-2026-D3SY8QJR, ANT-2026-GJNOQSHN,
+    ANT-2026-K3FSFSNT, ANT-2026-K5V2OFAM, ANT-2026-MGGPLO4P, ANT-2026-R3WX6FUU, ANT-2026-WKOXEMSO, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x567-ggcc-cw32
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-Y4XA8VMD` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-x567-ggcc-cw32
+  notes: >-
+    Anthropic finding ANT-2026-2SD60TMG, ANT-2026-3NCZAMI8, ANT-2026-BFY40T3K, ANT-2026-D3SY8QJR, ANT-2026-GJNOQSHN,
+    ANT-2026-K3FSFSNT, ANT-2026-K5V2OFAM, ANT-2026-MGGPLO4P, ANT-2026-R3WX6FUU, ANT-2026-WKOXEMSO, ANT-2026-WZSTYI6D,
+    ANT-2026-Y4XA8VMD, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x6wm-ph54-3m35
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-L84LTV9Y` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-x6wm-ph54-3m35
+  notes: >-
+    Anthropic finding ANT-2026-0EZBJFCJ, ANT-2026-4SDTP16F, ANT-2026-4UEC5YO5, ANT-2026-6U1JICJG, ANT-2026-7SMS4JD9,
+    ANT-2026-GN5IBQZF, ANT-2026-GTW2DDRK, ANT-2026-IA0G5C54, ANT-2026-L84LTV9Y, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x8jf-phx4-rrrq
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-SX71Y6UC` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-x8jf-phx4-rrrq
+  notes: >-
+    Anthropic finding ANT-2026-0JR28F70, ANT-2026-0PKXFHYH, ANT-2026-95MJJ0SQ, ANT-2026-A7RZ7N9U, ANT-2026-BKGIGZ68,
+    ANT-2026-CUZ3HS9J, ANT-2026-EZ9QDCGD, ANT-2026-FYH2O92B, ANT-2026-H0QF7C1I, ANT-2026-IBDOALZF, ANT-2026-MD1KHS3B,
+    ANT-2026-MK9NXDAD, ANT-2026-QD9U0JEI, ANT-2026-SX71Y6UC, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x8ph-2vhj-h4cr
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-K1VU49UU` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-x8ph-2vhj-h4cr
+  notes: >-
+    Anthropic finding ANT-2026-0R7YDM66, ANT-2026-250UL70J, ANT-2026-2OTQ5W3A, ANT-2026-3A98YY4U, ANT-2026-C81HBR97,
+    ANT-2026-FGWL2HOA, ANT-2026-G91WNSGQ, ANT-2026-HHT7Z8ZC, ANT-2026-JPYRIZKW, ANT-2026-K1VU49UU, ANT-2026-UPQFP1OX,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x93h-pp84-w89r
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-2Q09FCPF` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-x93h-pp84-w89r
+  notes: >-
+    Anthropic finding ANT-2026-0N3G872I, ANT-2026-1MRXFKFA, ANT-2026-2B8C5GW4, ANT-2026-2Q09FCPF, ANT-2026-4Z8PLUK6,
+    ANT-2026-ELKOZEHT, ANT-2026-UY8DCIDD, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x94q-fc46-jgm8
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-T0P9RX6F` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-x94q-fc46-jgm8
+  notes: >-
+    Anthropic finding ANT-2026-0R7YDM66, ANT-2026-250UL70J, ANT-2026-2OTQ5W3A, ANT-2026-3A98YY4U, ANT-2026-C81HBR97,
+    ANT-2026-FGWL2HOA, ANT-2026-G91WNSGQ, ANT-2026-HHT7Z8ZC, ANT-2026-JPYRIZKW, ANT-2026-K1VU49UU, ANT-2026-Q27TWIWR,
+    ANT-2026-T0G4LNIA, ANT-2026-T0P9RX6F, ANT-2026-U2OH3LZM, ANT-2026-UJHJYLW5, ANT-2026-UPQFP1OX, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-x9f3-8qmp-8fpw
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-QTPGYMRV` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-x9f3-8qmp-8fpw
+  notes: >-
+    Anthropic finding ANT-2026-0JR28F70, ANT-2026-0PKXFHYH, ANT-2026-95MJJ0SQ, ANT-2026-A7RZ7N9U, ANT-2026-BKGIGZ68,
+    ANT-2026-CUZ3HS9J, ANT-2026-EZ9QDCGD, ANT-2026-FYH2O92B, ANT-2026-H0QF7C1I, ANT-2026-IBDOALZF, ANT-2026-MK9NXDAD,
+    ANT-2026-P1756SEK, ANT-2026-QTPGYMRV, ANT-2026-SX71Y6UC, ANT-2026-T4E5UZZD, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xj7h-frfw-jcx2
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-95MJJ0SQ` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-xj7h-frfw-jcx2
+  notes: >-
+    Anthropic finding ANT-2026-0JR28F70, ANT-2026-0PKXFHYH, ANT-2026-95MJJ0SQ, ANT-2026-C3EN02RT, ANT-2026-MD1KHS3B,
+    ANT-2026-QD9U0JEI, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xxq9-3q5q-p9f4
+  date: '2026-11-16'
+  vendor: pip
+  product: turbohtml
+  cvss: null
+  credit: Anthropic OSS Scanner, `ANT-2026-WH880C9B` (scan `turbohtml-20261112-004`).
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/tox-dev/turbohtml/security/advisories/GHSA-xxq9-3q5q-p9f4
+  notes: >-
+    Anthropic finding ANT-2026-0EZBJFCJ, ANT-2026-4SDTP16F, ANT-2026-4UEC5YO5, ANT-2026-6U1JICJG, ANT-2026-7SMS4JD9,
+    ANT-2026-GN5IBQZF, ANT-2026-GTW2DDRK, ANT-2026-IA0G5C54, ANT-2026-L84LTV9Y, ANT-2026-MGGPLO4P, ANT-2026-NDA73DH0,
+    ANT-2026-P6P1M0EA, ANT-2026-QAR2X6B9, ANT-2026-QKPM9M1X, ANT-2026-VHWFTQFJ, ANT-2026-WH880C9B, seen
+    in the repository advisory
   auto_discovered: true
 - cve: CVE-2026-128072
   ghsa: GHSA-x2wv-5868-p7v2
