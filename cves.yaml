@@ -6263,6 +6263,19 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-prp2-pr66-v57h
+  date: '2026-12-15'
+  vendor: pip
+  product: Read the Docs
+  cvss: 7.2
+  credit: discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/readthedocs/readthedocs.org/security/advisories/GHSA-prp2-pr66-v57h
+  notes: Anthropic finding ANT-2026-Z9F5PQMV, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-269h-m99f-jggq
   date: '2026-12-14'
   vendor: owasp-modsecurity
@@ -10501,6 +10514,19 @@
   notes: Anthropic finding ANT-2026-UMIFVIWQ, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-529r-6pw2-2qwx
+  date: '2026-12-02'
+  vendor: pip
+  product: Read the Docs
+  cvss: 9.8
+  credit: oss-scanner | @stsewd (analyst)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/readthedocs/readthedocs.org/security/advisories/GHSA-529r-6pw2-2qwx
+  notes: Anthropic finding ANT-2026-6Y52VGY9, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-5fgx-735h-hgxx
   date: '2026-12-02'
   vendor: selinuxproject
@@ -10626,6 +10652,19 @@
   ghsa_link: >-
     https://github.com/SELinuxProject/selinux/security/advisories/GHSA-fqvm-r5xf-5g32
   notes: Anthropic finding ANT-2026-KUJ6DR10, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jp6w-f7r5-mrjc
+  date: '2026-12-02'
+  vendor: python
+  product: Read the Docs
+  cvss: 9.8
+  credit: oss-scanner | @stsewd (analyst)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/readthedocs/readthedocs.org/security/advisories/GHSA-jp6w-f7r5-mrjc
+  notes: Anthropic finding ANT-2026-QM195KJN, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-p7vf-vhh6-xqcc
@@ -11208,6 +11247,19 @@
     Anthropic finding ANT-2026-1JVTOJUQ, seen on GitHub: https://github.com/tox-dev/tox/pull/4496
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-pgf3-9v6m-rjcm
+  date: '2026-12-01'
+  vendor: pip
+  product: Read the Docs Business
+  cvss: 5.3
+  credit: discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/readthedocs/readthedocs.org/security/advisories/GHSA-pgf3-9v6m-rjcm
+  notes: Anthropic finding ANT-2026-GZWRZUD1, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-pgh2-qvrp-q4fh
   date: '2026-12-01'
   vendor: pip
@@ -11220,6 +11272,19 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-AR1TN1L1, seen on GitHub: https://github.com/tox-dev/pipdeptree/pull/925
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pghm-vrrx-6p7x
+  date: '2026-12-01'
+  vendor: pip
+  product: Read the Docs
+  cvss: 8.8
+  credit: discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/readthedocs/readthedocs.org/security/advisories/GHSA-pghm-vrrx-6p7x
+  notes: Anthropic finding ANT-2026-KEXDW6EA, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-pjfj-p8g9-hh9q
