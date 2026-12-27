@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-83fx-63qx-947x
+date: '2026-12-19'
+vendor: pip
+product: acme2certifier
+cvss: 6.5
+credit: Discovered by Anthropic
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/grindsa/acme2certifier/security/advisories/GHSA-83fx-63qx-947x
+notes: Anthropic finding ANT-2026-GQSU3SVI, seen in the repository advisory
+auto_discovered: true
