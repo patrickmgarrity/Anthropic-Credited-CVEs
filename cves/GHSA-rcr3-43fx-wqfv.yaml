@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-rcr3-43fx-wqfv
+date: '2026-11-18'
+vendor: wordpress
+product: WordPress
+cvss: null
+credit: Discovered and responsibly disclosed by Anthropic
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-rcr3-43fx-wqfv
+notes: null
+auto_discovered: true
