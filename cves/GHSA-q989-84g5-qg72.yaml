@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-q989-84g5-qg72
+date: '2026-11-04'
+vendor: '@nestjs'
+product: config
+cvss: null
+credit: Reported through Anthropic's OSS Scanner.
+status: published
+cve_link: null
+ghsa_link: https://github.com/nestjs/config/security/advisories/GHSA-q989-84g5-qg72
+notes: null
+auto_discovered: true
