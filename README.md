@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 734**
 
-**GHSAs w/o CVE: 305**
+**GHSAs w/o CVE: 306**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -289,6 +289,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-144334](https://www.cve.org/CVERecord?id=CVE-2026-144334) | 2026-12-03 | pip | filelock | 4.7 |  |  |  |
 | [CVE-2026-144333](https://www.cve.org/CVERecord?id=CVE-2026-144333) | 2026-12-03 | pip | filelock | 3.3 |  |  |  |
 | [CVE-2026-115490](https://www.cve.org/CVERecord?id=CVE-2026-115490) | 2026-12-03 | TrustedFirmware | Mbed TLS | 7.5 |  |  | Claude (Anthropic) and Ada Logics |
+| [GHSA-qg4p-5hjx-7cm4](https://github.com/near/near-sdk-rs/security/advisories/GHSA-qg4p-5hjx-7cm4) | 2026-12-03 | rust | near-sdk |  |  |  | @oss-scanner (reporter) \| @mitinarseny (reporter) |
 | [GHSA-46pq-h6jh-ffhq](https://github.com/SELinuxProject/selinux/security/advisories/GHSA-46pq-h6jh-ffhq) | 2026-12-02 | linux | policycoreutils-sandbox |  |  |  | Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-UMIFVIWQ. \| @oss-scanner (reporter) Anthropic finding ANT-2026-UMIFVIWQ, seen in the repository advisory |
 | [GHSA-5fgx-735h-hgxx](https://github.com/SELinuxProject/selinux/security/advisories/GHSA-5fgx-735h-hgxx) | 2026-12-02 | selinuxproject | policycoreutils-sandbox | 8.4 |  |  | The vulnerability was originally found and fixed by upstream but was independently re-discovered prior to being published by Anthropic's OSS Scanner as ANT-2026-PK9WI1MS. Anthropic finding ANT-2026-PK9WI1MS, seen in the repository advisory |
 | [GHSA-5rfp-8wvg-3w6q](https://github.com/SELinuxProject/selinux/security/advisories/GHSA-5rfp-8wvg-3w6q) | 2026-12-02 | linux | policycoreutils-sandbox |  |  |  | Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-6UHKPD0L. \| @oss-scanner (reporter) Anthropic finding ANT-2026-6UHKPD0L, seen in the repository advisory |

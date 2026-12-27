@@ -2939,6 +2939,18 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-qg4p-5hjx-7cm4
+  date: '2026-12-03'
+  vendor: rust
+  product: near-sdk
+  cvss: null
+  credit: '@oss-scanner (reporter) | @mitinarseny (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/near/near-sdk-rs/security/advisories/GHSA-qg4p-5hjx-7cm4
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-46pq-h6jh-ffhq
   date: '2026-12-02'
   vendor: linux
