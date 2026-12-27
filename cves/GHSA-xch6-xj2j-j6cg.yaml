@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-xch6-xj2j-j6cg
+date: '2026-12-14'
+vendor: linux
+product: policycoreutils-devel
+cvss: null
+credit: >-
+  Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-HY4J7JPS. | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/SELinuxProject/selinux/security/advisories/GHSA-xch6-xj2j-j6cg
+notes: Anthropic finding ANT-2026-HY4J7JPS, seen in the repository advisory
+auto_discovered: true

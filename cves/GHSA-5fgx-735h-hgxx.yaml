@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-5fgx-735h-hgxx
+date: '2026-12-02'
+vendor: selinuxproject
+product: policycoreutils-sandbox
+cvss: 8.4
+credit: >-
+  The vulnerability was originally found and fixed by upstream but was independently re-discovered prior
+  to being published by Anthropic's OSS Scanner as ANT-2026-PK9WI1MS.
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/SELinuxProject/selinux/security/advisories/GHSA-5fgx-735h-hgxx
+notes: Anthropic finding ANT-2026-PK9WI1MS, seen in the repository advisory
+auto_discovered: true

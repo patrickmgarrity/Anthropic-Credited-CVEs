@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-v55f-vjm7-gvrf
+date: '2026-12-02'
+vendor: linux
+product: policycoreutils-sandbox
+cvss: null
+credit: >-
+  Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-J8Z4MCZ1. | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/SELinuxProject/selinux/security/advisories/GHSA-v55f-vjm7-gvrf
+notes: Anthropic finding ANT-2026-J8Z4MCZ1, seen in the repository advisory
+auto_discovered: true

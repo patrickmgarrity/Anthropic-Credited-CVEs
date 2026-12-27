@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-634v-6r3g-q866
+date: '2026-12-02'
+vendor: linux
+product: policycoreutils-python-utils, policycoreutils-dbus
+cvss: null
+credit: >-
+  Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-B1FWTCW2. | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/SELinuxProject/selinux/security/advisories/GHSA-634v-6r3g-q866
+notes: Anthropic finding ANT-2026-B1FWTCW2, seen in the repository advisory
+auto_discovered: true

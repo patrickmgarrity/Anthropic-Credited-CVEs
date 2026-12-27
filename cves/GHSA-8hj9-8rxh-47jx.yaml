@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-8hj9-8rxh-47jx
+date: '2026-12-14'
+vendor: linux
+product: policycoreutils-devel
+cvss: null
+credit: >-
+  Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-22DGMGV5. | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/SELinuxProject/selinux/security/advisories/GHSA-8hj9-8rxh-47jx
+notes: Anthropic finding ANT-2026-22DGMGV5, seen in the repository advisory
+auto_discovered: true
