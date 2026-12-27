@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-h5ff-rgg3-qvhr
+date: '2026-12-14'
+vendor: stacklok
+product: toolhive
+cvss: 3.1
+credit: >-
+  Found by Anthropic | @oss-scanner (reporter) | @rdimitrov (remediation_developer)
+status: published
+cve_link: null
+ghsa_link: https://github.com/stacklok/toolhive/security/advisories/GHSA-h5ff-rgg3-qvhr
+notes: Anthropic finding ANT-2026-UH0VLHL0, seen in the repository advisory
+auto_discovered: true

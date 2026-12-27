@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-55fx-7mrm-8gj6
+date: '2026-12-14'
+vendor: stacklok
+product: toolhive
+cvss: 5.9
+credit: >-
+  Found by Anthropic | @oss-scanner (reporter) | @rdimitrov (remediation_developer)
+status: published
+cve_link: null
+ghsa_link: https://github.com/stacklok/toolhive/security/advisories/GHSA-55fx-7mrm-8gj6
+notes: >-
+  Anthropic finding ANT-2026-9QVG6PBK, ANT-2026-E6H6YIKW, ANT-2026-REP0S65E, seen in the repository advisory
+auto_discovered: true

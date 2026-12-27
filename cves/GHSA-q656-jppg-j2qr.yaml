@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-q656-jppg-j2qr
+date: '2026-11-23'
+vendor: stacklok
+product: toolhive
+cvss: 6.8
+credit: >-
+  Found by Anthropic | @oss-scanner (reporter) | @rdimitrov (remediation_developer) | @aponcedeleonch
+  (remediation_reviewer) | @calbebop (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/stacklok/toolhive/security/advisories/GHSA-q656-jppg-j2qr
+notes: Anthropic finding ANT-2026-EG8D9O9P, seen in the repository advisory
+auto_discovered: true

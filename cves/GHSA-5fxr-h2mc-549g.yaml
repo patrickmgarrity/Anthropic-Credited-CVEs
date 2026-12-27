@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-5fxr-h2mc-549g
+date: '2026-12-11'
+vendor: stacklok
+product: toolhive
+cvss: 5.9
+credit: >-
+  Found by Anthropic | @oss-scanner (reporter) | @rdimitrov (remediation_developer)
+status: published
+cve_link: null
+ghsa_link: https://github.com/stacklok/toolhive/security/advisories/GHSA-5fxr-h2mc-549g
+notes: Anthropic finding ANT-2026-8H9ZUEGI, seen in the repository advisory
+auto_discovered: true

@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-cxgm-qmwm-pcc6
+date: '2026-12-01'
+vendor: stacklok
+product: toolhive
+cvss: 4.8
+credit: >-
+  Found by Anthropic | @oss-scanner (reporter) | @rdimitrov (remediation_developer) | @ChrisJBurns (remediation_reviewer)
+  | @jhrozek (remediation_reviewer)
+status: published
+cve_link: null
+ghsa_link: https://github.com/stacklok/toolhive/security/advisories/GHSA-cxgm-qmwm-pcc6
+notes: Anthropic finding ANT-2026-K1MSCGZ8, seen in the repository advisory
+auto_discovered: true

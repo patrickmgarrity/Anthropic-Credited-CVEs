@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-pmc3-89c8-mxr6
+date: '2026-12-11'
+vendor: stacklok
+product: toolhive
+cvss: 5.9
+credit: >-
+  Found by Anthropic | @oss-scanner (reporter) | @rdimitrov (remediation_developer)
+status: published
+cve_link: null
+ghsa_link: https://github.com/stacklok/toolhive/security/advisories/GHSA-pmc3-89c8-mxr6
+notes: >-
+  Anthropic finding ANT-2026-3LVG9VWK, ANT-2026-3O60BB9D, ANT-2026-A1YWXTDS, seen in the repository advisory
+auto_discovered: true

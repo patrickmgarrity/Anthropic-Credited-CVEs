@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-p75j-74x4-x786
+date: '2026-12-03'
+vendor: stacklok
+product: toolhive
+cvss: 4.2
+credit: >-
+  Found by Anthropic | @oss-scanner (reporter) | @jhrozek (remediation_developer) | @rdimitrov (remediation_reviewer)
+status: published
+cve_link: null
+ghsa_link: https://github.com/stacklok/toolhive/security/advisories/GHSA-p75j-74x4-x786
+notes: Anthropic finding ANT-2026-E4D7KJJ9, seen in the repository advisory
+auto_discovered: true

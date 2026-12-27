@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-885j-5mwp-7xpx
+date: '2026-12-11'
+vendor: stacklok
+product: toolhive
+cvss: null
+credit: >-
+  Found by Anthropic | @oss-scanner (reporter) | @rdimitrov (remediation_developer)
+status: published
+cve_link: null
+ghsa_link: https://github.com/stacklok/toolhive/security/advisories/GHSA-885j-5mwp-7xpx
+notes: Anthropic finding ANT-2026-W53K153H, seen in the repository advisory
+auto_discovered: true

@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-fc24-4fqm-5xwx
+date: '2026-12-03'
+vendor: stacklok
+product: toolhive
+cvss: 4.2
+credit: >-
+  Found by Anthropic | @oss-scanner (reporter) | @rdimitrov (remediation_developer) | @jhrozek (remediation_reviewer)
+status: published
+cve_link: null
+ghsa_link: https://github.com/stacklok/toolhive/security/advisories/GHSA-fc24-4fqm-5xwx
+notes: >-
+  Anthropic finding ANT-2026-MFYPEB8Z, ANT-2026-VMH28H8F, seen in the repository advisory
+auto_discovered: true

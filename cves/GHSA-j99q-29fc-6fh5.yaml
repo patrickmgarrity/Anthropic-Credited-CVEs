@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-j99q-29fc-6fh5
+date: '2026-12-01'
+vendor: stacklok
+product: toolhive
+cvss: 3.1
+credit: >-
+  Found by Anthropic | @oss-scanner (reporter) | @rdimitrov (remediation_developer) | @ChrisJBurns (remediation_reviewer)
+  | @jhrozek (remediation_reviewer)
+status: published
+cve_link: null
+ghsa_link: https://github.com/stacklok/toolhive/security/advisories/GHSA-j99q-29fc-6fh5
+notes: Anthropic finding ANT-2026-4S9W7MVO, seen in the repository advisory
+auto_discovered: true
