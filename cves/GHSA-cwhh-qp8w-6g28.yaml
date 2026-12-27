@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-cwhh-qp8w-6g28
+date: '2026-11-10'
+vendor: discourse
+product: Discourse
+cvss: null
+credit: Discovered by Anthropic
+status: published
+cve_link: null
+ghsa_link: https://github.com/discourse/discourse/security/advisories/GHSA-cwhh-qp8w-6g28
+notes: Anthropic finding ANT-2026-ULA08OOG, seen in the repository advisory
+auto_discovered: true

@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-fx7j-6fh9-xwvm
+date: '2026-11-10'
+vendor: discourse
+product: Discourse
+cvss: null
+credit: Discovered by Anthropic
+status: published
+cve_link: null
+ghsa_link: https://github.com/discourse/discourse/security/advisories/GHSA-fx7j-6fh9-xwvm
+notes: Anthropic finding ANT-2026-DJF9HY4Q, seen in the repository advisory
+auto_discovered: true
