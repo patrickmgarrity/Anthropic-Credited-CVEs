@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-rhq8-q449-6r57
+date: '2026-12-21'
+vendor: owasp-modsecurity
+product: libmodsecurity3
+cvss: 5.9
+credit: Discovered by Anthropic
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-rhq8-q449-6r57
+notes: Anthropic finding ANT-2026-M96MRINH, seen in the repository advisory
+auto_discovered: true

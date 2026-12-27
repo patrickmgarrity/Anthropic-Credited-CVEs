@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-vf79-45vc-rm83
+date: '2026-12-21'
+vendor: owasp-modsecurity
+product: mod_security2
+cvss: 5.9
+credit: Discovered by Anthropic
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-vf79-45vc-rm83
+notes: Anthropic finding ANT-2026-Z11LV509, seen in the repository advisory
+auto_discovered: true

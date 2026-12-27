@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-j87m-vm3f-93p4
+date: '2026-12-14'
+vendor: owasp-modsecurity
+product: ModSecurity
+cvss: 4.0
+credit: OSS Scanner
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-j87m-vm3f-93p4
+notes: >-
+  Anthropic finding ANT-2026-6QON6BI2, ANT-2026-MNJXNKNW, ANT-2026-Q3MSRVD8, ANT-2026-ZYZ95AMW, seen in
+  the repository advisory
+auto_discovered: true

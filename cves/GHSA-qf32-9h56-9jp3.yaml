@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-qf32-9h56-9jp3
+date: '2026-12-14'
+vendor: owasp-modsecurity
+product: ModSecurity
+cvss: 7.5
+credit: OSS Scanner | @tomsommer (finder)
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-qf32-9h56-9jp3
+notes: Anthropic finding ANT-2026-OUOX89OF, seen in the repository advisory
+auto_discovered: true

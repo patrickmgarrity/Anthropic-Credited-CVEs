@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-2292-qq94-gv8r
+date: '2026-12-21'
+vendor: owasp-modsecurity
+product: mod_security2
+cvss: 4.0
+credit: Discovered by Anthropic
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-2292-qq94-gv8r
+notes: Anthropic finding ANT-2026-OLPS14ZC, seen in the repository advisory
+auto_discovered: true

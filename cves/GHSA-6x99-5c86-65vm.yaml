@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-6x99-5c86-65vm
+date: '2026-12-14'
+vendor: owasp-modsecurity
+product: ModSecurity
+cvss: 7.5
+credit: Discovered by Anthropic
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-6x99-5c86-65vm
+notes: Anthropic finding ANT-2026-AQD4X78B, seen in the repository advisory
+auto_discovered: true

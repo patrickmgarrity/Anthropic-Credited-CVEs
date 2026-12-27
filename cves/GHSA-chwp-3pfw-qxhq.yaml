@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-chwp-3pfw-qxhq
+date: '2026-12-14'
+vendor: owasp-modsecurity
+product: ModSecurity
+cvss: 7.5
+credit: discovered independently by Anthropic | @tomsommer (reporter)
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-chwp-3pfw-qxhq
+notes: Anthropic finding ANT-2026-VFSZ30SR, seen in the repository advisory
+auto_discovered: true

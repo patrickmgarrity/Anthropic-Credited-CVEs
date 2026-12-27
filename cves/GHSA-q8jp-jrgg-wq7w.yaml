@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-q8jp-jrgg-wq7w
+date: '2026-12-14'
+vendor: owasp-modsecurity
+product: ModSecurity
+cvss: 8.6
+credit: Discovered by Anthropic
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/owasp-modsecurity/ModSecurity/security/advisories/GHSA-q8jp-jrgg-wq7w
+notes: Anthropic finding ANT-2026-EY2EDGO9, seen in the repository advisory
+auto_discovered: true
