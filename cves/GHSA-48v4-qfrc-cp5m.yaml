@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-48v4-qfrc-cp5m
+date: '2026-11-21'
+vendor: filament
+product: actions
+cvss: 6.5
+credit: Discovered by Anthropic | @oss-scanner (reporter) | @danharrin (coordinator)
+status: published
+cve_link: null
+ghsa_link: https://github.com/filamentphp/filament/security/advisories/GHSA-48v4-qfrc-cp5m
+notes: Anthropic finding ANT-2026-X71R9Q2D, seen in the repository advisory
+auto_discovered: true

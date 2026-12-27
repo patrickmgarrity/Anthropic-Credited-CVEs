@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-p7xm-2qqv-j6pp
+date: '2026-11-21'
+vendor: filament
+product: forms
+cvss: 6.5
+credit: Discovered by Anthropic | @oss-scanner (reporter) | @danharrin (coordinator)
+status: published
+cve_link: null
+ghsa_link: https://github.com/filamentphp/filament/security/advisories/GHSA-p7xm-2qqv-j6pp
+notes: Anthropic finding ANT-2026-PYZG1M68, seen in the repository advisory
+auto_discovered: true
