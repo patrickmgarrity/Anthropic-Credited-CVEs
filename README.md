@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 734**
 
-**GHSAs w/o CVE: 258**
+**GHSAs w/o CVE: 259**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -252,6 +252,7 @@ This project is maintained on a best effort basis.
 | [GHSA-fcmq-63m7-32mr](https://github.com/pypa/pipx/security/advisories/GHSA-fcmq-63m7-32mr) | 2026-12-06 | pip | pipx | 7.5 |  |  | Anthropic finding ANT-2026-44FRANWL, seen on GitHub: https://github.com/pypa/pipx/issues/2566 |
 | [GHSA-fqqf-4r42-34pg](https://github.com/pypa/pipx/security/advisories/GHSA-fqqf-4r42-34pg) | 2026-12-06 | pip | pipx | 7.5 |  |  | Anthropic finding ANT-2026-CXIV3W7D, seen on GitHub: https://github.com/pypa/pipx/issues/2538 |
 | [GHSA-fw3x-j9fp-fpgv](https://github.com/pypa/pipx/security/advisories/GHSA-fw3x-j9fp-fpgv) | 2026-12-06 | pip | pipx | 7.5 |  |  | Anthropic finding ANT-2026-K1KOGJGV, seen on GitHub: https://github.com/pypa/pipx/issues/2599 |
+| [GHSA-p82h-q6hf-cmc9](https://github.com/ossec/ossec-hids/security/advisories/GHSA-p82h-q6hf-cmc9) | 2026-12-06 | ossec | ossec-hids |  |  |  | Anthropic OSS Scanner \| @inanna-malick (reporter) Anthropic finding ANT-2026-FB1HYSKP, seen in the repository advisory |
 | [CVE-2026-144404](https://www.cve.org/CVERecord?id=CVE-2026-144404) | 2026-12-03 | pip | filelock | 3.3 |  |  |  |
 | [CVE-2026-144403](https://www.cve.org/CVERecord?id=CVE-2026-144403) | 2026-12-03 | pip | filelock | 2.5 |  |  |  |
 | [CVE-2026-144395](https://www.cve.org/CVERecord?id=CVE-2026-144395) | 2026-12-03 | pip | filelock | 4.4 |  |  |  |
