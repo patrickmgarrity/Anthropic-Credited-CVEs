@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-hj7h-9mr4-fqpp
+date: '2026-11-19'
+vendor: go
+product: go-coap
+cvss: null
+credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-hj7h-9mr4-fqpp
+notes: Anthropic finding ANT-2026-R9E5GTTM, seen in the repository advisory
+auto_discovered: true

@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-g78f-xpg6-jmwh
+date: '2026-12-18'
+vendor: plgd-dev
+product: go-coap
+cvss: null
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-g78f-xpg6-jmwh
+notes: Anthropic finding ANT-2026-ZGW9UV20, seen in the repository advisory
+auto_discovered: true
