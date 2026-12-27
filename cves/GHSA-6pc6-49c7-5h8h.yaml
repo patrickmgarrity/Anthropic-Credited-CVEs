@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-6pc6-49c7-5h8h
+date: '2026-11-17'
+vendor: librechat-ai
+product: LibreChat
+cvss: 6.5
+credit: '@AdamKorcz (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/LibreChat-AI/LibreChat/security/advisories/GHSA-6pc6-49c7-5h8h
+notes: null
+auto_discovered: true
