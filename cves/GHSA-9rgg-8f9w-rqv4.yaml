@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-9rgg-8f9w-rqv4
+date: '2026-11-16'
+vendor: oisf
+product: Suricata
+cvss: 5.3
+credit: >-
+  Discovered by Claude, Anthropic's AI assistant, with manual validation by Ada Logics.
+status: published
+cve_link: null
+ghsa_link: https://github.com/OISF/suricata/security/advisories/GHSA-9rgg-8f9w-rqv4
+notes: null
+auto_discovered: true
