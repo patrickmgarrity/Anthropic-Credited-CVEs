@@ -3660,6 +3660,26 @@
   notes: Anthropic finding ANT-2026-WAPG5RCQ, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-234r-wp98-35x8
+  date: '2026-12-18'
+  vendor: lxc
+  product: incus
+  cvss: 9.9
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-17QIBRL0, ANT-2026-22OHLPU6, ANT-2026-6ZX6F1UH,
+    ANT-2026-82AJ7AVI, ANT-2026-94RYNB6Z, ANT-2026-9HQ9PSFA, ANT-2026-E20M7V8N, ANT-2026-IU2JQ1DJ, ANT-2026-LFS65NX0,
+    ANT-2026-MKOSRD0N, ANT-2026-MPMBAL2N, ANT-2026-MSCUUTPA, ANT-2026-NYZG9 | @stgraber (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-234r-wp98-35x8
+  notes: >-
+    Anthropic finding ANT-2026-17QIBRL0, ANT-2026-22OHLPU6, ANT-2026-6ZX6F1UH, ANT-2026-82AJ7AVI, ANT-2026-94RYNB6Z,
+    ANT-2026-9HQ9PSFA, ANT-2026-E20M7V8N, ANT-2026-IU2JQ1DJ, ANT-2026-LFS65NX0, ANT-2026-MKOSRD0N, ANT-2026-MPMBAL2N,
+    ANT-2026-MSCUUTPA, ANT-2026-NYZG9NO4, ANT-2026-OS6YDH1C, ANT-2026-PCO3U5ZC, ANT-2026-PN1EH4B0, ANT-2026-WFQ8J2OI,
+    ANT-2026-WSNED07Q, ANT-2026-XSVES8Q5, ANT-2026-Y3VN1CJJ, ANT-2026-ZMOLPNPN, ANT-2026-ZXQ2BIDR, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-24q7-q478-pg2w
   date: '2026-12-18'
   vendor: plgd-dev
@@ -3720,6 +3740,24 @@
   notes: Anthropic finding ANT-2026-D7BQLO67, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-2g8f-c4c7-2w87
+  date: '2026-12-18'
+  vendor: lxc
+  product: incus
+  cvss: 5.4
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-A7CVBG9F, ANT-2026-ACU2Y9IW, ANT-2026-BE0MAWCS,
+    ANT-2026-CO7O4NJM, ANT-2026-DNFF7PR8, ANT-2026-E4B7QE7O, ANT-2026-F5RFXA4C, ANT-2026-H8UH6IUL, ANT-2026-HVAFMN6J,
+    ANT-2026-HY6D6688, ANT-2026-NFFOLM4Z, ANT-2026-XLJAFCUF, ANT-2026-Y8FY9 | @stgraber (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-2g8f-c4c7-2w87
+  notes: >-
+    Anthropic finding ANT-2026-A7CVBG9F, ANT-2026-ACU2Y9IW, ANT-2026-BE0MAWCS, ANT-2026-CO7O4NJM, ANT-2026-DNFF7PR8,
+    ANT-2026-E4B7QE7O, ANT-2026-F5RFXA4C, ANT-2026-H8UH6IUL, ANT-2026-HVAFMN6J, ANT-2026-HY6D6688, ANT-2026-NFFOLM4Z,
+    ANT-2026-XLJAFCUF, ANT-2026-Y8FY9KTJ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-2jc3-43ch-vmcw
   date: '2026-12-18'
   vendor: plgd-dev
@@ -3754,6 +3792,28 @@
   cve_link: null
   ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-2vx5-px56-fjvg
   notes: Anthropic finding ANT-2026-QB643A7P, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2x97-xcc3-q4gj
+  date: '2026-12-18'
+  vendor: lxc
+  product: incus
+  cvss: 8.5
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-0DSYFMW9, ANT-2026-0S6I9E7N, ANT-2026-17A1ST4A,
+    ANT-2026-1D215V7U, ANT-2026-1WIQAQ98, ANT-2026-248PIZ4A, ANT-2026-26QL7RS4, ANT-2026-2MP4FAVL, ANT-2026-656GFLVR,
+    ANT-2026-6WS6GU2X, ANT-2026-8ZXS0M7Y, ANT-2026-B70HLVHC, ANT-2026-BVTH8 | @unravel11 (finder) | @stgraber
+    (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-2x97-xcc3-q4gj
+  notes: >-
+    Anthropic finding ANT-2026-0DSYFMW9, ANT-2026-0S6I9E7N, ANT-2026-17A1ST4A, ANT-2026-1D215V7U, ANT-2026-1WIQAQ98,
+    ANT-2026-248PIZ4A, ANT-2026-26QL7RS4, ANT-2026-2MP4FAVL, ANT-2026-656GFLVR, ANT-2026-6WS6GU2X, ANT-2026-8ZXS0M7Y,
+    ANT-2026-B70HLVHC, ANT-2026-BVTH86WL, ANT-2026-DB592GNY, ANT-2026-DD9WKUVD, ANT-2026-HCJQDCG3, ANT-2026-HECLRFKO,
+    ANT-2026-ICH66FC6, ANT-2026-JXLBW1N0, ANT-2026-OAP9HZ86, ANT-2026-R05SJ8FR, ANT-2026-SQG9Z9CZ, ANT-2026-THWP3NO3,
+    ANT-2026-U5G2GZX6, ANT-2026-WTPTJJSG, ANT-2026-YQR5IKCX, ANT-2026-YVCGVB1O, seen in the repository
+    advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-378j-mh78-fx7q
@@ -3856,6 +3916,25 @@
   notes: Anthropic finding ANT-2026-X7BTWEA0, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-469m-f5qw-rx5q
+  date: '2026-12-18'
+  vendor: lxc
+  product: incus
+  cvss: 8.8
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-1TO75SH5, ANT-2026-3W0ESUHN, ANT-2026-539S7XB4,
+    ANT-2026-AZEEPZUD, ANT-2026-F1URR4LC, ANT-2026-ICM6EFRA, ANT-2026-K0MEXH4L, ANT-2026-LS38PFM6, ANT-2026-PYK9MGUB,
+    ANT-2026-RI7CYMJU, ANT-2026-RQ1MOATD, ANT-2026-UD05D2AB, ANT-2026-V49CW | @stgraber (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-469m-f5qw-rx5q
+  notes: >-
+    Anthropic finding ANT-2026-1TO75SH5, ANT-2026-3W0ESUHN, ANT-2026-539S7XB4, ANT-2026-AZEEPZUD, ANT-2026-F1URR4LC,
+    ANT-2026-ICM6EFRA, ANT-2026-K0MEXH4L, ANT-2026-LS38PFM6, ANT-2026-PYK9MGUB, ANT-2026-RI7CYMJU, ANT-2026-RQ1MOATD,
+    ANT-2026-UD05D2AB, ANT-2026-V49CW9IX, ANT-2026-W8YOGHC4, ANT-2026-X21FN20I, ANT-2026-XHLERH96, ANT-2026-XHY61KF8,
+    ANT-2026-XX9M1LVH, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-49h3-2f2x-9f8x
   date: '2026-12-18'
   vendor: ntop
@@ -3868,6 +3947,27 @@
   notes: >-
     Anthropic finding ANT-2026-3CVKWV8V, ANT-2026-3F1HXJXQ, ANT-2026-U2NTW31Z, ANT-2026-XK525I42, seen
     in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4pfg-3rf2-jc99
+  date: '2026-12-18'
+  vendor: lxc
+  product: incus
+  cvss: 7.7
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-17ZFCCNJ, ANT-2026-2E42ZTRI, ANT-2026-2TFPVWGA,
+    ANT-2026-2Y5GRGRB, ANT-2026-7QMUY4QI, ANT-2026-7XXVU5ZH, ANT-2026-858VB9EW, ANT-2026-8F6PW87S, ANT-2026-9VBEAWBZ,
+    ANT-2026-AC47D5OW, ANT-2026-FR18W8VA, ANT-2026-IJ6IEMJM, ANT-2026-JCY27 | @unravel11 (finder) | @stgraber
+    (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-4pfg-3rf2-jc99
+  notes: >-
+    Anthropic finding ANT-2026-17ZFCCNJ, ANT-2026-2E42ZTRI, ANT-2026-2TFPVWGA, ANT-2026-2Y5GRGRB, ANT-2026-7QMUY4QI,
+    ANT-2026-7XXVU5ZH, ANT-2026-858VB9EW, ANT-2026-8F6PW87S, ANT-2026-9VBEAWBZ, ANT-2026-AC47D5OW, ANT-2026-FR18W8VA,
+    ANT-2026-IJ6IEMJM, ANT-2026-JCY27HSP, ANT-2026-R5CNGGLX, ANT-2026-RQWGDSP5, ANT-2026-SQHLCRU3, ANT-2026-VM7ANTZ3,
+    ANT-2026-W4QITEEV, ANT-2026-WI61U7QQ, ANT-2026-YJQRUSI5, ANT-2026-Z88O86Z5, seen in the repository
+    advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-4q29-hcc5-h7hx
@@ -4012,6 +4112,41 @@
   cve_link: null
   ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-66rw-r69r-7h9q
   notes: Anthropic finding ANT-2026-M1ZH9AUK, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-66v4-3jhg-897x
+  date: '2026-12-18'
+  vendor: lxc
+  product: incus
+  cvss: 9.9
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-09XU84DF, ANT-2026-13CB0WJE, ANT-2026-4P8I9GRR,
+    ANT-2026-4U9NKNK9, ANT-2026-9B5HSOSU, ANT-2026-A1830RUP, ANT-2026-B1D7P3KB, ANT-2026-D9A6B362, ANT-2026-EZQ1JAA7,
+    ANT-2026-GWG75DKA, ANT-2026-JZLDE0KO, ANT-2026-K3TMB62J, ANT-2026-OGFGY | @stgraber (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-66v4-3jhg-897x
+  notes: >-
+    Anthropic finding ANT-2026-09XU84DF, ANT-2026-13CB0WJE, ANT-2026-4P8I9GRR, ANT-2026-4U9NKNK9, ANT-2026-9B5HSOSU,
+    ANT-2026-A1830RUP, ANT-2026-B1D7P3KB, ANT-2026-D9A6B362, ANT-2026-EZQ1JAA7, ANT-2026-GWG75DKA, ANT-2026-JZLDE0KO,
+    ANT-2026-K3TMB62J, ANT-2026-OGFGYZDU, ANT-2026-PUX207HS, ANT-2026-RGMMWRC8, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-67fq-gfhh-28qj
+  date: '2026-12-18'
+  vendor: lxc
+  product: incus
+  cvss: 4.2
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-B99VJ5DA, ANT-2026-G6FFT55G, ANT-2026-NHG8M0WS,
+    ANT-2026-S2MMEN6V. | @stgraber (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-67fq-gfhh-28qj
+  notes: >-
+    Anthropic finding ANT-2026-B99VJ5DA, ANT-2026-G6FFT55G, ANT-2026-NHG8M0WS, ANT-2026-S2MMEN6V, seen
+    in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-67w3-7mqx-gj2p
@@ -4210,6 +4345,42 @@
   notes: Anthropic finding ANT-2026-462XTY5X, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-9cjr-66cm-2h82
+  date: '2026-12-18'
+  vendor: lxc
+  product: incus
+  cvss: 9.9
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-286FEWPM, ANT-2026-5MZ0WTVB, ANT-2026-88CY5WVB,
+    ANT-2026-8FZXAEY0, ANT-2026-9SM8UEVZ, ANT-2026-C64T31JY, ANT-2026-DPNKZOHW, ANT-2026-EUB4IKEW, ANT-2026-K0YBYF13,
+    ANT-2026-LGTZ7AHU, ANT-2026-LWYSLCNY, ANT-2026-P5NAF9K8, ANT-2026-QV560 | @stgraber (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-9cjr-66cm-2h82
+  notes: >-
+    Anthropic finding ANT-2026-286FEWPM, ANT-2026-5MZ0WTVB, ANT-2026-88CY5WVB, ANT-2026-8FZXAEY0, ANT-2026-9SM8UEVZ,
+    ANT-2026-C64T31JY, ANT-2026-DPNKZOHW, ANT-2026-EUB4IKEW, ANT-2026-K0YBYF13, ANT-2026-LGTZ7AHU, ANT-2026-LWYSLCNY,
+    ANT-2026-P5NAF9K8, ANT-2026-QV560YM9, ANT-2026-TBXYKOHB, ANT-2026-TR9G3WCS, ANT-2026-X4DBBX3D, ANT-2026-XBXUATFZ,
+    ANT-2026-XQSCI8AK, ANT-2026-XRPUUMW1, ANT-2026-YE0HAPCW, ANT-2026-YRSLWHWF, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9gwr-j6qf-2wc8
+  date: '2026-12-18'
+  vendor: lxc
+  product: incus
+  cvss: 7.5
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-3RZF5CQO, ANT-2026-E8P0SLQD, ANT-2026-KWPUCGD7,
+    ANT-2026-UBLF5O0W, ANT-2026-XV4NS8AU. | @stgraber (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-9gwr-j6qf-2wc8
+  notes: >-
+    Anthropic finding ANT-2026-3RZF5CQO, ANT-2026-E8P0SLQD, ANT-2026-KWPUCGD7, ANT-2026-UBLF5O0W, ANT-2026-XV4NS8AU,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-9h75-3pxc-3xxg
   date: '2026-12-18'
   vendor: folbricht
@@ -4260,6 +4431,26 @@
   cve_link: null
   ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-9x42-xr72-hpw4
   notes: Anthropic finding ANT-2026-1IH4CYSE, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9xfr-whgh-vrvr
+  date: '2026-12-18'
+  vendor: lxc
+  product: incus
+  cvss: 9.9
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-0QZW10TK, ANT-2026-2RPATZB4, ANT-2026-3SJJS0AF,
+    ANT-2026-78NXYPG1, ANT-2026-B4WOG9P2, ANT-2026-BDAN7UAO, ANT-2026-D3NCWDOV, ANT-2026-GO3L74MH, ANT-2026-IBZL6FRS,
+    ANT-2026-JN0PWN3D, ANT-2026-R1WMULI3, ANT-2026-SHNFT5BA, ANT-2026-TEK7J | @unravel11 (finder) | @stgraber
+    (reporter) | @stilwel (finder)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-9xfr-whgh-vrvr
+  notes: >-
+    Anthropic finding ANT-2026-0QZW10TK, ANT-2026-2RPATZB4, ANT-2026-3SJJS0AF, ANT-2026-78NXYPG1, ANT-2026-B4WOG9P2,
+    ANT-2026-BDAN7UAO, ANT-2026-D3NCWDOV, ANT-2026-GO3L74MH, ANT-2026-IBZL6FRS, ANT-2026-JN0PWN3D, ANT-2026-R1WMULI3,
+    ANT-2026-SHNFT5BA, ANT-2026-TEK7JEEU, ANT-2026-VLK3HV83, ANT-2026-XCXMQNRZ, ANT-2026-Y8MVOD3V, ANT-2026-Z930UK8B,
+    seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-c2c4-989w-4r6w
@@ -4590,6 +4781,43 @@
   notes: Anthropic finding ANT-2026-A5ZLM1EN, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-mmmh-2pg6-8992
+  date: '2026-12-18'
+  vendor: lxc
+  product: incus
+  cvss: 9.9
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-2V9X6BY7, ANT-2026-347WX77B, ANT-2026-42AIX2J6,
+    ANT-2026-4XZ8BNGV, ANT-2026-5QRHSOIP, ANT-2026-5VOEYS1R, ANT-2026-88QNF4QX, ANT-2026-ARVUJBMO, ANT-2026-AZ22W1A0,
+    ANT-2026-CIHSOY73, ANT-2026-EWDLI0OT, ANT-2026-FEJ58GDN, ANT-2026-G5K7X | @stgraber (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-mmmh-2pg6-8992
+  notes: >-
+    Anthropic finding ANT-2026-2V9X6BY7, ANT-2026-347WX77B, ANT-2026-42AIX2J6, ANT-2026-4XZ8BNGV, ANT-2026-5QRHSOIP,
+    ANT-2026-5VOEYS1R, ANT-2026-88QNF4QX, ANT-2026-ARVUJBMO, ANT-2026-AZ22W1A0, ANT-2026-CIHSOY73, ANT-2026-EWDLI0OT,
+    ANT-2026-FEJ58GDN, ANT-2026-G5K7X45A, ANT-2026-GUYVIPBH, ANT-2026-RTBREZTO, ANT-2026-USET1WXD, ANT-2026-VKEI1FTH,
+    ANT-2026-WQNC1Q6F, ANT-2026-YHZFX9LW, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mqfx-vhgr-84q3
+  date: '2026-12-18'
+  vendor: lxc
+  product: incus
+  cvss: 7.7
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-1S2OTYJX, ANT-2026-21DFQLYR, ANT-2026-36OOPSUT,
+    ANT-2026-7TNVS61Y, ANT-2026-7ZJJFRVT, ANT-2026-80TY4M8U, ANT-2026-BL89HEVS, ANT-2026-DPQ0M34Z, ANT-2026-DZ36IKA2,
+    ANT-2026-H0M213YQ, ANT-2026-HJZLQ6S7, ANT-2026-HZQBJGO3, ANT-2026-QQ8EO | @stgraber (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-mqfx-vhgr-84q3
+  notes: >-
+    Anthropic finding ANT-2026-1S2OTYJX, ANT-2026-21DFQLYR, ANT-2026-36OOPSUT, ANT-2026-7TNVS61Y, ANT-2026-7ZJJFRVT,
+    ANT-2026-80TY4M8U, ANT-2026-BL89HEVS, ANT-2026-DPQ0M34Z, ANT-2026-DZ36IKA2, ANT-2026-H0M213YQ, ANT-2026-HJZLQ6S7,
+    ANT-2026-HZQBJGO3, ANT-2026-QQ8EOQBR, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-mqx2-fg97-gfjx
   date: '2026-12-18'
   vendor: plgd-dev
@@ -4796,6 +5024,22 @@
   cve_link: null
   ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-qh33-jjfx-4qpg
   notes: Anthropic finding ANT-2026-XGN1W5TH, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qhf5-vw86-j8pf
+  date: '2026-12-18'
+  vendor: lxc
+  product: incus
+  cvss: 6.5
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-2JYT83GK, ANT-2026-FDFSZ089, ANT-2026-FXY33G33,
+    ANT-2026-GSVRF8GG, ANT-2026-R0NYXBXZ. | @stgraber (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-qhf5-vw86-j8pf
+  notes: >-
+    Anthropic finding ANT-2026-2JYT83GK, ANT-2026-FDFSZ089, ANT-2026-FXY33G33, ANT-2026-GSVRF8GG, ANT-2026-R0NYXBXZ,
+    seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-qqh6-7wjx-xvvm
@@ -5030,6 +5274,22 @@
   notes: Anthropic finding ANT-2026-3BPQ4UWK, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-wwq2-ffxf-865j
+  date: '2026-12-18'
+  vendor: lxc
+  product: incus
+  cvss: 6.7
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-0EIZ8LLD, ANT-2026-2BTJ0HMD, ANT-2026-DCQSOXEX,
+    ANT-2026-H5R12DUN, ANT-2026-IBINQHVA, ANT-2026-OP5DO1LG, ANT-2026-SKJOVZTI. | @stgraber (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-wwq2-ffxf-865j
+  notes: >-
+    Anthropic finding ANT-2026-0EIZ8LLD, ANT-2026-2BTJ0HMD, ANT-2026-DCQSOXEX, ANT-2026-H5R12DUN, ANT-2026-IBINQHVA,
+    ANT-2026-OP5DO1LG, ANT-2026-SKJOVZTI, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-x2h4-g4v8-2f23
   date: '2026-12-18'
   vendor: plgd-dev
@@ -5092,6 +5352,28 @@
   notes: Anthropic finding ANT-2026-N9H9PPT7, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-xhhv-92x4-p6r2
+  date: '2026-12-18'
+  vendor: lxc
+  product: incus
+  cvss: 9.9
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-2WE8RUIY, ANT-2026-3W2FQBJU, ANT-2026-4LX2669Q,
+    ANT-2026-4RWSG0ZQ, ANT-2026-9SXGS3N8, ANT-2026-B5NMEWEN, ANT-2026-C8GUFRQG, ANT-2026-DKJ3M2W9, ANT-2026-FB2VEEIQ,
+    ANT-2026-GBLN8YVG, ANT-2026-HZ6HG0IT, ANT-2026-LIKDABB6, ANT-2026-MEJEZ | @stgraber (reporter) | @pwnwriter
+    (finder) | @vulness (finder)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-xhhv-92x4-p6r2
+  notes: >-
+    Anthropic finding ANT-2026-2WE8RUIY, ANT-2026-3W2FQBJU, ANT-2026-4LX2669Q, ANT-2026-4RWSG0ZQ, ANT-2026-9SXGS3N8,
+    ANT-2026-B5NMEWEN, ANT-2026-C8GUFRQG, ANT-2026-DKJ3M2W9, ANT-2026-FB2VEEIQ, ANT-2026-GBLN8YVG, ANT-2026-HZ6HG0IT,
+    ANT-2026-LIKDABB6, ANT-2026-MEJEZMJL, ANT-2026-NF5IUW2Y, ANT-2026-NWO0Y0JE, ANT-2026-OQW2RD59, ANT-2026-R2DN5JC7,
+    ANT-2026-R4Q8JL6B, ANT-2026-S86ORIFK, ANT-2026-T63D9D1W, ANT-2026-T8EX1HAT, ANT-2026-UCGWCETM, ANT-2026-W0W1RXXW,
+    ANT-2026-W7X1WYHK, ANT-2026-WNZOJJP5, ANT-2026-Y7CMHUZO, ANT-2026-Z3ZL1XM2, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-xw6h-h586-jgrj
   date: '2026-12-18'
   vendor: plgd-dev
@@ -5114,6 +5396,35 @@
   cve_link: null
   ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-xwwj-76h2-mf22
   notes: Anthropic finding ANT-2026-XPVPAVH5, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xx56-r5vq-5cx4
+  date: '2026-12-18'
+  vendor: lxc
+  product: incus
+  cvss: 7.7
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-0V2FXLRY, ANT-2026-11F2JOH5, ANT-2026-1G82L87H,
+    ANT-2026-1HSSDVCQ, ANT-2026-1I3P2838, ANT-2026-2O4GPMEF, ANT-2026-3FSHQ929, ANT-2026-3HUTAK3W, ANT-2026-3WBTTKDO,
+    ANT-2026-42E861B5, ANT-2026-4GI2A2LG, ANT-2026-54GQC74D, ANT-2026-5RT1F | @unravel11 (finder) | @stgraber
+    (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-xx56-r5vq-5cx4
+  notes: >-
+    Anthropic finding ANT-2026-0V2FXLRY, ANT-2026-11F2JOH5, ANT-2026-1G82L87H, ANT-2026-1HSSDVCQ, ANT-2026-1I3P2838,
+    ANT-2026-2O4GPMEF, ANT-2026-3FSHQ929, ANT-2026-3HUTAK3W, ANT-2026-3WBTTKDO, ANT-2026-42E861B5, ANT-2026-4GI2A2LG,
+    ANT-2026-54GQC74D, ANT-2026-5RT1F2OF, ANT-2026-5SSV69GF, ANT-2026-6IO1ER1A, ANT-2026-6ZK339J4, ANT-2026-76ATF0X9,
+    ANT-2026-896D8GRQ, ANT-2026-8CCNA1OY, ANT-2026-8QU1JRJC, ANT-2026-AD02CZ55, ANT-2026-BR3RAPI1, ANT-2026-C0581MVC,
+    ANT-2026-C498C5H2, ANT-2026-C5LLKZFE, ANT-2026-DC587HI3, ANT-2026-DK77BLXC, ANT-2026-DQRPL08D, ANT-2026-EAFTXZJV,
+    ANT-2026-EH680FEL, ANT-2026-FYHNX53E, ANT-2026-G3MOY1D2, ANT-2026-GBPTYM25, ANT-2026-GYEXUM15, ANT-2026-H0FXPE7E,
+    ANT-2026-HI44FV3J, ANT-2026-HOQPHV9O, ANT-2026-IEAVT8OV, ANT-2026-IG7JVA4K, ANT-2026-IT0VZ6AW, ANT-2026-J3WNKADU,
+    ANT-2026-J563E2TV, ANT-2026-J99YLICC, ANT-2026-JDA5ENJI, ANT-2026-JID1337U, ANT-2026-JY5P2BPS, ANT-2026-JZ2WZEAH,
+    ANT-2026-KN22NEZI, ANT-2026-LWR4U3LC, ANT-2026-N24P9IOQ, ANT-2026-N86HNLJY, ANT-2026-NJIRXE0O, ANT-2026-O93LBMRQ,
+    ANT-2026-OPXLHT7V, ANT-2026-QI3NJQJ9, ANT-2026-QN4YXIBP, ANT-2026-RTOZO9FJ, ANT-2026-RVVLMJ4G, ANT-2026-SGVY8YTN,
+    ANT-2026-SQ1Z7WVG, ANT-2026-SUUUY5OR, ANT-2026-TXP892NZ, ANT-2026-UM9T7EKM, ANT-2026-V7YTJVJ8, ANT-2026-VYB7XF1X,
+    ANT-2026-W7ONXFBS, ANT-2026-WGYD3RLS, ANT-2026-WUK5XVD3, ANT-2026-X5PE0LJB, ANT-2026-XLK8L5XQ, ANT-2026-XOT6LG1V,
+    ANT-2026-Y0MW2TKE, ANT-2026-YE5CYRD7, seen in the repository advisory
   auto_discovered: true
 - cve: CVE-2026-155684
   ghsa: GHSA-rjxc-9fvq-794q
@@ -16288,6 +16599,342 @@
   notes: >-
     Anthropic finding ANT-2026-7WB8H9OW, ANT-2026-EIX6KQN0, seen in the repository advisory
   auto_discovered: true
+- cve: CVE-2026-150354
+  ghsa: GHSA-3c9p-936j-gv99
+  date: '2026-11-27'
+  vendor: lxc
+  product: incus
+  cvss: 6.5
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-2L088X43, ANT-2026-D4DE555P. |
+    @unravel11 (reporter) | @stgraber (remediation_developer) | @stilwel (finder)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-150354
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-3c9p-936j-gv99
+  notes: >-
+    Anthropic finding ANT-2026-2L088X43, ANT-2026-D4DE555P, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-150349
+  ghsa: GHSA-chhj-pwx6-9cx3
+  date: '2026-11-27'
+  vendor: lxc
+  product: incus
+  cvss: 4.3
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-ATFQV9CP, ANT-2026-F91J7G63. |
+    @unravel11 (reporter) | @stgraber (remediation_developer)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-150349
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-chhj-pwx6-9cx3
+  notes: >-
+    Anthropic finding ANT-2026-ATFQV9CP, ANT-2026-F91J7G63, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-150342
+  ghsa: GHSA-9m5m-cr24-m367
+  date: '2026-11-27'
+  vendor: lxc
+  product: incus
+  cvss: 9.9
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-9MFICE57, ANT-2026-J4UN1QH6, ANT-2026-JY4Z9VPU,
+    ANT-2026-K5HPG45C, ANT-2026-MDRR3JQ1, ANT-2026-MM7R5EHJ, ANT-2026-MTNIYD1B, ANT-2026-PTZ1M3JO, ANT-2026-QXPMJTI0,
+    ANT-2026-TNZLKJIF, ANT-2026-TOV1OE42, ANT-2026-UDTV8620, ANT-2026-WG4NO | @stgraber (remediation_developer)
+    | @immanuel-lam (finder)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-150342
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-9m5m-cr24-m367
+  notes: >-
+    Anthropic finding ANT-2026-9MFICE57, ANT-2026-J4UN1QH6, ANT-2026-JY4Z9VPU, ANT-2026-K5HPG45C, ANT-2026-MDRR3JQ1,
+    ANT-2026-MM7R5EHJ, ANT-2026-MTNIYD1B, ANT-2026-PTZ1M3JO, ANT-2026-QXPMJTI0, ANT-2026-TNZLKJIF, ANT-2026-TOV1OE42,
+    ANT-2026-UDTV8620, ANT-2026-WG4NOI6R, ANT-2026-XBTOEV0B, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-150341
+  ghsa: GHSA-cp5w-98j2-x2hv
+  date: '2026-11-27'
+  vendor: lxc
+  product: incus
+  cvss: 8.1
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-DJI7WJOP, ANT-2026-HW8D1JF9, ANT-2026-K88L60RG,
+    ANT-2026-ZX2BPZKD. | @stgraber (remediation_developer)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-150341
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-cp5w-98j2-x2hv
+  notes: >-
+    Anthropic finding ANT-2026-DJI7WJOP, ANT-2026-HW8D1JF9, ANT-2026-K88L60RG, ANT-2026-ZX2BPZKD, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-150340
+  ghsa: GHSA-42x8-664j-84w8
+  date: '2026-11-27'
+  vendor: lxc
+  product: incus
+  cvss: 9.9
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-5XVVSJD2, ANT-2026-6LP7G37P, ANT-2026-6ZUURL8J,
+    ANT-2026-7LJE1A20, ANT-2026-CHGDVX0C, ANT-2026-CJDI3UF9, ANT-2026-FQS8DFGG, ANT-2026-LY1CJ39Q, ANT-2026-MX3WED9X,
+    ANT-2026-NS76D6ED, ANT-2026-SI2TFR1F, ANT-2026-XHP33MDT. | @stgraber (remediation_developer) | @oz9un
+    (finder)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-150340
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-42x8-664j-84w8
+  notes: >-
+    Anthropic finding ANT-2026-5XVVSJD2, ANT-2026-6LP7G37P, ANT-2026-6ZUURL8J, ANT-2026-7LJE1A20, ANT-2026-CHGDVX0C,
+    ANT-2026-CJDI3UF9, ANT-2026-FQS8DFGG, ANT-2026-LY1CJ39Q, ANT-2026-MX3WED9X, ANT-2026-NS76D6ED, ANT-2026-SI2TFR1F,
+    ANT-2026-XHP33MDT, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-150339
+  ghsa: GHSA-4375-qwr5-8vjj
+  date: '2026-11-27'
+  vendor: lxc
+  product: incus
+  cvss: 9.9
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-2AP4F5Q4, ANT-2026-3OFVHPQ8, ANT-2026-8GXFDG01,
+    ANT-2026-KN0XSE53, ANT-2026-O3HHHGPX, ANT-2026-Y3MGXPXM. | @stgraber (remediation_developer) | @mmulqueen
+    (finder) | @Ar-maan05 (finder)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-150339
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-4375-qwr5-8vjj
+  notes: >-
+    Anthropic finding ANT-2026-2AP4F5Q4, ANT-2026-3OFVHPQ8, ANT-2026-8GXFDG01, ANT-2026-KN0XSE53, ANT-2026-O3HHHGPX,
+    ANT-2026-Y3MGXPXM, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-150338
+  ghsa: GHSA-mmh3-jfjc-6vc2
+  date: '2026-11-27'
+  vendor: lxc
+  product: incus
+  cvss: 9.9
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-30VKX9HO, ANT-2026-933M0D4N, ANT-2026-KMG7JVOL,
+    ANT-2026-TUOFADGT, ANT-2026-VIR7UQXO. | @stgraber (remediation_developer)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-150338
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-mmh3-jfjc-6vc2
+  notes: >-
+    Anthropic finding ANT-2026-30VKX9HO, ANT-2026-933M0D4N, ANT-2026-KMG7JVOL, ANT-2026-TUOFADGT, ANT-2026-VIR7UQXO,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-150337
+  ghsa: GHSA-p8fx-6xxm-25wh
+  date: '2026-11-27'
+  vendor: lxc
+  product: incus
+  cvss: 8.8
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-1MIZ46YM, ANT-2026-2RLBNH82, ANT-2026-3T75YNWF,
+    ANT-2026-7MAET1BW, ANT-2026-EAQSNKIV. | @stgraber (remediation_developer)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-150337
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-p8fx-6xxm-25wh
+  notes: >-
+    Anthropic finding ANT-2026-1MIZ46YM, ANT-2026-2RLBNH82, ANT-2026-3T75YNWF, ANT-2026-7MAET1BW, ANT-2026-EAQSNKIV,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-150336
+  ghsa: GHSA-28m6-7v43-rr8m
+  date: '2026-11-27'
+  vendor: lxc
+  product: incus
+  cvss: 9.9
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-5JBA1MZS, ANT-2026-6H73HYPO, ANT-2026-8DVVDPSI,
+    ANT-2026-C7UU7ES9, ANT-2026-D81Y78JA, ANT-2026-KQPKM37W, ANT-2026-LVQJD9KJ, ANT-2026-MAMIJVZ0, ANT-2026-U9ILX1Z1,
+    ANT-2026-Z10BOKG6. | @stgraber (remediation_developer)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-150336
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-28m6-7v43-rr8m
+  notes: >-
+    Anthropic finding ANT-2026-5JBA1MZS, ANT-2026-6H73HYPO, ANT-2026-8DVVDPSI, ANT-2026-C7UU7ES9, ANT-2026-D81Y78JA,
+    ANT-2026-KQPKM37W, ANT-2026-LVQJD9KJ, ANT-2026-MAMIJVZ0, ANT-2026-U9ILX1Z1, ANT-2026-Z10BOKG6, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-150335
+  ghsa: GHSA-5pf7-5wqc-rp52
+  date: '2026-11-27'
+  vendor: lxc
+  product: incus
+  cvss: 8.5
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-0XXIR9YV, ANT-2026-6BZ4M0QG, ANT-2026-BR997AFA,
+    ANT-2026-JRTRRIT8, ANT-2026-O6IBC661, ANT-2026-XPD1BIIY, ANT-2026-ZGKHYJHF. | @stgraber (remediation_developer)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-150335
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-5pf7-5wqc-rp52
+  notes: >-
+    Anthropic finding ANT-2026-0XXIR9YV, ANT-2026-6BZ4M0QG, ANT-2026-BR997AFA, ANT-2026-JRTRRIT8, ANT-2026-O6IBC661,
+    ANT-2026-XPD1BIIY, ANT-2026-ZGKHYJHF, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-150334
+  ghsa: GHSA-8m9x-vx2q-7f9q
+  date: '2026-11-27'
+  vendor: lxc
+  product: incus
+  cvss: 8.5
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-1NQSIDH4, ANT-2026-1TNCMH4D, ANT-2026-1W8JOXKZ,
+    ANT-2026-2VCB3NLD, ANT-2026-7H3ZWL4G, ANT-2026-90GMDRKB, ANT-2026-9N6JTULI, ANT-2026-FM6V5INM, ANT-2026-IM89FB1P,
+    ANT-2026-LW6TQRWG, ANT-2026-RLF39UPQ, ANT-2026-T17YN7BI, ANT-2026-U94B4 | @stgraber (remediation_developer)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-150334
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-8m9x-vx2q-7f9q
+  notes: >-
+    Anthropic finding ANT-2026-1NQSIDH4, ANT-2026-1TNCMH4D, ANT-2026-1W8JOXKZ, ANT-2026-2VCB3NLD, ANT-2026-7H3ZWL4G,
+    ANT-2026-90GMDRKB, ANT-2026-9N6JTULI, ANT-2026-FM6V5INM, ANT-2026-IM89FB1P, ANT-2026-LW6TQRWG, ANT-2026-RLF39UPQ,
+    ANT-2026-T17YN7BI, ANT-2026-U94B4LD1, ANT-2026-WAUG8I26, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-150333
+  ghsa: GHSA-8553-6xmq-7g3g
+  date: '2026-11-27'
+  vendor: lxc
+  product: incus
+  cvss: 8.5
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-90VKPB90, ANT-2026-9897I11V, ANT-2026-D36MMG7I,
+    ANT-2026-DGD3F0W8, ANT-2026-DR5XSQJ2, ANT-2026-JMO8UA6F, ANT-2026-LC38X66H, ANT-2026-T23ZZ6CI, ANT-2026-V5V7PMG8,
+    ANT-2026-VCL0HCKW. | @stgraber (remediation_developer)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-150333
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-8553-6xmq-7g3g
+  notes: >-
+    Anthropic finding ANT-2026-90VKPB90, ANT-2026-9897I11V, ANT-2026-D36MMG7I, ANT-2026-DGD3F0W8, ANT-2026-DR5XSQJ2,
+    ANT-2026-JMO8UA6F, ANT-2026-LC38X66H, ANT-2026-T23ZZ6CI, ANT-2026-V5V7PMG8, ANT-2026-VCL0HCKW, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-150332
+  ghsa: GHSA-4j59-4pqh-f3qm
+  date: '2026-11-27'
+  vendor: lxc
+  product: incus
+  cvss: 8.5
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-2BXKIBOR, ANT-2026-5RHEF2FI, ANT-2026-61Q86UGS,
+    ANT-2026-BOMDPTQS, ANT-2026-C9SBQSYA, ANT-2026-CBVMPRD5, ANT-2026-LR6C0CSW, ANT-2026-PBCZXSYH, ANT-2026-RZDXYQW4.
+    | @stgraber (remediation_developer) | @unravel11 (finder) | @immanuel-lam (finder)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-150332
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-4j59-4pqh-f3qm
+  notes: >-
+    Anthropic finding ANT-2026-2BXKIBOR, ANT-2026-5RHEF2FI, ANT-2026-61Q86UGS, ANT-2026-BOMDPTQS, ANT-2026-C9SBQSYA,
+    ANT-2026-CBVMPRD5, ANT-2026-LR6C0CSW, ANT-2026-PBCZXSYH, ANT-2026-RZDXYQW4, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: CVE-2026-150331
+  ghsa: GHSA-44g3-g988-46rg
+  date: '2026-11-27'
+  vendor: lxc
+  product: incus
+  cvss: 8.5
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-4MZTHSUF, ANT-2026-64PPIEBW, ANT-2026-76EX13JJ,
+    ANT-2026-CKQ1RHTD, ANT-2026-EQGCM9L3, ANT-2026-F5ZH9UNV, ANT-2026-FHCWQGLQ, ANT-2026-PPI6WBJM, ANT-2026-URB9QW0J,
+    ANT-2026-V861P619, ANT-2026-ZDYOFH1S. | @stgraber (remediation_developer)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-150331
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-44g3-g988-46rg
+  notes: >-
+    Anthropic finding ANT-2026-4MZTHSUF, ANT-2026-64PPIEBW, ANT-2026-76EX13JJ, ANT-2026-CKQ1RHTD, ANT-2026-EQGCM9L3,
+    ANT-2026-F5ZH9UNV, ANT-2026-FHCWQGLQ, ANT-2026-PPI6WBJM, ANT-2026-URB9QW0J, ANT-2026-V861P619, ANT-2026-ZDYOFH1S,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-150330
+  ghsa: GHSA-fg2p-r659-c4q8
+  date: '2026-11-27'
+  vendor: lxc
+  product: incus
+  cvss: 9.1
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-0Q6K30G9, ANT-2026-3FLLUITC, ANT-2026-59RTJM7P,
+    ANT-2026-7O3ECET1, ANT-2026-9EEIUHC6, ANT-2026-B4OZNK0H, ANT-2026-CUL3L9R6, ANT-2026-FI6NZWNF, ANT-2026-G932NW3E,
+    ANT-2026-GECEQAQO, ANT-2026-LUUDGQ1O, ANT-2026-MOEWP484, ANT-2026-PPDUC | @stgraber (remediation_developer)
+    | @neelsani (finder)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-150330
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-fg2p-r659-c4q8
+  notes: >-
+    Anthropic finding ANT-2026-0Q6K30G9, ANT-2026-3FLLUITC, ANT-2026-59RTJM7P, ANT-2026-7O3ECET1, ANT-2026-9EEIUHC6,
+    ANT-2026-B4OZNK0H, ANT-2026-CUL3L9R6, ANT-2026-FI6NZWNF, ANT-2026-G932NW3E, ANT-2026-GECEQAQO, ANT-2026-LUUDGQ1O,
+    ANT-2026-MOEWP484, ANT-2026-PPDUCZPH, ANT-2026-PZ9UYNRN, ANT-2026-QFWXJYMR, ANT-2026-RRYPHB1R, ANT-2026-THUED9NJ,
+    ANT-2026-UTVGJ7NC, ANT-2026-UWPXYMK8, ANT-2026-ZN4BLIMW, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-150329
+  ghsa: GHSA-9pvj-5r2h-r873
+  date: '2026-11-27'
+  vendor: lxc
+  product: incus
+  cvss: 6.5
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-0O8GU6CC, ANT-2026-0WLW8C1D, ANT-2026-2HYCTEZM,
+    ANT-2026-4GCJYBFI, ANT-2026-74JU9ADC, ANT-2026-8XMCSQJT, ANT-2026-HCV4CORV, ANT-2026-I5D0TLY2, ANT-2026-K6I9Z4CJ,
+    ANT-2026-PQ11PBPO, ANT-2026-Q7CP62HS, ANT-2026-UNZ3E9QT. | @stgraber (remediation_developer) | @unravel11
+    (finder)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-150329
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-9pvj-5r2h-r873
+  notes: >-
+    Anthropic finding ANT-2026-0O8GU6CC, ANT-2026-0WLW8C1D, ANT-2026-2HYCTEZM, ANT-2026-4GCJYBFI, ANT-2026-74JU9ADC,
+    ANT-2026-8XMCSQJT, ANT-2026-HCV4CORV, ANT-2026-I5D0TLY2, ANT-2026-K6I9Z4CJ, ANT-2026-PQ11PBPO, ANT-2026-Q7CP62HS,
+    ANT-2026-UNZ3E9QT, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-150328
+  ghsa: GHSA-v855-hxm9-5pwg
+  date: '2026-11-27'
+  vendor: lxc
+  product: incus
+  cvss: 6.5
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-00F1G8MK, ANT-2026-0YWO4M7Z, ANT-2026-3SIYPNGN,
+    ANT-2026-3SSXL8AQ, ANT-2026-4KFCPN8A, ANT-2026-53RKX9NB, ANT-2026-5B35OOV8, ANT-2026-606ARS2C, ANT-2026-8REWUK6S,
+    ANT-2026-92SCGPTP, ANT-2026-9ESXSJAI, ANT-2026-9N9XFK60, ANT-2026-9NEPP | @stgraber (remediation_developer)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-150328
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-v855-hxm9-5pwg
+  notes: >-
+    Anthropic finding ANT-2026-00F1G8MK, ANT-2026-0YWO4M7Z, ANT-2026-3SIYPNGN, ANT-2026-3SSXL8AQ, ANT-2026-4KFCPN8A,
+    ANT-2026-53RKX9NB, ANT-2026-5B35OOV8, ANT-2026-606ARS2C, ANT-2026-8REWUK6S, ANT-2026-92SCGPTP, ANT-2026-9ESXSJAI,
+    ANT-2026-9N9XFK60, ANT-2026-9NEPPUOS, ANT-2026-9YVGM4J5, ANT-2026-ATXNAX1Y, ANT-2026-CTEMHUHM, ANT-2026-CVEAYL6Y,
+    ANT-2026-DX8IBT8K, ANT-2026-E2A6DO2F, ANT-2026-ELHXWHQ8, ANT-2026-GPPSE6UE, ANT-2026-IUUP68DX, ANT-2026-L8JW3WM3,
+    ANT-2026-P00O7DFX, ANT-2026-PFZH1ZV9, ANT-2026-QGJ2XWXK, ANT-2026-RI2DEH79, ANT-2026-TGXCRRBD, ANT-2026-VHSZ88WM,
+    ANT-2026-WH6KAAXS, ANT-2026-WL6B0N7K, ANT-2026-WMY3U646, ANT-2026-XLE1U3NG, ANT-2026-XMS1A6XH, ANT-2026-XXNQ52CV,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-150327
+  ghsa: GHSA-23fc-ggg4-5r2r
+  date: '2026-11-27'
+  vendor: lxc
+  product: incus
+  cvss: 6.5
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-2GGTGTW2, ANT-2026-2M03HWE8, ANT-2026-3HWWZ6WX,
+    ANT-2026-7RDTZVCX, ANT-2026-7XK9TE8P, ANT-2026-8NA9OPZ7, ANT-2026-EBTKGUCU, ANT-2026-F7HONJDM, ANT-2026-IFCS8YIB,
+    ANT-2026-IUTMU6OM, ANT-2026-NS27PFP1, ANT-2026-PVSHTWT1, ANT-2026-XQI2F | @stgraber (remediation_developer)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-150327
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-23fc-ggg4-5r2r
+  notes: >-
+    Anthropic finding ANT-2026-2GGTGTW2, ANT-2026-2M03HWE8, ANT-2026-3HWWZ6WX, ANT-2026-7RDTZVCX, ANT-2026-7XK9TE8P,
+    ANT-2026-8NA9OPZ7, ANT-2026-EBTKGUCU, ANT-2026-F7HONJDM, ANT-2026-IFCS8YIB, ANT-2026-IUTMU6OM, ANT-2026-NS27PFP1,
+    ANT-2026-PVSHTWT1, ANT-2026-XQI2FUEA, ANT-2026-ZAN0F3WL, ANT-2026-ZTXFL06A, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: CVE-2026-150326
+  ghsa: GHSA-3jgx-fpg2-x499
+  date: '2026-11-27'
+  vendor: lxc
+  product: incus
+  cvss: 6.5
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-4RHI41Q6, ANT-2026-7G6EIW9P, ANT-2026-ARFO5Q1C,
+    ANT-2026-CATDJXOT, ANT-2026-PZIPXKYK, ANT-2026-QG71F4IS. | @stgraber (remediation_developer) | @unravel11
+    (finder)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-150326
+  ghsa_link: https://github.com/lxc/incus/security/advisories/GHSA-3jgx-fpg2-x499
+  notes: >-
+    Anthropic finding ANT-2026-4RHI41Q6, ANT-2026-7G6EIW9P, ANT-2026-ARFO5Q1C, ANT-2026-CATDJXOT, ANT-2026-PZIPXKYK,
+    ANT-2026-QG71F4IS, seen in the repository advisory
+  auto_discovered: true
 - cve: null
   ghsa: GHSA-2c63-crpq-2pr2
   date: '2026-11-27'
@@ -19010,6 +19657,41 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-367g-m2q9-pwqh
+  date: '2026-11-19'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: null
+  credit: >-
+    These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261117-013) and reported as ANT-2026-0MSH0VVR,
+    ANT-2026-9VH4NTAO, ANT-2026-GSRKP88P, ANT-2026-ML3SF13Y, ANT-2026-QA6KO8PG, ANT-2026-TNYBMWZE, and
+    were fixed by AI agents working for the cdxgen maintainers.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-367g-m2q9-pwqh
+  notes: >-
+    Anthropic finding ANT-2026-0MSH0VVR, ANT-2026-9VH4NTAO, ANT-2026-GSRKP88P, ANT-2026-ML3SF13Y, ANT-2026-QA6KO8PG,
+    ANT-2026-TNYBMWZE, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-374f-wc4j-7gvh
+  date: '2026-11-19'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: null
+  credit: >-
+    These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261117-013) and reported as ANT-2026-0RATASDL,
+    ANT-2026-5WY66LEN, ANT-2026-B9DTNE02, ANT-2026-DQDYCVXP, ANT-2026-GE7TK2CI, ANT-2026-GQVD3JVU, ANT-2026-GSJ0J4OE,
+    ANT-2026-L42RWFS3, ANT-2026-S1S6CK7F, ANT-2026-YKRA3Y9F, and were fixed b
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-374f-wc4j-7gvh
+  notes: >-
+    Anthropic finding ANT-2026-0RATASDL, ANT-2026-5WY66LEN, ANT-2026-B9DTNE02, ANT-2026-DQDYCVXP, ANT-2026-GE7TK2CI,
+    ANT-2026-GQVD3JVU, ANT-2026-GSJ0J4OE, ANT-2026-L42RWFS3, ANT-2026-S1S6CK7F, ANT-2026-YKRA3Y9F, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-473f-pfcw-p4h2
   date: '2026-11-19'
   vendor: web-auth
@@ -19033,6 +19715,66 @@
   cve_link: null
   ghsa_link: https://github.com/aiogram/aiogram/security/advisories/GHSA-52j5-qrwv-2vf2
   notes: Anthropic finding ANT-2026-4GL80S7S, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5pc2-gg7c-37c9
+  date: '2026-11-19'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: null
+  credit: >-
+    These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261117-013) and reported as ANT-2026-G91J9NO4,
+    ANT-2026-GK648I0X, ANT-2026-M42WZAK8, ANT-2026-U4EPE5FT, ANT-2026-VM4MXRET, ANT-2026-VPAUSI5G, ANT-2026-Y1OX7VKS,
+    and were fixed by AI agents working for the cdxgen maintainers.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-5pc2-gg7c-37c9
+  notes: >-
+    Anthropic finding ANT-2026-G91J9NO4, ANT-2026-GK648I0X, ANT-2026-M42WZAK8, ANT-2026-U4EPE5FT, ANT-2026-VM4MXRET,
+    ANT-2026-VPAUSI5G, ANT-2026-Y1OX7VKS, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6vww-36x2-c89f
+  date: '2026-11-19'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: null
+  credit: >-
+    These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261117-013) and reported as ANT-2026-00EHSM43,
+    ANT-2026-05A9RZKN, ANT-2026-0ASQCGDP, ANT-2026-0BBO8CRW, ANT-2026-0QYQ0S6B, ANT-2026-0RIDKX1M, ANT-2026-0RY9JF41,
+    ANT-2026-0W9HLA9D, ANT-2026-11HO6X9L, ANT-2026-1DDH56CO, ANT-2026-1GK48QF
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-6vww-36x2-c89f
+  notes: >-
+    Anthropic finding ANT-2026-00EHSM43, ANT-2026-05A9RZKN, ANT-2026-0ASQCGDP, ANT-2026-0BBO8CRW, ANT-2026-0QYQ0S6B,
+    ANT-2026-0RIDKX1M, ANT-2026-0RY9JF41, ANT-2026-0W9HLA9D, ANT-2026-11HO6X9L, ANT-2026-1DDH56CO, ANT-2026-1GK48QFT,
+    ANT-2026-1TFJGOAI, ANT-2026-1ZE7ZY74, ANT-2026-24DML8JE, ANT-2026-25SXVNE6, ANT-2026-2DO5Z8YP, ANT-2026-324IEL1N,
+    ANT-2026-3HC011QS, ANT-2026-3HLU1XA5, ANT-2026-3N2VWTL3, ANT-2026-3W9Y6XRK, ANT-2026-40DO58B4, ANT-2026-43A1Z8OU,
+    ANT-2026-43DKKXRW, ANT-2026-4FV1SXBS, ANT-2026-4G089HIJ, ANT-2026-4GB4VKIK, ANT-2026-51CRIU5T, ANT-2026-51ICIFFC,
+    ANT-2026-5OXI1IL3, ANT-2026-5QUTD1RX, ANT-2026-62Y0NK7V, ANT-2026-63VIW1LU, ANT-2026-68A7CYRZ, ANT-2026-6CLK3YHA,
+    ANT-2026-6DUHIZW6, ANT-2026-6FG3WI9J, ANT-2026-6IZJPVXS, ANT-2026-6J1D7N10, ANT-2026-6JKLW4PY, ANT-2026-6OPEY9EY,
+    ANT-2026-6QAMD3YH, ANT-2026-6TPPEWHS, ANT-2026-77YROUNU, ANT-2026-78MJAYX7, ANT-2026-7B2Z7BE8, ANT-2026-7PANMUD3,
+    ANT-2026-81FG751D, ANT-2026-82LFMVW6, ANT-2026-86RXLJNB, ANT-2026-8AY4F5ST, ANT-2026-8FI5EF2K, ANT-2026-8WI1BLQ5,
+    ANT-2026-9LKI2YV9, ANT-2026-9MWMQ5MK, ANT-2026-AOCQ8IJO, ANT-2026-AW07AE0Z, ANT-2026-B01OUJMM, ANT-2026-B5DR8ASH,
+    ANT-2026-BAZM4ED8, ANT-2026-BDMWMM0S, ANT-2026-BU41VJZC, ANT-2026-CN9B58WS, ANT-2026-CNFV5IOY, ANT-2026-CPNYXP1Q,
+    ANT-2026-DFG5K9F9, ANT-2026-DLO8D5JB, ANT-2026-E2RW09EL, ANT-2026-E3QLRJZV, ANT-2026-EGG7B09K, ANT-2026-EQ8JOV89,
+    ANT-2026-F41GXNR1, ANT-2026-F4K74DU8, ANT-2026-FFRHUCO2, ANT-2026-FVVHS9WO, ANT-2026-GGYWHDAI, ANT-2026-GO6KTJCZ,
+    ANT-2026-GRWQZ0B5, ANT-2026-H7UOFUGU, ANT-2026-HBU9720H, ANT-2026-HHVAKMS7, ANT-2026-HT9KTDCR, ANT-2026-I5QT4OCD,
+    ANT-2026-I64K7DV7, ANT-2026-IA41FCQ2, ANT-2026-IKJSC58C, ANT-2026-IR5ZSDFI, ANT-2026-IVBDYDA5, ANT-2026-J0QEUXP9,
+    ANT-2026-J0V6D2ZQ, ANT-2026-JJ13ENQ0, ANT-2026-JS4UD77D, ANT-2026-JXCECAR2, ANT-2026-KGLOFUW9, ANT-2026-KIWNQTHG,
+    ANT-2026-KOWY5I40, ANT-2026-KP53Y47S, ANT-2026-L2ECHL88, ANT-2026-LA3MLJQX, ANT-2026-LD5FRZQZ, ANT-2026-LQ1YRQOL,
+    ANT-2026-N0DFQY2D, ANT-2026-N9H1ERW0, ANT-2026-NEIBC4L6, ANT-2026-NUAFOMDI, ANT-2026-O6G7X2PD, ANT-2026-O9HLMJFT,
+    ANT-2026-ODMI5B26, ANT-2026-OGPC2K6A, ANT-2026-P6Z4T478, ANT-2026-P7ST7F65, ANT-2026-POW80W3X, ANT-2026-QL27RV6T,
+    ANT-2026-QOCPM2PF, ANT-2026-QQ23F79Y, ANT-2026-QZO7K8FG, ANT-2026-RGISM5WP, ANT-2026-RRF3AYTO, ANT-2026-S0IRD3JZ,
+    ANT-2026-S6A2CW04, ANT-2026-S8BFGRY9, ANT-2026-S8XQPNVM, ANT-2026-SF4CDUOE, ANT-2026-SNPSGF73, ANT-2026-T1GGLX7Z,
+    ANT-2026-TEV5JJ5K, ANT-2026-TILY7IN3, ANT-2026-TJRFNPY5, ANT-2026-TL94QBM4, ANT-2026-TMC9JS87, ANT-2026-TN2LNVOZ,
+    ANT-2026-TU4LXEPW, ANT-2026-U6FK920W, ANT-2026-UMHX0MMA, ANT-2026-UMN1XHC4, ANT-2026-UQDQGTNZ, ANT-2026-UVRCX5JD,
+    ANT-2026-UW2S36AG, ANT-2026-UXUY4VFG, ANT-2026-V8VWDLXY, ANT-2026-VGXZKGB2, ANT-2026-WVQFN7C2, ANT-2026-X4V3JYA1,
+    ANT-2026-X4X23LBA, ANT-2026-XERCNL3V, ANT-2026-XI2Q3BPF, ANT-2026-XZALYLLC, ANT-2026-YPUHM8RT, ANT-2026-YS6PEFOH,
+    ANT-2026-YW3TSIYM, ANT-2026-YZPWK9HC, ANT-2026-Z0JEFGY9, ANT-2026-Z1688KR4, ANT-2026-Z66AMGYV, ANT-2026-ZCT72H79,
+    ANT-2026-ZDT7JWC0, ANT-2026-ZGE75QR2, ANT-2026-ZJH1SFTN, ANT-2026-ZODHEVLK, ANT-2026-ZQVQWOX3, seen
+    in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-76mf-9xwc-vg66
@@ -19071,6 +19813,23 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-9232-cjmp-gg6q
+  date: '2026-11-19'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: null
+  credit: >-
+    These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261117-013) and reported as ANT-2026-6BBTHBT7,
+    ANT-2026-6SEQUCPU, ANT-2026-8LMBSPQW, ANT-2026-AB0V1H2P, ANT-2026-IL5U4HC4, ANT-2026-NHDDTEVK, and
+    were fixed by AI agents working for the cdxgen maintainers.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-9232-cjmp-gg6q
+  notes: >-
+    Anthropic finding ANT-2026-6BBTHBT7, ANT-2026-6SEQUCPU, ANT-2026-8LMBSPQW, ANT-2026-AB0V1H2P, ANT-2026-IL5U4HC4,
+    ANT-2026-NHDDTEVK, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-9cgq-f6jg-g7w6
   date: '2026-11-19'
   vendor: rust
@@ -19081,6 +19840,29 @@
   cve_link: null
   ghsa_link: https://github.com/n0-computer/iroh/security/advisories/GHSA-9cgq-f6jg-g7w6
   notes: Anthropic finding ANT-2026-VLPHAYRL, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9p6r-xq8f-m9jp
+  date: '2026-11-19'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: null
+  credit: >-
+    These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261117-013) and reported as ANT-2026-0GF7XRLD,
+    ANT-2026-0RK0TB17, ANT-2026-0UHC0OFT, ANT-2026-136XC30N, ANT-2026-1VPPXF17, ANT-2026-2RIKRUCO, ANT-2026-2Y2BGB6U,
+    ANT-2026-37CGNQYT, ANT-2026-4KR0DRTH, ANT-2026-5MVPT1JO, ANT-2026-8U401YB
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-9p6r-xq8f-m9jp
+  notes: >-
+    Anthropic finding ANT-2026-0GF7XRLD, ANT-2026-0RK0TB17, ANT-2026-0UHC0OFT, ANT-2026-136XC30N, ANT-2026-1VPPXF17,
+    ANT-2026-2RIKRUCO, ANT-2026-2Y2BGB6U, ANT-2026-37CGNQYT, ANT-2026-4KR0DRTH, ANT-2026-5MVPT1JO, ANT-2026-8U401YBN,
+    ANT-2026-8WZYMR3U, ANT-2026-AJ0YITRN, ANT-2026-AUE9VS1S, ANT-2026-CGLBX0D1, ANT-2026-CK9AB0LA, ANT-2026-EEA9BHDV,
+    ANT-2026-EOLSXZ9B, ANT-2026-EUDBHA1O, ANT-2026-EWPOY3VP, ANT-2026-FQX5P3SI, ANT-2026-GJ6BMX7S, ANT-2026-HMZ15AAY,
+    ANT-2026-JW7FNRDM, ANT-2026-KG6V4TEA, ANT-2026-L4S2KLG7, ANT-2026-L7T14XZS, ANT-2026-LDVYV5UH, ANT-2026-M8QYLX00,
+    ANT-2026-N4SOUF6Y, ANT-2026-O8LWU9YE, ANT-2026-OVOOXJN1, ANT-2026-QVAJ3SAU, ANT-2026-R0LD8L78, ANT-2026-TT7J3GUB,
+    ANT-2026-U7OFMPEI, ANT-2026-V2FPGCDW, ANT-2026-VV7O3GHJ, ANT-2026-WQ3LUTHV, ANT-2026-YSMVZFZH, ANT-2026-YT8LK6Y1,
+    ANT-2026-YXKVFS7C, ANT-2026-ZD4PV1YW, ANT-2026-ZLJ8W0UM, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-9wx3-2gr4-jp45
@@ -19175,6 +19957,44 @@
   notes: Anthropic finding ANT-2026-IET59ARW, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-rwjh-mqfm-9qxr
+  date: '2026-11-19'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: null
+  credit: >-
+    These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261117-013) and reported as ANT-2026-0EW2ILK1,
+    ANT-2026-0NA2O2NZ, ANT-2026-1MCYGRMC, ANT-2026-2TIX2RKK, ANT-2026-3FLA0F47, ANT-2026-4BPAX45J, ANT-2026-60RU5TR5,
+    ANT-2026-6E8IF9CG, ANT-2026-9I256SEW, ANT-2026-A6I1VCUE, ANT-2026-B24B5KN
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-rwjh-mqfm-9qxr
+  notes: >-
+    Anthropic finding ANT-2026-0EW2ILK1, ANT-2026-0NA2O2NZ, ANT-2026-1MCYGRMC, ANT-2026-2TIX2RKK, ANT-2026-3FLA0F47,
+    ANT-2026-4BPAX45J, ANT-2026-60RU5TR5, ANT-2026-6E8IF9CG, ANT-2026-9I256SEW, ANT-2026-A6I1VCUE, ANT-2026-B24B5KN8,
+    ANT-2026-C2IV9ZOK, ANT-2026-CBQWP5TX, ANT-2026-EODF9F6B, ANT-2026-EWBBN7HX, ANT-2026-HW4XJMJJ, ANT-2026-IIRQNWWD,
+    ANT-2026-KVKV8BOL, ANT-2026-MD9D9PRZ, ANT-2026-MGJFPPM9, ANT-2026-MQGUBE47, ANT-2026-N9D7M1RN, ANT-2026-NBPWO3YX,
+    ANT-2026-NOZ2OUQF, ANT-2026-NU8FMTR3, ANT-2026-P0XNDTOA, ANT-2026-R1NZYPZQ, ANT-2026-RY8TVTHD, ANT-2026-T798HB3K,
+    ANT-2026-T84X1FRG, ANT-2026-TTCUS8LM, ANT-2026-TTYZ5HQ6, ANT-2026-UMBIEYCG, ANT-2026-UNDZINR5, ANT-2026-UTNNOY9P,
+    ANT-2026-WIKLNI1X, ANT-2026-WSWMLNU6, ANT-2026-YMDRUJTI, ANT-2026-YOWXG6LY, ANT-2026-Z9HHP2P9, ANT-2026-Z9IZD4Z4,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-v934-7hh4-p7gh
+  date: '2026-11-19'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: null
+  credit: >-
+    These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261117-013) and reported as ANT-2026-ETRGPL6A,
+    ANT-2026-XO5AAHMR, and were fixed by AI agents working for the cdxgen maintainers.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-v934-7hh4-p7gh
+  notes: >-
+    Anthropic finding ANT-2026-ETRGPL6A, ANT-2026-XO5AAHMR, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-wjv6-g8fv-jpx8
   date: '2026-11-19'
   vendor: pip
@@ -19199,6 +20019,26 @@
   cve_link: null
   ghsa_link: https://github.com/ruby/ruby/security/advisories/GHSA-wpqw-5qxg-m68r
   notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xf67-rmrx-h6mp
+  date: '2026-11-19'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: null
+  credit: >-
+    These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261117-013) and reported as ANT-2026-1MPRQPVO,
+    ANT-2026-5SBZDSFO, ANT-2026-6AMW7ADX, ANT-2026-6BBSL7YN, ANT-2026-7X4Y7AQ0, ANT-2026-9ZHAWOJL, ANT-2026-A7OJ8TJ2,
+    ANT-2026-CQEF7LZA, ANT-2026-EEHIOKSS, ANT-2026-GI3FN01B, ANT-2026-HWBMNA2
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-xf67-rmrx-h6mp
+  notes: >-
+    Anthropic finding ANT-2026-1MPRQPVO, ANT-2026-5SBZDSFO, ANT-2026-6AMW7ADX, ANT-2026-6BBSL7YN, ANT-2026-7X4Y7AQ0,
+    ANT-2026-9ZHAWOJL, ANT-2026-A7OJ8TJ2, ANT-2026-CQEF7LZA, ANT-2026-EEHIOKSS, ANT-2026-GI3FN01B, ANT-2026-HWBMNA24,
+    ANT-2026-MUWOP0DN, ANT-2026-NWLZ4BSK, ANT-2026-O2VRACXZ, ANT-2026-P2KWC5ER, ANT-2026-R74V9Z4H, ANT-2026-S1X567W5,
+    ANT-2026-SE21G4LR, ANT-2026-SMU2HDXR, ANT-2026-SXUPK9JW, ANT-2026-T0LRUGJB, ANT-2026-VQ3XMQFB, seen
+    in the repository advisory
   auto_discovered: true
 - cve: CVE-2026-121482
   ghsa: null
@@ -22392,6 +23232,144 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-246q-m53q-rj22
+  date: '2026-11-13'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: 6.5
+  credit: >-
+    These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-UTC2ADO8,
+    ANT-2026-8UKX1MRV, ANT-2026-U0DXEZ9A, ANT-2026-ZOF0XK2H, ANT-2026-8JSQHBCR, ANT-2026-NGA1759T, ANT-2026-SHO5JARA,
+    ANT-2026-HYUIJSCH, ANT-2026-Z1FECQ47, ANT-2026-1J6VK8W4, ANT-2026-PFBGY65
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-246q-m53q-rj22
+  notes: >-
+    Anthropic finding ANT-2026-159R9FEF, ANT-2026-1J6VK8W4, ANT-2026-2T9D7US5, ANT-2026-2TLB49J4, ANT-2026-3ZSXOFA5,
+    ANT-2026-44VV1MIE, ANT-2026-5UE9I434, ANT-2026-7UXFCN5I, ANT-2026-8JSQHBCR, ANT-2026-8UKX1MRV, ANT-2026-91JZMU0J,
+    ANT-2026-99ZTWD8F, ANT-2026-AUC328EY, ANT-2026-B3ERN4AL, ANT-2026-B8ECL8PJ, ANT-2026-DD9IB9BY, ANT-2026-E2CAL1K5,
+    ANT-2026-ES1IPZY3, ANT-2026-F1WAMV94, ANT-2026-FMK5NVXT, ANT-2026-HMBYPLI0, ANT-2026-HT39D52R, ANT-2026-HYUIJSCH,
+    ANT-2026-IDTPHJZL, ANT-2026-KT24X6FR, ANT-2026-LM0R76WN, ANT-2026-M3HRU4RH, ANT-2026-MIRCWU4V, ANT-2026-NGA1759T,
+    ANT-2026-OHKQ8SSA, ANT-2026-PCQU72FI, ANT-2026-PFBGY65T, ANT-2026-PMS69RUN, ANT-2026-QCLMYEM5, ANT-2026-QET8WEG4,
+    ANT-2026-QJRLUSMT, ANT-2026-QX67CHW9, ANT-2026-R8UUR0YH, ANT-2026-R9YVANM6, ANT-2026-RP1942XQ, ANT-2026-SDZU1ZSS,
+    ANT-2026-SHO5JARA, ANT-2026-T4J32G0T, ANT-2026-TTK52GZH, ANT-2026-U0DXEZ9A, ANT-2026-UTC2ADO8, ANT-2026-WAPKSOUZ,
+    ANT-2026-WCRKXRGE, ANT-2026-Z1FECQ47, ANT-2026-Z75RUVZI, ANT-2026-ZOF0XK2H, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2m6r-6qmf-pj6p
+  date: '2026-11-13'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: 7.5
+  credit: >-
+    These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-0Z7TMSMB,
+    ANT-2026-2X07BCFG, ANT-2026-ETAH24CM.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-2m6r-6qmf-pj6p
+  notes: >-
+    Anthropic finding ANT-2026-0Z7TMSMB, ANT-2026-2X07BCFG, ANT-2026-ETAH24CM, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3f44-hm6h-jhgp
+  date: '2026-11-13'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: 7.5
+  credit: >-
+    These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-GAFQSIEV,
+    ANT-2026-HKBWL6AT, ANT-2026-3EBKCJ0C, ANT-2026-GS8ONUJ4, ANT-2026-CUQUCRWC, ANT-2026-C52SDFFC, ANT-2026-VOZ3HIQR,
+    ANT-2026-S9TN0BUZ, ANT-2026-3LHJVRV5, ANT-2026-CLA2F63R, ANT-2026-XBY2TZI
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-3f44-hm6h-jhgp
+  notes: >-
+    Anthropic finding ANT-2026-3EBKCJ0C, ANT-2026-3LHJVRV5, ANT-2026-4G1ZQMPH, ANT-2026-6BOOOQ7V, ANT-2026-C52SDFFC,
+    ANT-2026-CLA2F63R, ANT-2026-CUQUCRWC, ANT-2026-GAFQSIEV, ANT-2026-GS8ONUJ4, ANT-2026-HKBWL6AT, ANT-2026-S9TN0BUZ,
+    ANT-2026-VOZ3HIQR, ANT-2026-XBY2TZI6, ANT-2026-ZMVH8SX0, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3g3f-mwj3-2p7p
+  date: '2026-11-13'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: 6.5
+  credit: >-
+    These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-KZ16AIOE,
+    ANT-2026-4LACUDDU, ANT-2026-1TRG52HT, ANT-2026-BGM30I0P, ANT-2026-C5B96LS9, ANT-2026-E49A5S56, ANT-2026-YNSZZ5CY,
+    ANT-2026-19GYYXE3, ANT-2026-PW2SZXIT, ANT-2026-BSOAS4V4, ANT-2026-Z4WEVOW
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-3g3f-mwj3-2p7p
+  notes: >-
+    Anthropic finding ANT-2026-19GYYXE3, ANT-2026-1TRG52HT, ANT-2026-4LACUDDU, ANT-2026-BGM30I0P, ANT-2026-BSOAS4V4,
+    ANT-2026-C5B96LS9, ANT-2026-E49A5S56, ANT-2026-KZ16AIOE, ANT-2026-NSSVPQ0A, ANT-2026-PW2SZXIT, ANT-2026-YNSZZ5CY,
+    ANT-2026-Z4WEVOW0, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3j5q-wq9r-59wc
+  date: '2026-11-13'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: 7.5
+  credit: >-
+    This issue was found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-EIGVXVC6.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-3j5q-wq9r-59wc
+  notes: Anthropic finding ANT-2026-EIGVXVC6, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4cc7-jx94-rr7r
+  date: '2026-11-13'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: 5.9
+  credit: >-
+    These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-NJWFKVYH,
+    ANT-2026-61579L10, ANT-2026-EUOBECQT, ANT-2026-4WKQCJH0, ANT-2026-ZMT0XJI6, ANT-2026-JKMK1737, ANT-2026-5GLCTP5V,
+    ANT-2026-APXK0XJ7, ANT-2026-N1M6XU3P, ANT-2026-0L4PELZ8, ANT-2026-L18WT71
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-4cc7-jx94-rr7r
+  notes: >-
+    Anthropic finding ANT-2026-0L4PELZ8, ANT-2026-0R4G3VDH, ANT-2026-4WKQCJH0, ANT-2026-5GLCTP5V, ANT-2026-61579L10,
+    ANT-2026-9K7J3ZN5, ANT-2026-ABZSVBN7, ANT-2026-APXK0XJ7, ANT-2026-EUOBECQT, ANT-2026-GQZVS6OF, ANT-2026-JKMK1737,
+    ANT-2026-L18WT71C, ANT-2026-N1M6XU3P, ANT-2026-NJWFKVYH, ANT-2026-WGIV5IE7, ANT-2026-Z4SQ3E1R, ANT-2026-ZMT0XJI6,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4p2j-75xr-7vc4
+  date: '2026-11-13'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: 8.8
+  credit: >-
+    This issue was found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-3FMLUTQ4.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-4p2j-75xr-7vc4
+  notes: Anthropic finding ANT-2026-3FMLUTQ4, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5qmg-32jg-748j
+  date: '2026-11-13'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: 7.7
+  credit: >-
+    These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-N7G3GT2P,
+    ANT-2026-0LHS29DZ, ANT-2026-BSPAAN90.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-5qmg-32jg-748j
+  notes: >-
+    Anthropic finding ANT-2026-0LHS29DZ, ANT-2026-BSPAAN90, ANT-2026-N7G3GT2P, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-655x-rwmw-vcv8
   date: '2026-11-13'
   vendor: pip
@@ -22406,6 +23384,19 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-6f4g-m372-8939
+  date: '2026-11-13'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: 3.1
+  credit: >-
+    This issue was found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-4C9PSJI4.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-6f4g-m372-8939
+  notes: Anthropic finding ANT-2026-4C9PSJI4, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-6hph-c9x9-4mcv
   date: '2026-11-13'
   vendor: pip
@@ -22417,6 +23408,73 @@
   cve_link: null
   ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-6hph-c9x9-4mcv
   notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6pc3-x5q2-853p
+  date: '2026-11-13'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: 6.5
+  credit: >-
+    These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-W82ZOPEH,
+    ANT-2026-1MK970BP, ANT-2026-4X7KHXBV, ANT-2026-3E0A84FI, ANT-2026-3YZ4XWPD, ANT-2026-PLLNCMF7, ANT-2026-K4T8285C,
+    ANT-2026-926UMZWT, ANT-2026-TP8TI8DW, ANT-2026-17F1X6S9, ANT-2026-NJQYWMP
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-6pc3-x5q2-853p
+  notes: >-
+    Anthropic finding ANT-2026-0Z39VIW6, ANT-2026-17F1X6S9, ANT-2026-1MK970BP, ANT-2026-22BAY6GP, ANT-2026-26X5PY11,
+    ANT-2026-3E0A84FI, ANT-2026-3YZ4XWPD, ANT-2026-4DXU5BTU, ANT-2026-4JYGWOL3, ANT-2026-4X7KHXBV, ANT-2026-7WLFQYUY,
+    ANT-2026-926UMZWT, ANT-2026-9ANE78KV, ANT-2026-A1I20JTG, ANT-2026-AWO6K1SM, ANT-2026-DF8ESY8X, ANT-2026-EBTODQDE,
+    ANT-2026-FNUJPOXK, ANT-2026-G7YI1SOW, ANT-2026-HZEMAPLM, ANT-2026-IYKU02MX, ANT-2026-K17PJT4Q, ANT-2026-K4T8285C,
+    ANT-2026-K7FHUQX8, ANT-2026-KE8SUCLM, ANT-2026-LEYWLFVB, ANT-2026-NJQYWMPV, ANT-2026-PLLNCMF7, ANT-2026-QL56DUN6,
+    ANT-2026-TP8TI8DW, ANT-2026-W82ZOPEH, ANT-2026-XYG10KDQ, ANT-2026-YNJ0622Z, ANT-2026-ZBSY8B0F, ANT-2026-ZMVJ80TO,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6pwr-9gq6-x9vv
+  date: '2026-11-13'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: 5.3
+  credit: >-
+    These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-XWS361CO,
+    ANT-2026-4QYG8XQP, ANT-2026-KDJIGVFC, ANT-2026-CJHXKAG4.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-6pwr-9gq6-x9vv
+  notes: >-
+    Anthropic finding ANT-2026-4QYG8XQP, ANT-2026-CJHXKAG4, ANT-2026-KDJIGVFC, ANT-2026-XWS361CO, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-72jc-54pr-qq5w
+  date: '2026-11-13'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: 9.8
+  credit: >-
+    This issue was found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-ZVECAU47.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-72jc-54pr-qq5w
+  notes: Anthropic finding ANT-2026-ZVECAU47, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8g4v-6vgc-mr38
+  date: '2026-11-13'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: 4.4
+  credit: >-
+    These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-41V9GEL1,
+    ANT-2026-QTTYUNHT, ANT-2026-G2NBRPWW.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-8g4v-6vgc-mr38
+  notes: >-
+    Anthropic finding ANT-2026-41V9GEL1, ANT-2026-G2NBRPWW, ANT-2026-QTTYUNHT, seen in the repository
+    advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-8jpg-5gm2-hjp6
@@ -22446,6 +23504,34 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-98x4-h74q-h84h
+  date: '2026-11-13'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: 7.5
+  credit: >-
+    These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-3YNP8VJQ,
+    ANT-2026-R921RNH1.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-98x4-h74q-h84h
+  notes: >-
+    Anthropic finding ANT-2026-3YNP8VJQ, ANT-2026-R921RNH1, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g4w7-2q9v-h6q2
+  date: '2026-11-13'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: 8.8
+  credit: >-
+    This issue was found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-MKLF1OWF.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-g4w7-2q9v-h6q2
+  notes: Anthropic finding ANT-2026-MKLF1OWF, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-h5qc-9ccp-2jpr
   date: '2026-11-13'
   vendor: pip
@@ -22458,6 +23544,40 @@
   cve_link: null
   ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-h5qc-9ccp-2jpr
   notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hg24-7q3v-56qv
+  date: '2026-11-13'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: 5.9
+  credit: >-
+    These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-1S1RFDK3,
+    ANT-2026-FZ7WCM0Q, ANT-2026-APD8U05F.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-hg24-7q3v-56qv
+  notes: >-
+    Anthropic finding ANT-2026-1S1RFDK3, ANT-2026-APD8U05F, ANT-2026-FZ7WCM0Q, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hxx2-g8w7-cqx4
+  date: '2026-11-13'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: 6.5
+  credit: >-
+    These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-TBXY3XZ6,
+    ANT-2026-XFMXE0K1, ANT-2026-IXPELN80, ANT-2026-TFHS9ZHO, ANT-2026-1L74B55N, ANT-2026-99G22PG4, ANT-2026-U9YQFH1L,
+    ANT-2026-PS9OCH3C, ANT-2026-UU2MGDK6, ANT-2026-H08SY0XO.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-hxx2-g8w7-cqx4
+  notes: >-
+    Anthropic finding ANT-2026-1L74B55N, ANT-2026-99G22PG4, ANT-2026-H08SY0XO, ANT-2026-IXPELN80, ANT-2026-PS9OCH3C,
+    ANT-2026-TBXY3XZ6, ANT-2026-TFHS9ZHO, ANT-2026-U9YQFH1L, ANT-2026-UU2MGDK6, ANT-2026-XFMXE0K1, seen
+    in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-m92w-33gf-q3mj
@@ -22473,6 +23593,50 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-mh5c-4cv8-gh6c
+  date: '2026-11-13'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: 8.8
+  credit: >-
+    These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-AS19W66G,
+    ANT-2026-X0EWKAAR.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-mh5c-4cv8-gh6c
+  notes: >-
+    Anthropic finding ANT-2026-AS19W66G, ANT-2026-X0EWKAAR, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p8wx-9px6-7rmp
+  date: '2026-11-13'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: 9.8
+  credit: >-
+    This issue was found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-XJCCU1MK.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-p8wx-9px6-7rmp
+  notes: Anthropic finding ANT-2026-XJCCU1MK, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qx8f-v3pp-598r
+  date: '2026-11-13'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: 5.3
+  credit: >-
+    These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-7KU8K4VL,
+    ANT-2026-5GD33W48, ANT-2026-FYM8H9JX.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-qx8f-v3pp-598r
+  notes: >-
+    Anthropic finding ANT-2026-5GD33W48, ANT-2026-7KU8K4VL, ANT-2026-FYM8H9JX, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-rg57-5c8r-3p43
   date: '2026-11-13'
   vendor: pip
@@ -22484,6 +23648,19 @@
   cve_link: null
   ghsa_link: https://github.com/WeblateOrg/weblate/security/advisories/GHSA-rg57-5c8r-3p43
   notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-v75x-hmmx-gm3m
+  date: '2026-11-13'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: 7.5
+  credit: >-
+    This issue was found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-9YVEQ257.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-v75x-hmmx-gm3m
+  notes: Anthropic finding ANT-2026-9YVEQ257, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-vhp4-8r2v-8q7w
@@ -22511,6 +23688,57 @@
   ledger_link: null
   notes: >-
     Anthropic finding ANT-2026-05EAXBFD, seen on GitHub: https://github.com/cdxgen/cdxgen/issues/4789
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-w9pw-r782-3752
+  date: '2026-11-13'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: 5.3
+  credit: >-
+    These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-88PHIUTQ,
+    ANT-2026-R72FX1VR, ANT-2026-WYTKRJ7X.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-w9pw-r782-3752
+  notes: >-
+    Anthropic finding ANT-2026-88PHIUTQ, ANT-2026-R72FX1VR, ANT-2026-WYTKRJ7X, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wmjx-38ff-fh2w
+  date: '2026-11-13'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: 6.5
+  credit: >-
+    These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-NLI9EQOY,
+    ANT-2026-139ORLJT, ANT-2026-WUBFU6Y4, ANT-2026-9LHV4LU6, ANT-2026-H1L2J8Z2, ANT-2026-5ROMP9QY, ANT-2026-SZKDFHPU,
+    ANT-2026-HWO7G7CV, ANT-2026-VBVTJ6MX, ANT-2026-HQHN33ER, ANT-2026-XR84GH4
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-wmjx-38ff-fh2w
+  notes: >-
+    Anthropic finding ANT-2026-139ORLJT, ANT-2026-5ROMP9QY, ANT-2026-9LHV4LU6, ANT-2026-AGDSQNKQ, ANT-2026-H1L2J8Z2,
+    ANT-2026-HQHN33ER, ANT-2026-HWO7G7CV, ANT-2026-KJ2RTW88, ANT-2026-NLI9EQOY, ANT-2026-POT773PO, ANT-2026-S3OQ5GZQ,
+    ANT-2026-SZKDFHPU, ANT-2026-U7IS9HJH, ANT-2026-VBVTJ6MX, ANT-2026-WUBFU6Y4, ANT-2026-XR84GH43, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xmpw-48gx-8x9x
+  date: '2026-11-13'
+  vendor: '@cdxgen'
+  product: cdxgen
+  cvss: 7.2
+  credit: >-
+    These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-DM3FZHQR,
+    ANT-2026-VOIJ6X3Q, ANT-2026-KMSALCGW, ANT-2026-8R2RF76X.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-xmpw-48gx-8x9x
+  notes: >-
+    Anthropic finding ANT-2026-8R2RF76X, ANT-2026-DM3FZHQR, ANT-2026-KMSALCGW, ANT-2026-VOIJ6X3Q, seen
+    in the repository advisory
   auto_discovered: true
 - cve: CVE-2026-128067
   ghsa: GHSA-xcvg-w56q-r89m
@@ -24469,6 +25697,18 @@
   ghsa_link: >-
     https://github.com/open-telemetry/opentelemetry-dotnet-contrib/security/advisories/GHSA-6xq4-gr25-qg2x
   notes: Anthropic finding ANT-2026-ZOTT68ZK, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-phj7-7j69-xmfh
+  date: '2026-11-06'
+  vendor: '@cyclonedx'
+  product: cdxgen
+  cvss: null
+  credit: OSS Scanner | Reported by @andife. | @andife (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-phj7-7j69-xmfh
+  notes: Anthropic finding ANT-2026-354UYNOH, seen in the repository advisory
   auto_discovered: true
 - cve: CVE-2026-76181
   ghsa: null
