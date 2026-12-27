@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 740**
 
-**GHSAs w/o CVE: 726**
+**GHSAs w/o CVE: 728**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -945,6 +945,8 @@ This project is maintained on a best effort basis.
 | [GHSA-4v5c-4hwq-6f6m](https://github.com/Spomky-Labs/otphp/security/advisories/GHSA-4v5c-4hwq-6f6m) | 2026-11-07 | spomky-labs | otphp | 4.3 |  |  | Reported by Anthropic's OSS Scanner (finding ANT-2026-LXJKQ7KL). Anthropic finding ANT-2026-LXJKQ7KL, seen in the repository advisory |
 | [GHSA-h38w-h2gf-6qv2](https://github.com/Spomky-Labs/otphp/security/advisories/GHSA-h38w-h2gf-6qv2) | 2026-11-07 | spomky-labs | otphp | 3.7 |  |  | Reported by Anthropic's OSS Scanner (finding ANT-2026-A3E01AZK). Anthropic finding ANT-2026-A3E01AZK, seen in the repository advisory |
 | [CVE-2026-107124](https://www.cve.org/CVERecord?id=CVE-2026-107124) | 2026-11-06 | Red Hat | Red Hat Build of Keycloak | 6.4 |  |  | Red Hat would like to thank Adam Korczynski (Ada Logics Ltd) and Anthropic for reporting this issue. |
+| [GHSA-4wvf-9pjc-cpfp](https://github.com/lima-vm/lima/security/advisories/GHSA-4wvf-9pjc-cpfp) | 2026-11-06 | lima-vm | lima | 2.5 |  |  | Anthropic OSS Scanner \| @oss-scanner (reporter) Anthropic finding ANT-2026-LOP2PV3S, seen in the repository advisory |
+| [GHSA-566x-598w-h7w7](https://github.com/lima-vm/lima/security/advisories/GHSA-566x-598w-h7w7) | 2026-11-06 | lima-vm | lima | 6.9 |  |  | Anthropic OSS Scanner \| @oss-scanner (reporter) Anthropic finding ANT-2026-4K04QS1D, seen in the repository advisory |
 | [CVE-2026-76181](https://www.cve.org/CVERecord?id=CVE-2026-76181) | 2026-11-05 | The Document Foundation | LibreOffice | 5.4 |  |  | Claude, found by Anthropic using agents to study the security of open-source projects \| Ada Logics, validating and reporting \| Anonymous working with TrendAI Zero Day Initiative \| Caolán McNamara of Collabora Productivity |
 | [CVE-2026-121751](https://www.cve.org/CVERecord?id=CVE-2026-121751) | 2026-11-04 | nvm-sh | nvm | 2.1 |  |  | Anthropic's OSS Scanner, as vulnerabilities ANT-2026-0GXXE91V and ANT-2026-31ZIEY85 \| Adel Assakaf (https://github.com/assakafpix) \| Jordan Harband (https://github.com/ljharb) |
 | [CVE-2026-121750](https://www.cve.org/CVERecord?id=CVE-2026-121750) | 2026-11-04 | nvm-sh | nvm | 2.1 |  |  | Anthropic's OSS Scanner, as vulnerability ANT-2026-7NCT51FE \| Jordan Harband (https://github.com/ljharb) |
