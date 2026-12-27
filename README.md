@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 734**
 
-**GHSAs w/o CVE: 330**
+**GHSAs w/o CVE: 332**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -58,6 +58,8 @@ This project is maintained on a best effort basis.
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [CVE-2026-111437](https://www.cve.org/CVERecord?id=CVE-2026-111437) | 2026-12-26 | django-import-export | django-import-export | 6.5 |  |  | Anthropic finding ANT-2026-H81LRF3W, seen on GitHub: https://github.com/cookiecutter/cookiecutter-django/pull/7018 |
 | [GHSA-w47r-ph52-62r9](https://github.com/We-Amp/mod_pagespeed/security/advisories/GHSA-w47r-ph52-62r9) | 2026-12-25 | we-amp | mod_pagespeed | 7.5 |  |  | Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-0JFO0LMS, ANT-2026-0MFA0IJB, ANT-2026-17PV0ULH, ANT-2026-2YSJ23G1, ANT-2026-3COBQTUL, ANT-2026-3KYKC5VZ, ANT-2026-5EK23EL9, ANT-2026-67SRGBBH, ANT-2026-7D51BIDX, ANT-2026-7G8JI50G, ANT-2026-7TJ9IPY0, ANT-2026-8TYK0GXB, ANT-2026-8ZWBW Anthropic finding ANT-2026-0JFO0LMS, ANT-2026-0MFA0IJB, ANT-2026-17PV0ULH, ANT-2026-2YSJ23G1, ANT-2026-3COBQTUL, ANT-2026-3KYKC5VZ, ANT-2026-5EK23EL9, ANT-2026-67SRGBBH, ANT-2026-7D51BIDX, ANT-2026-7G8JI50G, ANT-2026-7TJ9IPY0, ANT-2026-8TYK0GXB, ANT-2026-8ZWBWF87, ANT-2026-A6Z6HZ9J, ANT-2026-BJALA11J, ANT-2026-BKZ4EZTE, ANT-2026-BVI8VOPF, ANT-2026-CKNWL6TN, ANT-2026-DBK4ZY9B, ANT-2026-DK4GCLRD, ANT-2026-E8L0LC98, ANT-2026-FV0B6SL8, ANT-2026-H5XVA09V, ANT-2026-HYY3GGPM, ANT-2026-IP0NSICV, ANT-2026-IV12B6MS, ANT-2026-JZZA7IVE, ANT-2026-K0CXG166, ANT-2026-KNEKNWYL, ANT-2026-L6G9X12E, ANT-2026-LSNLBAJT, ANT-2026-N7CJZYQQ, ANT-2026-NCAHD46K, ANT-2026-NEMQLXEF, ANT-2026-OVJUHQ6I, ANT-2026-PNXXWG19, ANT-2026-PP35BJTP, ANT-2026-Q1VEJW0C, ANT-2026-RSMK2ZZA, ANT-2026-SZALX7QE, ANT-2026-TNT44LUO, ANT-2026-W072D7VR, ANT-2026-W9OE5I91, ANT-2026-XJD8D58K, ANT-2026-YCEK8E4Y, ANT-2026-YMRGNBXG, ANT-2026-YVMTP7DM, ANT-2026-ZGOG3B1J, seen in the repository advisory |
+| [GHSA-597j-c234-fgmw](https://github.com/vbpf/prevail/security/advisories/GHSA-597j-c234-fgmw) | 2026-12-24 | vbpf | prevail |  |  |  | Anthropic OSS Scanner \| @inanna-malick (reporter) Anthropic finding ANT-2026-HGX610AD, ANT-2026-U39J9S2I, seen in the repository advisory |
+| [GHSA-hmjm-gm84-qmx6](https://github.com/vbpf/prevail/security/advisories/GHSA-hmjm-gm84-qmx6) | 2026-12-24 | vbpf | prevail |  |  |  | Anthropic OSS Scanner \| @inanna-malick (reporter) Anthropic finding ANT-2026-BP86KB72, ANT-2026-SG6XOZ8A, seen in the repository advisory |
 | [CVE-2026-158239](https://www.cve.org/CVERecord?id=CVE-2026-158239) | 2026-12-22 | HumHub | HumHub | 5.3 |  |  | OrolXamraev \| Anthropic's OSS Scanner \| Lucas Bartholemy |
 | [CVE-2026-120664](https://www.cve.org/CVERecord?id=CVE-2026-120664) | 2026-12-22 | OpenSSL Projects | OpenSSL Library | 7.5 |  |  | Anthropic's OSS Scanner. \| Bob Beck |
 | [CVE-2026-156416](https://www.cve.org/CVERecord?id=CVE-2026-156416) | 2026-12-20 | FFmpeg | FFmpeg | 7.3 |  |  | Joshua Rogers (AISLE Research), Anthropic's OSS Scanner \| Michael Niedermayer |

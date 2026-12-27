@@ -36,6 +36,32 @@
     ANT-2026-W072D7VR, ANT-2026-W9OE5I91, ANT-2026-XJD8D58K, ANT-2026-YCEK8E4Y, ANT-2026-YMRGNBXG, ANT-2026-YVMTP7DM,
     ANT-2026-ZGOG3B1J, seen in the repository advisory
   auto_discovered: true
+- cve: null
+  ghsa: GHSA-597j-c234-fgmw
+  date: '2026-12-24'
+  vendor: vbpf
+  product: prevail
+  cvss: null
+  credit: Anthropic OSS Scanner | @inanna-malick (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/vbpf/prevail/security/advisories/GHSA-597j-c234-fgmw
+  notes: >-
+    Anthropic finding ANT-2026-HGX610AD, ANT-2026-U39J9S2I, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hmjm-gm84-qmx6
+  date: '2026-12-24'
+  vendor: vbpf
+  product: prevail
+  cvss: null
+  credit: Anthropic OSS Scanner | @inanna-malick (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/vbpf/prevail/security/advisories/GHSA-hmjm-gm84-qmx6
+  notes: >-
+    Anthropic finding ANT-2026-BP86KB72, ANT-2026-SG6XOZ8A, seen in the repository advisory
+  auto_discovered: true
 - cve: CVE-2026-158239
   ghsa: null
   date: '2026-12-22'

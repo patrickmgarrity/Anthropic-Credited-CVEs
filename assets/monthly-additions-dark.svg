@@ -85,8 +85,8 @@
   <rect x="819.4" y="236.0" width="53.2" height="36.1" fill="#f57c00" fill-opacity="0.5" stroke="#0d1117" stroke-width="1"/>
   <rect x="819.4" y="186.5" width="53.2" height="49.5" fill="#f9c80e" fill-opacity="0.5" stroke="#0d1117" stroke-width="1"/>
   <rect x="819.4" y="131.0" width="53.2" height="55.4" fill="#2e7d32" fill-opacity="0.5" stroke="#0d1117" stroke-width="1"/>
-  <rect x="819.4" y="119.1" width="53.2" height="11.9" fill="#9e9e9e" fill-opacity="0.5" stroke="#0d1117" stroke-width="1"/>
-  <text x="846.0" y="113.1" font-size="12" font-weight="600" text-anchor="middle" fill="#e6edf3">329*</text>
+  <rect x="819.4" y="118.2" width="53.2" height="12.9" fill="#9e9e9e" fill-opacity="0.5" stroke="#0d1117" stroke-width="1"/>
+  <text x="846.0" y="112.2" font-size="12" font-weight="600" text-anchor="middle" fill="#e6edf3">331*</text>
   <text x="846.0" y="300" font-size="12" text-anchor="middle" fill="#e6edf3">Dec</text>
-  <text x="450.0" y="330" font-size="12" text-anchor="middle" fill="#8b949e">1064 vulnerabilities by month of publication, by CVSS severity · * current month to date</text>
+  <text x="450.0" y="330" font-size="12" text-anchor="middle" fill="#8b949e">1066 vulnerabilities by month of publication, by CVSS severity · * current month to date</text>
 </svg>
