@@ -70,10 +70,15 @@ jobs:
           if [[ -n "$(git status --porcelain state/)" ]]; then
             git add state/
             git commit -m "chore(state): update repo advisory scan state [skip ci]"
-            # Other scanners push state to main too; this file is only ours,
-            # so rebasing onto theirs never conflicts.
-            git pull --rebase origin main
-            git push
+            # state/repo_advisories.json is only ours, so rebasing never conflicts.
+            # main moves while this job runs (merges, README renders, other
+            # scanners). Rebase onto it before pushing; retry a few times.
+            for attempt in 1 2 3; do
+              git pull --rebase --quiet origin main && git push && break
+              git rebase --abort 2>/dev/null || true
+              if [[ "$attempt" == 3 ]]; then echo "push failed after 3 attempts"; exit 1; fi
+              sleep $((attempt * 10))
+            done
           else
             echo "No state changes to commit."
           fi

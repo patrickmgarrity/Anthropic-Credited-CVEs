@@ -10,6 +10,11 @@ on:
       - ".github/scripts/render_readme.py"
   workflow_dispatch: {}
 
+# A burst of merges starts one render each; only the newest needs to finish.
+concurrency:
+  group: render-readme
+  cancel-in-progress: true
+
 permissions:
   contents: write
 
@@ -35,7 +40,21 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add README.md cves.yaml assets/
             git commit -m "docs: regenerate README + cves.yaml + severity charts from cves/ [skip ci]"
-            git push
+            # If main moved meanwhile, rebasing generated files can conflict.
+            # They are derived from cves/ alone, so render again on the new main.
+            for attempt in 1 2 3; do
+              git push && break
+              if [[ "$attempt" == 3 ]]; then echo "push failed after 3 attempts"; exit 1; fi
+              sleep $((attempt * 5))
+              git fetch --quiet origin main
+              git reset --quiet --hard origin/main
+              python .github/scripts/render_readme.py
+              if [[ -z "$(git status --porcelain README.md cves.yaml assets/)" ]]; then
+                echo "Already in sync on the new main."; break
+              fi
+              git add README.md cves.yaml assets/
+              git commit -m "docs: regenerate README + cves.yaml + severity charts from cves/ [skip ci]"
+            done
           else
             echo "README, cves.yaml and severity chart already in sync."
           fi
