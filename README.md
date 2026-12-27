@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 734**
 
-**GHSAs w/o CVE: 259**
+**GHSAs w/o CVE: 260**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -76,6 +76,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-124334](https://www.cve.org/CVERecord?id=CVE-2026-124334) | 2026-12-19 | curl | curl | 7.5 |  |  | Anthropic's OSS Scanner \| Stefan Eissing |
 | [CVE-2026-124332](https://www.cve.org/CVERecord?id=CVE-2026-124332) | 2026-12-19 | curl | curl | 7.5 |  |  | Anthropic OSS Scanner \| Jay Satiro |
 | [CVE-2026-121726](https://www.cve.org/CVERecord?id=CVE-2026-121726) | 2026-12-19 | wolfSSL Inc. | wolfSSL | 3.7 |  |  | Anthropic OSS program \| Jeroen Robben |
+| [GHSA-43q9-cfqw-qrgw](https://github.com/orion-rs/orion/security/advisories/GHSA-43q9-cfqw-qrgw) | 2026-12-19 | rust | orion |  |  |  | reported by Anthropic Anthropic finding ANT-2026-PTJQF6EH, seen in the repository advisory |
 | [CVE-2026-155686](https://www.cve.org/CVERecord?id=CVE-2026-155686) | 2026-12-18 | MISP | misp-modules | 5.3 |  |  | Alexandre Dulaunoy \| GitHub Security Lab Taskflow Agent \| "Bas Alberts" anticomputer @github |
 | [CVE-2026-155046](https://www.cve.org/CVERecord?id=CVE-2026-155046) | 2026-12-18 |  |  | 9.1 |  |  | Anthropic's OSS Scanner |
 | [CVE-2026-155045](https://www.cve.org/CVERecord?id=CVE-2026-155045) | 2026-12-18 |  |  | 5.4 |  |  | Anthropic's OSS Scanner |

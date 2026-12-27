@@ -240,6 +240,18 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: null
+  ghsa: GHSA-43q9-cfqw-qrgw
+  date: '2026-12-19'
+  vendor: rust
+  product: orion
+  cvss: null
+  credit: reported by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/orion-rs/orion/security/advisories/GHSA-43q9-cfqw-qrgw
+  notes: Anthropic finding ANT-2026-PTJQF6EH, seen in the repository advisory
+  auto_discovered: true
 - cve: CVE-2026-155686
   ghsa: null
   date: '2026-12-18'
