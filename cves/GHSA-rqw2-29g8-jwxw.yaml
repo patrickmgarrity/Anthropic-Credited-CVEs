@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-rqw2-29g8-jwxw
+date: '2026-11-19'
+vendor: rust
+product: iroh-relay
+cvss: 7.5
+credit: Found by Anthropic's OSS Scanner (finding ANT-2026-IET59ARW).
+status: published
+cve_link: null
+ghsa_link: https://github.com/n0-computer/iroh/security/advisories/GHSA-rqw2-29g8-jwxw
+notes: Anthropic finding ANT-2026-IET59ARW, seen in the repository advisory
+auto_discovered: true
