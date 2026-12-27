@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-7gh5-ch39-387w
+date: '2026-11-10'
+vendor: discourse
+product: Discourse
+cvss: 5.5
+credit: Discovered by Anthropic
+status: published
+cve_link: null
+ghsa_link: https://github.com/discourse/discourse/security/advisories/GHSA-7gh5-ch39-387w
+notes: Anthropic finding ANT-2026-4ADFPFMQ, seen in the repository advisory
+auto_discovered: true

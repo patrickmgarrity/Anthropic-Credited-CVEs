@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-gx6q-cmhc-xmrw
+date: '2026-11-10'
+vendor: discourse
+product: Discourse
+cvss: 6.5
+credit: Discovered by Anthropic
+status: published
+cve_link: null
+ghsa_link: https://github.com/discourse/discourse/security/advisories/GHSA-gx6q-cmhc-xmrw
+notes: Anthropic finding ANT-2026-FT274P2I, seen in the repository advisory
+auto_discovered: true
