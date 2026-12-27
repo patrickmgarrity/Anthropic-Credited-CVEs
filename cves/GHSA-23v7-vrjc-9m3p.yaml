@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-23v7-vrjc-9m3p
+date: '2026-11-23'
+vendor: maven
+product: io.micronaut.security:micronaut-security
+cvss: 5.9
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/micronaut-projects/micronaut-security/security/advisories/GHSA-23v7-vrjc-9m3p
+notes: Anthropic finding ANT-2026-MRC8GGCN, seen in the repository advisory
+auto_discovered: true

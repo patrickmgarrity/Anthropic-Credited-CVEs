@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-756q-64wx-cg5x
+date: '2026-11-23'
+vendor: maven
+product: io.micronaut.security:micronaut-security
+cvss: 5.9
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/micronaut-projects/micronaut-security/security/advisories/GHSA-756q-64wx-cg5x
+notes: Anthropic finding ANT-2026-NIXUUB0R, seen in the repository advisory
+auto_discovered: true

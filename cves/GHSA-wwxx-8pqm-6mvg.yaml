@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-wwxx-8pqm-6mvg
+date: '2026-11-23'
+vendor: maven
+product: io.micronaut.security:micronaut-security-ldap
+cvss: 5.9
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/micronaut-projects/micronaut-security/security/advisories/GHSA-wwxx-8pqm-6mvg
+notes: Anthropic finding ANT-2026-PRAN454D, seen in the repository advisory
+auto_discovered: true

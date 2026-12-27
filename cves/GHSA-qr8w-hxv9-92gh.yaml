@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-qr8w-hxv9-92gh
+date: '2026-11-11'
+vendor: maven
+product: io.micronaut.security:micronaut-security
+cvss: 6.8
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/micronaut-projects/micronaut-security/security/advisories/GHSA-qr8w-hxv9-92gh
+notes: Anthropic finding ANT-2026-T942DOOS, seen in the repository advisory
+auto_discovered: true

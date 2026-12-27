@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-jmhh-jwqx-v9xr
+date: '2026-11-11'
+vendor: maven
+product: io.micronaut.security:micronaut-security-oauth2
+cvss: 7.2
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/micronaut-projects/micronaut-security/security/advisories/GHSA-jmhh-jwqx-v9xr
+notes: Anthropic finding ANT-2026-TPRV9TRY, seen in the repository advisory
+auto_discovered: true
