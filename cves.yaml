@@ -13777,6 +13777,18 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-52j5-qrwv-2vf2
+  date: '2026-11-19'
+  vendor: pip
+  product: aiogram
+  cvss: 5.5
+  credit: '- Reported by the Anthropic OSS Scanner (ANT-2026-4GL80S7S).'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/aiogram/aiogram/security/advisories/GHSA-52j5-qrwv-2vf2
+  notes: Anthropic finding ANT-2026-4GL80S7S, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-7whj-cfh7-xgm4
   date: '2026-11-19'
   vendor: ruby
@@ -13839,6 +13851,20 @@
     Anthropic finding ANT-2026-359WQ8C1, seen on GitHub: https://github.com/pytest-dev/pytest-env/pull/353
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-fvpw-9jw8-rj3h
+  date: '2026-11-19'
+  vendor: pip
+  product: aiogram
+  cvss: 6.5
+  credit: 'Reported by the **Anthropic OSS Scanner**:'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/aiogram/aiogram/security/advisories/GHSA-fvpw-9jw8-rj3h
+  notes: >-
+    Anthropic finding ANT-2026-0M5J1VQ7, ANT-2026-664Y7GWN, ANT-2026-9QFTXU7P, ANT-2026-EZKREY5K, ANT-2026-IYO3AS6K,
+    ANT-2026-RO3G83HJ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-hj7h-9mr4-fqpp
   date: '2026-11-19'
   vendor: go
@@ -13849,6 +13875,20 @@
   cve_link: null
   ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-hj7h-9mr4-fqpp
   notes: Anthropic finding ANT-2026-R9E5GTTM, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hv98-r5fx-wc83
+  date: '2026-11-19'
+  vendor: pip
+  product: aiogram
+  cvss: 5.9
+  credit: 'Reported by the **Anthropic OSS Scanner**:'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/aiogram/aiogram/security/advisories/GHSA-hv98-r5fx-wc83
+  notes: >-
+    Anthropic finding ANT-2026-HL9BRR9S, ANT-2026-IOHAUKLG, ANT-2026-KMKQCARC, ANT-2026-NM3LC5D1, ANT-2026-PI9G2NGU,
+    ANT-2026-PX6H5HDK, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-qp92-6qfc-m3qp

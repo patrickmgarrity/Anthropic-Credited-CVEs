@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 780**
 
-**GHSAs w/o CVE: 1150**
+**GHSAs w/o CVE: 1153**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -1130,12 +1130,15 @@ This project is maintained on a best effort basis.
 | [CVE-2026-62257](https://www.cve.org/CVERecord?id=CVE-2026-62257) | 2026-11-19 | samtools | htslib | 8.8 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-H4RM2RMD) |  | Anthropic |
 | [GHSA-2gf7-pq49-93p2](https://github.com/n0-computer/iroh/security/advisories/GHSA-2gf7-pq49-93p2) | 2026-11-19 | rust | iroh-relay | 7.5 |  |  | Found by Anthropic's OSS Scanner (finding ANT-2026-5NEABCX1). Anthropic finding ANT-2026-5NEABCX1, seen in the repository advisory |
 | [GHSA-34m4-m9fh-gqp5](https://github.com/ruby/ruby/security/advisories/GHSA-34m4-m9fh-gqp5) | 2026-11-19 | ruby | ruby |  |  |  | Thanks to Stephan Lipp (Ada Logics) and Anthropic for reporting this issue. |
+| [GHSA-52j5-qrwv-2vf2](https://github.com/aiogram/aiogram/security/advisories/GHSA-52j5-qrwv-2vf2) | 2026-11-19 | pip | aiogram | 5.5 |  |  | - Reported by the Anthropic OSS Scanner (ANT-2026-4GL80S7S). Anthropic finding ANT-2026-4GL80S7S, seen in the repository advisory |
 | [GHSA-7whj-cfh7-xgm4](https://github.com/ruby/ruby/security/advisories/GHSA-7whj-cfh7-xgm4) | 2026-11-19 | ruby | ruby |  |  |  | Thanks to Stephan Lipp (Ada Logics) and Anthropic for reporting this issue. |
 | [GHSA-7x2q-68qv-6p8x](https://github.com/ruby/ruby/security/advisories/GHSA-7x2q-68qv-6p8x) | 2026-11-19 | ruby | ruby |  |  |  | Thanks to Stephan Lipp (Ada Logics) and Anthropic for reporting this issue. |
 | [GHSA-9cgq-f6jg-g7w6](https://github.com/n0-computer/iroh/security/advisories/GHSA-9cgq-f6jg-g7w6) | 2026-11-19 | rust | iroh | 5.3 |  |  | Found by Anthropic's OSS Scanner (finding ANT-2026-VLPHAYRL). Anthropic finding ANT-2026-VLPHAYRL, seen in the repository advisory |
 | [GHSA-9wx3-2gr4-jp45](https://github.com/smol-machines/smolvm/security/advisories/GHSA-9wx3-2gr4-jp45) | 2026-11-19 | smol-machines | smolvm |  |  |  | oss-scanner \| Reported by @oss-scanner. \| @oss-scanner (reporter) |
 | [GHSA-fv5q-88h2-r825](https://github.com/pytest-dev/pytest-env/security/advisories/GHSA-fv5q-88h2-r825) | 2026-11-19 | pip | pytest-env | 2.6 |  |  | Anthropic finding ANT-2026-359WQ8C1, seen on GitHub: https://github.com/pytest-dev/pytest-env/pull/353 |
+| [GHSA-fvpw-9jw8-rj3h](https://github.com/aiogram/aiogram/security/advisories/GHSA-fvpw-9jw8-rj3h) | 2026-11-19 | pip | aiogram | 6.5 |  |  | Reported by the **Anthropic OSS Scanner**: Anthropic finding ANT-2026-0M5J1VQ7, ANT-2026-664Y7GWN, ANT-2026-9QFTXU7P, ANT-2026-EZKREY5K, ANT-2026-IYO3AS6K, ANT-2026-RO3G83HJ, seen in the repository advisory |
 | [GHSA-hj7h-9mr4-fqpp](https://github.com/plgd-dev/go-coap/security/advisories/GHSA-hj7h-9mr4-fqpp) | 2026-11-19 | go | go-coap |  |  |  | Anthropic OSS Scanner \| @oss-scanner (reporter) Anthropic finding ANT-2026-R9E5GTTM, seen in the repository advisory |
+| [GHSA-hv98-r5fx-wc83](https://github.com/aiogram/aiogram/security/advisories/GHSA-hv98-r5fx-wc83) | 2026-11-19 | pip | aiogram | 5.9 |  |  | Reported by the **Anthropic OSS Scanner**: Anthropic finding ANT-2026-HL9BRR9S, ANT-2026-IOHAUKLG, ANT-2026-KMKQCARC, ANT-2026-NM3LC5D1, ANT-2026-PI9G2NGU, ANT-2026-PX6H5HDK, seen in the repository advisory |
 | [GHSA-qp92-6qfc-m3qp](https://github.com/cdxgen/cdxgen/security/advisories/GHSA-qp92-6qfc-m3qp) | 2026-11-19 | @cdxgen | cdxgen |  |  |  | Anthropic finding ANT-2026-D44OIDDZ, seen on GitHub: https://github.com/cdxgen/cdxgen/pull/4881 |
 | [GHSA-rqw2-29g8-jwxw](https://github.com/n0-computer/iroh/security/advisories/GHSA-rqw2-29g8-jwxw) | 2026-11-19 | rust | iroh-relay | 7.5 |  |  | Found by Anthropic's OSS Scanner (finding ANT-2026-IET59ARW). Anthropic finding ANT-2026-IET59ARW, seen in the repository advisory |
 | [GHSA-wjv6-g8fv-jpx8](https://github.com/pytest-dev/pytest-env/security/advisories/GHSA-wjv6-g8fv-jpx8) | 2026-11-19 | pip | pytest-env | 2.6 |  |  | Anthropic finding ANT-2026-3ZPMZ8RN, seen on GitHub: https://github.com/pytest-dev/pytest-env/pull/354 |
