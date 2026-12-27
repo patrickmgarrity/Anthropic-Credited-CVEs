@@ -7993,6 +7993,20 @@
   notes: Anthropic finding ANT-2026-JQXI2Z74, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-5jxj-qwqh-892h
+  date: '2026-12-07'
+  vendor: npm
+  product: emdash
+  cvss: 8.6
+  credit: >-
+    Discovered by [Anthropic's OSS Scanner](https://red.anthropic.com/oss-scanner/), as vulnerability
+    ANT-2026-X219V186.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/emdash-cms/emdash/security/advisories/GHSA-5jxj-qwqh-892h
+  notes: Anthropic finding ANT-2026-X219V186, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-5m7m-fr36-9rg3
   date: '2026-12-07'
   vendor: smol-machines
@@ -8015,6 +8029,21 @@
   cve_link: null
   ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-5rjc-ccf9-3q74
   notes: Anthropic finding ANT-2026-XK0MU0QZ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5rqw-vpqc-mhrg
+  date: '2026-12-07'
+  vendor: npm
+  product: emdash
+  cvss: 6.4
+  credit: >-
+    Reported by kgittyup. Independently discovered by [Anthropic's OSS Scanner](https://red.anthropic.com/oss-scanner/),
+    as vulnerabilities ANT-2026-OJ82CVI4 and ANT-2026-P554M2XN. | @kgittyup (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/emdash-cms/emdash/security/advisories/GHSA-5rqw-vpqc-mhrg
+  notes: >-
+    Anthropic finding ANT-2026-OJ82CVI4, ANT-2026-P554M2XN, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-5vf8-p3vw-j4x2
@@ -8051,6 +8080,20 @@
   cve_link: null
   ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-699q-5c22-829w
   notes: Anthropic finding ANT-2026-3A8S4OOU, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-69rq-68pp-774f
+  date: '2026-12-07'
+  vendor: npm
+  product: emdash
+  cvss: null
+  credit: >-
+    Discovered by [Anthropic's OSS Scanner](https://red.anthropic.com/oss-scanner/), as vulnerability
+    ANT-2026-09MYBBH7.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/emdash-cms/emdash/security/advisories/GHSA-69rq-68pp-774f
+  notes: Anthropic finding ANT-2026-09MYBBH7, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-6q82-hcmp-29m8
@@ -8137,6 +8180,20 @@
   notes: Anthropic finding ANT-2026-XEK35DHD, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-8wpx-v6h3-jcmj
+  date: '2026-12-07'
+  vendor: '@emdash-cms'
+  product: cloudflare
+  cvss: 8.7
+  credit: >-
+    Discovered by [Anthropic's OSS Scanner](https://red.anthropic.com/oss-scanner/), as vulnerability
+    ANT-2026-QE2VNLJK.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/emdash-cms/emdash/security/advisories/GHSA-8wpx-v6h3-jcmj
+  notes: Anthropic finding ANT-2026-QE2VNLJK, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-9336-j8pm-6mr7
   date: '2026-12-07'
   vendor: smol-machines
@@ -8219,6 +8276,20 @@
   cve_link: null
   ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-cgch-cj24-chgj
   notes: Anthropic finding ANT-2026-4W978HUL, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-cm66-mjx6-qx2x
+  date: '2026-12-07'
+  vendor: '@emdash-cms'
+  product: blocks
+  cvss: 8.7
+  credit: >-
+    Reported by sevsolutions. Independently discovered by [Anthropic's OSS Scanner](https://red.anthropic.com/oss-scanner/),
+    as vulnerability ANT-2026-B1RHSUOO.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/emdash-cms/emdash/security/advisories/GHSA-cm66-mjx6-qx2x
+  notes: Anthropic finding ANT-2026-B1RHSUOO, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-cp34-8vmm-j86f
@@ -8389,6 +8460,20 @@
   notes: Anthropic finding ANT-2026-XXHBCRSN, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-j3cg-hchr-3gqq
+  date: '2026-12-07'
+  vendor: npm
+  product: emdash
+  cvss: 5.4
+  credit: >-
+    Reported by techcomthanh. Independently discovered by [Anthropic's OSS Scanner](https://red.anthropic.com/oss-scanner/),
+    as vulnerability ANT-2026-JOCCES26.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/emdash-cms/emdash/security/advisories/GHSA-j3cg-hchr-3gqq
+  notes: Anthropic finding ANT-2026-JOCCES26, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-j958-363f-826f
   date: '2026-12-07'
   vendor: smol-machines
@@ -8437,6 +8522,20 @@
   notes: Anthropic finding ANT-2026-JP3IG6W3, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-q49c-vcm2-622w
+  date: '2026-12-07'
+  vendor: npm
+  product: emdash
+  cvss: 6.8
+  credit: >-
+    Reported by michaeljauk. Independently discovered by [Anthropic's OSS Scanner](https://red.anthropic.com/oss-scanner/),
+    as vulnerability ANT-2026-X3MTGV4V. | @michaeljauk (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/emdash-cms/emdash/security/advisories/GHSA-q49c-vcm2-622w
+  notes: Anthropic finding ANT-2026-X3MTGV4V, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-q7gg-3cvh-gqj2
   date: '2026-12-07'
   vendor: smol-machines
@@ -8447,6 +8546,20 @@
   cve_link: null
   ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-q7gg-3cvh-gqj2
   notes: Anthropic finding ANT-2026-MEF17B92, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r8qx-6fp3-32j5
+  date: '2026-12-07'
+  vendor: npm
+  product: emdash
+  cvss: 8.1
+  credit: >-
+    Discovered by [Anthropic's OSS Scanner](https://red.anthropic.com/oss-scanner/), as vulnerability
+    ANT-2026-UDGLQXPP.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/emdash-cms/emdash/security/advisories/GHSA-r8qx-6fp3-32j5
+  notes: Anthropic finding ANT-2026-UDGLQXPP, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-rq4c-j5r2-m36q
