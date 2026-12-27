@@ -21,7 +21,10 @@ How it works
    keywords.yaml.
 2. For each repo, list published repository advisories (paginated).
 3. Match with scan_ghsas.advisory_matches() using keywords.yaml (text
-   keywords + github_usernames against the structured credits).
+   keywords + github_usernames against the structured credits), then keep
+   only matches tied to Anthropic (see classify()): a collaborator name
+   alone (Trail of Bits, Ada Logics, ...) is dropped, since those firms
+   also credit other partners such as OpenAI.
 4. New matches (published on or after MIN_PUBLISHED, CVE and GHSA not already in cves/, GHSA not in this scanner's
    seen list) are grouped by repo: ONE candidate PR per repo, adding one
    cves/<CVE or GHSA>.yaml per advisory. A first backfill therefore opens
@@ -208,20 +211,31 @@ def credit_text(adv: dict) -> str:
     return ""
 
 
-def is_strong(adv: dict, matches: dict) -> bool:
-    """True when the match ties the advisory to an Anthropic finding: an
-    ANT-2026 id, a structured credit to a watched account, or scanner wording.
-    A bare keyword hit (e.g. "Anthropic API key") is weak: listed for manual
-    review, never added automatically."""
+def classify(adv: dict, matches: dict) -> str | None:
+    """How a keyword match ties the advisory to Anthropic.
+
+    "strong" (added): a structured credit to a watched account, an ANT-2026
+    id, scanner / Anthropic-credit wording, or Anthropic named in the
+    advisory's Credits section ("Discovered by Claude, Anthropic's AI
+    assistant", "Anthropic and Ada Logics").
+    "weak" (listed in the PR for review, not added): Anthropic is mentioned
+    somewhere else, e.g. "Anthropic API key" or an AI-use disclosure.
+    None (dropped): only a collaborator matched (Trail of Bits, Ada Logics,
+    Doyensec, ...). Those firms also work with others, e.g. Trail of Bits
+    "in collaboration with OpenAI", so the name alone is not an Anthropic
+    finding.
+    """
     if "credits.user.login" in matches:
-        return True
-    # Any configured keyword other than the bare word "anthropic" (researcher
-    # names, collaborator orgs, anthropic.com, ...) is as strong here as in the
-    # other scanners.
-    if any(k != "anthropic" for kws in matches.values() for k in kws):
-        return True
+        return "strong"
     text = (adv.get("summary") or "") + "\n" + (adv.get("description") or "")
-    return bool(ANT_ID_RE.search(text) or SCANNER_TEXT_RE.search(text))
+    if ANT_ID_RE.search(text) or SCANNER_TEXT_RE.search(text):
+        return "strong"
+    m = CREDITS_SECTION_RE.search(adv.get("description") or "")
+    if m and "anthropic" in m.group(1).lower():
+        return "strong"
+    if "anthropic" in text.lower():
+        return "weak"
+    return None
 
 
 def build_entry(adv: dict, repo: str) -> dict:
@@ -406,7 +420,10 @@ def main() -> int:
             if gid.upper() in by_ghsa or (cve and cve in by_cve):
                 already += 1
                 continue
-            candidates[repo].append((adv, matches, is_strong(adv, matches)))
+            tie = classify(adv, matches)
+            if tie is None:
+                continue
+            candidates[repo].append((adv, matches, tie == "strong"))
 
     n_strong = sum(1 for v in candidates.values() for c in v if c[2])
     n_weak = sum(1 for v in candidates.values() for c in v if not c[2])
