@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-w57f-v787-qhpf
+date: '2026-09-18'
+vendor: wordpress
+product: WordPress
+cvss: 4.3
+credit: Discovered and responsibly disclosed by Anthropic
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-w57f-v787-qhpf
+notes: null
+auto_discovered: true
