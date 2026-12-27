@@ -21665,6 +21665,21 @@
   notes: >-
     Anthropic finding ANT-2026-45XOWMVV, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/738
   auto_discovered: true
+- cve: null
+  ghsa: GHSA-rq7v-q562-vwcq
+  date: '2026-11-20'
+  vendor: argoproj
+  product: argo-cd
+  cvss: 8.5
+  credit: >-
+    The Argo CD team would like to thank @savio-doyensec of Doyensec, in collaboration with @claude and
+    Anthropic Research, for discovering and responsibly disclosing this issue, and @AdamKorcz and @iabdullah215
+    for independently reporting it. | @savio-doyensec (reporter) | @iabdullah215 (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/argoproj/argo-cd/security/advisories/GHSA-rq7v-q562-vwcq
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-133245
   ghsa: null
   date: '2026-11-19'

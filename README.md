@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 864**
 
-**GHSAs w/o CVE: 2024**
+**GHSAs w/o CVE: 2025**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -1724,6 +1724,7 @@ This project is maintained on a best effort basis.
 | [GHSA-mwcv-237q-3874](https://github.com/tox-dev/platformdirs/security/advisories/GHSA-mwcv-237q-3874) | 2026-11-20 | pip | platformdirs |  |  |  | Anthropic finding ANT-2026-A717AWYP, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/739 |
 | [GHSA-pcvr-9h68-jv86](https://github.com/tox-dev/platformdirs/security/advisories/GHSA-pcvr-9h68-jv86) | 2026-11-20 | pip | platformdirs |  |  |  | Anthropic finding ANT-2026-JZUN6M3K, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/741 |
 | [GHSA-r546-q72c-xvmc](https://github.com/tox-dev/platformdirs/security/advisories/GHSA-r546-q72c-xvmc) | 2026-11-20 | pip | platformdirs |  |  |  | Anthropic finding ANT-2026-45XOWMVV, seen on GitHub: https://github.com/tox-dev/platformdirs/pull/738 |
+| [GHSA-rq7v-q562-vwcq](https://github.com/argoproj/argo-cd/security/advisories/GHSA-rq7v-q562-vwcq) | 2026-11-20 | argoproj | argo-cd | 8.5 |  |  | The Argo CD team would like to thank @savio-doyensec of Doyensec, in collaboration with @claude and Anthropic Research, for discovering and responsibly disclosing this issue, and @AdamKorcz and @iabdullah215 for independently reporting it. \| @savio-doyensec (reporter) \| @iabdullah215 (reporter) |
 | [CVE-2026-133245](https://www.cve.org/CVERecord?id=CVE-2026-133245) | 2026-11-19 | inikulin | parse5 | 8.7 |  |  | Joshua Rogers \| Anthropic \| Felix Boehm |
 | [CVE-2026-133244](https://www.cve.org/CVERecord?id=CVE-2026-133244) | 2026-11-19 | inikulin | parse5 | 5.3 |  |  | Joshua Rogers \| Anthropic \| Felix Boehm |
 | [CVE-2026-129474](https://www.cve.org/CVERecord?id=CVE-2026-129474) | 2026-11-19 | PHP Group | PHP | 9.2 |  |  | Adam Korcz (Ada Logics / Anthropic) \| Arnaud Le Blanc \| Jakub Zelenka |
