@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 780**
 
-**GHSAs w/o CVE: 1153**
+**GHSAs w/o CVE: 1157**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -892,6 +892,7 @@ This project is maintained on a best effort basis.
 | [GHSA-7wv5-qfrr-wx45](https://github.com/SELinuxProject/selinux/security/advisories/GHSA-7wv5-qfrr-wx45) | 2026-12-02 | linux | policycoreutils-newrole |  |  |  | Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-GUVFEIIZ. \| @oss-scanner (reporter) Anthropic finding ANT-2026-GUVFEIIZ, seen in the repository advisory |
 | [GHSA-9cxr-v2wg-qgmg](https://github.com/SELinuxProject/selinux/security/advisories/GHSA-9cxr-v2wg-qgmg) | 2026-12-02 | linux | policycoreutils-sandbox |  |  |  | Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-OZ2MEMCZ . \| @oss-scanner (reporter) Anthropic finding ANT-2026-OZ2MEMCZ, seen in the repository advisory |
 | [GHSA-9x35-cppw-pxhv](https://github.com/SELinuxProject/selinux/security/advisories/GHSA-9x35-cppw-pxhv) | 2026-12-02 | linux | policycoreutils-sandbox |  |  |  | Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-3TVPWB98. \| @oss-scanner (reporter) Anthropic finding ANT-2026-3TVPWB98, seen in the repository advisory |
+| [GHSA-cqg4-pmjx-7g5x](https://github.com/freenet/freenet-core/security/advisories/GHSA-cqg4-pmjx-7g5x) | 2026-12-02 | rust | freenet |  |  |  | Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-SXX9TOQQ and ANT-2026-ICMR2D2C. Anthropic finding ANT-2026-ICMR2D2C, ANT-2026-SXX9TOQQ, seen in the repository advisory |
 | [GHSA-fqvm-r5xf-5g32](https://github.com/SELinuxProject/selinux/security/advisories/GHSA-fqvm-r5xf-5g32) | 2026-12-02 | linux | policycoreutils-newrole |  |  |  | Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-KUJ6DR10 \| @oss-scanner (reporter) Anthropic finding ANT-2026-KUJ6DR10, seen in the repository advisory |
 | [GHSA-jp6w-f7r5-mrjc](https://github.com/readthedocs/readthedocs.org/security/advisories/GHSA-jp6w-f7r5-mrjc) | 2026-12-02 | python | Read the Docs | 9.8 |  |  | oss-scanner \| @stsewd (analyst) Anthropic finding ANT-2026-QM195KJN, seen in the repository advisory |
 | [GHSA-p7vf-vhh6-xqcc](https://github.com/SELinuxProject/selinux/security/advisories/GHSA-p7vf-vhh6-xqcc) | 2026-12-02 | linux | policycoreutils-sandbox |  |  |  | Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-1K5EOJ7J . \| @oss-scanner (reporter) Anthropic finding ANT-2026-1K5EOJ7J, seen in the repository advisory |
@@ -1012,8 +1013,10 @@ This project is maintained on a best effort basis.
 | [GHSA-f45x-cg8q-3q9w](https://github.com/libffi/libffi/security/advisories/GHSA-f45x-cg8q-3q9w) | 2026-11-25 | libffi | libffi |  |  |  | Anthropic OSS Scanner \| @oss-scanner (reporter) Anthropic finding ANT-2026-H865DG8Z, seen in the repository advisory |
 | [GHSA-j4q2-5r23-67rj](https://github.com/libffi/libffi/security/advisories/GHSA-j4q2-5r23-67rj) | 2026-11-25 | libffi | libffi |  |  |  | Anthropic OSS Scanner \| @oss-scanner (reporter) Anthropic finding ANT-2026-VK76FMFX, seen in the repository advisory |
 | [GHSA-j9pv-w354-7fg2](https://github.com/libffi/libffi/security/advisories/GHSA-j9pv-w354-7fg2) | 2026-11-25 | libffi | libffi |  |  |  | Anthropic OSS Scanner \| @oss-scanner (reporter) Anthropic finding ANT-2026-JW8WSFLT, seen in the repository advisory |
+| [GHSA-jpm8-hqx6-9rpc](https://github.com/freenet/freenet-core/security/advisories/GHSA-jpm8-hqx6-9rpc) | 2026-11-25 | rust | freenet |  |  |  | reported by Anthropic Anthropic finding ANT-2026-3U6IOSX2, ANT-2026-99KX2EAB, ANT-2026-EHH56GJP, seen in the repository advisory |
 | [GHSA-p8c7-j6j7-h7vg](https://github.com/libffi/libffi/security/advisories/GHSA-p8c7-j6j7-h7vg) | 2026-11-25 | libffi | libffi |  |  |  | Anthropic OSS Scanner \| @oss-scanner (reporter) Anthropic finding ANT-2026-H5SC3C6W, seen in the repository advisory |
 | [GHSA-p8w7-v539-c775](https://github.com/libffi/libffi/security/advisories/GHSA-p8w7-v539-c775) | 2026-11-25 | libffi | libffi |  |  |  | Anthropic OSS Scanner \| @oss-scanner (reporter) Anthropic finding ANT-2026-6ZMMPRMP, seen in the repository advisory |
+| [GHSA-pvx4-hw6f-mcvx](https://github.com/freenet/freenet-core/security/advisories/GHSA-pvx4-hw6f-mcvx) | 2026-11-25 | rust | freenet |  |  |  | reported by Anthropic Anthropic finding ANT-2026-LP7G4V6F, seen in the repository advisory |
 | [GHSA-qgq7-fxgw-wrp4](https://github.com/libffi/libffi/security/advisories/GHSA-qgq7-fxgw-wrp4) | 2026-11-25 | libffi | libffi |  |  |  | Anthropic OSS Scanner \| @oss-scanner (reporter) Anthropic finding ANT-2026-XSEPCMVK, seen in the repository advisory |
 | [GHSA-qpm4-52vm-3xff](https://github.com/libffi/libffi/security/advisories/GHSA-qpm4-52vm-3xff) | 2026-11-25 | libffi | libffi |  |  |  | Anthropic OSS Scanner \| @oss-scanner (reporter) Anthropic finding ANT-2026-QUVCPVJU, seen in the repository advisory |
 | [GHSA-rwpw-56v4-44r3](https://github.com/libffi/libffi/security/advisories/GHSA-rwpw-56v4-44r3) | 2026-11-25 | libffi | libffi |  |  |  | Anthropic OSS Scanner \| @oss-scanner (reporter) Anthropic finding ANT-2026-HFUPZPUU, seen in the repository advisory |
@@ -1145,6 +1148,7 @@ This project is maintained on a best effort basis.
 | [GHSA-wpqw-5qxg-m68r](https://github.com/ruby/ruby/security/advisories/GHSA-wpqw-5qxg-m68r) | 2026-11-19 | ruby | ruby |  |  |  | Thanks to Stephan Lipp (Ada Logics) and Anthropic for reporting this issue. |
 | [CVE-2026-121482](https://www.cve.org/CVERecord?id=CVE-2026-121482) | 2026-11-18 | OpenSSL | OpenSSL | 7.5 |  |  | Alex Gaynor (Anthropic) \| Neil Horman |
 | [GHSA-4v9j-h5v5-4vjw](https://github.com/jhaals/yopass/security/advisories/GHSA-4v9j-h5v5-4vjw) | 2026-11-18 | jhaals | yopass | 4.3 |  |  | Anthropic OSS Scanner \| @inanna-malick (reporter) Anthropic finding ANT-2026-GYM6EOBN, seen in the repository advisory |
+| [GHSA-rg4g-948r-cwhj](https://github.com/freenet/freenet-core/security/advisories/GHSA-rg4g-948r-cwhj) | 2026-11-18 | rust | freenet |  |  |  | Reported by Anthropic Anthropic finding ANT-2026-9L1IBBJT, seen in the repository advisory |
 | [CVE-2026-129512](https://www.cve.org/CVERecord?id=CVE-2026-129512) | 2026-11-17 | Apache Software Foundation | Apache log4net | 5.3 |  |  | The Apache Software Foundation \| Anthropic OSS Scanner \| Jan Friedrich |
 | [CVE-2026-129511](https://www.cve.org/CVERecord?id=CVE-2026-129511) | 2026-11-17 | Apache Software Foundation | Apache log4net | 5.3 |  |  | The Apache Software Foundation \| Anthropic OSS Scanner \| Jan Friedrich |
 | [CVE-2026-129510](https://www.cve.org/CVERecord?id=CVE-2026-129510) | 2026-11-17 | Apache Software Foundation | Apache log4net | 5.3 |  |  | The Apache Software Foundation \| Anthropic OSS Scanner \| Jan Friedrich |

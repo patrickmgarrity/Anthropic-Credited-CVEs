@@ -10676,6 +10676,20 @@
   notes: Anthropic finding ANT-2026-3TVPWB98, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-cqg4-pmjx-7g5x
+  date: '2026-12-02'
+  vendor: rust
+  product: freenet
+  cvss: null
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-SXX9TOQQ and ANT-2026-ICMR2D2C.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/freenet/freenet-core/security/advisories/GHSA-cqg4-pmjx-7g5x
+  notes: >-
+    Anthropic finding ANT-2026-ICMR2D2C, ANT-2026-SXX9TOQQ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-fqvm-r5xf-5g32
   date: '2026-12-02'
   vendor: linux
@@ -12277,6 +12291,20 @@
   notes: Anthropic finding ANT-2026-JW8WSFLT, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-jpm8-hqx6-9rpc
+  date: '2026-11-25'
+  vendor: rust
+  product: freenet
+  cvss: null
+  credit: reported by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/freenet/freenet-core/security/advisories/GHSA-jpm8-hqx6-9rpc
+  notes: >-
+    Anthropic finding ANT-2026-3U6IOSX2, ANT-2026-99KX2EAB, ANT-2026-EHH56GJP, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-p8c7-j6j7-h7vg
   date: '2026-11-25'
   vendor: libffi
@@ -12299,6 +12327,18 @@
   cve_link: null
   ghsa_link: https://github.com/libffi/libffi/security/advisories/GHSA-p8w7-v539-c775
   notes: Anthropic finding ANT-2026-6ZMMPRMP, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pvx4-hw6f-mcvx
+  date: '2026-11-25'
+  vendor: rust
+  product: freenet
+  cvss: null
+  credit: reported by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/freenet/freenet-core/security/advisories/GHSA-pvx4-hw6f-mcvx
+  notes: Anthropic finding ANT-2026-LP7G4V6F, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-qgq7-fxgw-wrp4
@@ -13965,6 +14005,18 @@
   cve_link: null
   ghsa_link: https://github.com/jhaals/yopass/security/advisories/GHSA-4v9j-h5v5-4vjw
   notes: Anthropic finding ANT-2026-GYM6EOBN, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rg4g-948r-cwhj
+  date: '2026-11-18'
+  vendor: rust
+  product: freenet
+  cvss: null
+  credit: Reported by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/freenet/freenet-core/security/advisories/GHSA-rg4g-948r-cwhj
+  notes: Anthropic finding ANT-2026-9L1IBBJT, seen in the repository advisory
   auto_discovered: true
 - cve: CVE-2026-129512
   ghsa: null
