@@ -23568,6 +23568,19 @@
     ANT-2026-I6PL5N00, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-52mr-5g7v-6v3j
+  date: '2026-11-16'
+  vendor: oisf
+  product: Suricata
+  cvss: 3.7
+  credit: >-
+    Discovered by Claude, Anthropic's AI assistant, with manual validation by Adam Korczynski of Ada Logics.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/OISF/suricata/security/advisories/GHSA-52mr-5g7v-6v3j
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-548p-2jg4-94wf
   date: '2026-11-16'
   vendor: pip
@@ -24262,6 +24275,19 @@
     advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-9rgg-8f9w-rqv4
+  date: '2026-11-16'
+  vendor: oisf
+  product: Suricata
+  cvss: 5.3
+  credit: >-
+    Discovered by Claude, Anthropic's AI assistant, with manual validation by Ada Logics.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/OISF/suricata/security/advisories/GHSA-9rgg-8f9w-rqv4
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-9rpv-9jcm-9q9f
   date: '2026-11-16'
   vendor: pip
@@ -24443,6 +24469,19 @@
     advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-cw6p-8pjr-qgr3
+  date: '2026-11-16'
+  vendor: oisf
+  product: Suricata
+  cvss: 7.5
+  credit: >-
+    Discovered by Claude, Anthropic's AI assistant, with manual validation by Ada Logics.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/OISF/suricata/security/advisories/GHSA-cw6p-8pjr-qgr3
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-cx4h-f7x4-xxvh
   date: '2026-11-16'
   vendor: pip
@@ -24608,6 +24647,18 @@
     ANT-2026-5OMRKJ90, ANT-2026-6L26LJO4, ANT-2026-7N3J2QPB, ANT-2026-8179KWFA, ANT-2026-89N8OOC0, ANT-2026-AQICO59P,
     ANT-2026-BSQ8RAVH, ANT-2026-C9F73DMA, ANT-2026-ER27PHUX, ANT-2026-EZQHTXY0, ANT-2026-F7D7K9YF, ANT-2026-FMPUWPL5,
     ANT-2026-GNTXT803, ANT-2026-H10OIZMW, ANT-2026-PIYMQ2ZX, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g479-hvv2-45w7
+  date: '2026-11-16'
+  vendor: oisf
+  product: Suricata
+  cvss: 3.7
+  credit: Anthropic and Ada Logics
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/OISF/suricata/security/advisories/GHSA-g479-hvv2-45w7
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-g4p2-pjpg-9pcf
@@ -25185,6 +25236,19 @@
     ANT-2026-U4VKQJU7, ANT-2026-U64QIGB6, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-qr82-h9qv-fj9h
+  date: '2026-11-16'
+  vendor: oisf
+  product: Suricata
+  cvss: 6.5
+  credit: >-
+    Discovered by Claude, Anthropic's AI assistant, with manual validation by Ada Logics.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/OISF/suricata/security/advisories/GHSA-qr82-h9qv-fj9h
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-qvm9-fxf3-rf62
   date: '2026-11-16'
   vendor: pip
@@ -25241,6 +25305,18 @@
   notes: >-
     Anthropic finding ANT-2026-15AVVDQA, ANT-2026-1HVXL3PS, ANT-2026-1QTFVJAW, ANT-2026-34BY8WWZ, ANT-2026-79RPVWF6,
     ANT-2026-MD1KHS3B, ANT-2026-QUEMMOAZ, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rj34-g4mf-jw9r
+  date: '2026-11-16'
+  vendor: oisf
+  product: Suricata
+  cvss: 3.1
+  credit: Anthropic and Ada Logics
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/OISF/suricata/security/advisories/GHSA-rj34-g4mf-jw9r
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-rv72-4rf8-rwq2
@@ -33481,6 +33557,21 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-74mf-g732-g3cv
+  date: '2026-09-29'
+  vendor: oisf
+  product: Suricata
+  cvss: 7.5
+  credit: >-
+    Discovered by Claude, Anthropic's AI assistant, with manual triage and report writing by Ada Logics
+    in collaboration with Anthropic Research. Also reported by Communications Security Establishment Canada
+    (CSE) and Feng Xue. | @DavidKorczynski (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/OISF/suricata/security/advisories/GHSA-74mf-g732-g3cv
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-jhxw-3hj9-9hqh
   date: '2026-09-29'
   vendor: c
@@ -35244,6 +35335,18 @@
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-58435
   ghsa_link: https://github.com/advisories/GHSA-rh79-75qm-gwjr
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-VN61PHA0
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-57228
+  ghsa: GHSA-qxm4-q7vx-7xj4
+  date: '2026-07-21'
+  vendor: oisf
+  product: Suricata
+  cvss: 8.2
+  credit: Trail of Bits, in collaboration with Anthropic
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-57228
+  ghsa_link: https://github.com/OISF/suricata/security/advisories/GHSA-qxm4-q7vx-7xj4
   notes: null
   auto_discovered: true
 - cve: CVE-2026-68579
