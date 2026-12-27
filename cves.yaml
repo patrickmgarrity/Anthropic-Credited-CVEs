@@ -3447,6 +3447,30 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-155485
+  ghsa: GHSA-hv6q-7wr3-v85x
+  date: '2026-12-18'
+  vendor: go
+  product: gitea.dev
+  cvss: null
+  credit: Reported by the Anthropic
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155485
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-hv6q-7wr3-v85x
+  notes: Anthropic finding ANT-2026-JJL6BF39, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-155477
+  ghsa: GHSA-jwwc-7pgw-gvf4
+  date: '2026-12-18'
+  vendor: go
+  product: gitea.dev
+  cvss: null
+  credit: Reported by the Anthropic | @thisis0xczar (reporter)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155477
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-jwwc-7pgw-gvf4
+  notes: Anthropic finding ANT-2026-8OGMT435, seen in the repository advisory
+  auto_discovered: true
 - cve: CVE-2026-155046
   ghsa: null
   date: '2026-12-18'
@@ -3591,6 +3615,102 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-154986
+  ghsa: GHSA-5cpj-2qp8-76qc
+  date: '2026-12-18'
+  vendor: go
+  product: gitea.dev
+  cvss: null
+  credit: Reported by the Anthropic | @bircni (remediation_developer)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-154986
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-5cpj-2qp8-76qc
+  notes: Anthropic finding ANT-2026-NY0CXD5N, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-154985
+  ghsa: GHSA-vpmc-c96f-hmx5
+  date: '2026-12-18'
+  vendor: go
+  product: gitea.dev
+  cvss: null
+  credit: Reported by the Anthropic | @jtjisgod (analyst)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-154985
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-vpmc-c96f-hmx5
+  notes: Anthropic finding ANT-2026-XC1843LU, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-154316
+  ghsa: GHSA-gfhp-wgxf-h9cv
+  date: '2026-12-18'
+  vendor: go
+  product: gitea.dev
+  cvss: null
+  credit: Reported by the Anthropic
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-154316
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-gfhp-wgxf-h9cv
+  notes: Anthropic finding ANT-2026-LKDN2TN6, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-154311
+  ghsa: GHSA-q6h2-pfjj-xmc9
+  date: '2026-12-18'
+  vendor: go
+  product: gitea.dev
+  cvss: null
+  credit: Reported by the Anthropic
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-154311
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-q6h2-pfjj-xmc9
+  notes: Anthropic finding ANT-2026-DPG07IC2, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-154305
+  ghsa: GHSA-55cc-42g6-4gp4
+  date: '2026-12-18'
+  vendor: go
+  product: gitea.dev
+  cvss: null
+  credit: Reported by the Anthropic | @bircni (remediation_developer)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-154305
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-55cc-42g6-4gp4
+  notes: Anthropic finding ANT-2026-FPVJ0RMB, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-154288
+  ghsa: GHSA-wcph-rv6m-4xvc
+  date: '2026-12-18'
+  vendor: go
+  product: gitea.dev
+  cvss: null
+  credit: Reported by the Anthropic
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-154288
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-wcph-rv6m-4xvc
+  notes: Anthropic finding ANT-2026-CAIZDXLM, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-154282
+  ghsa: GHSA-m6xx-969p-cqc7
+  date: '2026-12-18'
+  vendor: go
+  product: gitea.dev
+  cvss: null
+  credit: Reported by the Anthropic
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-154282
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-m6xx-969p-cqc7
+  notes: Anthropic finding ANT-2026-1Z4OV873, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-154261
+  ghsa: GHSA-v5qq-q84f-648f
+  date: '2026-12-18'
+  vendor: go
+  product: gitea.dev
+  cvss: null
+  credit: Reported by the Anthropic
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-154261
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-v5qq-q84f-648f
+  notes: Anthropic finding ANT-2026-5RVB7TCF, seen in the repository advisory
+  auto_discovered: true
 - cve: CVE-2026-154210
   ghsa: null
   date: '2026-12-18'
@@ -3602,6 +3722,42 @@
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-154210
   ghsa_link: null
   notes: null
+  auto_discovered: true
+- cve: CVE-2026-154208
+  ghsa: GHSA-mv6q-gcc9-6fwc
+  date: '2026-12-18'
+  vendor: go
+  product: gitea.dev
+  cvss: null
+  credit: Reported by the Anthropic
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-154208
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-mv6q-gcc9-6fwc
+  notes: Anthropic finding ANT-2026-R7BYAURN, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-152618
+  ghsa: GHSA-mrwc-xpqg-6xcf
+  date: '2026-12-18'
+  vendor: go
+  product: gitea.dev
+  cvss: null
+  credit: Reported by the Anthropic
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-152618
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-mrwc-xpqg-6xcf
+  notes: Anthropic finding ANT-2026-NXYT8F24, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-152179
+  ghsa: GHSA-hcx6-2vmx-xm7p
+  date: '2026-12-18'
+  vendor: go
+  product: gitea.dev
+  cvss: null
+  credit: Reported by the Anthropic | @silverwind (remediation_developer)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-152179
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-hcx6-2vmx-xm7p
+  notes: Anthropic finding ANT-2026-GAP7B4E1, seen in the repository advisory
   auto_discovered: true
 - cve: CVE-2026-151720
   ghsa: GHSA-xvf6-j2xc-68w3
@@ -3617,6 +3773,66 @@
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-151720
   ghsa_link: https://github.com/opencontainers/runc/security/advisories/GHSA-xvf6-j2xc-68w3
   notes: Anthropic finding ANT-2026-D3J5KYWE, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-151447
+  ghsa: GHSA-w878-8g9r-x7fx
+  date: '2026-12-18'
+  vendor: go
+  product: gitea.dev
+  cvss: null
+  credit: Reported by the Anthropic
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-151447
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-w878-8g9r-x7fx
+  notes: Anthropic finding ANT-2026-ZIBMB2I1, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-150502
+  ghsa: GHSA-jw5h-hw4h-hph4
+  date: '2026-12-18'
+  vendor: go
+  product: gitea.dev
+  cvss: null
+  credit: Reported by the Anthropic
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-150502
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-jw5h-hw4h-hph4
+  notes: Anthropic finding ANT-2026-GPH3O0NZ, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-149192
+  ghsa: GHSA-5fj3-w4c9-vc7h
+  date: '2026-12-18'
+  vendor: go
+  product: gitea.dev
+  cvss: null
+  credit: Reported by the Anthropic
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-149192
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-5fj3-w4c9-vc7h
+  notes: Anthropic finding ANT-2026-Y6O9ILJK, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-142019
+  ghsa: GHSA-7jj5-hg2g-pm3c
+  date: '2026-12-18'
+  vendor: go
+  product: gitea.dev
+  cvss: null
+  credit: Reported by the Anthropic
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-142019
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-7jj5-hg2g-pm3c
+  notes: Anthropic finding ANT-2026-Q2KRE8GL, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-120728
+  ghsa: GHSA-8x9r-cpxw-mg6p
+  date: '2026-12-18'
+  vendor: go
+  product: gitea.dev
+  cvss: null
+  credit: Reported by the Anthropic
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-120728
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-8x9r-cpxw-mg6p
+  notes: Anthropic finding ANT-2026-VVEJVI1B, seen in the repository advisory
   auto_discovered: true
 - cve: CVE-2026-101932
   ghsa: null
@@ -3646,6 +3862,18 @@
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-101931
   ghsa_link: null
   notes: null
+  auto_discovered: true
+- cve: CVE-2026-21390
+  ghsa: GHSA-h7hj-v87w-vjf4
+  date: '2026-12-18'
+  vendor: go
+  product: gitea.dev
+  cvss: null
+  credit: Reported by the Anthropic | @bircni (remediation_developer)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-21390
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-h7hj-v87w-vjf4
+  notes: Anthropic finding ANT-2026-DRHCYIM7, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-2228-jwvp-379m
@@ -23205,6 +23433,126 @@
     ANT-2026-P6P1M0EA, ANT-2026-QAR2X6B9, ANT-2026-QKPM9M1X, ANT-2026-VHWFTQFJ, ANT-2026-WH880C9B, seen
     in the repository advisory
   auto_discovered: true
+- cve: CVE-2026-129341
+  ghsa: GHSA-jr33-w6w7-86vj
+  date: '2026-11-15'
+  vendor: go
+  product: gitea.dev
+  cvss: null
+  credit: Reported by the Anthropic | @silverwind (remediation_developer)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-129341
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-jr33-w6w7-86vj
+  notes: Anthropic finding ANT-2026-WQYTZO7W, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-129337
+  ghsa: GHSA-8cjj-9p56-j54f
+  date: '2026-11-15'
+  vendor: go
+  product: gitea.dev
+  cvss: null
+  credit: Reported by the Anthropic | @silverwind (remediation_developer)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-129337
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-8cjj-9p56-j54f
+  notes: Anthropic finding ANT-2026-2TN6AY02, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-128365
+  ghsa: GHSA-74jf-6hjp-549c
+  date: '2026-11-15'
+  vendor: go
+  product: gitea.dev
+  cvss: null
+  credit: Reported by the Anthropic | @silverwind (remediation_developer)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-128365
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-74jf-6hjp-549c
+  notes: Anthropic finding ANT-2026-MN8LDDEV, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-127958
+  ghsa: GHSA-859w-9wv7-c5x9
+  date: '2026-11-15'
+  vendor: go
+  product: gitea.dev
+  cvss: null
+  credit: Reported by the Anthropic | @lazerg (remediation_developer)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-127958
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-859w-9wv7-c5x9
+  notes: Anthropic finding ANT-2026-JD60OX63, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-126338
+  ghsa: GHSA-wgx7-537g-xfrg
+  date: '2026-11-15'
+  vendor: go
+  product: gitea.dev
+  cvss: null
+  credit: Reported by the Anthropic | @silverwind (remediation_developer)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-126338
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-wgx7-537g-xfrg
+  notes: Anthropic finding ANT-2026-E7DCETB9, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-125617
+  ghsa: GHSA-7mr2-v9gc-4467
+  date: '2026-11-15'
+  vendor: go
+  product: gitea.dev
+  cvss: null
+  credit: Reported by the Anthropic | @Alien0ne (reporter)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-125617
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-7mr2-v9gc-4467
+  notes: Anthropic finding ANT-2026-122LRIRU, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-123642
+  ghsa: GHSA-9827-6wh6-634q
+  date: '2026-11-15'
+  vendor: go
+  product: gitea.dev
+  cvss: null
+  credit: Reported by the Anthropic | @silverwind (remediation_developer)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-123642
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-9827-6wh6-634q
+  notes: Anthropic finding ANT-2026-1V3RY0V7, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-120991
+  ghsa: GHSA-q8pg-ggp9-rm9m
+  date: '2026-11-15'
+  vendor: go
+  product: gitea.dev
+  cvss: null
+  credit: Reported by the Anthropic | @silverwind (remediation_developer)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-120991
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-q8pg-ggp9-rm9m
+  notes: Anthropic finding ANT-2026-G4V1CJJ3, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-120729
+  ghsa: GHSA-wmr3-xg9x-vc55
+  date: '2026-11-15'
+  vendor: go
+  product: gitea.dev
+  cvss: null
+  credit: Reported by the Anthropic | @silverwind (remediation_developer)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-120729
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-wmr3-xg9x-vc55
+  notes: Anthropic finding ANT-2026-UXY3CBIH, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-120725
+  ghsa: GHSA-8pmc-9g44-v9gw
+  date: '2026-11-15'
+  vendor: go
+  product: gitea.dev
+  cvss: null
+  credit: Reported by the Anthropic | @silverwind (remediation_developer)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-120725
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-8pmc-9g44-v9gw
+  notes: Anthropic finding ANT-2026-1XWM1MVI, seen in the repository advisory
+  auto_discovered: true
 - cve: CVE-2026-128072
   ghsa: GHSA-x2wv-5868-p7v2
   date: '2026-11-13'
@@ -26771,6 +27119,45 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-120263
+  ghsa: GHSA-8p3x-w464-4g6v
+  date: '2026-11-01'
+  vendor: go
+  product: gitea.dev
+  cvss: null
+  credit: >-
+    in collaboration with Anthropic | @adrian-doyensec (reporter) | @bircni (remediation_developer) |
+    @AdamKorcz (reporter) | @DshtAnger (reporter) | @ivantsepp (reporter)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-120263
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-8p3x-w464-4g6v
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-118386
+  ghsa: GHSA-32h8-5xqg-h466
+  date: '2026-11-01'
+  vendor: go
+  product: gitea.dev
+  cvss: 8.1
+  credit: >-
+    Reported by the Anthropic | @silverwind (remediation_developer) | @bircni (remediation_reviewer)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-118386
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-32h8-5xqg-h466
+  notes: Anthropic finding ANT-2026-KORF2CDO, seen in the repository advisory
+  auto_discovered: true
+- cve: CVE-2026-116474
+  ghsa: GHSA-mf6p-vqpw-3r7x
+  date: '2026-11-01'
+  vendor: go
+  product: gitea.dev
+  cvss: null
+  credit: Reported by the Anthropic | @bircni (remediation_developer)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-116474
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-mf6p-vqpw-3r7x
+  notes: Anthropic finding ANT-2026-VMTM4XVM, seen in the repository advisory
+  auto_discovered: true
 - cve: null
   ghsa: GHSA-58fh-9ghw-9qwv
   date: '2026-11-01'
@@ -30022,6 +30409,19 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-107570
   ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-103059
+  ghsa: GHSA-8pwg-hcgm-54cp
+  date: '2026-10-06'
+  vendor: go
+  product: gitea.dev
+  cvss: 9.1
+  credit: >-
+    @carlini (reporter) | @TheFox0x7 (remediation_developer) | @wxiaoguang (remediation_developer)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-103059
+  ghsa_link: https://github.com/go-gitea/gitea/security/advisories/GHSA-8pwg-hcgm-54cp
   notes: null
   auto_discovered: true
 - cve: CVE-2026-103604
