@@ -303,6 +303,32 @@
   notes: Anthropic finding ANT-2026-PTJQF6EH, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-7m43-963f-9c9r
+  date: '2026-12-19'
+  vendor: pip
+  product: acme2certifier
+  cvss: 6.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/grindsa/acme2certifier/security/advisories/GHSA-7m43-963f-9c9r
+  notes: Anthropic finding ANT-2026-TH08P81S, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-83fx-63qx-947x
+  date: '2026-12-19'
+  vendor: pip
+  product: acme2certifier
+  cvss: 6.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/grindsa/acme2certifier/security/advisories/GHSA-83fx-63qx-947x
+  notes: Anthropic finding ANT-2026-GQSU3SVI, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-j9jm-vqf2-324h
   date: '2026-12-19'
   vendor: sni
@@ -315,6 +341,19 @@
   notes: Anthropic finding ANT-2026-8XHGK03R, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-qwg9-pjg6-5rpw
+  date: '2026-12-19'
+  vendor: pip
+  product: acme2certifier
+  cvss: 6.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/grindsa/acme2certifier/security/advisories/GHSA-qwg9-pjg6-5rpw
+  notes: Anthropic finding ANT-2026-WVBAYA3K, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-vx7c-9cvc-fj89
   date: '2026-12-19'
   vendor: sni
@@ -325,6 +364,19 @@
   cve_link: null
   ghsa_link: https://github.com/sni/thruk/security/advisories/GHSA-vx7c-9cvc-fj89
   notes: Anthropic finding ANT-2026-XVZR7PXI, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xvwm-w379-6w67
+  date: '2026-12-19'
+  vendor: pip
+  product: acme2certfier
+  cvss: 6.5
+  credit: Discovered by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/grindsa/acme2certifier/security/advisories/GHSA-xvwm-w379-6w67
+  notes: Anthropic finding ANT-2026-K5TPN3S5, seen in the repository advisory
   auto_discovered: true
 - cve: CVE-2026-155686
   ghsa: null

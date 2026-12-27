@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 738**
 
-**GHSAs w/o CVE: 336**
+**GHSAs w/o CVE: 340**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -80,8 +80,12 @@ This project is maintained on a best effort basis.
 | [CVE-2026-124332](https://www.cve.org/CVERecord?id=CVE-2026-124332) | 2026-12-19 | curl | curl | 7.5 |  |  | Anthropic OSS Scanner \| Jay Satiro |
 | [CVE-2026-121726](https://www.cve.org/CVERecord?id=CVE-2026-121726) | 2026-12-19 | wolfSSL Inc. | wolfSSL | 3.7 |  |  | Anthropic OSS program \| Jeroen Robben |
 | [GHSA-43q9-cfqw-qrgw](https://github.com/orion-rs/orion/security/advisories/GHSA-43q9-cfqw-qrgw) | 2026-12-19 | rust | orion |  |  |  | reported by Anthropic Anthropic finding ANT-2026-PTJQF6EH, seen in the repository advisory |
+| [GHSA-7m43-963f-9c9r](https://github.com/grindsa/acme2certifier/security/advisories/GHSA-7m43-963f-9c9r) | 2026-12-19 | pip | acme2certifier | 6.5 |  |  | Discovered by Anthropic Anthropic finding ANT-2026-TH08P81S, seen in the repository advisory |
+| [GHSA-83fx-63qx-947x](https://github.com/grindsa/acme2certifier/security/advisories/GHSA-83fx-63qx-947x) | 2026-12-19 | pip | acme2certifier | 6.5 |  |  | Discovered by Anthropic Anthropic finding ANT-2026-GQSU3SVI, seen in the repository advisory |
 | [GHSA-j9jm-vqf2-324h](https://github.com/sni/thruk/security/advisories/GHSA-j9jm-vqf2-324h) | 2026-12-19 | sni | thruk |  |  |  | Anthropic OSS Scanner Anthropic finding ANT-2026-8XHGK03R, seen in the repository advisory |
+| [GHSA-qwg9-pjg6-5rpw](https://github.com/grindsa/acme2certifier/security/advisories/GHSA-qwg9-pjg6-5rpw) | 2026-12-19 | pip | acme2certifier | 6.5 |  |  | Discovered by Anthropic Anthropic finding ANT-2026-WVBAYA3K, seen in the repository advisory |
 | [GHSA-vx7c-9cvc-fj89](https://github.com/sni/thruk/security/advisories/GHSA-vx7c-9cvc-fj89) | 2026-12-19 | sni | thruk |  |  |  | Anthropic OSS Scanner Anthropic finding ANT-2026-XVZR7PXI, seen in the repository advisory |
+| [GHSA-xvwm-w379-6w67](https://github.com/grindsa/acme2certifier/security/advisories/GHSA-xvwm-w379-6w67) | 2026-12-19 | pip | acme2certfier | 6.5 |  |  | Discovered by Anthropic Anthropic finding ANT-2026-K5TPN3S5, seen in the repository advisory |
 | [CVE-2026-155686](https://www.cve.org/CVERecord?id=CVE-2026-155686) | 2026-12-18 | MISP | misp-modules | 5.3 |  |  | Alexandre Dulaunoy \| GitHub Security Lab Taskflow Agent \| "Bas Alberts" anticomputer @github |
 | [CVE-2026-155046](https://www.cve.org/CVERecord?id=CVE-2026-155046) | 2026-12-18 |  |  | 9.1 |  |  | Anthropic's OSS Scanner |
 | [CVE-2026-155045](https://www.cve.org/CVERecord?id=CVE-2026-155045) | 2026-12-18 |  |  | 5.4 |  |  | Anthropic's OSS Scanner |
