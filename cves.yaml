@@ -21903,6 +21903,271 @@
   ghsa_link: https://github.com/freenet/freenet-core/security/advisories/GHSA-rg4g-948r-cwhj
   notes: Anthropic finding ANT-2026-9L1IBBJT, seen in the repository advisory
   auto_discovered: true
+- cve: CVE-2026-154665
+  ghsa: GHSA-x4vp-rcwv-9hx4
+  date: '2026-11-17'
+  vendor: github release
+  product: autogpt-platform-beta
+  cvss: 6.5
+  credit: '@oss-scanner (finder)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-154665
+  ghsa_link: >-
+    https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-x4vp-rcwv-9hx4
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-154663
+  ghsa: GHSA-wwfj-25jr-ffg4
+  date: '2026-11-17'
+  vendor: github release
+  product: autogpt-platform-beta
+  cvss: 4.3
+  credit: '@oss-scanner (finder)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-154663
+  ghsa_link: >-
+    https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-wwfj-25jr-ffg4
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-154662
+  ghsa: GHSA-wmfr-wj7p-4v99
+  date: '2026-11-17'
+  vendor: github release
+  product: autogpt-platform-beta
+  cvss: 5.9
+  credit: >-
+    This issue was initially discovered by Microsoft's Codename MDASH and validated by Dongkwan Kim and
+    HyungSeok Han of Microsoft Security FORGE Lab. It was also found independently by an automated security
+    scan run by Anthropic, which also reported the truncated-output path. | @0xdkay (reporter)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-154662
+  ghsa_link: >-
+    https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-wmfr-wj7p-4v99
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-154659
+  ghsa: GHSA-v77v-f222-gp6g
+  date: '2026-11-17'
+  vendor: github release
+  product: autogpt-platform-beta
+  cvss: 6.5
+  credit: '@oss-scanner (finder)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-154659
+  ghsa_link: >-
+    https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-v77v-f222-gp6g
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-154658
+  ghsa: GHSA-v39w-3j4r-c33g
+  date: '2026-11-17'
+  vendor: github release
+  product: autogpt-platform-beta
+  cvss: 8.2
+  credit: '@oss-scanner (finder)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-154658
+  ghsa_link: >-
+    https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-v39w-3j4r-c33g
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-154466
+  ghsa: GHSA-rmj7-pw6w-hf33
+  date: '2026-11-17'
+  vendor: github release
+  product: autogpt-platform-beta
+  cvss: 4.9
+  credit: '@1K0CT (reporter) | @tal2k9dev-star (reporter) | @oss-scanner (finder)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-154466
+  ghsa_link: >-
+    https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-rmj7-pw6w-hf33
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-133462
+  ghsa: GHSA-rjgp-whm3-w5mj
+  date: '2026-11-17'
+  vendor: github release
+  product: autogpt-platform-beta
+  cvss: 8.7
+  credit: '@oss-scanner (finder)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-133462
+  ghsa_link: >-
+    https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-rjgp-whm3-w5mj
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-133458
+  ghsa: GHSA-qx75-7566-5phx
+  date: '2026-11-17'
+  vendor: github release
+  product: autogpt-platform-beta
+  cvss: 4.8
+  credit: '@oss-scanner (finder)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-133458
+  ghsa_link: >-
+    https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-qx75-7566-5phx
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-133454
+  ghsa: GHSA-p55h-7x25-pp6g
+  date: '2026-11-17'
+  vendor: github release
+  product: autogpt-platform-beta
+  cvss: 6.5
+  credit: >-
+    This issue was initially discovered by Microsoft's Codename MDASH and validated by Dongkwan Kim and
+    HyungSeok Han of Microsoft Security FORGE Lab. It was also found independently by an automated security
+    scan run by Anthropic. | @0xdkay (reporter)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-133454
+  ghsa_link: >-
+    https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-p55h-7x25-pp6g
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-133453
+  ghsa: GHSA-mwr6-g4xq-4rvp
+  date: '2026-11-17'
+  vendor: github release
+  product: autogpt-platform-beta
+  cvss: 9.1
+  credit: '@oss-scanner (finder)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-133453
+  ghsa_link: >-
+    https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-mwr6-g4xq-4rvp
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-133450
+  ghsa: GHSA-hwcj-243r-mp6x
+  date: '2026-11-17'
+  vendor: github release
+  product: autogpt-platform-beta
+  cvss: 4.6
+  credit: >-
+    This issue was initially discovered by Microsoft's Codename MDASH and validated by Dongkwan Kim and
+    HyungSeok Han of Microsoft Security FORGE Lab. It was also found independently by an automated security
+    scan run by Anthropic. | @0xdkay (reporter)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-133450
+  ghsa_link: >-
+    https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-hwcj-243r-mp6x
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-133449
+  ghsa: GHSA-hp9v-vh5x-5jv3
+  date: '2026-11-17'
+  vendor: github release
+  product: autogpt-platform-beta
+  cvss: 5.3
+  credit: '@oss-scanner (finder)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-133449
+  ghsa_link: >-
+    https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-hp9v-vh5x-5jv3
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-132266
+  ghsa: GHSA-cc2m-58f6-pg2c
+  date: '2026-11-17'
+  vendor: github release
+  product: autogpt-platform-beta
+  cvss: 7.7
+  credit: >-
+    This issue was initially discovered by Microsoft's Codename MDASH and validated by Dongkwan Kim and
+    HyungSeok Han of Microsoft Security FORGE Lab. It was also found independently by an automated security
+    scan run by Anthropic. | @0xdkay (reporter)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-132266
+  ghsa_link: >-
+    https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-cc2m-58f6-pg2c
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-132264
+  ghsa: GHSA-8vm3-rxfw-5867
+  date: '2026-11-17'
+  vendor: github release
+  product: autogpt-platform-beta
+  cvss: 8.1
+  credit: '@oss-scanner (finder)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-132264
+  ghsa_link: >-
+    https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-8vm3-rxfw-5867
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-132260
+  ghsa: GHSA-6jc8-g72m-gf95
+  date: '2026-11-17'
+  vendor: github release
+  product: autogpt-platform-beta
+  cvss: 6.5
+  credit: '@oss-scanner (finder)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-132260
+  ghsa_link: >-
+    https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-6jc8-g72m-gf95
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-132255
+  ghsa: GHSA-4jw5-mmcx-c2rr
+  date: '2026-11-17'
+  vendor: github release
+  product: autogpt-platform-beta
+  cvss: 6.5
+  credit: '@oss-scanner (finder)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-132255
+  ghsa_link: >-
+    https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-4jw5-mmcx-c2rr
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-132254
+  ghsa: GHSA-458m-58gm-8cr9
+  date: '2026-11-17'
+  vendor: github release
+  product: autogpt-platform-beta
+  cvss: 4.3
+  credit: >-
+    This issue was initially discovered by Microsoft's Codename MDASH and validated by Dongkwan Kim and
+    HyungSeok Han of Microsoft Security FORGE Lab. It was also found independently by an automated security
+    scan run by Anthropic. | @0xdkay (reporter)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-132254
+  ghsa_link: >-
+    https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-458m-58gm-8cr9
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-130171
+  ghsa: GHSA-35gg-95rx-c8fm
+  date: '2026-11-17'
+  vendor: github release
+  product: autogpt-platform-beta
+  cvss: 6.8
+  credit: '@oss-scanner (finder)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-130171
+  ghsa_link: >-
+    https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-35gg-95rx-c8fm
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-130170
+  ghsa: GHSA-2jw6-9qj6-7pr9
+  date: '2026-11-17'
+  vendor: github release
+  product: autogpt-platform-beta
+  cvss: 5.3
+  credit: >-
+    This issue was initially discovered by Microsoft's Codename MDASH and validated by Dongkwan Kim and
+    HyungSeok Han of Microsoft Security FORGE Lab. The SendEmailBlock variant was also found by an automated
+    security scan run by Anthropic. | @0xdkay (reporter)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-130170
+  ghsa_link: >-
+    https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-2jw6-9qj6-7pr9
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-129512
   ghsa: null
   date: '2026-11-17'
@@ -21937,6 +22202,19 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-129510
   ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-389q-9q6m-8pxm
+  date: '2026-11-17'
+  vendor: github release
+  product: autogpt-platform-beta
+  cvss: 5.9
+  credit: '@oss-scanner (finder)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-389q-9q6m-8pxm
   notes: null
   auto_discovered: true
 - cve: null
@@ -22005,6 +22283,19 @@
   notes: Anthropic finding ANT-2026-HQ1ZKS1I, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-47r2-jjh5-pcgh
+  date: '2026-11-17'
+  vendor: github release
+  product: autogpt-platform-beta
+  cvss: 7.1
+  credit: '@oss-scanner (finder)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-47r2-jjh5-pcgh
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-68gv-pm6q-2prp
   date: '2026-11-17'
   vendor: pip
@@ -22042,6 +22333,32 @@
   cve_link: null
   ghsa_link: >-
     https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-79rr-99xc-qph7
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8752-6cg5-wf78
+  date: '2026-11-17'
+  vendor: github release
+  product: autogpt-platform-beta
+  cvss: 6.5
+  credit: '@oss-scanner (finder)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-8752-6cg5-wf78
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8c79-3c9x-p2v6
+  date: '2026-11-17'
+  vendor: github release
+  product: autogpt-platform-beta
+  cvss: 7.1
+  credit: '@oss-scanner (finder)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-8c79-3c9x-p2v6
   notes: null
   auto_discovered: true
 - cve: null
@@ -22130,6 +22447,19 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-gfrp-hrh7-x8x8
+  date: '2026-11-17'
+  vendor: github release
+  product: autogpt-platform-beta
+  cvss: 9.6
+  credit: '@oss-scanner (finder)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-gfrp-hrh7-x8x8
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-h56q-w6ch-5948
   date: '2026-11-17'
   vendor: easycorp
@@ -22193,6 +22523,35 @@
   ghsa_link: >-
     https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-p8cj-mmjr-5c2m
   notes: Anthropic finding ANT-2026-W05KQ90Q, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r9jq-jjw9-49j6
+  date: '2026-11-17'
+  vendor: github release
+  product: autogpt-platform-beta
+  cvss: 6.5
+  credit: '@oss-scanner (finder)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-r9jq-jjw9-49j6
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-129984
+  ghsa: GHSA-6f2g-95mv-mgwv
+  date: '2026-11-16'
+  vendor: github release
+  product: autogpt-platform-beta
+  cvss: 4.3
+  credit: >-
+    This issue was initially discovered by Microsoft's Codename MDASH and validated by Dongkwan Kim and
+    HyungSeok Han of Microsoft Security FORGE Lab. The organization-level part was also found by an automated
+    security scan run by Anthropic. | @0xdkay (reporter)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-129984
+  ghsa_link: >-
+    https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-6f2g-95mv-mgwv
+  notes: null
   auto_discovered: true
 - cve: CVE-2026-106535
   ghsa: null
