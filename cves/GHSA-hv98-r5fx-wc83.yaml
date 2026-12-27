@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-hv98-r5fx-wc83
+date: '2026-11-19'
+vendor: pip
+product: aiogram
+cvss: 5.9
+credit: 'Reported by the **Anthropic OSS Scanner**:'
+status: published
+cve_link: null
+ghsa_link: https://github.com/aiogram/aiogram/security/advisories/GHSA-hv98-r5fx-wc83
+notes: >-
+  Anthropic finding ANT-2026-HL9BRR9S, ANT-2026-IOHAUKLG, ANT-2026-KMKQCARC, ANT-2026-NM3LC5D1, ANT-2026-PI9G2NGU,
+  ANT-2026-PX6H5HDK, seen in the repository advisory
+auto_discovered: true
