@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-pfcm-ffqg-84hx
+date: '2026-10-26'
+vendor: strukturag
+product: libheif
+cvss: 7.5
+credit: Discovered by Anthropic | @farindk (remediation_developer)
+status: published
+cve_link: null
+ghsa_link: https://github.com/strukturag/libheif/security/advisories/GHSA-pfcm-ffqg-84hx
+notes: Anthropic finding ANT-2026-TKUGU4GZ, seen in the repository advisory
+auto_discovered: true

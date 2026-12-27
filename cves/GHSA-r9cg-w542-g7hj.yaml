@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-r9cg-w542-g7hj
+date: '2026-10-26'
+vendor: strukturag
+product: libheif
+cvss: 3.3
+credit: Discovered by Anthropic | @farindk (remediation_developer)
+status: published
+cve_link: null
+ghsa_link: https://github.com/strukturag/libheif/security/advisories/GHSA-r9cg-w542-g7hj
+notes: Anthropic finding ANT-2026-QVQYWGC7, seen in the repository advisory
+auto_discovered: true
