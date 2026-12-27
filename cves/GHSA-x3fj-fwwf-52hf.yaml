@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-x3fj-fwwf-52hf
+date: '2026-12-17'
+vendor: maven
+product: org.jupnp:org.jupnp
+cvss: null
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-x3fj-fwwf-52hf
+notes: >-
+  Anthropic finding ANT-2026-F6V4P7GG, ANT-2026-X5QT9K7L, ANT-2026-YWGGOCBG, seen in the repository advisory
+auto_discovered: true
