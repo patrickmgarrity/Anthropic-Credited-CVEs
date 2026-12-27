@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 734**
 
-**GHSAs w/o CVE: 304**
+**GHSAs w/o CVE: 305**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -536,6 +536,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-90626](https://www.cve.org/CVERecord?id=CVE-2026-90626) | 2026-11-04 | Apache Software Foundation | Apache OpenOffice | 7.3 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-J00S1S9Y) |  | Anthropic and Ada Logics |
 | [CVE-2026-90624](https://www.cve.org/CVERecord?id=CVE-2026-90624) | 2026-11-04 | Apache Software Foundation | Apache OpenOffice | 7.3 |  |  | Anonymous working with TrendAI Zero Day Initiative \| Anthropic and Ada Logics |
 | [CVE-2026-59267](https://www.cve.org/CVERecord?id=CVE-2026-59267) | 2026-11-04 | Apache Software Foundation | Apache OpenOffice | 5.8 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-8FZYKRTH) |  | Trail of Bits, in collaboration with Anthropic |
+| [GHSA-q989-84g5-qg72](https://github.com/nestjs/config/security/advisories/GHSA-q989-84g5-qg72) | 2026-11-04 | @nestjs | config |  |  |  | Reported through Anthropic's OSS Scanner. |
 | [GHSA-2jmw-r89g-9cgw](https://github.com/tox-dev/python-discovery/security/advisories/GHSA-2jmw-r89g-9cgw) | 2026-11-03 | pip | python-discovery | 6.7 |  |  | Anthropic finding ANT-2026-T96K7JXU, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/206 |
 | [GHSA-4g3x-jm5r-x4qp](https://github.com/tox-dev/python-discovery/security/advisories/GHSA-4g3x-jm5r-x4qp) | 2026-11-03 | pip | python-discovery | 6.7 |  |  | Anthropic finding ANT-2026-YKKUJR8L, seen on GitHub: https://github.com/tox-dev/python-discovery/issues/202 |
 | [GHSA-6f2v-wgxq-cjgm](https://github.com/tox-dev/python-discovery/security/advisories/GHSA-6f2v-wgxq-cjgm) | 2026-11-03 | pip | python-discovery | 6.7 |  |  | Anthropic finding ANT-2026-CM0QSLVR, seen on GitHub: https://github.com/tox-dev/python-discovery/pull/210 |
