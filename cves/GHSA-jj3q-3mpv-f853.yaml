@@ -1,0 +1,16 @@
+cve: null
+ghsa: GHSA-jj3q-3mpv-f853
+date: '2026-11-01'
+vendor: tableproapp
+product: TablePro for macOS
+cvss: null
+credit: Reported by Anthropic's OSS Scanner.
+status: published
+cve_link: null
+ghsa_link: https://github.com/TableProApp/TablePro/security/advisories/GHSA-jj3q-3mpv-f853
+notes: >-
+  Anthropic finding ANT-2026-2UHK7GIJ, ANT-2026-5Y9KYO8P, ANT-2026-DG30GWHK, ANT-2026-E10F4UFQ, ANT-2026-FQF996V4,
+  ANT-2026-FU5VB1PP, ANT-2026-FYRJNA7S, ANT-2026-H9C7Q0KW, ANT-2026-HEFECKSO, ANT-2026-MC7TPCY4, ANT-2026-QONLCCKC,
+  ANT-2026-SNCUNAXF, ANT-2026-TQJOQUUH, ANT-2026-UP6KX7ME, ANT-2026-WB2D42AD, ANT-2026-XF5T1EKX, ANT-2026-Z2LIGRW4,
+  seen in the repository advisory
+auto_discovered: true

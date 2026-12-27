@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-6p9q-hc7v-cxmx
+date: '2026-11-04'
+vendor: tableproapp
+product: TablePro for macOS
+cvss: null
+credit: >-
+  Found by the TablePro maintainers while fixing reports from Anthropic's OSS Scanner.
+status: published
+cve_link: null
+ghsa_link: https://github.com/TableProApp/TablePro/security/advisories/GHSA-6p9q-hc7v-cxmx
+notes: null
+auto_discovered: true

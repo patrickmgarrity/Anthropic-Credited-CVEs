@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-928f-q7pv-v9q2
+date: '2026-12-26'
+vendor: tableproapp
+product: TablePro for macOS
+cvss: null
+credit: Reported by Anthropic's OSS Scanner.
+status: published
+cve_link: null
+ghsa_link: https://github.com/TableProApp/TablePro/security/advisories/GHSA-928f-q7pv-v9q2
+notes: >-
+  Anthropic finding ANT-2026-D1RJRX6Q, ANT-2026-LBHHBBTJ, ANT-2026-M0TBLX98, seen in the repository advisory
+auto_discovered: true
