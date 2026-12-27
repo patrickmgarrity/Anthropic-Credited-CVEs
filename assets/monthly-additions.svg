@@ -73,11 +73,11 @@
   <text x="694.0" y="145.3" font-size="12" font-weight="600" text-anchor="middle" fill="#24292f">198</text>
   <text x="694.0" y="300" font-size="12" text-anchor="middle" fill="#24292f">Oct</text>
   <rect x="743.4" y="278.7" width="53.2" height="3.3" fill="#d32f2f" stroke="#ffffff" stroke-width="1"/>
-  <rect x="743.4" y="238.4" width="53.2" height="40.3" fill="#f57c00" stroke="#ffffff" stroke-width="1"/>
-  <rect x="743.4" y="196.2" width="53.2" height="42.2" fill="#f9c80e" stroke="#ffffff" stroke-width="1"/>
-  <rect x="743.4" y="181.0" width="53.2" height="15.2" fill="#2e7d32" stroke="#ffffff" stroke-width="1"/>
-  <rect x="743.4" y="169.8" width="53.2" height="11.2" fill="#9e9e9e" stroke="#ffffff" stroke-width="1"/>
-  <text x="770.0" y="163.8" font-size="12" font-weight="600" text-anchor="middle" fill="#24292f">170</text>
+  <rect x="743.4" y="237.8" width="53.2" height="40.9" fill="#f57c00" stroke="#ffffff" stroke-width="1"/>
+  <rect x="743.4" y="195.5" width="53.2" height="42.2" fill="#f9c80e" stroke="#ffffff" stroke-width="1"/>
+  <rect x="743.4" y="180.4" width="53.2" height="15.2" fill="#2e7d32" stroke="#ffffff" stroke-width="1"/>
+  <rect x="743.4" y="169.1" width="53.2" height="11.2" fill="#9e9e9e" stroke="#ffffff" stroke-width="1"/>
+  <text x="770.0" y="163.1" font-size="12" font-weight="600" text-anchor="middle" fill="#24292f">171</text>
   <text x="770.0" y="300" font-size="12" text-anchor="middle" fill="#24292f">Nov</text>
   <rect x="819.4" y="268.8" width="53.2" height="13.2" fill="#d32f2f" fill-opacity="0.5" stroke="#ffffff" stroke-width="1"/>
   <rect x="819.4" y="227.9" width="53.2" height="40.9" fill="#f57c00" fill-opacity="0.5" stroke="#ffffff" stroke-width="1"/>
@@ -85,5 +85,5 @@
   <rect x="819.4" y="96.5" width="53.2" height="72.6" fill="#2e7d32" fill-opacity="0.5" stroke="#ffffff" stroke-width="1"/>
   <text x="846.0" y="90.5" font-size="12" font-weight="600" text-anchor="middle" fill="#24292f">281*</text>
   <text x="846.0" y="300" font-size="12" text-anchor="middle" fill="#24292f">Dec</text>
-  <text x="450.0" y="330" font-size="12" text-anchor="middle" fill="#57606a">991 vulnerabilities by month of publication, by CVSS severity · * current month to date</text>
+  <text x="450.0" y="330" font-size="12" text-anchor="middle" fill="#57606a">992 vulnerabilities by month of publication, by CVSS severity · * current month to date</text>
 </svg>

@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 734**
 
-**GHSAs w/o CVE: 257**
+**GHSAs w/o CVE: 258**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -375,6 +375,7 @@ This project is maintained on a best effort basis.
 | [GHSA-4r23-j47m-fxqr](https://github.com/pypa/virtualenv/security/advisories/GHSA-4r23-j47m-fxqr) | 2026-11-21 | pip | virtualenv | 6.7 |  |  | Anthropic finding ANT-2026-U1GPYG3E, seen on GitHub: https://github.com/pypa/virtualenv/pull/3742 |
 | [GHSA-7gcp-3594-fh5q](https://github.com/pypa/virtualenv/security/advisories/GHSA-7gcp-3594-fh5q) | 2026-11-21 | pip | virtualenv | 6.7 |  |  | Anthropic finding ANT-2026-3YPDYV5C, seen on GitHub: https://github.com/pypa/virtualenv/pull/3699 |
 | [GHSA-9j8m-4gfw-64r6](https://github.com/pypa/virtualenv/security/advisories/GHSA-9j8m-4gfw-64r6) | 2026-11-21 | pip | virtualenv | 2.2 |  |  | Anthropic finding ANT-2026-ZCX2TNKX, seen on GitHub: https://github.com/pypa/virtualenv/pull/3697 |
+| [GHSA-9pr8-85xc-qhv7](https://github.com/pion/webrtc/security/advisories/GHSA-9pr8-85xc-qhv7) | 2026-11-21 | pion | webrtc | 7.4 |  |  | Reported by Anthropic |
 | [GHSA-c2cw-mjv9-hrvq](https://github.com/pypa/virtualenv/security/advisories/GHSA-c2cw-mjv9-hrvq) | 2026-11-21 | pip | virtualenv | 6.7 |  |  | Anthropic finding ANT-2026-Y91OJFTQ, seen on GitHub: https://github.com/pypa/virtualenv/pull/3743 |
 | [GHSA-fj4g-j5mv-5xhv](https://github.com/pypa/virtualenv/security/advisories/GHSA-fj4g-j5mv-5xhv) | 2026-11-21 | pip | virtualenv | 4.2 |  |  | Anthropic finding ANT-2026-I2PV3YKR, seen on GitHub: https://github.com/pypa/virtualenv/pull/3652 |
 | [GHSA-gm75-4285-phgw](https://github.com/pypa/virtualenv/security/advisories/GHSA-gm75-4285-phgw) | 2026-11-21 | pip | virtualenv | 6.0 |  |  | Anthropic finding ANT-2026-QZDZJBPR, seen on GitHub: https://github.com/pypa/virtualenv/pull/3657 |
