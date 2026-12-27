@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 738**
 
-**GHSAs w/o CVE: 340**
+**GHSAs w/o CVE: 348**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -271,8 +271,12 @@ This project is maintained on a best effort basis.
 | [CVE-2026-116611](https://www.cve.org/CVERecord?id=CVE-2026-116611) | 2026-12-10 | Red Hat | Red Hat Enterprise Linux 10 | 5.4 |  |  | Upstream acknowledges Ada Logics (Ada Logics) and Claude (Anthropic) as the original reporters. |
 | [CVE-2026-97050](https://www.cve.org/CVERecord?id=CVE-2026-97050) | 2026-12-10 | Go standard library | encoding/json | 7.5 |  |  | Anthropic and Ada Logics |
 | [CVE-2026-97048](https://www.cve.org/CVERecord?id=CVE-2026-97048) | 2026-12-10 | Go standard library | mime/multipart | 7.5 |  |  | Anthropic and Ada Logics |
+| [GHSA-2chc-cxmr-j4p3](https://github.com/TryGhost/Ghost/security/advisories/GHSA-2chc-cxmr-j4p3) | 2026-12-10 | npm | ghost | 8.8 |  |  | Discovered by Anthropic Anthropic finding ANT-2026-A1MZLBZ9, seen in the repository advisory |
 | [GHSA-6c98-5j4p-f69x](https://github.com/pypa/virtualenv/security/advisories/GHSA-6c98-5j4p-f69x) | 2026-12-10 | pip | virtualenv | 3.1 |  |  | Anthropic finding ANT-2026-AEJDURNH, seen on GitHub: https://github.com/pypa/virtualenv/pull/3783 |
+| [GHSA-9p4q-fw28-pgx8](https://github.com/TryGhost/Ghost/security/advisories/GHSA-9p4q-fw28-pgx8) | 2026-12-10 | npm | ghost | 7.2 |  |  | Discovered by Anthropic Anthropic finding ANT-2026-D7X72DVD, seen in the repository advisory |
 | [GHSA-fc9f-wpf7-548x](https://github.com/tox-dev/filelock/security/advisories/GHSA-fc9f-wpf7-548x) | 2026-12-10 | pip | filelock | 2.5 |  |  | Anthropic's OSS Scanner, `ANT-2026-QO9TS07I`. Anthropic finding ANT-2026-QO9TS07I, seen in the repository advisory |
+| [GHSA-g4rv-qg34-mh56](https://github.com/TryGhost/Ghost/security/advisories/GHSA-g4rv-qg34-mh56) | 2026-12-10 | npm | ghost | 8.2 |  |  | Discovered by Anthropic Anthropic finding ANT-2026-XMPRAQBR, seen in the repository advisory |
+| [GHSA-q4hr-cp7f-fcwh](https://github.com/TryGhost/Ghost/security/advisories/GHSA-q4hr-cp7f-fcwh) | 2026-12-10 | npm | ghost | 6.5 |  |  | Discovered by Anthropic Anthropic finding ANT-2026-5IETMK7V, seen in the repository advisory |
 | [GHSA-q8x5-5vj8-hpr9](https://github.com/pypa/virtualenv/security/advisories/GHSA-q8x5-5vj8-hpr9) | 2026-12-10 | pip | virtualenv | 6.7 |  |  | Anthropic finding ANT-2026-ZMOCG7SF, seen on GitHub: https://github.com/pypa/virtualenv/pull/3784 |
 | [CVE-2026-144283](https://www.cve.org/CVERecord?id=CVE-2026-144283) | 2026-12-09 | nodejs | node | 5.9 |  |  | Chris Rohlf in collaboration with Claude and Anthropic Research \| ShogunPanda \| aduh95 |
 | [CVE-2026-133557](https://www.cve.org/CVERecord?id=CVE-2026-133557) | 2026-12-09 | NLnet Labs | Unbound | 9.3 |  |  | Ben Morris (Anthropic) \| huhpn (Independent Security Researcher) \| OpenAI Security Research |
@@ -490,9 +494,13 @@ This project is maintained on a best effort basis.
 | [CVE-2026-129289](https://www.cve.org/CVERecord?id=CVE-2026-129289) | 2026-11-19 | PHP Group | PHP | 9.2 |  | ✅ | Stephan Lipp (Ada Logics / Anthropic) \| David Korczynski (Ada Logics / Anthropic) \| Aviral Srivastava \| Jakub Zelenka \| Ondřej Surý \| Arnaud Le Blanc |
 | [CVE-2026-127960](https://www.cve.org/CVERecord?id=CVE-2026-127960) | 2026-11-19 | PHP Group | PHP | 8.7 |  |  | benzdeus \| Stephan Lipp (Ada Logics / Anthropic) \| Jakub Zelenka \| Arnaud Le Blanc |
 | [CVE-2026-62257](https://www.cve.org/CVERecord?id=CVE-2026-62257) | 2026-11-19 | samtools | htslib | 8.8 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-H4RM2RMD) |  | Anthropic |
+| [GHSA-34m4-m9fh-gqp5](https://github.com/ruby/ruby/security/advisories/GHSA-34m4-m9fh-gqp5) | 2026-11-19 | ruby | ruby |  |  |  | Thanks to Stephan Lipp (Ada Logics) and Anthropic for reporting this issue. |
+| [GHSA-7whj-cfh7-xgm4](https://github.com/ruby/ruby/security/advisories/GHSA-7whj-cfh7-xgm4) | 2026-11-19 | ruby | ruby |  |  |  | Thanks to Stephan Lipp (Ada Logics) and Anthropic for reporting this issue. |
+| [GHSA-7x2q-68qv-6p8x](https://github.com/ruby/ruby/security/advisories/GHSA-7x2q-68qv-6p8x) | 2026-11-19 | ruby | ruby |  |  |  | Thanks to Stephan Lipp (Ada Logics) and Anthropic for reporting this issue. |
 | [GHSA-fv5q-88h2-r825](https://github.com/pytest-dev/pytest-env/security/advisories/GHSA-fv5q-88h2-r825) | 2026-11-19 | pip | pytest-env | 2.6 |  |  | Anthropic finding ANT-2026-359WQ8C1, seen on GitHub: https://github.com/pytest-dev/pytest-env/pull/353 |
 | [GHSA-qp92-6qfc-m3qp](https://github.com/cdxgen/cdxgen/security/advisories/GHSA-qp92-6qfc-m3qp) | 2026-11-19 | @cdxgen | cdxgen |  |  |  | Anthropic finding ANT-2026-D44OIDDZ, seen on GitHub: https://github.com/cdxgen/cdxgen/pull/4881 |
 | [GHSA-wjv6-g8fv-jpx8](https://github.com/pytest-dev/pytest-env/security/advisories/GHSA-wjv6-g8fv-jpx8) | 2026-11-19 | pip | pytest-env | 2.6 |  |  | Anthropic finding ANT-2026-3ZPMZ8RN, seen on GitHub: https://github.com/pytest-dev/pytest-env/pull/354 |
+| [GHSA-wpqw-5qxg-m68r](https://github.com/ruby/ruby/security/advisories/GHSA-wpqw-5qxg-m68r) | 2026-11-19 | ruby | ruby |  |  |  | Thanks to Stephan Lipp (Ada Logics) and Anthropic for reporting this issue. |
 | [CVE-2026-121482](https://www.cve.org/CVERecord?id=CVE-2026-121482) | 2026-11-18 | OpenSSL | OpenSSL | 7.5 |  |  | Alex Gaynor (Anthropic) \| Neil Horman |
 | [GHSA-4v9j-h5v5-4vjw](https://github.com/jhaals/yopass/security/advisories/GHSA-4v9j-h5v5-4vjw) | 2026-11-18 | jhaals | yopass | 4.3 |  |  | Anthropic OSS Scanner \| @inanna-malick (reporter) Anthropic finding ANT-2026-GYM6EOBN, seen in the repository advisory |
 | [CVE-2026-129512](https://www.cve.org/CVERecord?id=CVE-2026-129512) | 2026-11-17 | Apache Software Foundation | Apache log4net | 5.3 |  |  | The Apache Software Foundation \| Anthropic OSS Scanner \| Jan Friedrich |
