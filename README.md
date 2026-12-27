@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 740**
 
-**GHSAs w/o CVE: 724**
+**GHSAs w/o CVE: 726**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -147,6 +147,8 @@ This project is maintained on a best effort basis.
 | [GHSA-hmjm-gm84-qmx6](https://github.com/vbpf/prevail/security/advisories/GHSA-hmjm-gm84-qmx6) | 2026-12-24 | vbpf | prevail |  |  |  | Anthropic OSS Scanner \| @inanna-malick (reporter) Anthropic finding ANT-2026-BP86KB72, ANT-2026-SG6XOZ8A, seen in the repository advisory |
 | [CVE-2026-158239](https://www.cve.org/CVERecord?id=CVE-2026-158239) | 2026-12-22 | HumHub | HumHub | 5.3 |  |  | OrolXamraev \| Anthropic's OSS Scanner \| Lucas Bartholemy |
 | [CVE-2026-120664](https://www.cve.org/CVERecord?id=CVE-2026-120664) | 2026-12-22 | OpenSSL Projects | OpenSSL Library | 7.5 |  |  | Anthropic's OSS Scanner. \| Bob Beck |
+| [GHSA-cq5h-xgh7-v798](https://github.com/mozilla/sccache/security/advisories/GHSA-cq5h-xgh7-v798) | 2026-12-21 | rust | sccache |  |  |  | OSS Scanner Anthropic finding ANT-2026-B5XPB43T, seen in the repository advisory |
+| [GHSA-gr75-9mh4-3p26](https://github.com/mozilla/sccache/security/advisories/GHSA-gr75-9mh4-3p26) | 2026-12-21 | rust | sccache |  |  |  | OSS Scanner Anthropic finding ANT-2026-YWGPBTE0, seen in the repository advisory |
 | [CVE-2026-156416](https://www.cve.org/CVERecord?id=CVE-2026-156416) | 2026-12-20 | FFmpeg | FFmpeg | 7.3 |  |  | Joshua Rogers (AISLE Research), Anthropic's OSS Scanner \| Michael Niedermayer |
 | [CVE-2026-156415](https://www.cve.org/CVERecord?id=CVE-2026-156415) | 2026-12-20 | FFmpeg | FFmpeg | 6.8 |  |  | Joshua Rogers (AISLE Research), Anthropic's OSS Scanner \| Michael Niedermayer |
 | [CVE-2026-156414](https://www.cve.org/CVERecord?id=CVE-2026-156414) | 2026-12-20 | FFmpeg | FFmpeg | 8.5 |  |  | Joshua Rogers (AISLE Research), Anthropic's OSS Scanner \| Michael Niedermayer |
