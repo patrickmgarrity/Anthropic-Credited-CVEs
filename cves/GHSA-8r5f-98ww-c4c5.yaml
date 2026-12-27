@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-8r5f-98ww-c4c5
+date: '2026-09-05'
+vendor: rust
+product: uu_cp
+cvss: null
+credit: found by Anthropic | @DavidKorczynski (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/uutils/coreutils/security/advisories/GHSA-8r5f-98ww-c4c5
+notes: Anthropic finding ANT-2026-86676QR7, seen in the repository advisory
+auto_discovered: true
