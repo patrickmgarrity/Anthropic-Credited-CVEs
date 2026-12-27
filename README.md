@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 736**
+**CVEs: 738**
 
 **GHSAs w/o CVE: 336**
 
@@ -96,6 +96,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-155035](https://www.cve.org/CVERecord?id=CVE-2026-155035) | 2026-12-18 |  |  | 9.8 |  |  | Anthropic's OSS Scanner |
 | [CVE-2026-155034](https://www.cve.org/CVERecord?id=CVE-2026-155034) | 2026-12-18 |  |  | 9.1 |  |  | Anthropic's OSS Scanner |
 | [CVE-2026-154210](https://www.cve.org/CVERecord?id=CVE-2026-154210) | 2026-12-18 | Sibionics | SIBIONICS GS3 | 8.7 |  |  | Mohamed Ouad (Doyensec) |
+| [CVE-2026-151720](https://www.cve.org/CVERecord?id=CVE-2026-151720) | 2026-12-18 | opencontainers | runc |  |  |  | - Originally found and reported by Lei Wang and Huanzhang Lin (NebulaLab, HuaweiCloud). - Also found and reported by (in no particular order): - Anthropic's OSS Scanner (ANT-2026-D3J5KYWE, scan runc-20261116-004); - Immanuel Tikhonov; - Ozgun Kultekin (Wakefield); - Tomás Senart (Perfloop); - Alex Y Anthropic finding ANT-2026-D3J5KYWE, seen in the repository advisory |
 | [CVE-2026-101932](https://www.cve.org/CVERecord?id=CVE-2026-101932) | 2026-12-18 | The Document Foundation | LibreOffice | 5.4 |  |  | Claude, found by Anthropic using agents to study the security of open-source projects \| Ada Logics, validating and reporting \| Caolán McNamara of Collabora Productivity |
 | [CVE-2026-101931](https://www.cve.org/CVERecord?id=CVE-2026-101931) | 2026-12-18 | The Document Foundation | LibreOffice | 7.3 |  |  | Claude, found by Anthropic using agents to study the security of open-source projects \| Ada Logics, validating and reporting \| Werner S. Teunissen (wSite Technology) \| Michael Stahl of Collabora Productivity \| Stephan Bergmann of Collabora Productivity |
 | [GHSA-49h3-2f2x-9f8x](https://github.com/ntop/ntopng/security/advisories/GHSA-49h3-2f2x-9f8x) | 2026-12-18 | ntop | ntopng | 3.1 |  |  | Anthropic OSS Scanner \| @inanna-malick (reporter) Anthropic finding ANT-2026-3CVKWV8V, ANT-2026-3F1HXJXQ, ANT-2026-U2NTW31Z, ANT-2026-XK525I42, seen in the repository advisory |
@@ -517,6 +518,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-120151](https://www.cve.org/CVERecord?id=CVE-2026-120151) | 2026-11-12 | n/a | PostgreSQL | 8.8 |  |  | The PostgreSQL project thanks Claude and Ada Logics for reporting this problem. |
 | [CVE-2026-120150](https://www.cve.org/CVERecord?id=CVE-2026-120150) | 2026-11-12 | n/a | PostgreSQL | 8.8 |  |  | The PostgreSQL project thanks Claude and Ada Logics for reporting this problem. |
 | [CVE-2026-120033](https://www.cve.org/CVERecord?id=CVE-2026-120033) | 2026-11-12 | frrouting | frrouting | 6.0 |  |  | Srinivasan Koona Lokabiraman <srinivasan@nexthop.ai> (not reported as security issue) \| Anthropic OSS-scanner (re-report, ANT-2026-GSLEN9XB) |
+| [CVE-2026-119101](https://www.cve.org/CVERecord?id=CVE-2026-119101) | 2026-11-12 | opencontainers | runc | 7.9 |  |  | Giuseppe Scrivano (@giuseppe) submitted crun to [Anthropic's OSS Scanner](https://github.com/anthropics/oss-scanner), which found the issue. The root cause is in CRIU, while runc and crun now refuse such mount keys, so they are protected even with an unpatched CRIU. \| @kolyshkin (coordinator) |
 | [CVE-2026-116326](https://www.cve.org/CVERecord?id=CVE-2026-116326) | 2026-11-12 | n/a | PostgreSQL | 8.8 |  |  | The PostgreSQL project thanks Dwij Mehta, Ngoc Trần, and Anthropic OSS program for reporting this problem. |
 | [CVE-2026-116325](https://www.cve.org/CVERecord?id=CVE-2026-116325) | 2026-11-12 | n/a | PostgreSQL | 8.0 |  |  | The PostgreSQL project thanks Anthropic OSS program for reporting this problem. |
 | [CVE-2026-116323](https://www.cve.org/CVERecord?id=CVE-2026-116323) | 2026-11-12 | n/a | PostgreSQL | 8.8 |  |  | The PostgreSQL project thanks Anthropic OSS program for reporting this problem. |

@@ -495,6 +495,21 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-151720
+  ghsa: GHSA-xvf6-j2xc-68w3
+  date: '2026-12-18'
+  vendor: opencontainers
+  product: runc
+  cvss: null
+  credit: >-
+    - Originally found and reported by Lei Wang and Huanzhang Lin (NebulaLab, HuaweiCloud). - Also found
+    and reported by (in no particular order): - Anthropic's OSS Scanner (ANT-2026-D3J5KYWE, scan runc-20261116-004);
+    - Immanuel Tikhonov; - Ozgun Kultekin (Wakefield); - Tomás Senart (Perfloop); - Alex Y
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-151720
+  ghsa_link: https://github.com/opencontainers/runc/security/advisories/GHSA-xvf6-j2xc-68w3
+  notes: Anthropic finding ANT-2026-D3J5KYWE, seen in the repository advisory
+  auto_discovered: true
 - cve: CVE-2026-101932
   ghsa: null
   date: '2026-12-18'
@@ -6052,6 +6067,21 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-120033
   ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-119101
+  ghsa: GHSA-g2c3-j8g3-7gpw
+  date: '2026-11-12'
+  vendor: opencontainers
+  product: runc
+  cvss: 7.9
+  credit: >-
+    Giuseppe Scrivano (@giuseppe) submitted crun to [Anthropic's OSS Scanner](https://github.com/anthropics/oss-scanner),
+    which found the issue. The root cause is in CRIU, while runc and crun now refuse such mount keys,
+    so they are protected even with an unpatched CRIU. | @kolyshkin (coordinator)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-119101
+  ghsa_link: https://github.com/opencontainers/runc/security/advisories/GHSA-g2c3-j8g3-7gpw
   notes: null
   auto_discovered: true
 - cve: CVE-2026-116326
