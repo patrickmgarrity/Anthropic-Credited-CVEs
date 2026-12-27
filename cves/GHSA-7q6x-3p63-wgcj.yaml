@@ -1,0 +1,18 @@
+cve: null
+ghsa: GHSA-7q6x-3p63-wgcj
+date: '2026-11-22'
+vendor: radareorg
+product: radare2
+cvss: 3.3
+credit: >-
+  Anthropic OSS Scanner | The fix was authored by pancake (commit author of `a3ec2f06c8`). The commit
+  message carries no reporter, issue, pull request or scan ID, and no linked report was located, so the
+  original finder is unresolved and the credits field is left empty. Neighbouring commits in the same
+  file cite OSS-SCAN IDs
+status: published
+cve_link: null
+ghsa_link: https://github.com/radareorg/radare2/security/advisories/GHSA-7q6x-3p63-wgcj
+notes: >-
+  Anthropic finding ANT-2026-8S1EM273, ANT-2026-APBSO4IV, ANT-2026-ONNCTBSL, ANT-2026-X296NRNG, seen in
+  the repository advisory
+auto_discovered: true

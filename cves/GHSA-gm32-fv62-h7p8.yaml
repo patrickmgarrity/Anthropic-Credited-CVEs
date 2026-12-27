@@ -1,0 +1,17 @@
+cve: null
+ghsa: GHSA-gm32-fv62-h7p8
+date: '2026-11-22'
+vendor: radareorg
+product: radare2
+cvss: 3.1
+credit: >-
+  Anthropic OSS Scanner | - Found by the OSS-SCAN automated scan, finding ID **ANT-2026-532MU2IT**, as
+  cited in the fix commit message. No individual GitHub account for the finder could be verified, so no
+  finder credit is assigned. - Fix authored by pancake (GitHub `radare`), credited as remediation developer
+  only.
+status: published
+cve_link: null
+ghsa_link: https://github.com/radareorg/radare2/security/advisories/GHSA-gm32-fv62-h7p8
+notes: >-
+  Anthropic finding ANT-2026-532MU2IT, ANT-2026-LLEKK54G, ANT-2026-ZWRJ2NC2, seen in the repository advisory
+auto_discovered: true

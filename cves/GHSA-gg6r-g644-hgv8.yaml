@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-gg6r-g644-hgv8
+date: '2026-11-22'
+vendor: radareorg
+product: radare2
+cvss: 5.5
+credit: >-
+  Anthropic OSS Scanner | - Found by an automated OSS-SCAN analysis, internal ID **ANT-2026-Y8KN0CYR**,
+  which is cited in the fix commit message. No GitHub login could be verified for the finder, so the credits
+  field is empty. - Fix by pancake (radare2 maintainer).
+status: published
+cve_link: null
+ghsa_link: https://github.com/radareorg/radare2/security/advisories/GHSA-gg6r-g644-hgv8
+notes: Anthropic finding ANT-2026-Y8KN0CYR, seen in the repository advisory
+auto_discovered: true

@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-cm58-2vx3-8g3x
+date: '2026-11-22'
+vendor: radareorg
+product: radare2
+cvss: 5.5
+credit: >-
+  Anthropic OSS Scanner | - Found by an automated scan, referenced in the fix commit as `OSS-SCAN - ANT-2026-Z8GN5FTO`
+  (https://github.com/radareorg/radare2/commit/fedd630ca4a55b6d79e00a659307a265d4b35d27). No public report
+  or GitHub login for the finder could be verified, so no finder is listed in credits. - The fix was wri
+status: published
+cve_link: null
+ghsa_link: https://github.com/radareorg/radare2/security/advisories/GHSA-cm58-2vx3-8g3x
+notes: Anthropic finding ANT-2026-Z8GN5FTO, seen in the repository advisory
+auto_discovered: true
