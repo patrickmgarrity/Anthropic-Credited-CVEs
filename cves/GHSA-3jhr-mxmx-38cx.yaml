@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-3jhr-mxmx-38cx
+date: '2026-08-10'
+vendor: getgrav
+product: grav
+cvss: null
+credit: >-
+  Discovered by Anthropic | Originally reported by alham-rizvi. | @alham-rizvi (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-3jhr-mxmx-38cx
+notes: Anthropic finding ANT-2026-MOMABGYX, seen in the repository advisory
+auto_discovered: true

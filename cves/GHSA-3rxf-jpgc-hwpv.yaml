@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-3rxf-jpgc-hwpv
+date: '2026-10-31'
+vendor: getgrav
+product: grav
+cvss: null
+credit: Discovered by Anthropic's OSS Scanner (ANT-2026-Y69QQ2NV, ANT-2026-BZSTD7UK).
+status: published
+cve_link: null
+ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-3rxf-jpgc-hwpv
+notes: >-
+  Anthropic finding ANT-2026-BZSTD7UK, ANT-2026-Y69QQ2NV, seen in the repository advisory
+auto_discovered: true

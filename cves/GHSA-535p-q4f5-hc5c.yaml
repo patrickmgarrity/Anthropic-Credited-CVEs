@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-535p-q4f5-hc5c
+date: '2026-11-25'
+vendor: getgrav
+product: grav
+cvss: null
+credit: Discovered by Anthropic's OSS Scanner (ANT-2026-CAESEGCR).
+status: published
+cve_link: null
+ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-535p-q4f5-hc5c
+notes: Anthropic finding ANT-2026-CAESEGCR, seen in the repository advisory
+auto_discovered: true

@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-gjx7-95hg-x969
+date: '2026-10-31'
+vendor: getgrav
+product: grav
+cvss: null
+credit: Discovered by Anthropic's OSS Scanner (ANT-2026-W7PWSBH5).
+status: published
+cve_link: null
+ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-gjx7-95hg-x969
+notes: Anthropic finding ANT-2026-W7PWSBH5, seen in the repository advisory
+auto_discovered: true

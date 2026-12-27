@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-m2mr-hhjj-p3v2
+date: '2026-10-31'
+vendor: getgrav
+product: grav
+cvss: null
+credit: Discovered by Anthropic's OSS Scanner (ANT-2026-X8T29AR1).
+status: published
+cve_link: null
+ghsa_link: https://github.com/getgrav/grav/security/advisories/GHSA-m2mr-hhjj-p3v2
+notes: Anthropic finding ANT-2026-X8T29AR1, seen in the repository advisory
+auto_discovered: true
