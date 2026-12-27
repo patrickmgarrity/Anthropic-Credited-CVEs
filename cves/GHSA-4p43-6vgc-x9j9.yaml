@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-4p43-6vgc-x9j9
+date: '2026-12-14'
+vendor: owasp-modsecurity
+product: ModSecurity-nginx
+cvss: 5.8
+credit: Discovered by Anthropic
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/owasp-modsecurity/ModSecurity-nginx/security/advisories/GHSA-4p43-6vgc-x9j9
+notes: Anthropic finding ANT-2026-L233HLAM, seen in the repository advisory
+auto_discovered: true

@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-jqxg-36p5-9cm3
+date: '2026-12-14'
+vendor: owasp-modsecurity
+product: ModSecurity-nginx
+cvss: 4.8
+credit: >-
+  Reported by the Anthropic OSS Scanner (oss-scanner@anthropic.com). Machine-generated report; triaged
+  by the ModSecurity maintainers.
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/owasp-modsecurity/ModSecurity-nginx/security/advisories/GHSA-jqxg-36p5-9cm3
+notes: Anthropic finding ANT-2026-RM5OZJCR, seen in the repository advisory
+auto_discovered: true
