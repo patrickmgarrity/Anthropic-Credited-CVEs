@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-669j-gr7x-36h5
+date: '2026-12-05'
+vendor: '@modelcontextprotocol'
+product: server-everything
+cvss: null
+credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-669j-gr7x-36h5
+notes: Anthropic finding ANT-2026-Y0IDWZ23, seen in the repository advisory
+auto_discovered: true

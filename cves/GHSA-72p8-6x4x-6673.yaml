@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-72p8-6x4x-6673
+date: '2026-12-05'
+vendor: '@modelcontextprotocol'
+product: server-memory
+cvss: null
+credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-72p8-6x4x-6673
+notes: Anthropic finding ANT-2026-0Z87PUDP, seen in the repository advisory
+auto_discovered: true

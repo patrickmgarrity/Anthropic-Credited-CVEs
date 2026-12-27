@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-3xw7-4r9f-3qf8
+date: '2026-12-05'
+vendor: pip
+product: mcp-server-fetch
+cvss: null
+credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-3xw7-4r9f-3qf8
+notes: Anthropic finding ANT-2026-GLR204OE, seen in the repository advisory
+auto_discovered: true

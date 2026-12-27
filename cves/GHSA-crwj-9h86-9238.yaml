@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-crwj-9h86-9238
+date: '2026-12-05'
+vendor: pip
+product: mcp-server-git
+cvss: null
+credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-crwj-9h86-9238
+notes: Anthropic finding ANT-2026-Z61I6AL5, seen in the repository advisory
+auto_discovered: true

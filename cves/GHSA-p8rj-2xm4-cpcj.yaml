@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-p8rj-2xm4-cpcj
+date: '2026-12-05'
+vendor: pip
+product: mcp-server-git
+cvss: null
+credit: Anthropic OSS Scanner | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-p8rj-2xm4-cpcj
+notes: Anthropic finding ANT-2026-IKRJ7310, seen in the repository advisory
+auto_discovered: true
