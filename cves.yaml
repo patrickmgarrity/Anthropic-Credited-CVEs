@@ -20293,6 +20293,32 @@
   notes: Anthropic finding ANT-2026-GYM6EOBN, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-gm52-6h3w-97v4
+  date: '2026-11-18'
+  vendor: wordpress
+  product: WordPress
+  cvss: null
+  credit: Discovered and responsibly disclosed by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-gm52-6h3w-97v4
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rcr3-43fx-wqfv
+  date: '2026-11-18'
+  vendor: wordpress
+  product: WordPress
+  cvss: null
+  credit: Discovered and responsibly disclosed by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-rcr3-43fx-wqfv
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-rg4g-948r-cwhj
   date: '2026-11-18'
   vendor: rust
@@ -28565,6 +28591,19 @@
     Anthropic finding ANT-2026-OAHW5JGL, seen on GitHub: https://github.com/pypa/pipx/pull/2240
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-j3rg-rwgx-7wx7
+  date: '2026-10-29'
+  vendor: wordpress
+  product: WordPress
+  cvss: null
+  credit: Discovered and responsibly disclosed by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-j3rg-rwgx-7wx7
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-j88j-g3p6-jw4w
   date: '2026-10-29'
   vendor: pip
@@ -28645,6 +28684,19 @@
   cve_link: null
   ghsa_link: https://github.com/tox-dev/pipdeptree/security/advisories/GHSA-mmh2-6558-mj85
   notes: Anthropic finding ANT-2026-Z9AS1DJ5, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mqjw-vvgg-xfvf
+  date: '2026-10-29'
+  vendor: wordpress
+  product: WordPress
+  cvss: null
+  credit: Discovered and responsibly disclosed by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-mqjw-vvgg-xfvf
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-p7m9-38f5-gq6c
@@ -31314,6 +31366,32 @@
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-63272
   ghsa_link: null
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-CRFDC4JM
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-33wf-p63q-w25f
+  date: '2026-09-18'
+  vendor: wordpress
+  product: WordPress
+  cvss: 6.5
+  credit: Discovered and responsibly disclosed by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-33wf-p63q-w25f
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-w57f-v787-qhpf
+  date: '2026-09-18'
+  vendor: wordpress
+  product: WordPress
+  cvss: 4.3
+  credit: Discovered and responsibly disclosed by Anthropic
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-w57f-v787-qhpf
   notes: null
   auto_discovered: true
 - cve: CVE-2026-93292
