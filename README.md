@@ -5,7 +5,7 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
 
 **CVEs: 835**
 
-**GHSAs w/o CVE: 1828**
+**GHSAs w/o CVE: 1831**
 
 **Advisories w/o GHSA/CVE: 120**
 
@@ -1993,6 +1993,8 @@ This project is maintained on a best effort basis.
 | [GHSA-vq5x-84qg-f883](https://github.com/discourse/discourse/security/advisories/GHSA-vq5x-84qg-f883) | 2026-11-10 | discourse | Discourse |  |  |  | Discovered by Anthropic Anthropic finding ANT-2026-7X9UVRAT, seen in the repository advisory |
 | [GHSA-w69f-7gf7-8xwj](https://github.com/discourse/discourse/security/advisories/GHSA-w69f-7gf7-8xwj) | 2026-11-10 | discourse | Discourse | 8.2 |  |  | Discovered by Anthropic Anthropic finding ANT-2026-QLGMPQRV, seen in the repository advisory |
 | [CVE-2026-119610](https://www.cve.org/CVERecord?id=CVE-2026-119610) | 2026-11-09 | Red Hat | Red Hat Enterprise Linux 10 | 8.2 |  |  | Upstream acknowledges Ada Logics (Ada Logics) and Claude (Anthropic) as the original reporters. |
+| [GHSA-g6p7-cx52-hcrj](https://github.com/PrestaShop/PrestaShop/security/advisories/GHSA-g6p7-cx52-hcrj) | 2026-11-09 | prestashop | prestashop | 4.8 |  |  | Anthropic Research \| @isanghyeon (finder) \| @dawitngoliath (finder) |
+| [GHSA-wrmc-gmx5-9hhc](https://github.com/PrestaShop/PrestaShop/security/advisories/GHSA-wrmc-gmx5-9hhc) | 2026-11-09 | prestashop | prestashop | 8.5 |  |  | @ghostbyt3 (finder) \| @D4mianWayne (finder) |
 | [GHSA-2qpx-pwmq-r27r](https://github.com/web-token/jwt-framework/security/advisories/GHSA-2qpx-pwmq-r27r) | 2026-11-08 | web-token | jwt-library |  |  |  | Reported by Anthropic's OSS Scanner (ANT-2026-PQVGNF4G). \| @oss-scanner (reporter) Anthropic finding ANT-2026-PQVGNF4G, seen in the repository advisory |
 | [GHSA-2xq2-pp89-x7fr](https://github.com/web-token/jwt-framework/security/advisories/GHSA-2xq2-pp89-x7fr) | 2026-11-08 | web-token | jwt-library |  |  |  | Reported by Anthropic's OSS Scanner (ANT-2026-M729NBUL). \| @oss-scanner (reporter) Anthropic finding ANT-2026-M729NBUL, seen in the repository advisory |
 | [GHSA-3vqw-452c-g726](https://github.com/web-token/jwt-framework/security/advisories/GHSA-3vqw-452c-g726) | 2026-11-08 | web-token | jwt-library |  |  |  | Reported by Anthropic's OSS Scanner (ANT-2026-P0RDGIIJ). \| @oss-scanner (reporter) Anthropic finding ANT-2026-P0RDGIIJ, seen in the repository advisory |
@@ -2437,6 +2439,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-76891](https://www.cve.org/CVERecord?id=CVE-2026-76891) | 2026-08-19 | Wireshark Foundation | Wireshark | 3.1 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-27KVBTTP) |  | Claude and Ada Logics |
 | [CVE-2026-76890](https://www.cve.org/CVERecord?id=CVE-2026-76890) | 2026-08-19 | Wireshark Foundation | Wireshark | 3.1 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-GACTPNVK) |  | Claude and Ada Logics |
 | [CVE-2026-76888](https://www.cve.org/CVERecord?id=CVE-2026-76888) | 2026-08-19 | Wireshark Foundation | Wireshark | 3.1 | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-05VXN1Y6) |  | Claude and Ada Logics |
+| [GHSA-whxq-pxj5-qq7v](https://github.com/PrestaShop/PrestaShop/security/advisories/GHSA-whxq-pxj5-qq7v) | 2026-08-18 | prestashop | prestashop | 6.5 |  |  |  |
 | [GHSA-89mx-58f6-9q79](https://red.anthropic.com/2026/cvd/findings/ANT-2026-8RX9XHEB) | 2026-08-17 | php | php-src |  | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-8RX9XHEB) |  | Anthropic |
 | [GHSA-9qm2-7vmf-h64f](https://red.anthropic.com/2026/cvd/findings/ANT-2026-YZAKBHEW) | 2026-08-17 | facebook | hermes |  | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-YZAKBHEW) |  | Anthropic |
 | [GHSA-fwmw-7h2j-8687](https://red.anthropic.com/2026/cvd/findings/ANT-2026-MAPZGQDY) | 2026-08-17 |  | jsoncons |  | [🔗](https://red.anthropic.com/2026/cvd/findings/ANT-2026-MAPZGQDY) |  | Anthropic |

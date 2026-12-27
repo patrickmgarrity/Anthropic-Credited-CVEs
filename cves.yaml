@@ -25815,6 +25815,30 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-g6p7-cx52-hcrj
+  date: '2026-11-09'
+  vendor: prestashop
+  product: prestashop
+  cvss: 4.8
+  credit: Anthropic Research | @isanghyeon (finder) | @dawitngoliath (finder)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/PrestaShop/PrestaShop/security/advisories/GHSA-g6p7-cx52-hcrj
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wrmc-gmx5-9hhc
+  date: '2026-11-09'
+  vendor: prestashop
+  product: prestashop
+  cvss: 8.5
+  credit: '@ghostbyt3 (finder) | @D4mianWayne (finder)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/PrestaShop/PrestaShop/security/advisories/GHSA-wrmc-gmx5-9hhc
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-2qpx-pwmq-r27r
   date: '2026-11-08'
   vendor: web-token
@@ -31624,6 +31648,18 @@
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-76888
   ghsa_link: null
   ledger_link: https://red.anthropic.com/2026/cvd/findings/ANT-2026-05VXN1Y6
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-whxq-pxj5-qq7v
+  date: '2026-08-18'
+  vendor: prestashop
+  product: prestashop
+  cvss: 6.5
+  credit: ''
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/PrestaShop/PrestaShop/security/advisories/GHSA-whxq-pxj5-qq7v
   notes: null
   auto_discovered: true
 - cve: null
