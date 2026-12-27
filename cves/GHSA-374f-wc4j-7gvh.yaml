@@ -1,0 +1,18 @@
+cve: null
+ghsa: GHSA-374f-wc4j-7gvh
+date: '2026-11-19'
+vendor: '@cdxgen'
+product: cdxgen
+cvss: null
+credit: >-
+  These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261117-013) and reported as ANT-2026-0RATASDL,
+  ANT-2026-5WY66LEN, ANT-2026-B9DTNE02, ANT-2026-DQDYCVXP, ANT-2026-GE7TK2CI, ANT-2026-GQVD3JVU, ANT-2026-GSJ0J4OE,
+  ANT-2026-L42RWFS3, ANT-2026-S1S6CK7F, ANT-2026-YKRA3Y9F, and were fixed b
+status: published
+cve_link: null
+ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-374f-wc4j-7gvh
+notes: >-
+  Anthropic finding ANT-2026-0RATASDL, ANT-2026-5WY66LEN, ANT-2026-B9DTNE02, ANT-2026-DQDYCVXP, ANT-2026-GE7TK2CI,
+  ANT-2026-GQVD3JVU, ANT-2026-GSJ0J4OE, ANT-2026-L42RWFS3, ANT-2026-S1S6CK7F, ANT-2026-YKRA3Y9F, seen
+  in the repository advisory
+auto_discovered: true

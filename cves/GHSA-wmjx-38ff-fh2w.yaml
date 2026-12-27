@@ -1,0 +1,19 @@
+cve: null
+ghsa: GHSA-wmjx-38ff-fh2w
+date: '2026-11-13'
+vendor: '@cdxgen'
+product: cdxgen
+cvss: 6.5
+credit: >-
+  These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-NLI9EQOY,
+  ANT-2026-139ORLJT, ANT-2026-WUBFU6Y4, ANT-2026-9LHV4LU6, ANT-2026-H1L2J8Z2, ANT-2026-5ROMP9QY, ANT-2026-SZKDFHPU,
+  ANT-2026-HWO7G7CV, ANT-2026-VBVTJ6MX, ANT-2026-HQHN33ER, ANT-2026-XR84GH4
+status: published
+cve_link: null
+ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-wmjx-38ff-fh2w
+notes: >-
+  Anthropic finding ANT-2026-139ORLJT, ANT-2026-5ROMP9QY, ANT-2026-9LHV4LU6, ANT-2026-AGDSQNKQ, ANT-2026-H1L2J8Z2,
+  ANT-2026-HQHN33ER, ANT-2026-HWO7G7CV, ANT-2026-KJ2RTW88, ANT-2026-NLI9EQOY, ANT-2026-POT773PO, ANT-2026-S3OQ5GZQ,
+  ANT-2026-SZKDFHPU, ANT-2026-U7IS9HJH, ANT-2026-VBVTJ6MX, ANT-2026-WUBFU6Y4, ANT-2026-XR84GH43, seen
+  in the repository advisory
+auto_discovered: true

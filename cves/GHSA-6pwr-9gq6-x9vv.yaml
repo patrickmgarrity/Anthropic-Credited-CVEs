@@ -1,0 +1,16 @@
+cve: null
+ghsa: GHSA-6pwr-9gq6-x9vv
+date: '2026-11-13'
+vendor: '@cdxgen'
+product: cdxgen
+cvss: 5.3
+credit: >-
+  These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-XWS361CO,
+  ANT-2026-4QYG8XQP, ANT-2026-KDJIGVFC, ANT-2026-CJHXKAG4.
+status: published
+cve_link: null
+ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-6pwr-9gq6-x9vv
+notes: >-
+  Anthropic finding ANT-2026-4QYG8XQP, ANT-2026-CJHXKAG4, ANT-2026-KDJIGVFC, ANT-2026-XWS361CO, seen in
+  the repository advisory
+auto_discovered: true

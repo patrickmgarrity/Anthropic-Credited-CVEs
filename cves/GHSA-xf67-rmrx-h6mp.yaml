@@ -1,0 +1,20 @@
+cve: null
+ghsa: GHSA-xf67-rmrx-h6mp
+date: '2026-11-19'
+vendor: '@cdxgen'
+product: cdxgen
+cvss: null
+credit: >-
+  These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261117-013) and reported as ANT-2026-1MPRQPVO,
+  ANT-2026-5SBZDSFO, ANT-2026-6AMW7ADX, ANT-2026-6BBSL7YN, ANT-2026-7X4Y7AQ0, ANT-2026-9ZHAWOJL, ANT-2026-A7OJ8TJ2,
+  ANT-2026-CQEF7LZA, ANT-2026-EEHIOKSS, ANT-2026-GI3FN01B, ANT-2026-HWBMNA2
+status: published
+cve_link: null
+ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-xf67-rmrx-h6mp
+notes: >-
+  Anthropic finding ANT-2026-1MPRQPVO, ANT-2026-5SBZDSFO, ANT-2026-6AMW7ADX, ANT-2026-6BBSL7YN, ANT-2026-7X4Y7AQ0,
+  ANT-2026-9ZHAWOJL, ANT-2026-A7OJ8TJ2, ANT-2026-CQEF7LZA, ANT-2026-EEHIOKSS, ANT-2026-GI3FN01B, ANT-2026-HWBMNA24,
+  ANT-2026-MUWOP0DN, ANT-2026-NWLZ4BSK, ANT-2026-O2VRACXZ, ANT-2026-P2KWC5ER, ANT-2026-R74V9Z4H, ANT-2026-S1X567W5,
+  ANT-2026-SE21G4LR, ANT-2026-SMU2HDXR, ANT-2026-SXUPK9JW, ANT-2026-T0LRUGJB, ANT-2026-VQ3XMQFB, seen
+  in the repository advisory
+auto_discovered: true

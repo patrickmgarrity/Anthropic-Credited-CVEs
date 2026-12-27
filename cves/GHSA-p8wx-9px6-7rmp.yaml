@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-p8wx-9px6-7rmp
+date: '2026-11-13'
+vendor: '@cdxgen'
+product: cdxgen
+cvss: 9.8
+credit: >-
+  This issue was found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-XJCCU1MK.
+status: published
+cve_link: null
+ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-p8wx-9px6-7rmp
+notes: Anthropic finding ANT-2026-XJCCU1MK, seen in the repository advisory
+auto_discovered: true

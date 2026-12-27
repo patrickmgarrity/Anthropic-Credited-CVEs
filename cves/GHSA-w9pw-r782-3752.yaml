@@ -1,0 +1,15 @@
+cve: null
+ghsa: GHSA-w9pw-r782-3752
+date: '2026-11-13'
+vendor: '@cdxgen'
+product: cdxgen
+cvss: 5.3
+credit: >-
+  These issues were found by Anthropic's OSS Scanner (scan cdxgen-20261108-009) and reported as ANT-2026-88PHIUTQ,
+  ANT-2026-R72FX1VR, ANT-2026-WYTKRJ7X.
+status: published
+cve_link: null
+ghsa_link: https://github.com/cdxgen/cdxgen/security/advisories/GHSA-w9pw-r782-3752
+notes: >-
+  Anthropic finding ANT-2026-88PHIUTQ, ANT-2026-R72FX1VR, ANT-2026-WYTKRJ7X, seen in the repository advisory
+auto_discovered: true
