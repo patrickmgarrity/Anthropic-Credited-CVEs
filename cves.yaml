@@ -19888,6 +19888,118 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: null
+  ghsa: GHSA-27q8-99gx-2jhw
+  date: '2026-11-05'
+  vendor: gopacket
+  product: gopacket
+  cvss: 7.5
+  credit: >-
+    Reported by Anthropic's OSS scanner (@oss-scanner). Fixes verified and developed with @FoxhoundAI.
+    | @oss-scanner (reporter) | @FoxhoundAI (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gopacket/gopacket/security/advisories/GHSA-27q8-99gx-2jhw
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-2qf9-j66w-rgm2
+  date: '2026-11-05'
+  vendor: gopacket
+  product: gopacket
+  cvss: 5.3
+  credit: >-
+    Reported by Anthropic's OSS scanner (@oss-scanner). Fixes verified and developed with @FoxhoundAI.
+    | @oss-scanner (reporter) | @FoxhoundAI (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gopacket/gopacket/security/advisories/GHSA-2qf9-j66w-rgm2
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-63gp-f575-ch7c
+  date: '2026-11-05'
+  vendor: gopacket
+  product: gopacket
+  cvss: 7.5
+  credit: >-
+    Reported by Anthropic's OSS scanner (@oss-scanner), @MaxRink and @Reeeid. Fixes verified and developed
+    with @FoxhoundAI. | @oss-scanner (reporter) | @MaxRink (reporter) | @Reeeid (reporter) | @FoxhoundAI
+    (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gopacket/gopacket/security/advisories/GHSA-63gp-f575-ch7c
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-73q7-f8wh-66rf
+  date: '2026-11-05'
+  vendor: gopacket
+  product: gopacket
+  cvss: 5.3
+  credit: >-
+    Reported by Anthropic's OSS scanner (@oss-scanner). Fixes verified and developed with @FoxhoundAI.
+    | @oss-scanner (reporter) | @FoxhoundAI (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gopacket/gopacket/security/advisories/GHSA-73q7-f8wh-66rf
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-c3q5-67f6-rx5w
+  date: '2026-11-05'
+  vendor: gopacket
+  product: gopacket
+  cvss: 7.5
+  credit: >-
+    Reported by Anthropic's OSS scanner (@oss-scanner). Fixes verified and developed with @FoxhoundAI.
+    | @oss-scanner (reporter) | @FoxhoundAI (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gopacket/gopacket/security/advisories/GHSA-c3q5-67f6-rx5w
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-c68q-5h9r-235g
+  date: '2026-11-05'
+  vendor: gopacket
+  product: gopacket
+  cvss: 5.3
+  credit: >-
+    Reported by Anthropic's automated vulnerability scanner. | @oss-scanner (reporter) | @FoxhoundAI (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gopacket/gopacket/security/advisories/GHSA-c68q-5h9r-235g
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rf8g-g3f7-2v59
+  date: '2026-11-05'
+  vendor: gopacket
+  product: gopacket
+  cvss: 5.3
+  credit: >-
+    Reported by Anthropic's OSS scanner (@oss-scanner). Fixes verified and developed with @FoxhoundAI.
+    | @oss-scanner (reporter) | @FoxhoundAI (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gopacket/gopacket/security/advisories/GHSA-rf8g-g3f7-2v59
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rrrf-6rxv-5554
+  date: '2026-11-05'
+  vendor: gopacket
+  product: gopacket
+  cvss: 7.5
+  credit: >-
+    Reported by Anthropic's OSS scanner (@oss-scanner). Fixes verified and developed with @FoxhoundAI.
+    | @oss-scanner (reporter) | @FoxhoundAI (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gopacket/gopacket/security/advisories/GHSA-rrrf-6rxv-5554
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-121751
   ghsa: null
   date: '2026-11-04'
@@ -20100,6 +20212,76 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-4j42-3cgx-5gc2
+  date: '2026-11-04'
+  vendor: gopacket
+  product: gopacket
+  cvss: 7.5
+  credit: >-
+    Reported by Anthropic's OSS scanner (@oss-scanner). Fix verified and developed with @FoxhoundAI. |
+    @oss-scanner (reporter) | @FoxhoundAI (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gopacket/gopacket/security/advisories/GHSA-4j42-3cgx-5gc2
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5jhc-7qgc-hmgp
+  date: '2026-11-04'
+  vendor: gopacket
+  product: gopacket
+  cvss: 7.5
+  credit: >-
+    Reported by Anthropic's OSS scanner (@oss-scanner). Fix verified and developed with @FoxhoundAI. |
+    @oss-scanner (reporter) | @FoxhoundAI (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gopacket/gopacket/security/advisories/GHSA-5jhc-7qgc-hmgp
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-67h6-mp9c-5v57
+  date: '2026-11-04'
+  vendor: gopacket
+  product: gopacket
+  cvss: 7.5
+  credit: >-
+    Reported by Anthropic's OSS scanner (@oss-scanner). Fix verified and developed with @FoxhoundAI. |
+    @oss-scanner (reporter) | @FoxhoundAI (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gopacket/gopacket/security/advisories/GHSA-67h6-mp9c-5v57
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6r5j-pg9f-7g7r
+  date: '2026-11-04'
+  vendor: gopacket
+  product: gopacket
+  cvss: 7.5
+  credit: >-
+    Reported by Anthropic's OSS scanner (@oss-scanner). Fix verified and developed with @FoxhoundAI. |
+    @oss-scanner (reporter) | @FoxhoundAI (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gopacket/gopacket/security/advisories/GHSA-6r5j-pg9f-7g7r
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7599-hx7j-j9fv
+  date: '2026-11-04'
+  vendor: gopacket
+  product: gopacket
+  cvss: 5.9
+  credit: >-
+    Reported by Anthropic's OSS scanner (@oss-scanner). Fix verified and developed with @FoxhoundAI. |
+    @oss-scanner (reporter) | @FoxhoundAI (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gopacket/gopacket/security/advisories/GHSA-7599-hx7j-j9fv
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-77g6-g2mq-wxw4
   date: '2026-11-04'
   vendor: nuget
@@ -20115,6 +20297,20 @@
   notes: Anthropic finding ANT-2026-CEMWJRGP, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-7mcm-qfgv-q3hh
+  date: '2026-11-04'
+  vendor: gopacket
+  product: gopacket
+  cvss: 5.5
+  credit: >-
+    Reported by Anthropic's OSS scanner (@oss-scanner). Fix verified and developed with @FoxhoundAI. |
+    @oss-scanner (reporter) | @FoxhoundAI (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gopacket/gopacket/security/advisories/GHSA-7mcm-qfgv-q3hh
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-q989-84g5-qg72
   date: '2026-11-04'
   vendor: '@nestjs'
@@ -20124,6 +20320,20 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/nestjs/config/security/advisories/GHSA-q989-84g5-qg72
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wxp2-jvxp-88hw
+  date: '2026-11-04'
+  vendor: gopacket
+  product: gopacket
+  cvss: 7.5
+  credit: >-
+    Reported by Anthropic's OSS scanner (@oss-scanner). Fix verified and developed with @FoxhoundAI. |
+    @oss-scanner (reporter) | @FoxhoundAI (remediation_developer)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gopacket/gopacket/security/advisories/GHSA-wxp2-jvxp-88hw
   notes: null
   auto_discovered: true
 - cve: null
