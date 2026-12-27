@@ -7566,6 +7566,18 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-146709
+  ghsa: GHSA-8pw7-jx9p-rrp7
+  date: '2026-12-08'
+  vendor: rsyslog
+  product: librelp
+  cvss: 7.5
+  credit: Anthropic OSS Scanner | @rgerhards (remediation_developer)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-146709
+  ghsa_link: https://github.com/rsyslog/librelp/security/advisories/GHSA-8pw7-jx9p-rrp7
+  notes: Anthropic finding ANT-2026-P0ODZ7N5, seen in the repository advisory
+  auto_discovered: true
 - cve: CVE-2026-110801
   ghsa: GHSA-738m-7888-jfv8
   date: '2026-12-08'

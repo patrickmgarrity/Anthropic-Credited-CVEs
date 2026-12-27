@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 779**
+**CVEs: 780**
 
 **GHSAs w/o CVE: 1134**
 
@@ -641,6 +641,7 @@ This project is maintained on a best effort basis.
 | [GHSA-q8x5-5vj8-hpr9](https://github.com/pypa/virtualenv/security/advisories/GHSA-q8x5-5vj8-hpr9) | 2026-12-10 | pip | virtualenv | 6.7 |  |  | Anthropic finding ANT-2026-ZMOCG7SF, seen on GitHub: https://github.com/pypa/virtualenv/pull/3784 |
 | [CVE-2026-144283](https://www.cve.org/CVERecord?id=CVE-2026-144283) | 2026-12-09 | nodejs | node | 5.9 |  |  | Chris Rohlf in collaboration with Claude and Anthropic Research \| ShogunPanda \| aduh95 |
 | [CVE-2026-133557](https://www.cve.org/CVERecord?id=CVE-2026-133557) | 2026-12-09 | NLnet Labs | Unbound | 9.3 |  |  | Ben Morris (Anthropic) \| huhpn (Independent Security Researcher) \| OpenAI Security Research |
+| [CVE-2026-146709](https://www.cve.org/CVERecord?id=CVE-2026-146709) | 2026-12-08 | rsyslog | librelp | 7.5 |  |  | Anthropic OSS Scanner \| @rgerhards (remediation_developer) Anthropic finding ANT-2026-P0ODZ7N5, seen in the repository advisory |
 | [CVE-2026-110801](https://www.cve.org/CVERecord?id=CVE-2026-110801) | 2026-12-08 | github.com | zitadel/zitadel | 9.1 |  |  | @Ibonok (reporter) \| @livio-a (remediation_reviewer) \| @IAM-marco (coordinator) \| @AdamKorcz (reporter) |
 | [CVE-2026-110796](https://www.cve.org/CVERecord?id=CVE-2026-110796) | 2026-12-08 | github.com | zitadel/zitadel | 9.3 |  |  | @Ibonok (reporter) \| @IAM-marco (coordinator) \| @lucasdodgson (reporter) \| @livio-a (remediation_reviewer) \| @dkonis (reporter) \| @FerasTr (reporter) \| @pelegw (reporter) \| @AdamKorcz (reporter) |
 | [GHSA-3j9g-mpfq-47pc](https://github.com/advisories/GHSA-3j9g-mpfq-47pc) | 2026-12-08 | @wbce-d9 | api | 6.5 |  |  |  |
