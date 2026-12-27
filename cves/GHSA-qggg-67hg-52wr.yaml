@@ -1,0 +1,16 @@
+cve: null
+ghsa: GHSA-qggg-67hg-52wr
+date: '2026-12-22'
+vendor: thomaspoignant
+product: go-feature-flag
+cvss: 7.5
+credit: >-
+  Reported by the Anthropic OSS scanner (scan `go-feature-flag-20261212-006`, commit `9a52bdfb1e2a`).
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/thomaspoignant/go-feature-flag/security/advisories/GHSA-qggg-67hg-52wr
+notes: >-
+  Anthropic finding ANT-2026-2VVASVXC, ANT-2026-F1N1QK8E, ANT-2026-TT02V4V8, ANT-2026-V5HB29II, ANT-2026-VCAMQHA9,
+  ANT-2026-Y0SAB62F, seen in the repository advisory
+auto_discovered: true

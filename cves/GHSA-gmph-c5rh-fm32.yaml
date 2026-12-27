@@ -1,0 +1,16 @@
+cve: null
+ghsa: GHSA-gmph-c5rh-fm32
+date: '2026-12-22'
+vendor: thomaspoignant
+product: go-feature-flag
+cvss: 7.5
+credit: >-
+  Reported by the Anthropic OSS scanner (scan `go-feature-flag-20261212-006`, commit `9a52bdfb1e2a`).
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/thomaspoignant/go-feature-flag/security/advisories/GHSA-gmph-c5rh-fm32
+notes: >-
+  Anthropic finding ANT-2026-8GZBFCO9, ANT-2026-KKG5R0IP, ANT-2026-U29MWXV5, ANT-2026-WZB6LSLD, ANT-2026-ZRLDND1C,
+  seen in the repository advisory
+auto_discovered: true
