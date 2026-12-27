@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-8wpx-v6h3-jcmj
+date: '2026-12-07'
+vendor: '@emdash-cms'
+product: cloudflare
+cvss: 8.7
+credit: >-
+  Discovered by [Anthropic's OSS Scanner](https://red.anthropic.com/oss-scanner/), as vulnerability ANT-2026-QE2VNLJK.
+status: published
+cve_link: null
+ghsa_link: https://github.com/emdash-cms/emdash/security/advisories/GHSA-8wpx-v6h3-jcmj
+notes: Anthropic finding ANT-2026-QE2VNLJK, seen in the repository advisory
+auto_discovered: true
