@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-jfr9-q72f-854x
+date: '2026-11-06'
+vendor: frappe
+product: erpnext
+cvss: 4.3
+credit: '- Google and Ada Logics | @diptanilsaha (remediation_developer)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/frappe/erpnext/security/advisories/GHSA-jfr9-q72f-854x
+notes: null
+auto_discovered: true
