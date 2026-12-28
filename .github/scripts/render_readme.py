@@ -36,13 +36,6 @@ except ImportError:
 DEFAULT_TEMPLATE = """\
 # ANTHROPIC CVE TRACKER
 
-## Overview
-Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
-
-**CVEs: {count}** · **GHSAs w/o CVE: {ghsa_only}** · **Advisories w/o GHSA/CVE: {no_id}**
-
-## Distributions
-
 <table>
   <tr>
     <td>
@@ -67,6 +60,11 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
     </td>
   </tr>
 </table>
+
+## Overview
+Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
+
+**CVEs: {count}** · **GHSAs w/o CVE: {ghsa_only}** · **Advisories w/o GHSA/CVE: {no_id}**
 
 ## Anthropic Research
 

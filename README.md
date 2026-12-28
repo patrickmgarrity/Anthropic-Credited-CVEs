@@ -1,12 +1,5 @@
 # ANTHROPIC CVE TRACKER
 
-## Overview
-Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
-
-**CVEs: 957** · **GHSAs w/o CVE: 1942** · **Advisories w/o GHSA/CVE: 120**
-
-## Distributions
-
 <table>
   <tr>
     <td>
@@ -31,6 +24,11 @@ Tracking vulnerabilities that credit the Anthropic research team and are possibl
     </td>
   </tr>
 </table>
+
+## Overview
+Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
+
+**CVEs: 957** · **GHSAs w/o CVE: 1942** · **Advisories w/o GHSA/CVE: 120**
 
 ## Anthropic Research
 
