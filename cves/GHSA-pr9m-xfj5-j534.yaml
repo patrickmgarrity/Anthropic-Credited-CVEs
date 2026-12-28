@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-pr9m-xfj5-j534
+date: '2026-12-18'
+vendor: BerriAI
+product: litellm
+cvss: 9.8
+credit: Discovered and reported by Paul with Claude, Anthropic | @paulm-ant (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/BerriAI/litellm/security/advisories/GHSA-pr9m-xfj5-j534
+notes: null
+auto_discovered: true
