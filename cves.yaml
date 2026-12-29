@@ -1,3 +1,15 @@
+- cve: CVE-2026-160617
+  ghsa: null
+  date: '2026-12-28'
+  vendor: PaperCut
+  product: NG, MF
+  cvss: 7.1
+  credit: Anthropic Threats team, assisted by Claude
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-160617
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-111437
   ghsa: null
   date: '2026-12-26'

@@ -28,7 +28,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 957** · **GHSAs w/o CVE: 1942** · **Advisories w/o GHSA/CVE: 120**
+**CVEs: 958** · **GHSAs w/o CVE: 1942** · **Advisories w/o GHSA/CVE: 120**
 
 ## Anthropic Research
 
@@ -50,6 +50,7 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | Ledger | vcKEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [CVE-2026-160617](https://www.cve.org/CVERecord?id=CVE-2026-160617) | 2026-12-28 | PaperCut | NG, MF | 7.1 |  |  | Anthropic Threats team, assisted by Claude |
 | [CVE-2026-111437](https://www.cve.org/CVERecord?id=CVE-2026-111437) | 2026-12-26 | django-import-export | django-import-export | 6.5 |  |  | Anthropic finding ANT-2026-H81LRF3W, seen on GitHub: https://github.com/cookiecutter/cookiecutter-django/pull/7018 |
 | [GHSA-2q2v-wfj2-59m6](https://github.com/TableProApp/TablePro/security/advisories/GHSA-2q2v-wfj2-59m6) | 2026-12-26 | tableproapp | TablePro for macOS |  |  |  | Reported by Anthropic's OSS Scanner. Anthropic finding ANT-2026-F95RZ5H7, ANT-2026-I4RR9MDM, ANT-2026-Q76SU00V, ANT-2026-YR7HBITF, ANT-2026-Z7X1HBUA, seen in the repository advisory |
 | [GHSA-3jqq-c46r-gmqf](https://github.com/TableProApp/TablePro/security/advisories/GHSA-3jqq-c46r-gmqf) | 2026-12-26 | tableproapp | TablePro for macOS |  |  |  | Reported by Anthropic's OSS Scanner. Anthropic finding ANT-2026-01DKL1GP, seen in the repository advisory |
