@@ -1,5 +1,5 @@
 {
-  "last_run_date": "20261228",
+  "last_run_date": "20261229",
   "opened_finding_keys": [
     "73ccf6: all: fix typo in avrcp_attribute_ilegal",
     "alsa: pcm: wake linked drain waiters on unlink",
@@ -250,6 +250,7 @@
     "https://lore.kernel.org/all/179416334264.994134.10564853189016691004@kernel.org",
     "https://lore.kernel.org/all/179500555705.285113.9112266427127720541.b4-review@b4",
     "https://lore.kernel.org/all/179649846281.3148.13079176381668961620@kernel.org",
+    "https://lore.kernel.org/all/179854838319.638923.15778182688425929939.b4-review@b4",
     "https://lore.kernel.org/all/182e7e7d3fd2a341d53938c721017c8121f5dfaf-HTML@gerrit.openvpn.net",
     "https://lore.kernel.org/all/187134BD-0DC1-4548-AA87-526A45213FEF@doyensec.com",
     "https://lore.kernel.org/all/18bd4e6909fbb600-webhooks-bot@alsa-project.org",
@@ -2217,6 +2218,11 @@
     "https://lore.kernel.org/all/20261227170638.2888458-1-alex092lap@gmail.com",
     "https://lore.kernel.org/all/20261227221039.860975-1-alan241093@gmail.com",
     "https://lore.kernel.org/all/20261228091108.3824840-1-Jesse.Zhang@amd.com",
+    "https://lore.kernel.org/all/20261229102522.15160-1-slark_xiao@163.com",
+    "https://lore.kernel.org/all/20261229134421.15170-2-jose.luu@gmail.com",
+    "https://lore.kernel.org/all/20261229134421.15170-3-jose.luu@gmail.com",
+    "https://lore.kernel.org/all/20261229134421.15170-4-jose.luu@gmail.com",
+    "https://lore.kernel.org/all/20261229144646.927149-1-utkuerol71@gmail.com",
     "https://lore.kernel.org/all/2051859.PYKUYFuaPT@weasel",
     "https://lore.kernel.org/all/2054463495.18023214.1793866940338.JavaMail.zimbra@desy.de",
     "https://lore.kernel.org/all/221834b1e2f98e35fa0e8675734d4dfac8ca9bb1.camel@kernel.org",
