@@ -28,7 +28,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 965** · **GHSAs w/o CVE: 1942** · **Advisories w/o GHSA/CVE: 120**
+**CVEs: 966** · **GHSAs w/o CVE: 1942** · **Advisories w/o GHSA/CVE: 120**
 
 ## Anthropic Research
 
@@ -58,6 +58,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-155563](https://www.cve.org/CVERecord?id=CVE-2026-155563) | 2026-12-28 |  |  |  |  |  | Anthropic's OSS Scanner |
 | [CVE-2026-155561](https://www.cve.org/CVERecord?id=CVE-2026-155561) | 2026-12-28 |  |  |  |  |  | Anthropic's OSS Scanner |
 | [CVE-2026-155555](https://www.cve.org/CVERecord?id=CVE-2026-155555) | 2026-12-28 |  |  |  |  |  | Anthropic's OSS Scanner |
+| [CVE-2026-155544](https://www.cve.org/CVERecord?id=CVE-2026-155544) | 2026-12-28 |  |  |  |  |  | Anthropic's OSS Scanner |
 | [CVE-2026-111437](https://www.cve.org/CVERecord?id=CVE-2026-111437) | 2026-12-26 | django-import-export | django-import-export | 6.5 |  |  | Anthropic finding ANT-2026-H81LRF3W, seen on GitHub: https://github.com/cookiecutter/cookiecutter-django/pull/7018 |
 | [GHSA-2q2v-wfj2-59m6](https://github.com/TableProApp/TablePro/security/advisories/GHSA-2q2v-wfj2-59m6) | 2026-12-26 | tableproapp | TablePro for macOS |  |  |  | Reported by Anthropic's OSS Scanner. Anthropic finding ANT-2026-F95RZ5H7, ANT-2026-I4RR9MDM, ANT-2026-Q76SU00V, ANT-2026-YR7HBITF, ANT-2026-Z7X1HBUA, seen in the repository advisory |
 | [GHSA-3jqq-c46r-gmqf](https://github.com/TableProApp/TablePro/security/advisories/GHSA-3jqq-c46r-gmqf) | 2026-12-26 | tableproapp | TablePro for macOS |  |  |  | Reported by Anthropic's OSS Scanner. Anthropic finding ANT-2026-01DKL1GP, seen in the repository advisory |
