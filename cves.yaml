@@ -1,4 +1,30 @@
 - cve: null
+  ghsa: GHSA-2rmg-wgrg-qgvj
+  date: '2026-12-29'
+  vendor: SELinuxProject
+  product: policycoreutils-python-utils, policycoreutils-devel, python3-policycoreutils
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-9EP0F03U.
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/SELinuxProject/selinux/security/advisories/GHSA-2rmg-wgrg-qgvj
+  notes: Anthropic finding ANT-2026-9EP0F03U, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3g32-vp5p-2h72
+  date: '2026-12-29'
+  vendor: SELinuxProject
+  product: policycoreutils-sandbox
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-SG3ZD2ZV.
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/SELinuxProject/selinux/security/advisories/GHSA-3g32-vp5p-2h72
+  notes: Anthropic finding ANT-2026-SG3ZD2ZV, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-6j75-chcv-fv6f
   date: '2026-12-29'
   vendor: rsyslog
@@ -10,6 +36,84 @@
   cve_link: null
   ghsa_link: https://github.com/rsyslog/rsyslog/security/advisories/GHSA-6j75-chcv-fv6f
   notes: Anthropic finding ANT-2026-C6J6UK95, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-76qm-w862-7rmr
+  date: '2026-12-29'
+  vendor: SELinuxProject
+  product: libselinux
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-MALIH4LB
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/SELinuxProject/selinux/security/advisories/GHSA-76qm-w862-7rmr
+  notes: Anthropic finding ANT-2026-MALIH4LB, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8wjj-hxp5-5cg9
+  date: '2026-12-29'
+  vendor: SELinuxProject
+  product: policycoreutils-sandbox
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-68TRUD8M.
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/SELinuxProject/selinux/security/advisories/GHSA-8wjj-hxp5-5cg9
+  notes: Anthropic finding ANT-2026-68TRUD8M, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hf2p-vhvp-mvgx
+  date: '2026-12-29'
+  vendor: SELinuxProject
+  product: policycoreutils-sandbox
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-QETDP78V.
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/SELinuxProject/selinux/security/advisories/GHSA-hf2p-vhvp-mvgx
+  notes: Anthropic finding ANT-2026-QETDP78V, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hx2f-92c8-vq37
+  date: '2026-12-29'
+  vendor: SELinuxProject
+  product: libsemanage
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-BPNZG93T
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/SELinuxProject/selinux/security/advisories/GHSA-hx2f-92c8-vq37
+  notes: Anthropic finding ANT-2026-BPNZG93T, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jmcr-w29p-cf7g
+  date: '2026-12-29'
+  vendor: SELinuxProject
+  product: python3-policycoreutils
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-0REQ3EH1.
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/SELinuxProject/selinux/security/advisories/GHSA-jmcr-w29p-cf7g
+  notes: Anthropic finding ANT-2026-0REQ3EH1, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-p99p-w48r-xp88
+  date: '2026-12-29'
+  vendor: SELinuxProject
+  product: policycoreutils-sandbox
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-ENUFBIJZ
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/SELinuxProject/selinux/security/advisories/GHSA-p99p-w48r-xp88
+  notes: Anthropic finding ANT-2026-ENUFBIJZ, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-qm87-cvvw-87vx
@@ -24,6 +128,45 @@
   notes: Anthropic finding ANT-2026-0ALO632L, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-qmqf-p8h3-ggg7
+  date: '2026-12-29'
+  vendor: SELinuxProject
+  product: libsemanage
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-OYOM74IP
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/SELinuxProject/selinux/security/advisories/GHSA-qmqf-p8h3-ggg7
+  notes: Anthropic finding ANT-2026-OYOM74IP, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vv5q-gphv-32rv
+  date: '2026-12-29'
+  vendor: SELinuxProject
+  product: policycoreutils-newrole
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-CS7FDNYM.
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/SELinuxProject/selinux/security/advisories/GHSA-vv5q-gphv-32rv
+  notes: Anthropic finding ANT-2026-CS7FDNYM, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vx6p-69pw-x35w
+  date: '2026-12-29'
+  vendor: SELinuxProject
+  product: policycoreutils-sandbox
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-S4TR8U38.
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/SELinuxProject/selinux/security/advisories/GHSA-vx6p-69pw-x35w
+  notes: Anthropic finding ANT-2026-S4TR8U38, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-w4rw-gg9r-495f
   date: '2026-12-29'
   vendor: rsyslog
@@ -35,6 +178,32 @@
   cve_link: null
   ghsa_link: https://github.com/rsyslog/rsyslog/security/advisories/GHSA-w4rw-gg9r-495f
   notes: Anthropic finding ANT-2026-QSORLNXT, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-w8r5-q6qw-c68f
+  date: '2026-12-29'
+  vendor: SELinuxProject
+  product: libselinux
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-ZKZW91Q1
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/SELinuxProject/selinux/security/advisories/GHSA-w8r5-q6qw-c68f
+  notes: Anthropic finding ANT-2026-ZKZW91Q1, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-w9m3-884p-c9p5
+  date: '2026-12-29'
+  vendor: SELinuxProject
+  product: policycoreutils-newrole
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-YAF9ETR6.
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/SELinuxProject/selinux/security/advisories/GHSA-w9m3-884p-c9p5
+  notes: Anthropic finding ANT-2026-YAF9ETR6, seen in the repository advisory
   auto_discovered: true
 - cve: null
   ghsa: GHSA-wff6-g33m-whhp
