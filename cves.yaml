@@ -1,3 +1,15 @@
+- cve: CVE-2026-161164
+  ghsa: GHSA-q5xr-2c22-5qfr
+  date: '2026-12-28'
+  vendor: digitalbazaar
+  product: node-forge
+  cvss: 7.4
+  credit: '@sphl (finder)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-161164
+  ghsa_link: https://github.com/advisories/GHSA-q5xr-2c22-5qfr
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-160620
   ghsa: null
   date: '2026-12-28'
@@ -20,6 +32,18 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-160617
   ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-159119
+  ghsa: GHSA-v27q-xm59-5w47
+  date: '2026-12-28'
+  vendor: digitalbazaar
+  product: node-forge
+  cvss: 5.9
+  credit: '@sphl (finder)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-159119
+  ghsa_link: https://github.com/advisories/GHSA-v27q-xm59-5w47
   notes: null
   auto_discovered: true
 - cve: CVE-2026-155621

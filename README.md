@@ -28,7 +28,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 966** · **GHSAs w/o CVE: 1942** · **Advisories w/o GHSA/CVE: 120**
+**CVEs: 968** · **GHSAs w/o CVE: 1942** · **Advisories w/o GHSA/CVE: 120**
 
 ## Anthropic Research
 
@@ -50,8 +50,10 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | Ledger | vcKEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [CVE-2026-161164](https://www.cve.org/CVERecord?id=CVE-2026-161164) | 2026-12-28 | digitalbazaar | node-forge | 7.4 |  |  | @sphl (finder) |
 | [CVE-2026-160620](https://www.cve.org/CVERecord?id=CVE-2026-160620) | 2026-12-28 | PaperCut | PaperCut NG, PaperCut MF | 9.2 |  |  | Anthropic Threats team, assisted by Claude |
 | [CVE-2026-160617](https://www.cve.org/CVERecord?id=CVE-2026-160617) | 2026-12-28 | PaperCut | NG, MF | 7.1 |  |  | Anthropic Threats team, assisted by Claude |
+| [CVE-2026-159119](https://www.cve.org/CVERecord?id=CVE-2026-159119) | 2026-12-28 | digitalbazaar | node-forge | 5.9 |  |  | @sphl (finder) |
 | [CVE-2026-155621](https://www.cve.org/CVERecord?id=CVE-2026-155621) | 2026-12-28 |  |  |  |  |  | Anthropic's OSS Scanner |
 | [CVE-2026-155619](https://www.cve.org/CVERecord?id=CVE-2026-155619) | 2026-12-28 |  |  |  |  |  | Anthropic's OSS Scanner |
 | [CVE-2026-155610](https://www.cve.org/CVERecord?id=CVE-2026-155610) | 2026-12-28 |  |  |  |  |  | Anthropic's OSS Scanner |
