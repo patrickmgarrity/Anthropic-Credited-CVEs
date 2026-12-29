@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-2rmg-wgrg-qgvj
+date: '2026-12-29'
+vendor: SELinuxProject
+product: policycoreutils-python-utils, policycoreutils-devel, python3-policycoreutils
+cvss: null
+credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-9EP0F03U.
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/SELinuxProject/selinux/security/advisories/GHSA-2rmg-wgrg-qgvj
+notes: Anthropic finding ANT-2026-9EP0F03U, seen in the repository advisory
+auto_discovered: true

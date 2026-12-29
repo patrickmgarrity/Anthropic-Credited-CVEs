@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-w9m3-884p-c9p5
+date: '2026-12-29'
+vendor: SELinuxProject
+product: policycoreutils-newrole
+cvss: null
+credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-YAF9ETR6.
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/SELinuxProject/selinux/security/advisories/GHSA-w9m3-884p-c9p5
+notes: Anthropic finding ANT-2026-YAF9ETR6, seen in the repository advisory
+auto_discovered: true
