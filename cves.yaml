@@ -5657,6 +5657,18 @@
   notes: Anthropic finding ANT-2026-H1YHMTCE, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-pr9m-xfj5-j534
+  date: '2026-12-18'
+  vendor: BerriAI
+  product: litellm
+  cvss: 9.8
+  credit: Discovered and reported by Paul with Claude, Anthropic | @paulm-ant (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/BerriAI/litellm/security/advisories/GHSA-pr9m-xfj5-j534
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-prwh-8447-jcww
   date: '2026-12-18'
   vendor: plgd-dev
@@ -5879,6 +5891,18 @@
   cve_link: null
   ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-vrch-wcr6-m5h4
   notes: Anthropic finding ANT-2026-1F4LH9T0, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-w3rf-r5cc-8jcg
+  date: '2026-12-18'
+  vendor: BerriAI
+  product: litellm
+  cvss: 8.8
+  credit: Discovered and reported by Paul with Claude, Anthropic | @paulm-ant (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/BerriAI/litellm/security/advisories/GHSA-w3rf-r5cc-8jcg
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-w756-m6cc-p78m

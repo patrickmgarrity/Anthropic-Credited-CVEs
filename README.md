@@ -28,7 +28,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 968** · **GHSAs w/o CVE: 1942** · **Advisories w/o GHSA/CVE: 120**
+**CVEs: 968** · **GHSAs w/o CVE: 1944** · **Advisories w/o GHSA/CVE: 120**
 
 ## Anthropic Research
 
@@ -483,6 +483,7 @@ This project is maintained on a best effort basis.
 | [GHSA-pmfj-v4x7-pxv6](https://github.com/plgd-dev/go-coap/security/advisories/GHSA-pmfj-v4x7-pxv6) | 2026-12-18 | plgd-dev | go-coap |  |  |  | Anthropic OSS Scanner Anthropic finding ANT-2026-F5DD43O4, seen in the repository advisory |
 | [GHSA-pmgq-px68-633x](https://github.com/plgd-dev/go-coap/security/advisories/GHSA-pmgq-px68-633x) | 2026-12-18 | plgd-dev | go-coap |  |  |  | Anthropic OSS Scanner Anthropic finding ANT-2026-W4FCOAC9, seen in the repository advisory |
 | [GHSA-pprx-q3fw-pphq](https://github.com/plgd-dev/go-coap/security/advisories/GHSA-pprx-q3fw-pphq) | 2026-12-18 | plgd-dev | go-coap |  |  |  | Anthropic OSS Scanner Anthropic finding ANT-2026-H1YHMTCE, seen in the repository advisory |
+| [GHSA-pr9m-xfj5-j534](https://github.com/BerriAI/litellm/security/advisories/GHSA-pr9m-xfj5-j534) | 2026-12-18 | BerriAI | litellm | 9.8 |  |  | Discovered and reported by Paul with Claude, Anthropic \| @paulm-ant (reporter) |
 | [GHSA-prwh-8447-jcww](https://github.com/plgd-dev/go-coap/security/advisories/GHSA-prwh-8447-jcww) | 2026-12-18 | plgd-dev | go-coap |  |  |  | Anthropic OSS Scanner Anthropic finding ANT-2026-P925CYF4, seen in the repository advisory |
 | [GHSA-q9vq-63j6-8h4g](https://github.com/plgd-dev/go-coap/security/advisories/GHSA-q9vq-63j6-8h4g) | 2026-12-18 | plgd-dev | go-coap |  |  |  | Anthropic OSS Scanner Anthropic finding ANT-2026-ZE2NQ9MD, seen in the repository advisory |
 | [GHSA-qh33-jjfx-4qpg](https://github.com/plgd-dev/go-coap/security/advisories/GHSA-qh33-jjfx-4qpg) | 2026-12-18 | plgd-dev | go-coap |  |  |  | Anthropic OSS Scanner Anthropic finding ANT-2026-XGN1W5TH, seen in the repository advisory |
@@ -501,6 +502,7 @@ This project is maintained on a best effort basis.
 | [GHSA-vqf9-2fpp-767v](https://github.com/plgd-dev/go-coap/security/advisories/GHSA-vqf9-2fpp-767v) | 2026-12-18 | plgd-dev | go-coap |  |  |  | Anthropic OSS Scanner Anthropic finding ANT-2026-ZBHNM3X5, seen in the repository advisory |
 | [GHSA-vqx4-rx75-2m75](https://github.com/plgd-dev/go-coap/security/advisories/GHSA-vqx4-rx75-2m75) | 2026-12-18 | plgd-dev | go-coap |  |  |  | Anthropic OSS Scanner Anthropic finding ANT-2026-9L26682Z, seen in the repository advisory |
 | [GHSA-vrch-wcr6-m5h4](https://github.com/plgd-dev/go-coap/security/advisories/GHSA-vrch-wcr6-m5h4) | 2026-12-18 | plgd-dev | go-coap |  |  |  | Anthropic OSS Scanner Anthropic finding ANT-2026-1F4LH9T0, seen in the repository advisory |
+| [GHSA-w3rf-r5cc-8jcg](https://github.com/BerriAI/litellm/security/advisories/GHSA-w3rf-r5cc-8jcg) | 2026-12-18 | BerriAI | litellm | 8.8 |  |  | Discovered and reported by Paul with Claude, Anthropic \| @paulm-ant (reporter) |
 | [GHSA-w756-m6cc-p78m](https://github.com/plgd-dev/go-coap/security/advisories/GHSA-w756-m6cc-p78m) | 2026-12-18 | plgd-dev | go-coap |  |  |  | Anthropic OSS Scanner Anthropic finding ANT-2026-YBCSRJQL, seen in the repository advisory |
 | [GHSA-wgj8-f56q-fx5w](https://github.com/plgd-dev/go-coap/security/advisories/GHSA-wgj8-f56q-fx5w) | 2026-12-18 | plgd-dev | go-coap |  |  |  | Anthropic OSS Scanner Anthropic finding ANT-2026-PHTTIOE6, seen in the repository advisory |
 | [GHSA-wh76-48gq-fcww](https://github.com/plgd-dev/go-coap/security/advisories/GHSA-wh76-48gq-fcww) | 2026-12-18 | plgd-dev | go-coap |  |  |  | Anthropic OSS Scanner Anthropic finding ANT-2026-DMSO2DNI, seen in the repository advisory |
