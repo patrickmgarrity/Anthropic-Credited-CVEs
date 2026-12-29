@@ -28,7 +28,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 968** · **GHSAs w/o CVE: 1944** · **Advisories w/o GHSA/CVE: 120**
+**CVEs: 968** · **GHSAs w/o CVE: 1949** · **Advisories w/o GHSA/CVE: 120**
 
 ## Anthropic Research
 
@@ -50,6 +50,11 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | Ledger | vcKEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [GHSA-6j75-chcv-fv6f](https://github.com/rsyslog/rsyslog/security/advisories/GHSA-6j75-chcv-fv6f) | 2026-12-29 | rsyslog | rsyslog |  |  |  | Anthropic OSS Scanner \| @VVolFYe (reporter) \| @rgerhards (finder) \| @Hyeonseok-Good (finder) Anthropic finding ANT-2026-C6J6UK95, seen in the repository advisory |
+| [GHSA-qm87-cvvw-87vx](https://github.com/rsyslog/rsyslog/security/advisories/GHSA-qm87-cvvw-87vx) | 2026-12-29 | rsyslog | rsyslog |  |  |  | Anthropic OSS Scanner \| @shoppeeeofshoppeee-png (reporter) Anthropic finding ANT-2026-0ALO632L, seen in the repository advisory |
+| [GHSA-w4rw-gg9r-495f](https://github.com/rsyslog/rsyslog/security/advisories/GHSA-w4rw-gg9r-495f) | 2026-12-29 | rsyslog | rsyslog |  |  |  | Anthropic OSS Scanner \| @VVolFYe (reporter) \| @rgerhards (finder) \| @Hyeonseok-Good (finder) Anthropic finding ANT-2026-QSORLNXT, seen in the repository advisory |
+| [GHSA-wff6-g33m-whhp](https://github.com/rsyslog/rsyslog/security/advisories/GHSA-wff6-g33m-whhp) | 2026-12-29 | rsyslog | rsyslog |  |  |  | Anthropic OSS Scanner \| @shoppeeeofshoppeee-png (reporter) Anthropic finding ANT-2026-0ALO632L, seen in the repository advisory |
+| [GHSA-x9jx-f564-pv6h](https://github.com/rsyslog/rsyslog/security/advisories/GHSA-x9jx-f564-pv6h) | 2026-12-29 | rsyslog | rsyslog |  |  |  | Anthropic OSS Scanner \| @sandragutierrez16540321-art (reporter) \| @rgerhards (finder) \| @Hyeonseok-Good (finder) Anthropic finding ANT-2026-7I5WPM1T, seen in the repository advisory |
 | [CVE-2026-161164](https://www.cve.org/CVERecord?id=CVE-2026-161164) | 2026-12-28 | digitalbazaar | node-forge | 7.4 |  |  | @sphl (finder) |
 | [CVE-2026-160620](https://www.cve.org/CVERecord?id=CVE-2026-160620) | 2026-12-28 | PaperCut | PaperCut NG, PaperCut MF | 9.2 |  |  | Anthropic Threats team, assisted by Claude |
 | [CVE-2026-160617](https://www.cve.org/CVERecord?id=CVE-2026-160617) | 2026-12-28 | PaperCut | NG, MF | 7.1 |  |  | Anthropic Threats team, assisted by Claude |
