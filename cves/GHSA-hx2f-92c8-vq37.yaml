@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-hx2f-92c8-vq37
+date: '2026-12-29'
+vendor: SELinuxProject
+product: libsemanage
+cvss: null
+credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-BPNZG93T
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/SELinuxProject/selinux/security/advisories/GHSA-hx2f-92c8-vq37
+notes: Anthropic finding ANT-2026-BPNZG93T, seen in the repository advisory
+auto_discovered: true

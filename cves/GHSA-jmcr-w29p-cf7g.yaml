@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-jmcr-w29p-cf7g
+date: '2026-12-29'
+vendor: SELinuxProject
+product: python3-policycoreutils
+cvss: null
+credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-0REQ3EH1.
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/SELinuxProject/selinux/security/advisories/GHSA-jmcr-w29p-cf7g
+notes: Anthropic finding ANT-2026-0REQ3EH1, seen in the repository advisory
+auto_discovered: true

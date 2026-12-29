@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-vv5q-gphv-32rv
+date: '2026-12-29'
+vendor: SELinuxProject
+product: policycoreutils-newrole
+cvss: null
+credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-CS7FDNYM.
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/SELinuxProject/selinux/security/advisories/GHSA-vv5q-gphv-32rv
+notes: Anthropic finding ANT-2026-CS7FDNYM, seen in the repository advisory
+auto_discovered: true

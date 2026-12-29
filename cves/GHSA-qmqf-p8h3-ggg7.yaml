@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-qmqf-p8h3-ggg7
+date: '2026-12-29'
+vendor: SELinuxProject
+product: libsemanage
+cvss: null
+credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-OYOM74IP
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/SELinuxProject/selinux/security/advisories/GHSA-qmqf-p8h3-ggg7
+notes: Anthropic finding ANT-2026-OYOM74IP, seen in the repository advisory
+auto_discovered: true
