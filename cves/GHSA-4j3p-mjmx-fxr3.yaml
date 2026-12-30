@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-4j3p-mjmx-fxr3
+date: '2026-12-30'
+vendor: mozilla
+product: sccache
+cvss: 5.6
+credit: OSS Scanner
+status: published
+cve_link: null
+ghsa_link: https://github.com/mozilla/sccache/security/advisories/GHSA-4j3p-mjmx-fxr3
+notes: >-
+  Anthropic finding ANT-2026-AAURE1YU, ANT-2026-RCJIG79J, ANT-2026-ZC8204CR, seen in the repository advisory
+auto_discovered: true
