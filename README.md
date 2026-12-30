@@ -28,7 +28,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 976** · **GHSAs w/o CVE: 1962** · **Advisories w/o GHSA/CVE: 120**
+**CVEs: 977** · **GHSAs w/o CVE: 1962** · **Advisories w/o GHSA/CVE: 120**
 
 ## Anthropic Research
 
@@ -2533,6 +2533,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-112909](https://www.cve.org/CVERecord?id=CVE-2026-112909) | 2026-10-20 | tox-dev | filelock | 6.1 |  |  |  |
 | [CVE-2026-112906](https://www.cve.org/CVERecord?id=CVE-2026-112906) | 2026-10-20 | tox-dev | filelock | 4.7 |  |  |  |
 | [CVE-2026-107928](https://www.cve.org/CVERecord?id=CVE-2026-107928) | 2026-10-20 | curl | curl | 8.1 |  |  | Luna with Claude \| Anthropic \| Stefan Eissing |
+| [CVE-2026-86411](https://www.cve.org/CVERecord?id=CVE-2026-86411) | 2026-10-20 | curl | curl | 9.1 |  |  | Stanislav Fort (Aisle Research) \| Stefan Eissing Anthropic finding ANT-2026-CHP5UVLR, seen on GitHub: https://github.com/cla7aye15I4nd/opensource-curl__curl/issues/252 |
 | [CVE-2026-112897](https://www.cve.org/CVERecord?id=CVE-2026-112897) | 2026-10-19 | python-pillow | Pillow | 8.7 |  |  | @carlini (reporter) |
 | [CVE-2026-112404](https://www.cve.org/CVERecord?id=CVE-2026-112404) | 2026-10-19 | python-pillow | Pillow | 8.8 |  |  | @carlini (reporter) \| @Kadd01 (reporter) \| @bryans3c (reporter) |
 | [CVE-2026-112403](https://www.cve.org/CVERecord?id=CVE-2026-112403) | 2026-10-19 | python-pillow | Pillow | 9.2 |  |  | @DavidKorczynski (reporter) |

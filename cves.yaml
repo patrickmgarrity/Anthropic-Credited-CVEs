@@ -32895,6 +32895,20 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-86411
+  ghsa: null
+  date: '2026-10-20'
+  vendor: curl
+  product: curl
+  cvss: 9.1
+  credit: Stanislav Fort (Aisle Research) | Stefan Eissing
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-86411
+  ghsa_link: null
+  ledger_link: null
+  notes: >-
+    Anthropic finding ANT-2026-CHP5UVLR, seen on GitHub: https://github.com/cla7aye15I4nd/opensource-curl__curl/issues/252
+  auto_discovered: true
 - cve: CVE-2026-112897
   ghsa: GHSA-q45j-58j2-45rg
   date: '2026-10-19'
