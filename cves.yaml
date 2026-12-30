@@ -1,3 +1,27 @@
+- cve: CVE-2026-161866
+  ghsa: null
+  date: '2026-12-29'
+  vendor: FFmpeg
+  product: FFmpeg
+  cvss: 8.5
+  credit: Joshua Rogers (AISLE Research), Anthropic's OSS Scanner | Michael Niedermayer
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-161866
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-161865
+  ghsa: null
+  date: '2026-12-29'
+  vendor: FFmpeg
+  product: FFmpeg
+  cvss: 8.5
+  credit: Joshua Rogers (AISLE Research), Anthropic's OSS Scanner | Michael Niedermayer
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-161865
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: null
   ghsa: GHSA-2rmg-wgrg-qgvj
   date: '2026-12-29'
@@ -253,6 +277,8 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-160620
   ghsa_link: null
+  vulncheck_kev: true
+  kev_date_added: '2026-12-29'
   notes: null
   auto_discovered: true
 - cve: CVE-2026-160617
@@ -265,6 +291,8 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-160617
   ghsa_link: null
+  vulncheck_kev: true
+  kev_date_added: '2026-12-29'
   notes: null
   auto_discovered: true
 - cve: CVE-2026-159119
@@ -27212,6 +27240,8 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-6460
   ghsa_link: null
+  vulncheck_kev: true
+  kev_date_added: '2026-12-29'
   notes: null
   auto_discovered: true
 - cve: null

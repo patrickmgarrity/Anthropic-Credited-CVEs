@@ -28,7 +28,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 968** · **GHSAs w/o CVE: 1962** · **Advisories w/o GHSA/CVE: 120**
+**CVEs: 970** · **GHSAs w/o CVE: 1962** · **Advisories w/o GHSA/CVE: 120**
 
 ## Anthropic Research
 
@@ -50,6 +50,8 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | Ledger | vcKEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [CVE-2026-161866](https://www.cve.org/CVERecord?id=CVE-2026-161866) | 2026-12-29 | FFmpeg | FFmpeg | 8.5 |  |  | Joshua Rogers (AISLE Research), Anthropic's OSS Scanner \| Michael Niedermayer |
+| [CVE-2026-161865](https://www.cve.org/CVERecord?id=CVE-2026-161865) | 2026-12-29 | FFmpeg | FFmpeg | 8.5 |  |  | Joshua Rogers (AISLE Research), Anthropic's OSS Scanner \| Michael Niedermayer |
 | [GHSA-2rmg-wgrg-qgvj](https://github.com/SELinuxProject/selinux/security/advisories/GHSA-2rmg-wgrg-qgvj) | 2026-12-29 | SELinuxProject | policycoreutils-python-utils, policycoreutils-devel, python3-policycoreutils |  |  |  | Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-9EP0F03U. Anthropic finding ANT-2026-9EP0F03U, seen in the repository advisory |
 | [GHSA-3g32-vp5p-2h72](https://github.com/SELinuxProject/selinux/security/advisories/GHSA-3g32-vp5p-2h72) | 2026-12-29 | SELinuxProject | policycoreutils-sandbox |  |  |  | Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-SG3ZD2ZV. Anthropic finding ANT-2026-SG3ZD2ZV, seen in the repository advisory |
 | [GHSA-6j75-chcv-fv6f](https://github.com/rsyslog/rsyslog/security/advisories/GHSA-6j75-chcv-fv6f) | 2026-12-29 | rsyslog | rsyslog |  |  |  | Anthropic OSS Scanner \| @VVolFYe (reporter) \| @rgerhards (finder) \| @Hyeonseok-Good (finder) Anthropic finding ANT-2026-C6J6UK95, seen in the repository advisory |
@@ -69,8 +71,8 @@ This project is maintained on a best effort basis.
 | [GHSA-wff6-g33m-whhp](https://github.com/rsyslog/rsyslog/security/advisories/GHSA-wff6-g33m-whhp) | 2026-12-29 | rsyslog | rsyslog |  |  |  | Anthropic OSS Scanner \| @shoppeeeofshoppeee-png (reporter) Anthropic finding ANT-2026-0ALO632L, seen in the repository advisory |
 | [GHSA-x9jx-f564-pv6h](https://github.com/rsyslog/rsyslog/security/advisories/GHSA-x9jx-f564-pv6h) | 2026-12-29 | rsyslog | rsyslog |  |  |  | Anthropic OSS Scanner \| @sandragutierrez16540321-art (reporter) \| @rgerhards (finder) \| @Hyeonseok-Good (finder) Anthropic finding ANT-2026-7I5WPM1T, seen in the repository advisory |
 | [CVE-2026-161164](https://www.cve.org/CVERecord?id=CVE-2026-161164) | 2026-12-28 | digitalbazaar | node-forge | 7.4 |  |  | @sphl (finder) |
-| [CVE-2026-160620](https://www.cve.org/CVERecord?id=CVE-2026-160620) | 2026-12-28 | PaperCut | PaperCut NG, PaperCut MF | 9.2 |  |  | Anthropic Threats team, assisted by Claude |
-| [CVE-2026-160617](https://www.cve.org/CVERecord?id=CVE-2026-160617) | 2026-12-28 | PaperCut | NG, MF | 7.1 |  |  | Anthropic Threats team, assisted by Claude |
+| [CVE-2026-160620](https://www.cve.org/CVERecord?id=CVE-2026-160620) | 2026-12-28 | PaperCut | PaperCut NG, PaperCut MF | 9.2 |  | ✅ | Anthropic Threats team, assisted by Claude |
+| [CVE-2026-160617](https://www.cve.org/CVERecord?id=CVE-2026-160617) | 2026-12-28 | PaperCut | NG, MF | 7.1 |  | ✅ | Anthropic Threats team, assisted by Claude |
 | [CVE-2026-159119](https://www.cve.org/CVERecord?id=CVE-2026-159119) | 2026-12-28 | digitalbazaar | node-forge | 5.9 |  |  | @sphl (finder) |
 | [CVE-2026-155621](https://www.cve.org/CVERecord?id=CVE-2026-155621) | 2026-12-28 |  |  |  |  |  | Anthropic's OSS Scanner |
 | [CVE-2026-155619](https://www.cve.org/CVERecord?id=CVE-2026-155619) | 2026-12-28 |  |  |  |  |  | Anthropic's OSS Scanner |
@@ -2101,7 +2103,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-116303](https://www.cve.org/CVERecord?id=CVE-2026-116303) | 2026-11-12 | n/a | PostgreSQL | 3.1 |  |  | The PostgreSQL project thanks Filip Janus and Anthropic OSS program for reporting this problem. |
 | [CVE-2026-115521](https://www.cve.org/CVERecord?id=CVE-2026-115521) | 2026-11-12 | containers | crun | 5.5 |  |  | Giuseppe Scrivano (@giuseppe) submitted crun to [Anthropic's OSS Scanner](https://github.com/anthropics/oss-scanner), which found the issue. \| @kolyshkin (coordinator) |
 | [CVE-2026-115520](https://www.cve.org/CVERecord?id=CVE-2026-115520) | 2026-11-12 | containers | crun | 7.9 |  |  | Giuseppe Scrivano (@giuseppe) submitted crun to [Anthropic's OSS Scanner](https://github.com/anthropics/oss-scanner), which found the issue. The root cause is in CRIU, while runc and crun now refuse such mount keys, so they are protected even with an unpatched CRIU. \| @kolyshkin (coordinator) |
-| [CVE-2026-6460](https://www.cve.org/CVERecord?id=CVE-2026-6460) | 2026-11-12 | n/a | PostgreSQL | 8.8 |  |  | The PostgreSQL project thanks Andrew Gierth, Alexander Lakhin, Francesco Verardi, Hcamael, Tomer Fichman, OpenAI Security Research Team, Mehmet Ince @mdisec, Bryan Green, Sumedh Pathak, Nicholas Carlini, Sergey Shinderuk, Yuxiao Guo, Nikhil Sontakke, Stephan Lipp, and Daniel Bakker for reporting this problem. |
+| [CVE-2026-6460](https://www.cve.org/CVERecord?id=CVE-2026-6460) | 2026-11-12 | n/a | PostgreSQL | 8.8 |  | ✅ | The PostgreSQL project thanks Andrew Gierth, Alexander Lakhin, Francesco Verardi, Hcamael, Tomer Fichman, OpenAI Security Research Team, Mehmet Ince @mdisec, Bryan Green, Sumedh Pathak, Nicholas Carlini, Sergey Shinderuk, Yuxiao Guo, Nikhil Sontakke, Stephan Lipp, and Daniel Bakker for reporting this problem. |
 | [GHSA-2h5v-w3x7-36jc](https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-2h5v-w3x7-36jc) | 2026-11-12 | ChilliCream | HotChocolate.Fusion.AspNetCore | 5.9 |  |  | @oss-scanner (reporter) |
 | [GHSA-7w29-ggx6-29wc](https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-7w29-ggx6-29wc) | 2026-11-12 | ChilliCream | HotChocolate.Authorization | 6.5 |  |  | @oss-scanner (reporter) |
 | [GHSA-83jr-94v4-5rf3](https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-83jr-94v4-5rf3) | 2026-11-12 | ChilliCream | HotChocolate.ApolloFederation | 8.2 |  |  | @oss-scanner (reporter) |
