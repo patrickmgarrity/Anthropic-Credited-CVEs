@@ -28,7 +28,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 977** · **GHSAs w/o CVE: 1962** · **Advisories w/o GHSA/CVE: 120**
+**CVEs: 977** · **GHSAs w/o CVE: 1965** · **Advisories w/o GHSA/CVE: 120**
 
 ## Anthropic Research
 
@@ -50,6 +50,9 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | Ledger | vcKEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [GHSA-4j3p-mjmx-fxr3](https://github.com/mozilla/sccache/security/advisories/GHSA-4j3p-mjmx-fxr3) | 2026-12-30 | mozilla | sccache | 5.6 |  |  | OSS Scanner Anthropic finding ANT-2026-AAURE1YU, ANT-2026-RCJIG79J, ANT-2026-ZC8204CR, seen in the repository advisory |
+| [GHSA-839r-fj4j-3rg9](https://github.com/mozilla/sccache/security/advisories/GHSA-839r-fj4j-3rg9) | 2026-12-30 | mozilla | sccache |  |  |  | OSS Scanner Anthropic finding ANT-2026-BFG2HAJZ, seen in the repository advisory |
+| [GHSA-cqf9-6pjx-xhg5](https://github.com/mozilla/sccache/security/advisories/GHSA-cqf9-6pjx-xhg5) | 2026-12-30 | mozilla | sccache |  |  |  | OSS Scanner Anthropic finding ANT-2026-FWXUSRH2, seen in the repository advisory |
 | [CVE-2026-161866](https://www.cve.org/CVERecord?id=CVE-2026-161866) | 2026-12-29 | FFmpeg | FFmpeg | 8.5 |  |  | Joshua Rogers (AISLE Research), Anthropic's OSS Scanner \| Michael Niedermayer |
 | [CVE-2026-161865](https://www.cve.org/CVERecord?id=CVE-2026-161865) | 2026-12-29 | FFmpeg | FFmpeg | 8.5 |  |  | Joshua Rogers (AISLE Research), Anthropic's OSS Scanner \| Michael Niedermayer |
 | [CVE-2026-161864](https://www.cve.org/CVERecord?id=CVE-2026-161864) | 2026-12-29 | FFmpeg | FFmpeg | 6.9 |  |  | Joshua Rogers (AISLE Research), Anthropic's OSS Scanner \| Michael Niedermayer |
