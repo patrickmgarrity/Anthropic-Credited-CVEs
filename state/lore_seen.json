@@ -1,5 +1,5 @@
 {
-  "last_run_date": "20261229",
+  "last_run_date": "20261230",
   "opened_finding_keys": [
     "73ccf6: all: fix typo in avrcp_attribute_ilegal",
     "alsa: pcm: wake linked drain waiters on unlink",
@@ -2322,6 +2322,7 @@
     "https://lore.kernel.org/all/55dca8a81004eba0d5ba92006e4953fc12c5d1fc.camel@gmail.com",
     "https://lore.kernel.org/all/564E8F4A-B28E-4512-851C-EB27418F61BE@arm.com",
     "https://lore.kernel.org/all/568dea049869b20f5d1717ebebf35011090b9b93.1783289522.git.yoann.congal@smile.fr",
+    "https://lore.kernel.org/all/57788edc.13a9.1a2c49fc5e3.Coremail.slark_xiao@163.com",
     "https://lore.kernel.org/all/57b6271f7941324ea8c617bba025ee4751686b8c.1787945536.git.yoann.congal@smile.fr",
     "https://lore.kernel.org/all/59e0476c-a2bf-42f3-8244-d8a4828da64a@arm.com",
     "https://lore.kernel.org/all/59e2b8265fc650266b93d8f523c366edfa912428.camel@linux.intel.com",
@@ -2484,6 +2485,7 @@
     "https://lore.kernel.org/all/CABBYNZJ9+RQy2zLshp8oPSahrarhHE0RDv=9V_fO4EuSH53KQw@mail.gmail.com",
     "https://lore.kernel.org/all/CABBYNZJcVEfVuhW-58zMv6xSr6kDxYh3S+JGipZTo=dTcqfG6w@mail.gmail.com",
     "https://lore.kernel.org/all/CABBYNZKGQiYi4dt2hp03yr4xp-HWBOWnxW0en8zpH9eYeLDtVA@mail.gmail.com",
+    "https://lore.kernel.org/all/CABBYNZL=6WwnbzWTew4yTNUMZyhfXAvrd3H809_snmNYWpUn4w@mail.gmail.com",
     "https://lore.kernel.org/all/CABgObfbWPE+uLuzuTbANbrf00ohaJFj2R_u9oW4c68iiafHhLA@mail.gmail.com",
     "https://lore.kernel.org/all/CABykktEd-rn04SeFQqqpnB0npDaSxVLx5vQ1f9LmJGJpVckv6w@mail.gmail.com",
     "https://lore.kernel.org/all/CACWnjLzVeXAfVWgg_YTqtNTDd7LXSkM9dA0znwdPLY=4226bbQ@mail.gmail.com",
