@@ -291,6 +291,18 @@
   ghsa_link: https://github.com/rsyslog/rsyslog/security/advisories/GHSA-x9jx-f564-pv6h
   notes: Anthropic finding ANT-2026-7I5WPM1T, seen in the repository advisory
   auto_discovered: true
+- cve: CVE-2026-161285
+  ghsa: GHSA-gf9w-p28v-g2cc
+  date: '2026-12-28'
+  vendor: digitalbazaar
+  product: node-forge
+  cvss: 5.9
+  credit: '@sphl (finder)'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-161285
+  ghsa_link: https://github.com/advisories/GHSA-gf9w-p28v-g2cc
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-161164
   ghsa: GHSA-q5xr-2c22-5qfr
   date: '2026-12-28'
