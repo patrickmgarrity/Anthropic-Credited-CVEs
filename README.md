@@ -28,7 +28,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 975** · **GHSAs w/o CVE: 1962** · **Advisories w/o GHSA/CVE: 120**
+**CVEs: 976** · **GHSAs w/o CVE: 1962** · **Advisories w/o GHSA/CVE: 120**
 
 ## Anthropic Research
 
@@ -73,6 +73,7 @@ This project is maintained on a best effort basis.
 | [GHSA-w9m3-884p-c9p5](https://github.com/SELinuxProject/selinux/security/advisories/GHSA-w9m3-884p-c9p5) | 2026-12-29 | SELinuxProject | policycoreutils-newrole |  |  |  | Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-YAF9ETR6. Anthropic finding ANT-2026-YAF9ETR6, seen in the repository advisory |
 | [GHSA-wff6-g33m-whhp](https://github.com/rsyslog/rsyslog/security/advisories/GHSA-wff6-g33m-whhp) | 2026-12-29 | rsyslog | rsyslog |  |  |  | Anthropic OSS Scanner \| @shoppeeeofshoppeee-png (reporter) Anthropic finding ANT-2026-0ALO632L, seen in the repository advisory |
 | [GHSA-x9jx-f564-pv6h](https://github.com/rsyslog/rsyslog/security/advisories/GHSA-x9jx-f564-pv6h) | 2026-12-29 | rsyslog | rsyslog |  |  |  | Anthropic OSS Scanner \| @sandragutierrez16540321-art (reporter) \| @rgerhards (finder) \| @Hyeonseok-Good (finder) Anthropic finding ANT-2026-7I5WPM1T, seen in the repository advisory |
+| [CVE-2026-161286](https://www.cve.org/CVERecord?id=CVE-2026-161286) | 2026-12-28 | digitalbazaar | node-forge | 7.4 |  |  | @sphl (finder) |
 | [CVE-2026-161285](https://www.cve.org/CVERecord?id=CVE-2026-161285) | 2026-12-28 | digitalbazaar | node-forge | 5.9 |  |  | @sphl (finder) |
 | [CVE-2026-161164](https://www.cve.org/CVERecord?id=CVE-2026-161164) | 2026-12-28 | digitalbazaar | node-forge | 7.4 |  |  | @sphl (finder) |
 | [CVE-2026-160620](https://www.cve.org/CVERecord?id=CVE-2026-160620) | 2026-12-28 | PaperCut | PaperCut NG, PaperCut MF | 9.2 |  | ✅ | Anthropic Threats team, assisted by Claude |
