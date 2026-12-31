@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-2cqh-6588-2xc7
+date: '2026-12-16'
+vendor: ChilliCream
+product: HotChocolate.Fusion.Subscriptions.NATS
+cvss: 8.2
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-2cqh-6588-2xc7
+notes: null
+auto_discovered: true

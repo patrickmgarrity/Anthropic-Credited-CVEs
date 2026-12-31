@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-7q3c-3gv2-5pcw
+date: '2026-12-16'
+vendor: ChilliCream
+product: HotChocolate.Fusion.AspNetCore
+cvss: 7.4
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-7q3c-3gv2-5pcw
+notes: null
+auto_discovered: true
