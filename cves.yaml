@@ -1,4 +1,16 @@
 - cve: null
+  ghsa: GHSA-v42h-26cv-jpgq
+  date: '2026-12-31'
+  vendor: voku
+  product: anti-xss
+  cvss: 7.1
+  credit: OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/voku/anti-xss/security/advisories/GHSA-v42h-26cv-jpgq
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-4j3p-mjmx-fxr3
   date: '2026-12-30'
   vendor: mozilla
@@ -2099,6 +2111,18 @@
     Anthropic finding ANT-2026-BP86KB72, ANT-2026-SG6XOZ8A, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-m6wp-hjrj-w2jr
+  date: '2026-12-24'
+  vendor: smol-machines
+  product: smolvm
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/smol-machines/smolvm/security/advisories/GHSA-m6wp-hjrj-w2jr
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-qvv6-x7vg-cj95
   date: '2026-12-24'
   vendor: dunglas
@@ -2301,6 +2325,19 @@
   cve_link: null
   ghsa_link: https://github.com/crewjam/saml/security/advisories/GHSA-8q3h-xwh4-f86m
   notes: Anthropic finding ANT-2026-469WJ2PH, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9frc-4r9j-9vf8
+  date: '2026-12-23'
+  vendor: Significant-Gravitas
+  product: autogpt-platform-beta
+  cvss: 5.4
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-9frc-4r9j-9vf8
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-9qjj-jp9w-25g9
@@ -7572,6 +7609,19 @@
   notes: Anthropic finding ANT-2026-PX682ENX, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-2fwf-9c8x-wc25
+  date: '2026-12-17'
+  vendor: bytecodealliance
+  product: wasmtime
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-2fwf-9c8x-wc25
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-2v5m-3jww-j37r
   date: '2026-12-17'
   vendor: ghcr.io
@@ -10182,6 +10232,19 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-7734-j387-57m9
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-773w-m6cf-ww8g
+  date: '2026-12-16'
+  vendor: '@opentelemetry'
+  product: core
+  cvss: 8.7
+  credit: '@oss-scanner (reporter) | @maryliag (remediation_developer)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/open-telemetry/opentelemetry-js/security/advisories/GHSA-773w-m6cf-ww8g
   notes: null
   auto_discovered: true
 - cve: null

@@ -28,7 +28,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 979** · **GHSAs w/o CVE: 2126** · **Advisories w/o GHSA/CVE: 120**
+**CVEs: 979** · **GHSAs w/o CVE: 2131** · **Advisories w/o GHSA/CVE: 120**
 
 ## Anthropic Research
 
@@ -50,6 +50,7 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | Ledger | vcKEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [GHSA-v42h-26cv-jpgq](https://github.com/voku/anti-xss/security/advisories/GHSA-v42h-26cv-jpgq) | 2026-12-31 | voku | anti-xss | 7.1 |  |  | OSS Scanner |
 | [GHSA-4j3p-mjmx-fxr3](https://github.com/mozilla/sccache/security/advisories/GHSA-4j3p-mjmx-fxr3) | 2026-12-30 | mozilla | sccache | 5.6 |  |  | OSS Scanner Anthropic finding ANT-2026-AAURE1YU, ANT-2026-RCJIG79J, ANT-2026-ZC8204CR, seen in the repository advisory |
 | [GHSA-725j-wqx9-2f49](https://github.com/mozilla/sccache/security/advisories/GHSA-725j-wqx9-2f49) | 2026-12-30 | mozilla | sccache |  |  |  | Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-S15F5IH4 and ANT-2026-ZTO6SY2Q. Anthropic finding ANT-2026-S15F5IH4, ANT-2026-ZTO6SY2Q, seen in the repository advisory |
 | [GHSA-839r-fj4j-3rg9](https://github.com/mozilla/sccache/security/advisories/GHSA-839r-fj4j-3rg9) | 2026-12-30 | mozilla | sccache |  |  |  | OSS Scanner Anthropic finding ANT-2026-BFG2HAJZ, seen in the repository advisory |
@@ -210,6 +211,7 @@ This project is maintained on a best effort basis.
 | [GHSA-7vf4-wqwc-5jfr](https://github.com/moq-dev/web-transport/security/advisories/GHSA-7vf4-wqwc-5jfr) | 2026-12-24 | moq-dev | web-transport-proto |  |  |  | Anthropic finding ANT-2026-W2PPZGPW, seen on GitHub: https://github.com/moq-dev/web-transport/pull/704 |
 | [GHSA-gvm3-m7rw-gpvq](https://github.com/php/frankenphp/security/advisories/GHSA-gvm3-m7rw-gpvq) | 2026-12-24 | dunglas | frankenphp | 3.7 |  |  | Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-MOUAX71S. Anthropic finding ANT-2026-MOUAX71S, seen in the repository advisory |
 | [GHSA-hmjm-gm84-qmx6](https://github.com/vbpf/prevail/security/advisories/GHSA-hmjm-gm84-qmx6) | 2026-12-24 | vbpf | prevail |  |  |  | Anthropic OSS Scanner \| @inanna-malick (reporter) Anthropic finding ANT-2026-BP86KB72, ANT-2026-SG6XOZ8A, seen in the repository advisory |
+| [GHSA-m6wp-hjrj-w2jr](https://github.com/smol-machines/smolvm/security/advisories/GHSA-m6wp-hjrj-w2jr) | 2026-12-24 | smol-machines | smolvm |  |  |  | @oss-scanner (reporter) |
 | [GHSA-qvv6-x7vg-cj95](https://github.com/php/frankenphp/security/advisories/GHSA-qvv6-x7vg-cj95) | 2026-12-24 | dunglas | frankenphp | 5.9 |  |  | Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-6PWT1A0U. Anthropic finding ANT-2026-6PWT1A0U, seen in the repository advisory |
 | [CVE-2026-158962](https://www.cve.org/CVERecord?id=CVE-2026-158962) | 2026-12-23 | rsyslog | rsyslog | 5.9 |  |  | Anthropic OSS Scanner \| @NotACop38 (reporter) \| @carfeii (reporter) Anthropic finding ANT-2026-PJCGIZ1C, seen in the repository advisory |
 | [CVE-2026-158907](https://www.cve.org/CVERecord?id=CVE-2026-158907) | 2026-12-23 | rsyslog | rsyslog | 5.9 |  |  | Found by Anthropic Anthropic finding ANT-2026-GLYKPJXO, seen in the repository advisory |
@@ -227,6 +229,7 @@ This project is maintained on a best effort basis.
 | [GHSA-82h3-9pqh-4wgg](https://github.com/crewjam/saml/security/advisories/GHSA-82h3-9pqh-4wgg) | 2026-12-23 | crewjam | saml |  |  |  | Reported by Anthropic OSS Scanner (ANT-2026-YL48H30Z). Anthropic finding ANT-2026-YL48H30Z, seen in the repository advisory |
 | [GHSA-87pq-wjhg-7rpc](https://github.com/crewjam/saml/security/advisories/GHSA-87pq-wjhg-7rpc) | 2026-12-23 | crewjam | saml |  |  |  | Reported by Anthropic OSS Scanner (ANT-2026-LL0IRB1X). Anthropic finding ANT-2026-LL0IRB1X, seen in the repository advisory |
 | [GHSA-8q3h-xwh4-f86m](https://github.com/crewjam/saml/security/advisories/GHSA-8q3h-xwh4-f86m) | 2026-12-23 | crewjam | saml | 6.8 |  |  | Reported by Anthropic OSS Scanner (ANT-2026-469WJ2PH). Anthropic finding ANT-2026-469WJ2PH, seen in the repository advisory |
+| [GHSA-9frc-4r9j-9vf8](https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-9frc-4r9j-9vf8) | 2026-12-23 | Significant-Gravitas | autogpt-platform-beta | 5.4 |  |  | @oss-scanner (reporter) |
 | [GHSA-9qjj-jp9w-25g9](https://github.com/argoproj/argo-workflows/security/advisories/GHSA-9qjj-jp9w-25g9) | 2026-12-23 | argoproj | argo-workflows | 2.3 |  |  | @oss-scanner (reporter) \| @tico24 (remediation_developer) \| @Joibel (remediation_reviewer) |
 | [GHSA-cpvw-7754-9pf7](https://github.com/crewjam/saml/security/advisories/GHSA-cpvw-7754-9pf7) | 2026-12-23 | crewjam | saml |  |  |  | Reported by Anthropic OSS Scanner (ANT-2026-SLI82ZY9). Anthropic finding ANT-2026-SLI82ZY9, seen in the repository advisory |
 | [GHSA-fwrg-gcc5-4392](https://github.com/crewjam/saml/security/advisories/GHSA-fwrg-gcc5-4392) | 2026-12-23 | crewjam | saml |  |  |  | Reported by Anthropic OSS Scanner (ANT-2026-UZHJ50UR). Anthropic finding ANT-2026-UZHJ50UR, seen in the repository advisory |
@@ -632,6 +635,7 @@ This project is maintained on a best effort basis.
 | [GHSA-29m3-rgqf-r6xg](https://github.com/php/frankenphp/security/advisories/GHSA-29m3-rgqf-r6xg) | 2026-12-17 | dunglas | frankenphp | 4.4 |  |  | Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-X8E0UMFR. Anthropic finding ANT-2026-X8E0UMFR, seen in the repository advisory |
 | [GHSA-2c4g-765f-jmq2](https://github.com/cpan-authors/Template2/security/advisories/GHSA-2c4g-765f-jmq2) | 2026-12-17 | cpan-authors | Template-Toolkit |  |  |  | OSS Scanner Anthropic finding ANT-2026-3TPSPO09, seen in the repository advisory |
 | [GHSA-2cgg-8639-8jr8](https://github.com/TryGhost/ActivityPub/security/advisories/GHSA-2cgg-8639-8jr8) | 2026-12-17 | ghcr.io | tryghost/activitypub | 5.5 |  |  | Discovered by Anthropic Anthropic finding ANT-2026-PX682ENX, seen in the repository advisory |
+| [GHSA-2fwf-9c8x-wc25](https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-2fwf-9c8x-wc25) | 2026-12-17 | bytecodealliance | wasmtime |  |  |  | @oss-scanner (reporter) |
 | [GHSA-2v5m-3jww-j37r](https://github.com/TryGhost/ActivityPub/security/advisories/GHSA-2v5m-3jww-j37r) | 2026-12-17 | ghcr.io | tryghost/activitypub | 6.5 |  |  | Discovered by Anthropic Anthropic finding ANT-2026-1JW7ZD1N, ANT-2026-2PFW896A, ANT-2026-KMM23ECL, seen in the repository advisory |
 | [GHSA-38h5-34qc-jc79](https://github.com/jupnp/jupnp/security/advisories/GHSA-38h5-34qc-jc79) | 2026-12-17 | jupnp | org.jupnp:org.jupnp |  |  |  | Anthropic OSS Scanner Anthropic finding ANT-2026-1CFRTK9R, ANT-2026-JMVLP06C, ANT-2026-JULK7ZQ0, ANT-2026-LDOTGV3L, ANT-2026-LFY0TY5R, ANT-2026-PEOQ9506, ANT-2026-PTL0JXRI, seen in the repository advisory |
 | [GHSA-3mgf-pg43-xjp3](https://github.com/jupnp/jupnp/security/advisories/GHSA-3mgf-pg43-xjp3) | 2026-12-17 | jupnp | org.jupnp:org.jupnp |  |  |  | Anthropic OSS Scanner Anthropic finding ANT-2026-DHPU8Z5V, ANT-2026-LV4AZAH5, seen in the repository advisory |
@@ -840,6 +844,7 @@ This project is maintained on a best effort basis.
 | [GHSA-7325-r9vj-cgpp](https://github.com/corazawaf/coraza/security/advisories/GHSA-7325-r9vj-cgpp) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-75gq-q57c-jrq5](https://github.com/gofiber/contrib/security/advisories/GHSA-75gq-q57c-jrq5) | 2026-12-16 | gofiber | contrib | 5.9 |  |  | @oss-scanner (reporter) |
 | [GHSA-7734-j387-57m9](https://github.com/corazawaf/coraza/security/advisories/GHSA-7734-j387-57m9) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
+| [GHSA-773w-m6cf-ww8g](https://github.com/open-telemetry/opentelemetry-js/security/advisories/GHSA-773w-m6cf-ww8g) | 2026-12-16 | @opentelemetry | core | 8.7 |  |  | @oss-scanner (reporter) \| @maryliag (remediation_developer) |
 | [GHSA-77g8-6c73-226c](https://github.com/corazawaf/coraza/security/advisories/GHSA-77g8-6c73-226c) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-77r9-6fg8-qc32](https://github.com/corazawaf/coraza/security/advisories/GHSA-77r9-6fg8-qc32) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-79xr-gp55-gvjv](https://github.com/corazawaf/coraza/security/advisories/GHSA-79xr-gp55-gvjv) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
