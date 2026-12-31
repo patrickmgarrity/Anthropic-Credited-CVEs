@@ -28,7 +28,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 979** · **GHSAs w/o CVE: 2124** · **Advisories w/o GHSA/CVE: 120**
+**CVEs: 979** · **GHSAs w/o CVE: 2126** · **Advisories w/o GHSA/CVE: 120**
 
 ## Anthropic Research
 
@@ -227,6 +227,7 @@ This project is maintained on a best effort basis.
 | [GHSA-82h3-9pqh-4wgg](https://github.com/crewjam/saml/security/advisories/GHSA-82h3-9pqh-4wgg) | 2026-12-23 | crewjam | saml |  |  |  | Reported by Anthropic OSS Scanner (ANT-2026-YL48H30Z). Anthropic finding ANT-2026-YL48H30Z, seen in the repository advisory |
 | [GHSA-87pq-wjhg-7rpc](https://github.com/crewjam/saml/security/advisories/GHSA-87pq-wjhg-7rpc) | 2026-12-23 | crewjam | saml |  |  |  | Reported by Anthropic OSS Scanner (ANT-2026-LL0IRB1X). Anthropic finding ANT-2026-LL0IRB1X, seen in the repository advisory |
 | [GHSA-8q3h-xwh4-f86m](https://github.com/crewjam/saml/security/advisories/GHSA-8q3h-xwh4-f86m) | 2026-12-23 | crewjam | saml | 6.8 |  |  | Reported by Anthropic OSS Scanner (ANT-2026-469WJ2PH). Anthropic finding ANT-2026-469WJ2PH, seen in the repository advisory |
+| [GHSA-9qjj-jp9w-25g9](https://github.com/argoproj/argo-workflows/security/advisories/GHSA-9qjj-jp9w-25g9) | 2026-12-23 | argoproj | argo-workflows | 2.3 |  |  | @oss-scanner (reporter) \| @tico24 (remediation_developer) \| @Joibel (remediation_reviewer) |
 | [GHSA-cpvw-7754-9pf7](https://github.com/crewjam/saml/security/advisories/GHSA-cpvw-7754-9pf7) | 2026-12-23 | crewjam | saml |  |  |  | Reported by Anthropic OSS Scanner (ANT-2026-SLI82ZY9). Anthropic finding ANT-2026-SLI82ZY9, seen in the repository advisory |
 | [GHSA-fwrg-gcc5-4392](https://github.com/crewjam/saml/security/advisories/GHSA-fwrg-gcc5-4392) | 2026-12-23 | crewjam | saml |  |  |  | Reported by Anthropic OSS Scanner (ANT-2026-UZHJ50UR). Anthropic finding ANT-2026-UZHJ50UR, seen in the repository advisory |
 | [GHSA-g2hq-pq32-8pp3](https://github.com/crewjam/saml/security/advisories/GHSA-g2hq-pq32-8pp3) | 2026-12-23 | crewjam | saml | 4.8 |  |  | Reported by Anthropic OSS Scanner (ANT-2026-LNZ68H0F). Anthropic finding ANT-2026-LNZ68H0F, seen in the repository advisory |
@@ -1018,6 +1019,7 @@ This project is maintained on a best effort basis.
 | [GHSA-2gvx-58jh-x325](https://github.com/folbricht/routedns/security/advisories/GHSA-2gvx-58jh-x325) | 2026-12-15 | folbricht | routedns | 7.5 |  |  | Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-WCOA30AM, ANT-2026-47VR9ZU1, ANT-2026-QSHUQOM7 and ANT-2026-QXS1WCI8. Anthropic finding ANT-2026-47VR9ZU1, ANT-2026-QSHUQOM7, ANT-2026-QXS1WCI8, ANT-2026-WCOA30AM, seen in the repository advisory |
 | [GHSA-2hvw-fh9g-3whh](https://github.com/folbricht/routedns/security/advisories/GHSA-2hvw-fh9g-3whh) | 2026-12-15 | folbricht | routedns | 6.5 |  |  | Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-B6KBPD4N, ANT-2026-AQWGV51T, ANT-2026-HPEILN0P, ANT-2026-ZYUA9UD9, ANT-2026-NQUCZVPX, ANT-2026-N5YWIORM and ANT-2026-WG15G1TJ. Anthropic finding ANT-2026-AQWGV51T, ANT-2026-B6KBPD4N, ANT-2026-HPEILN0P, ANT-2026-N5YWIORM, ANT-2026-NQUCZVPX, ANT-2026-WG15G1TJ, ANT-2026-ZYUA9UD9, seen in the repository advisory |
 | [GHSA-2jh6-r7qp-8fg4](https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-2jh6-r7qp-8fg4) | 2026-12-15 | easycorp | easyadmin-bundle |  |  |  | @oss-scanner (reporter) |
+| [GHSA-32j2-vqvw-hj3m](https://github.com/argoproj/argo-cd/security/advisories/GHSA-32j2-vqvw-hj3m) | 2026-12-15 | argoproj | argo-cd | 9.9 |  |  | oss-scanner \| The Argo CD team would like to thank @oss-scanner for responsibly disclosing this issue. \| @oss-scanner (reporter) |
 | [GHSA-368g-xj5r-c9r9](https://github.com/folbricht/routedns/security/advisories/GHSA-368g-xj5r-c9r9) | 2026-12-15 | folbricht | routedns | 6.6 |  |  | Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-WOH3P45H. Anthropic finding ANT-2026-WOH3P45H, seen in the repository advisory |
 | [GHSA-3cr4-466w-9j8g](https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-3cr4-466w-9j8g) | 2026-12-15 | easycorp | easyadmin-bundle |  |  |  | @oss-scanner (reporter) |
 | [GHSA-3mpj-pg6f-9x92](https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-3mpj-pg6f-9x92) | 2026-12-15 | easycorp | easyadmin-bundle |  |  |  | @oss-scanner (reporter) |

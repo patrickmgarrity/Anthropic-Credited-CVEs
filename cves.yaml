@@ -2303,6 +2303,20 @@
   notes: Anthropic finding ANT-2026-469WJ2PH, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-9qjj-jp9w-25g9
+  date: '2026-12-23'
+  vendor: argoproj
+  product: argo-workflows
+  cvss: 2.3
+  credit: >-
+    @oss-scanner (reporter) | @tico24 (remediation_developer) | @Joibel (remediation_reviewer)
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/argoproj/argo-workflows/security/advisories/GHSA-9qjj-jp9w-25g9
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-cpvw-7754-9pf7
   date: '2026-12-23'
   vendor: crewjam
@@ -12415,6 +12429,20 @@
   cve_link: null
   ghsa_link: >-
     https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-2jh6-r7qp-8fg4
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-32j2-vqvw-hj3m
+  date: '2026-12-15'
+  vendor: argoproj
+  product: argo-cd
+  cvss: 9.9
+  credit: >-
+    oss-scanner | The Argo CD team would like to thank @oss-scanner for responsibly disclosing this issue.
+    | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/argoproj/argo-cd/security/advisories/GHSA-32j2-vqvw-hj3m
   notes: null
   auto_discovered: true
 - cve: null
