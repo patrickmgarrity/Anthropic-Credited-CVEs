@@ -9009,6 +9009,18 @@
     in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-273f-3wmm-f346
+  date: '2026-12-16'
+  vendor: gofiber
+  product: contrib
+  cvss: 4.9
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/contrib/security/advisories/GHSA-273f-3wmm-f346
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-27h8-q3p9-wx4g
   date: '2026-12-16'
   vendor: corazawaf
@@ -9123,6 +9135,18 @@
   notes: >-
     Anthropic finding ANT-2026-JFWV4Y7T, ANT-2026-LKGNCY3M, ANT-2026-U7UK52E9, seen in the repository
     advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3387-3xjg-g9hj
+  date: '2026-12-16'
+  vendor: gofiber
+  product: contrib
+  cvss: 3.7
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/contrib/security/advisories/GHSA-3387-3xjg-g9hj
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-3c8f-9qqq-84pv
@@ -9424,6 +9448,30 @@
     Anthropic finding ANT-2026-6FDAM4PK, ANT-2026-K4F9OSDN, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-5564-v9mh-fjr7
+  date: '2026-12-16'
+  vendor: gofiber
+  product: contrib
+  cvss: 3.7
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/contrib/security/advisories/GHSA-5564-v9mh-fjr7
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-577g-6qpg-25v6
+  date: '2026-12-16'
+  vendor: gofiber
+  product: contrib
+  cvss: 4.4
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/contrib/security/advisories/GHSA-577g-6qpg-25v6
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-5783-rrrp-832r
   date: '2026-12-16'
   vendor: rabbitmq
@@ -9514,6 +9562,18 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-6jhq-3fjg-cwpv
+  date: '2026-12-16'
+  vendor: gofiber
+  product: contrib
+  cvss: 3.7
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/contrib/security/advisories/GHSA-6jhq-3fjg-cwpv
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-6mcm-5v9h-vh74
   date: '2026-12-16'
   vendor: corazawaf
@@ -9599,6 +9659,18 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-75gq-q57c-jrq5
+  date: '2026-12-16'
+  vendor: gofiber
+  product: contrib
+  cvss: 5.9
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/contrib/security/advisories/GHSA-75gq-q57c-jrq5
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-7734-j387-57m9
   date: '2026-12-16'
   vendor: corazawaf
@@ -9644,6 +9716,18 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-79xr-gp55-gvjv
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7x4c-gg2g-46rf
+  date: '2026-12-16'
+  vendor: gofiber
+  product: contrib
+  cvss: 3.1
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/contrib/security/advisories/GHSA-7x4c-gg2g-46rf
   notes: null
   auto_discovered: true
 - cve: null
@@ -9956,6 +10040,18 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-cfwr-mx9g-32p3
+  date: '2026-12-16'
+  vendor: gofiber
+  product: contrib
+  cvss: 3.7
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/contrib/security/advisories/GHSA-cfwr-mx9g-32p3
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-cg23-cv27-838v
   date: '2026-12-16'
   vendor: corazawaf
@@ -9965,6 +10061,18 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-cg23-cv27-838v
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-cg2r-gqcv-2vhf
+  date: '2026-12-16'
+  vendor: gofiber
+  product: contrib
+  cvss: 3.7
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/contrib/security/advisories/GHSA-cg2r-gqcv-2vhf
   notes: null
   auto_discovered: true
 - cve: null
@@ -10208,6 +10316,18 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-g7rv-rq49-86cm
+  date: '2026-12-16'
+  vendor: gofiber
+  product: contrib
+  cvss: 3.7
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/contrib/security/advisories/GHSA-g7rv-rq49-86cm
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-gchj-gxpw-6vx3
   date: '2026-12-16'
   vendor: gofiber
@@ -10419,6 +10539,18 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-hc98-vpwq-5cjf
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hffc-f674-42xv
+  date: '2026-12-16'
+  vendor: gofiber
+  product: contrib
+  cvss: 5.9
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/contrib/security/advisories/GHSA-hffc-f674-42xv
   notes: null
   auto_discovered: true
 - cve: null
@@ -10735,6 +10867,18 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-mjqg-4mmv-fpvf
+  date: '2026-12-16'
+  vendor: gofiber
+  product: contrib
+  cvss: 5.9
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/contrib/security/advisories/GHSA-mjqg-4mmv-fpvf
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-mm3p-g2cq-gw74
   date: '2026-12-16'
   vendor: rabbitmq
@@ -10911,6 +11055,18 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-q2jg-g3f5-w2fg
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-q578-625g-4xfv
+  date: '2026-12-16'
+  vendor: gofiber
+  product: contrib
+  cvss: 5.9
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/contrib/security/advisories/GHSA-q578-625g-4xfv
   notes: null
   auto_discovered: true
 - cve: null
@@ -11232,6 +11388,18 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-v4x8-vpqj-9f59
+  date: '2026-12-16'
+  vendor: gofiber
+  product: contrib
+  cvss: 3.7
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/contrib/security/advisories/GHSA-v4x8-vpqj-9f59
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-v6wc-9vmg-mv2f
   date: '2026-12-16'
   vendor: gofiber
@@ -11289,6 +11457,18 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/gofiber/storage/security/advisories/GHSA-vfj8-hvm9-jf24
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vjq5-qjjr-cm53
+  date: '2026-12-16'
+  vendor: gofiber
+  product: contrib
+  cvss: 3.7
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/contrib/security/advisories/GHSA-vjq5-qjjr-cm53
   notes: null
   auto_discovered: true
 - cve: null
@@ -11393,6 +11573,18 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-w9j8-wpxh-xwj7
+  date: '2026-12-16'
+  vendor: gofiber
+  product: contrib
+  cvss: 5.9
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/contrib/security/advisories/GHSA-w9j8-wpxh-xwj7
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-wcjq-6q9m-ccx6
   date: '2026-12-16'
   vendor: gofiber
@@ -11428,6 +11620,18 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-wfr5-mhjf-78rv
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wp5g-p7h8-4h73
+  date: '2026-12-16'
+  vendor: gofiber
+  product: contrib
+  cvss: 3.7
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/contrib/security/advisories/GHSA-wp5g-p7h8-4h73
   notes: null
   auto_discovered: true
 - cve: null
@@ -11531,6 +11735,18 @@
     Anthropic finding ANT-2026-DM0SHBDH, ANT-2026-ZNC28CQF, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-xpxx-gm49-8qf8
+  date: '2026-12-16'
+  vendor: gofiber
+  product: contrib
+  cvss: 3.1
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/contrib/security/advisories/GHSA-xpxx-gm49-8qf8
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-xqg9-5w4r-wc85
   date: '2026-12-16'
   vendor: gofiber
@@ -11623,6 +11839,19 @@
     ANT-2026-WG15G1TJ, ANT-2026-ZYUA9UD9, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-2jh6-r7qp-8fg4
+  date: '2026-12-15'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-2jh6-r7qp-8fg4
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-368g-xj5r-c9r9
   date: '2026-12-15'
   vendor: folbricht
@@ -11633,6 +11862,45 @@
   cve_link: null
   ghsa_link: https://github.com/folbricht/routedns/security/advisories/GHSA-368g-xj5r-c9r9
   notes: Anthropic finding ANT-2026-WOH3P45H, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3cr4-466w-9j8g
+  date: '2026-12-15'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-3cr4-466w-9j8g
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3mpj-pg6f-9x92
+  date: '2026-12-15'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-3mpj-pg6f-9x92
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3rf5-v82h-xgqv
+  date: '2026-12-15'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-3rf5-v82h-xgqv
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-4wx5-hf78-hcxw
@@ -11651,6 +11919,149 @@
     advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-56hr-3hgv-4vhj
+  date: '2026-12-15'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-56hr-3hgv-4vhj
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5gf3-4xf8-c4gv
+  date: '2026-12-15'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-5gf3-4xf8-c4gv
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6f79-wg5c-74vr
+  date: '2026-12-15'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-6f79-wg5c-74vr
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7cqh-6xmc-mc82
+  date: '2026-12-15'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-7cqh-6xmc-mc82
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7jxc-c45j-363w
+  date: '2026-12-15'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-7jxc-c45j-363w
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-84qg-g3px-fp77
+  date: '2026-12-15'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-84qg-g3px-fp77
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8g6j-953x-4wh6
+  date: '2026-12-15'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-8g6j-953x-4wh6
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8p36-cxcp-xg24
+  date: '2026-12-15'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-8p36-cxcp-xg24
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-cvr9-v475-4f6g
+  date: '2026-12-15'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-cvr9-v475-4f6g
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-f535-mffv-3hgr
+  date: '2026-12-15'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-f535-mffv-3hgr
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gv25-jrv5-cqj3
+  date: '2026-12-15'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-gv25-jrv5-cqj3
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-h638-jx2h-c6r6
   date: '2026-12-15'
   vendor: folbricht
@@ -11667,6 +12078,32 @@
     ANT-2026-PFP77M3J, ANT-2026-PG4DIKKB, ANT-2026-RAZ9BERT, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-hrrm-67rx-mcwv
+  date: '2026-12-15'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-hrrm-67rx-mcwv
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hv2m-4qpv-pj6g
+  date: '2026-12-15'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-hv2m-4qpv-pj6g
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-prp2-pr66-v57h
   date: '2026-12-15'
   vendor: readthedocs
@@ -11678,6 +12115,19 @@
   ghsa_link: >-
     https://github.com/readthedocs/readthedocs.org/security/advisories/GHSA-prp2-pr66-v57h
   notes: Anthropic finding ANT-2026-Z9F5PQMV, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qgg8-6wx2-m7vw
+  date: '2026-12-15'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-qgg8-6wx2-m7vw
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-qqwj-9vph-5v44
@@ -11696,6 +12146,32 @@
     advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-rh3m-7xvp-gfxc
+  date: '2026-12-15'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-rh3m-7xvp-gfxc
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-w7f5-c3qg-37r8
+  date: '2026-12-15'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-w7f5-c3qg-37r8
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-wfj2-7q7v-gccw
   date: '2026-12-15'
   vendor: folbricht
@@ -11708,6 +12184,19 @@
   ghsa_link: https://github.com/folbricht/routedns/security/advisories/GHSA-wfj2-7q7v-gccw
   notes: >-
     Anthropic finding ANT-2026-H38EU3HA, ANT-2026-M1I5M4X5, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-wp2c-2c4w-fhmv
+  date: '2026-12-15'
+  vendor: easycorp
+  product: easyadmin-bundle
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-wp2c-2c4w-fhmv
+  notes: null
   auto_discovered: true
 - cve: CVE-2026-151657
   ghsa: GHSA-5ffx-w6g8-6wqj
