@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-8j3r-vh3g-cf53
+date: '2026-12-21'
+vendor: rustfs
+product: rustfs
+cvss: null
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/rustfs/rustfs/security/advisories/GHSA-8j3r-vh3g-cf53
+notes: null
+auto_discovered: true
