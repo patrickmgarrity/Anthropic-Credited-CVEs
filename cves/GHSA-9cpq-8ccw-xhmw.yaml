@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-9cpq-8ccw-xhmw
+date: '2026-12-16'
+vendor: rabbitmq
+product: rabbitmq-server
+cvss: 4.9
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-9cpq-8ccw-xhmw
+notes: null
+auto_discovered: true
