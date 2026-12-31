@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-9frc-4r9j-9vf8
+date: '2026-12-23'
+vendor: Significant-Gravitas
+product: autogpt-platform-beta
+cvss: 5.4
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-9frc-4r9j-9vf8
+notes: null
+auto_discovered: true
