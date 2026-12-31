@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-ww86-m9f2-v934
+date: '2026-12-18'
+vendor: near
+product: near-sdk-core
+cvss: null
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/near/near-sdk-rs/security/advisories/GHSA-ww86-m9f2-v934
+notes: null
+auto_discovered: true

@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-63r5-cfm9-25mq
+date: '2026-12-18'
+vendor: near
+product: near-contract-standards
+cvss: null
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/near/near-sdk-rs/security/advisories/GHSA-63r5-cfm9-25mq
+notes: null
+auto_discovered: true

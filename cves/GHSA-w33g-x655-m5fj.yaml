@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-w33g-x655-m5fj
+date: '2026-12-18'
+vendor: near
+product: near-sdk-macros
+cvss: null
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/near/near-sdk-rs/security/advisories/GHSA-w33g-x655-m5fj
+notes: null
+auto_discovered: true

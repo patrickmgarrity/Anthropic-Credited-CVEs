@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-4cqp-3342-9f2g
+date: '2026-12-18'
+vendor: near
+product: near-contract-standards
+cvss: null
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/near/near-sdk-rs/security/advisories/GHSA-4cqp-3342-9f2g
+notes: null
+auto_discovered: true

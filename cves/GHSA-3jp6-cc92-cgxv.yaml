@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-3jp6-cc92-cgxv
+date: '2026-12-18'
+vendor: near
+product: near-sdk
+cvss: null
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/near/near-sdk-rs/security/advisories/GHSA-3jp6-cc92-cgxv
+notes: null
+auto_discovered: true
