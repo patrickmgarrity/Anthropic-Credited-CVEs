@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-jjf2-5jm3-p7pc
+date: '2026-12-16'
+vendor: ChilliCream
+product: HotChocolate.Fusion.Execution
+cvss: 5.9
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-jjf2-5jm3-p7pc
+notes: null
+auto_discovered: true
