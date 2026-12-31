@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-2m5h-f85g-42qm
+date: '2026-12-16'
+vendor: gofiber
+product: storage
+cvss: null
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/gofiber/storage/security/advisories/GHSA-2m5h-f85g-42qm
+notes: null
+auto_discovered: true

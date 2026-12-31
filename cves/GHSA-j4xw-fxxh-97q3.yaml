@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-j4xw-fxxh-97q3
+date: '2026-12-16'
+vendor: gofiber
+product: storage
+cvss: null
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/gofiber/storage/security/advisories/GHSA-j4xw-fxxh-97q3
+notes: null
+auto_discovered: true
