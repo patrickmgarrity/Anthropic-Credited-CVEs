@@ -13,6 +13,20 @@
     advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-725j-wqx9-2f49
+  date: '2026-12-30'
+  vendor: mozilla
+  product: sccache
+  cvss: null
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-S15F5IH4 and ANT-2026-ZTO6SY2Q.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/mozilla/sccache/security/advisories/GHSA-725j-wqx9-2f49
+  notes: >-
+    Anthropic finding ANT-2026-S15F5IH4, ANT-2026-ZTO6SY2Q, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-839r-fj4j-3rg9
   date: '2026-12-30'
   vendor: mozilla
@@ -35,6 +49,58 @@
   cve_link: null
   ghsa_link: https://github.com/mozilla/sccache/security/advisories/GHSA-cqf9-6pjx-xhg5
   notes: Anthropic finding ANT-2026-FWXUSRH2, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gx43-8h3r-rhc6
+  date: '2026-12-30'
+  vendor: mozilla
+  product: sccache
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-GUIBRJN7.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/mozilla/sccache/security/advisories/GHSA-gx43-8h3r-rhc6
+  notes: Anthropic finding ANT-2026-GUIBRJN7, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-h76w-3vf2-9wj8
+  date: '2026-12-30'
+  vendor: mozilla
+  product: sccache
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-K5FW754H.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/mozilla/sccache/security/advisories/GHSA-h76w-3vf2-9wj8
+  notes: Anthropic finding ANT-2026-K5FW754H, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-v3mw-hjch-8hrc
+  date: '2026-12-30'
+  vendor: mozilla
+  product: sccache
+  cvss: null
+  credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-PXBML7LD.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/mozilla/sccache/security/advisories/GHSA-v3mw-hjch-8hrc
+  notes: Anthropic finding ANT-2026-PXBML7LD, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-v7c6-32gx-rg97
+  date: '2026-12-30'
+  vendor: mozilla
+  product: sccache
+  cvss: null
+  credit: >-
+    Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-J2R0IZDX, ANT-2026-7BMI89UG and
+    ANT-2026-O3JRFMF5.
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/mozilla/sccache/security/advisories/GHSA-v7c6-32gx-rg97
+  notes: >-
+    Anthropic finding ANT-2026-7BMI89UG, ANT-2026-J2R0IZDX, ANT-2026-O3JRFMF5, seen in the repository
+    advisory
   auto_discovered: true
 - cve: CVE-2026-161866
   ghsa: null
@@ -524,6 +590,162 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-155544
   ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4c7h-v45x-8vwh
+  date: '2026-12-28'
+  vendor: ArcadeData
+  product: com.arcadedb:arcadedb-engine
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/ArcadeData/arcadedb/security/advisories/GHSA-4c7h-v45x-8vwh
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6w8f-w9p9-g5r2
+  date: '2026-12-28'
+  vendor: ArcadeData
+  product: com.arcadedb:arcadedb-grpcw
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/ArcadeData/arcadedb/security/advisories/GHSA-6w8f-w9p9-g5r2
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7c34-mg3g-8p7m
+  date: '2026-12-28'
+  vendor: ArcadeData
+  product: com.arcadedb:arcadedb-server
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/ArcadeData/arcadedb/security/advisories/GHSA-7c34-mg3g-8p7m
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8r6v-x3ch-hxmr
+  date: '2026-12-28'
+  vendor: ArcadeData
+  product: com.arcadedb:arcadedb-engine
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/ArcadeData/arcadedb/security/advisories/GHSA-8r6v-x3ch-hxmr
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9vcf-c2r5-322j
+  date: '2026-12-28'
+  vendor: ArcadeData
+  product: com.arcadedb:arcadedb-engine
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/ArcadeData/arcadedb/security/advisories/GHSA-9vcf-c2r5-322j
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fx92-g6g4-3frr
+  date: '2026-12-28'
+  vendor: ArcadeData
+  product: com.arcadedb:arcadedb-bolt
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/ArcadeData/arcadedb/security/advisories/GHSA-fx92-g6g4-3frr
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-h6gg-99c3-3555
+  date: '2026-12-28'
+  vendor: ArcadeData
+  product: com.arcadedb:arcadedb-gremlin
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/ArcadeData/arcadedb/security/advisories/GHSA-h6gg-99c3-3555
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-hpww-86j6-6g66
+  date: '2026-12-28'
+  vendor: ArcadeData
+  product: com.arcadedb:arcadedb-engine
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/ArcadeData/arcadedb/security/advisories/GHSA-hpww-86j6-6g66
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-m62f-7fpj-pwrr
+  date: '2026-12-28'
+  vendor: ArcadeData
+  product: com.arcadedb:arcadedb-engine
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/ArcadeData/arcadedb/security/advisories/GHSA-m62f-7fpj-pwrr
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-m99h-3c3g-34cp
+  date: '2026-12-28'
+  vendor: ArcadeData
+  product: com.arcadedb:arcadedb-engine
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/ArcadeData/arcadedb/security/advisories/GHSA-m99h-3c3g-34cp
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-q5j8-h4w5-h523
+  date: '2026-12-28'
+  vendor: ArcadeData
+  product: com.arcadedb:arcadedb-bolt
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/ArcadeData/arcadedb/security/advisories/GHSA-q5j8-h4w5-h523
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vmmm-3p7c-2wp2
+  date: '2026-12-28'
+  vendor: ArcadeData
+  product: com.arcadedb:arcadedb-gremlin
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/ArcadeData/arcadedb/security/advisories/GHSA-vmmm-3p7c-2wp2
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xmq5-3f86-h8rf
+  date: '2026-12-28'
+  vendor: ArcadeData
+  product: com.arcadedb:arcadedb-engine
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/ArcadeData/arcadedb/security/advisories/GHSA-xmq5-3f86-h8rf
   notes: null
   auto_discovered: true
 - cve: CVE-2026-111437
@@ -2731,6 +2953,18 @@
   notes: Anthropic finding ANT-2026-OLPS14ZC, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-273p-cwvc-x8f8
+  date: '2026-12-21'
+  vendor: rustfs
+  product: rustfs
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/rustfs/rustfs/security/advisories/GHSA-273p-cwvc-x8f8
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-28fm-c3cp-5cjf
   date: '2026-12-21'
   vendor: owasp-modsecurity
@@ -2909,6 +3143,18 @@
     Anthropic finding ANT-2026-P03H5OGG, ANT-2026-S08LGQNK, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-552w-rwrw-7vcg
+  date: '2026-12-21'
+  vendor: rustfs
+  product: rustfs
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/rustfs/rustfs/security/advisories/GHSA-552w-rwrw-7vcg
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-5cpf-29xh-23wq
   date: '2026-12-21'
   vendor: owasp-modsecurity
@@ -2989,6 +3235,18 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-6h5w-jg32-29jh
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6q2w-qq72-9qxc
+  date: '2026-12-21'
+  vendor: rustfs
+  product: rustfs
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/rustfs/rustfs/security/advisories/GHSA-6q2w-qq72-9qxc
   notes: null
   auto_discovered: true
 - cve: null
@@ -3127,6 +3385,18 @@
   notes: Anthropic finding ANT-2026-F5KNIQAX, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-8j3r-vh3g-cf53
+  date: '2026-12-21'
+  vendor: rustfs
+  product: rustfs
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/rustfs/rustfs/security/advisories/GHSA-8j3r-vh3g-cf53
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-8rq3-g9vg-2xpf
   date: '2026-12-21'
   vendor: owasp-modsecurity
@@ -3261,6 +3531,18 @@
   cve_link: null
   ghsa_link: https://github.com/mozilla/sccache/security/advisories/GHSA-cq5h-xgh7-v798
   notes: Anthropic finding ANT-2026-B5XPB43T, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-f2x7-m8gh-p9q7
+  date: '2026-12-21'
+  vendor: rustfs
+  product: rustfs
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/rustfs/rustfs/security/advisories/GHSA-f2x7-m8gh-p9q7
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-fh6q-524m-g494
@@ -3551,6 +3833,18 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-pj3h-fm8r-q9rg
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-q3g5-fj37-x2h4
+  date: '2026-12-21'
+  vendor: rustfs
+  product: rustfs
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/rustfs/rustfs/security/advisories/GHSA-q3g5-fj37-x2h4
   notes: null
   auto_discovered: true
 - cve: null
@@ -9213,6 +9507,19 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-2cqh-6588-2xc7
+  date: '2026-12-16'
+  vendor: ChilliCream
+  product: HotChocolate.Fusion.Subscriptions.NATS
+  cvss: 8.2
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-2cqh-6588-2xc7
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-2gfr-48c9-68fg
   date: '2026-12-16'
   vendor: folbricht
@@ -9628,6 +9935,19 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-55xf-vrff-p57x
+  date: '2026-12-16'
+  vendor: ChilliCream
+  product: HotChocolate.Data
+  cvss: 7.5
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-55xf-vrff-p57x
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-577g-6qpg-25v6
   date: '2026-12-16'
   vendor: gofiber
@@ -9884,6 +10204,32 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-79xr-gp55-gvjv
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7ph7-hwwj-5vr4
+  date: '2026-12-16'
+  vendor: ChilliCream
+  product: HotChocolate.Types.Analyzers
+  cvss: 8.2
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-7ph7-hwwj-5vr4
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-7q3c-3gv2-5pcw
+  date: '2026-12-16'
+  vendor: ChilliCream
+  product: HotChocolate.Fusion.AspNetCore
+  cvss: 7.4
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-7q3c-3gv2-5pcw
   notes: null
   auto_discovered: true
 - cve: null
@@ -10180,6 +10526,19 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/gofiber/storage/security/advisories/GHSA-c486-8rch-mrvg
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-c55m-67v6-53p6
+  date: '2026-12-16'
+  vendor: ChilliCream
+  product: HotChocolate.Fusion.Execution
+  cvss: 7.5
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-c55m-67v6-53p6
   notes: null
   auto_discovered: true
 - cve: null
@@ -10496,6 +10855,19 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-g957-p9vp-cvwf
+  date: '2026-12-16'
+  vendor: ChilliCream
+  product: HotChocolate.AspNetCore
+  cvss: 7.5
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-g957-p9vp-cvwf
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-gchj-gxpw-6vx3
   date: '2026-12-16'
   vendor: gofiber
@@ -10569,6 +10941,19 @@
   cve_link: null
   ghsa_link: >-
     https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-gr9c-6c5c-r62j
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gvmf-xgw2-v7xq
+  date: '2026-12-16'
+  vendor: ChilliCream
+  product: HotChocolate.Fusion.AspNetCore
+  cvss: 7.0
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-gvmf-xgw2-v7xq
   notes: null
   auto_discovered: true
 - cve: null
@@ -10856,6 +11241,19 @@
   cve_link: null
   ghsa_link: >-
     https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-jc32-97mc-9rgm
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jjf2-5jm3-p7pc
+  date: '2026-12-16'
+  vendor: ChilliCream
+  product: HotChocolate.Fusion.Execution
+  cvss: 5.9
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/ChilliCream/graphql-platform/security/advisories/GHSA-jjf2-5jm3-p7pc
   notes: null
   auto_discovered: true
 - cve: null
