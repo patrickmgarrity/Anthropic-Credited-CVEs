@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-773w-m6cf-ww8g
+date: '2026-12-16'
+vendor: '@opentelemetry'
+product: core
+cvss: 8.7
+credit: '@oss-scanner (reporter) | @maryliag (remediation_developer)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/open-telemetry/opentelemetry-js/security/advisories/GHSA-773w-m6cf-ww8g
+notes: null
+auto_discovered: true
