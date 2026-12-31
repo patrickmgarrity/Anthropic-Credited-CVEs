@@ -8945,6 +8945,19 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-2623-42p8-5xp6
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 6.0
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-2623-42p8-5xp6
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-269p-8pf3-v476
   date: '2026-12-16'
   vendor: corazawaf
@@ -9185,6 +9198,19 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-3vx3-xf4g-wf22
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 6.0
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-3vx3-xf4g-wf22
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-3vxq-gfx4-w82x
   date: '2026-12-16'
   vendor: corazawaf
@@ -9223,6 +9249,32 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-438f-j99v-p3mm
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 6.0
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-438f-j99v-p3mm
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-446f-r29g-95qh
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 8.7
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-446f-r29g-95qh
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-44c3-hgxx-vp28
   date: '2026-12-16'
   vendor: corazawaf
@@ -9256,6 +9308,32 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-476w-rjr7-28gj
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4c4m-q4q2-3mmg
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 6.0
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-4c4m-q4q2-3mmg
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4gw5-6p2c-2p57
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 4.9
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-4gw5-6p2c-2p57
   notes: null
   auto_discovered: true
 - cve: null
@@ -9307,6 +9385,19 @@
   ghsa_link: https://github.com/gofiber/fiber/security/advisories/GHSA-5325-v4fm-h9xx
   notes: >-
     Anthropic finding ANT-2026-6FDAM4PK, ANT-2026-K4F9OSDN, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5783-rrrp-832r
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 8.2
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-5783-rrrp-832r
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-5cfh-hv76-qvwv
@@ -9361,6 +9452,19 @@
   notes: Anthropic finding ANT-2026-ED7J31RC, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-5vvx-6vfh-24wh
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 4.6
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-5vvx-6vfh-24wh
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-6mcm-5v9h-vh74
   date: '2026-12-16'
   vendor: corazawaf
@@ -9406,6 +9510,19 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-6vgf-w5jm-c73f
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-6wf6-4vv7-m598
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 6.0
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-6wf6-4vv7-m598
   notes: null
   auto_discovered: true
 - cve: null
@@ -9642,6 +9759,32 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-999q-8c2h-v79q
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 2.1
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-999q-8c2h-v79q
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-99p7-jr88-98gv
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 8.2
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-99p7-jr88-98gv
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-99wj-4rm8-hm5q
   date: '2026-12-16'
   vendor: corazawaf
@@ -9651,6 +9794,19 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-99wj-4rm8-hm5q
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-9cpq-8ccw-xhmw
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 4.9
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-9cpq-8ccw-xhmw
   notes: null
   auto_discovered: true
 - cve: null
@@ -9678,6 +9834,19 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-ccjc-pc4q-6ww7
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 5.9
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-ccjc-pc4q-6ww7
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-cg23-cv27-838v
   date: '2026-12-16'
   vendor: corazawaf
@@ -9699,6 +9868,19 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-cg77-q7qh-7w58
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-chp3-724q-w5vw
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 4.8
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-chp3-724q-w5vw
   notes: null
   auto_discovered: true
 - cve: null
@@ -9742,6 +9924,19 @@
   notes: >-
     Anthropic finding ANT-2026-6GRGPF57, ANT-2026-BMGO65GQ, ANT-2026-NO8KYP7W, seen in the repository
     advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-cqwq-5xm7-4q5f
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 4.9
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-cqwq-5xm7-4q5f
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-crrj-ccp7-r97x
@@ -9818,6 +10013,19 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-fxvh-74vr-5g8w
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 2.3
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-fxvh-74vr-5g8w
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-g26p-w5j7-2g8j
   date: '2026-12-16'
   vendor: corazawaf
@@ -9827,6 +10035,19 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-g26p-w5j7-2g8j
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-g52m-g26x-m9h6
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 6.9
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-g52m-g26x-m9h6
   notes: null
   auto_discovered: true
 - cve: null
@@ -9891,6 +10112,19 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-gmh4-pr48-xq3p
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 4.9
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-gmh4-pr48-xq3p
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-gp2g-v9wg-cxqx
   date: '2026-12-16'
   vendor: rabbitmq
@@ -9901,6 +10135,19 @@
   cve_link: null
   ghsa_link: >-
     https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-gp2g-v9wg-cxqx
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gr9c-6c5c-r62j
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 6.0
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-gr9c-6c5c-r62j
   notes: null
   auto_discovered: true
 - cve: null
@@ -9915,6 +10162,19 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-gvqj-wf68-gqjj
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-gxq2-p9j5-jxh7
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 6.0
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-gxq2-p9j5-jxh7
   notes: null
   auto_discovered: true
 - cve: null
@@ -9939,6 +10199,45 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-h6jr-ffqg-x3gx
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-h6mj-rc96-wm33
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 8.2
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-h6mj-rc96-wm33
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-h7f7-r4mh-9397
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 8.2
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-h7f7-r4mh-9397
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-h7vf-vp34-q4xg
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 6.3
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-h7vf-vp34-q4xg
   notes: null
   auto_discovered: true
 - cve: null
@@ -10002,6 +10301,19 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-j2c8-5r95-3hrv
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 6.0
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-j2c8-5r95-3hrv
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-j2rx-6h9q-w52p
   date: '2026-12-16'
   vendor: corazawaf
@@ -10024,6 +10336,19 @@
   cve_link: null
   ghsa_link: >-
     https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-j3gq-33x7-qp3m
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j4cw-hpqx-q55x
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 4.9
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-j4cw-hpqx-q55x
   notes: null
   auto_discovered: true
 - cve: null
@@ -10051,6 +10376,32 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-j845-pr89-224c
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 6.0
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-j845-pr89-224c
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jc32-97mc-9rgm
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 4.9
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-jc32-97mc-9rgm
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-jm7g-xc3j-9mh6
   date: '2026-12-16'
   vendor: corazawaf
@@ -10060,6 +10411,19 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-jm7g-xc3j-9mh6
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jmcj-wgvf-j6r7
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 6.0
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-jmcj-wgvf-j6r7
   notes: null
   auto_discovered: true
 - cve: null
@@ -10084,6 +10448,32 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-jpfr-2qr5-gw54
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jrfx-49q2-gp3q
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 6.0
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-jrfx-49q2-gp3q
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jrwh-rp6w-gf3c
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 8.2
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-jrwh-rp6w-gf3c
   notes: null
   auto_discovered: true
 - cve: null
@@ -10124,6 +10514,19 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-mcjc-cvvq-cfmj
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 2.3
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-mcjc-cvvq-cfmj
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-mcmq-59xj-4j68
   date: '2026-12-16'
   vendor: ZcashFoundation
@@ -10135,6 +10538,32 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/ZcashFoundation/zebra/security/advisories/GHSA-mcmq-59xj-4j68
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mjmp-vpvr-8f2v
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 8.2
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-mjmp-vpvr-8f2v
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mm3p-g2cq-gw74
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 2.3
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-mm3p-g2cq-gw74
   notes: null
   auto_discovered: true
 - cve: null
@@ -10178,6 +10607,19 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-p7gq-g42h-jqqq
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 6.0
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-p7gq-g42h-jqqq
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-pj62-v432-f9q3
   date: '2026-12-16'
   vendor: corazawaf
@@ -10218,6 +10660,19 @@
     advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-pmf5-p45x-rmcc
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 5.9
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-pmf5-p45x-rmcc
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-q2jg-g3f5-w2fg
   date: '2026-12-16'
   vendor: corazawaf
@@ -10242,6 +10697,19 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-qfch-6w85-wxqj
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 4.9
+  credit: '@oss-scanner (reporter) | @arg3t (reporter) | @bahumanyarg11 (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-qfch-6w85-wxqj
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-qj99-43mp-5rh4
   date: '2026-12-16'
   vendor: rabbitmq
@@ -10252,6 +10720,32 @@
   cve_link: null
   ghsa_link: >-
     https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-qj99-43mp-5rh4
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qjch-8fgg-7pq6
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 8.2
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-qjch-8fgg-7pq6
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qq7v-jpxv-x7vr
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 2.3
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-qq7v-jpxv-x7vr
   notes: null
   auto_discovered: true
 - cve: null
@@ -10267,6 +10761,32 @@
   notes: >-
     Anthropic finding ANT-2026-A32XMEOW, ANT-2026-G83HPRYH, ANT-2026-LIVVKWY9, ANT-2026-NMM2R9BC, ANT-2026-Z81FOT9D,
     seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-qx96-78pv-4qqr
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 7.1
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-qx96-78pv-4qqr
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r49f-rc7c-v5jw
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 6.0
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-r49f-rc7c-v5jw
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-r64r-wccr-rx49
@@ -10366,6 +10886,45 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-rg9w-4vpc-qprc
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 6.0
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-rg9w-4vpc-qprc
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rj7j-r6r3-j3r4
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 6.0
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-rj7j-r6r3-j3r4
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rjvf-j258-2q66
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 6.0
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-rjvf-j258-2q66
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-rpwv-vpxh-fchr
   date: '2026-12-16'
   vendor: folbricht
@@ -10382,6 +10941,19 @@
     ANT-2026-TXYMVMAM, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-rw55-4cr8-8c4c
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 2.3
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-rw55-4cr8-8c4c
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-rw83-ff5q-hfqg
   date: '2026-12-16'
   vendor: corazawaf
@@ -10391,6 +10963,19 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-rw83-ff5q-hfqg
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-rwvm-xpx5-8v5g
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 5.9
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-rwvm-xpx5-8v5g
   notes: null
   auto_discovered: true
 - cve: null
@@ -10442,6 +11027,19 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-vmgr-gqxr-xf33
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 8.2
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-vmgr-gqxr-xf33
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-vxff-vvgh-c3c4
   date: '2026-12-16'
   vendor: corazawaf
@@ -10477,6 +11075,32 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-w545-p4p4-58r5
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-w5ch-pq86-p3c6
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 5.9
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-w5ch-pq86-p3c6
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-w78w-54cw-xrmf
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 8.2
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-w78w-54cw-xrmf
   notes: null
   auto_discovered: true
 - cve: null
@@ -10530,6 +11154,19 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-wqmf-vmcv-m33r
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 2.3
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-wqmf-vmcv-m33r
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-wqrv-943h-j5c6
   date: '2026-12-16'
   vendor: corazawaf
@@ -10576,6 +11213,19 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-x956-5g5f-3c6r
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xg37-7wqm-83hw
+  date: '2026-12-16'
+  vendor: rabbitmq
+  product: rabbitmq-server
+  cvss: 8.2
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: >-
+    https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-xg37-7wqm-83hw
   notes: null
   auto_discovered: true
 - cve: null
