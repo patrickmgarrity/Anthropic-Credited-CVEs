@@ -4879,6 +4879,18 @@
     advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-36x3-q749-r9j8
+  date: '2026-12-18'
+  vendor: near
+  product: near-sdk-macros
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/near/near-sdk-rs/security/advisories/GHSA-36x3-q749-r9j8
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-378j-mh78-fx7q
   date: '2026-12-18'
   vendor: folbricht
@@ -4917,6 +4929,18 @@
   cve_link: null
   ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-39mg-pmww-78w6
   notes: Anthropic finding ANT-2026-MKJ7BR0S, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-3jp6-cc92-cgxv
+  date: '2026-12-18'
+  vendor: near
+  product: near-sdk
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/near/near-sdk-rs/security/advisories/GHSA-3jp6-cc92-cgxv
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-3rrq-3g49-2hc2
@@ -5010,6 +5034,18 @@
   notes: >-
     Anthropic finding ANT-2026-3CVKWV8V, ANT-2026-3F1HXJXQ, ANT-2026-U2NTW31Z, ANT-2026-XK525I42, seen
     in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-4cqp-3342-9f2g
+  date: '2026-12-18'
+  vendor: near
+  product: near-contract-standards
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/near/near-sdk-rs/security/advisories/GHSA-4cqp-3342-9f2g
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-4pfg-3rf2-jc99
@@ -5153,6 +5189,18 @@
   notes: Anthropic finding ANT-2026-BDXX9B8Y, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-5vm6-hcgc-hggc
+  date: '2026-12-18'
+  vendor: near
+  product: near-sdk-macros
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/near/near-sdk-rs/security/advisories/GHSA-5vm6-hcgc-hggc
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-629g-3f6q-ggxq
   date: '2026-12-18'
   vendor: plgd-dev
@@ -5163,6 +5211,18 @@
   cve_link: null
   ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-629g-3f6q-ggxq
   notes: Anthropic finding ANT-2026-CVQ34DL6, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-63r5-cfm9-25mq
+  date: '2026-12-18'
+  vendor: near
+  product: near-contract-standards
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/near/near-sdk-rs/security/advisories/GHSA-63r5-cfm9-25mq
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-66rw-r69r-7h9q
@@ -5210,6 +5270,18 @@
   notes: >-
     Anthropic finding ANT-2026-B99VJ5DA, ANT-2026-G6FFT55G, ANT-2026-NHG8M0WS, ANT-2026-S2MMEN6V, seen
     in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-67fw-gxhr-cf3g
+  date: '2026-12-18'
+  vendor: near
+  product: near-sdk-core
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/near/near-sdk-rs/security/advisories/GHSA-67fw-gxhr-cf3g
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-67w3-7mqx-gj2p
@@ -5272,6 +5344,18 @@
   notes: Anthropic finding ANT-2026-MNBHEVTK, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-7fw3-r48f-g43p
+  date: '2026-12-18'
+  vendor: near
+  product: near-sdk
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/near/near-sdk-rs/security/advisories/GHSA-7fw3-r48f-g43p
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-7mf7-gqww-xm7f
   date: '2026-12-18'
   vendor: plgd-dev
@@ -5294,6 +5378,18 @@
   cve_link: null
   ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-7xwc-32hm-pgcg
   notes: Anthropic finding ANT-2026-OZUSTJYT, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-84m5-vpf4-6h59
+  date: '2026-12-18'
+  vendor: near
+  product: near-contract-standards
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/near/near-sdk-rs/security/advisories/GHSA-84m5-vpf4-6h59
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-8755-c4g4-j4g5
@@ -5564,6 +5660,18 @@
   notes: Anthropic finding ANT-2026-VLJ3YZXP, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-cpgr-rh9r-54g4
+  date: '2026-12-18'
+  vendor: near
+  product: near-sdk-macros
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/near/near-sdk-rs/security/advisories/GHSA-cpgr-rh9r-54g4
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-cw24-765v-wrj8
   date: '2026-12-18'
   vendor: plgd-dev
@@ -5660,6 +5768,18 @@
   notes: Anthropic finding ANT-2026-0SAWD4NO, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-ghg5-6978-68j3
+  date: '2026-12-18'
+  vendor: near
+  product: near-sdk
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/near/near-sdk-rs/security/advisories/GHSA-ghg5-6978-68j3
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-gj9x-c7x4-hc9c
   date: '2026-12-18'
   vendor: plgd-dev
@@ -5754,6 +5874,18 @@
   cve_link: null
   ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-jc9q-f8j9-7pwj
   notes: Anthropic finding ANT-2026-OGFT2AWI, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jv6g-rwmg-r2x2
+  date: '2026-12-18'
+  vendor: near
+  product: near-contract-standards
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/near/near-sdk-rs/security/advisories/GHSA-jv6g-rwmg-r2x2
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-jvv2-3q4c-rjxr
@@ -6289,6 +6421,18 @@
   notes: Anthropic finding ANT-2026-1F4LH9T0, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-w33g-x655-m5fj
+  date: '2026-12-18'
+  vendor: near
+  product: near-sdk-macros
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/near/near-sdk-rs/security/advisories/GHSA-w33g-x655-m5fj
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-w3rf-r5cc-8jcg
   date: '2026-12-18'
   vendor: BerriAI
@@ -6359,6 +6503,18 @@
   cve_link: null
   ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-wv36-c939-q224
   notes: Anthropic finding ANT-2026-3BPQ4UWK, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-ww86-m9f2-v934
+  date: '2026-12-18'
+  vendor: near
+  product: near-sdk-core
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/near/near-sdk-rs/security/advisories/GHSA-ww86-m9f2-v934
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-wwq2-ffxf-865j
@@ -6437,6 +6593,18 @@
   cve_link: null
   ghsa_link: https://github.com/plgd-dev/go-coap/security/advisories/GHSA-xfp4-3547-4gwc
   notes: Anthropic finding ANT-2026-N9H9PPT7, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xgx2-9q86-7hfw
+  date: '2026-12-18'
+  vendor: near
+  product: near-sdk
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/near/near-sdk-rs/security/advisories/GHSA-xgx2-9q86-7hfw
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-xhhv-92x4-p6r2
