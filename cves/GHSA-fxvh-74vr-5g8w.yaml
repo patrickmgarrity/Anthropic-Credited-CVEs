@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-fxvh-74vr-5g8w
+date: '2026-12-16'
+vendor: rabbitmq
+product: rabbitmq-server
+cvss: 2.3
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-fxvh-74vr-5g8w
+notes: null
+auto_discovered: true

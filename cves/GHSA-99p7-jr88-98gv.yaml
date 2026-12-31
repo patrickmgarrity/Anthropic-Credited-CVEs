@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-99p7-jr88-98gv
+date: '2026-12-16'
+vendor: rabbitmq
+product: rabbitmq-server
+cvss: 8.2
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-99p7-jr88-98gv
+notes: null
+auto_discovered: true

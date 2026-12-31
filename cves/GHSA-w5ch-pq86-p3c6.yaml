@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-w5ch-pq86-p3c6
+date: '2026-12-16'
+vendor: rabbitmq
+product: rabbitmq-server
+cvss: 5.9
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-w5ch-pq86-p3c6
+notes: null
+auto_discovered: true

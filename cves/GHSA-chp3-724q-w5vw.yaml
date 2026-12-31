@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-chp3-724q-w5vw
+date: '2026-12-16'
+vendor: rabbitmq
+product: rabbitmq-server
+cvss: 4.8
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-chp3-724q-w5vw
+notes: null
+auto_discovered: true

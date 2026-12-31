@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-h7f7-r4mh-9397
+date: '2026-12-16'
+vendor: rabbitmq
+product: rabbitmq-server
+cvss: 8.2
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-h7f7-r4mh-9397
+notes: null
+auto_discovered: true
