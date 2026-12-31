@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-v42h-26cv-jpgq
+date: '2026-12-31'
+vendor: voku
+product: anti-xss
+cvss: 7.1
+credit: OSS Scanner
+status: published
+cve_link: null
+ghsa_link: https://github.com/voku/anti-xss/security/advisories/GHSA-v42h-26cv-jpgq
+notes: null
+auto_discovered: true
