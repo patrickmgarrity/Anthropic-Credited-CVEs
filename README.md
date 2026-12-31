@@ -28,7 +28,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 978** · **GHSAs w/o CVE: 2016** · **Advisories w/o GHSA/CVE: 120**
+**CVEs: 979** · **GHSAs w/o CVE: 2016** · **Advisories w/o GHSA/CVE: 120**
 
 ## Anthropic Research
 
@@ -58,6 +58,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-161864](https://www.cve.org/CVERecord?id=CVE-2026-161864) | 2026-12-29 | FFmpeg | FFmpeg | 6.9 |  |  | Joshua Rogers (AISLE Research), Anthropic's OSS Scanner \| Michael Niedermayer |
 | [CVE-2026-161863](https://www.cve.org/CVERecord?id=CVE-2026-161863) | 2026-12-29 | FFmpeg | FFmpeg | 6.9 |  |  | Joshua Rogers (AISLE Research), Anthropic's OSS Scanner \| Michael Niedermayer |
 | [CVE-2026-161862](https://www.cve.org/CVERecord?id=CVE-2026-161862) | 2026-12-29 | FFmpeg | FFmpeg | 6.9 |  |  | Joshua Rogers (AISLE Research), Anthropic's OSS Scanner \| Michael Niedermayer |
+| [CVE-2026-133887](https://www.cve.org/CVERecord?id=CVE-2026-133887) | 2026-12-29 | OpenSSL Projects | OpenSSL Library | 5.9 |  |  | Chris Rohlf (Anthropic Research) \| Jakub Zelenka |
 | [CVE-2026-107495](https://www.cve.org/CVERecord?id=CVE-2026-107495) | 2026-12-29 | OpenSSL Projects | OpenSSL Library | 5.9 |  |  | Jonathan Bateman (RIT Student) \| Anthropic's OSS Scanner \| Jonathan Bateman (RIT Student) |
 | [GHSA-2rmg-wgrg-qgvj](https://github.com/SELinuxProject/selinux/security/advisories/GHSA-2rmg-wgrg-qgvj) | 2026-12-29 | SELinuxProject | policycoreutils-python-utils, policycoreutils-devel, python3-policycoreutils |  |  |  | Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-9EP0F03U. Anthropic finding ANT-2026-9EP0F03U, seen in the repository advisory |
 | [GHSA-3g32-vp5p-2h72](https://github.com/SELinuxProject/selinux/security/advisories/GHSA-3g32-vp5p-2h72) | 2026-12-29 | SELinuxProject | policycoreutils-sandbox |  |  |  | Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-SG3ZD2ZV. Anthropic finding ANT-2026-SG3ZD2ZV, seen in the repository advisory |

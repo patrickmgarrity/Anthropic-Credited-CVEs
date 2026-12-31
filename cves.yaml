@@ -96,6 +96,18 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-133887
+  ghsa: null
+  date: '2026-12-29'
+  vendor: OpenSSL Projects
+  product: OpenSSL Library
+  cvss: 5.9
+  credit: Chris Rohlf (Anthropic Research) | Jakub Zelenka
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-133887
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-107495
   ghsa: null
   date: '2026-12-29'
