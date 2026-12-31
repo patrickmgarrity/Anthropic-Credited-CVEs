@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-h76w-3vf2-9wj8
+date: '2026-12-30'
+vendor: mozilla
+product: sccache
+cvss: null
+credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-K5FW754H.
+status: published
+cve_link: null
+ghsa_link: https://github.com/mozilla/sccache/security/advisories/GHSA-h76w-3vf2-9wj8
+notes: Anthropic finding ANT-2026-K5FW754H, seen in the repository advisory
+auto_discovered: true

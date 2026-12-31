@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-725j-wqx9-2f49
+date: '2026-12-30'
+vendor: mozilla
+product: sccache
+cvss: null
+credit: >-
+  Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-S15F5IH4 and ANT-2026-ZTO6SY2Q.
+status: published
+cve_link: null
+ghsa_link: https://github.com/mozilla/sccache/security/advisories/GHSA-725j-wqx9-2f49
+notes: >-
+  Anthropic finding ANT-2026-S15F5IH4, ANT-2026-ZTO6SY2Q, seen in the repository advisory
+auto_discovered: true
