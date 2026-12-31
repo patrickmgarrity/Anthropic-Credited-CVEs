@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-2fwf-9c8x-wc25
+date: '2026-12-17'
+vendor: bytecodealliance
+product: wasmtime
+cvss: null
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-2fwf-9c8x-wc25
+notes: null
+auto_discovered: true
