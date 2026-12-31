@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-9qjj-jp9w-25g9
+date: '2026-12-23'
+vendor: argoproj
+product: argo-workflows
+cvss: 2.3
+credit: >-
+  @oss-scanner (reporter) | @tico24 (remediation_developer) | @Joibel (remediation_reviewer)
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/argoproj/argo-workflows/security/advisories/GHSA-9qjj-jp9w-25g9
+notes: null
+auto_discovered: true
