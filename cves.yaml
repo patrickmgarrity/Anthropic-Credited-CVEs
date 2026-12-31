@@ -10124,6 +10124,20 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-mcmq-59xj-4j68
+  date: '2026-12-16'
+  vendor: ZcashFoundation
+  product: zebra
+  cvss: 5.9
+  credit: >-
+    oss-scanner | Reported by oss-scanner. The underlying `serde_json` defect was reported to its maintainer
+    separately by Ruben Fiszel. | @oss-scanner (reporter)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/ZcashFoundation/zebra/security/advisories/GHSA-mcmq-59xj-4j68
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-mx2h-372h-vvhr
   date: '2026-12-16'
   vendor: corazawaf

@@ -28,7 +28,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 977** · **GHSAs w/o CVE: 1965** · **Advisories w/o GHSA/CVE: 120**
+**CVEs: 977** · **GHSAs w/o CVE: 1966** · **Advisories w/o GHSA/CVE: 120**
 
 ## Anthropic Research
 
@@ -835,6 +835,7 @@ This project is maintained on a best effort basis.
 | [GHSA-jw4w-cm73-8xmp](https://github.com/corazawaf/coraza/security/advisories/GHSA-jw4w-cm73-8xmp) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-m45q-9cg6-r8j8](https://github.com/corazawaf/coraza/security/advisories/GHSA-m45q-9cg6-r8j8) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-m7cg-7rcm-24p9](https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-m7cg-7rcm-24p9) | 2026-12-16 | rabbitmq | rabbitmq-server |  |  |  | reported by the Anthropic |
+| [GHSA-mcmq-59xj-4j68](https://github.com/ZcashFoundation/zebra/security/advisories/GHSA-mcmq-59xj-4j68) | 2026-12-16 | ZcashFoundation | zebra | 5.9 |  |  | oss-scanner \| Reported by oss-scanner. The underlying `serde_json` defect was reported to its maintainer separately by Ruben Fiszel. \| @oss-scanner (reporter) |
 | [GHSA-mx2h-372h-vvhr](https://github.com/corazawaf/coraza/security/advisories/GHSA-mx2h-372h-vvhr) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-p288-47vj-38rv](https://github.com/folbricht/routedns/security/advisories/GHSA-p288-47vj-38rv) | 2026-12-16 | folbricht | routedns | 7.5 |  |  | Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-CZKBY6F0, ANT-2026-RNE3RMAO, ANT-2026-H0QKD6IY and ANT-2026-TFU71873. Anthropic finding ANT-2026-CZKBY6F0, ANT-2026-H0QKD6IY, ANT-2026-RNE3RMAO, ANT-2026-TFU71873, seen in the repository advisory |
 | [GHSA-p5vx-cfhh-3x39](https://github.com/corazawaf/coraza/security/advisories/GHSA-p5vx-cfhh-3x39) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
