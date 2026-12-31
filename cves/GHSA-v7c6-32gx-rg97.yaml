@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-v7c6-32gx-rg97
+date: '2026-12-30'
+vendor: mozilla
+product: sccache
+cvss: null
+credit: >-
+  Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-J2R0IZDX, ANT-2026-7BMI89UG and ANT-2026-O3JRFMF5.
+status: published
+cve_link: null
+ghsa_link: https://github.com/mozilla/sccache/security/advisories/GHSA-v7c6-32gx-rg97
+notes: >-
+  Anthropic finding ANT-2026-7BMI89UG, ANT-2026-J2R0IZDX, ANT-2026-O3JRFMF5, seen in the repository advisory
+auto_discovered: true

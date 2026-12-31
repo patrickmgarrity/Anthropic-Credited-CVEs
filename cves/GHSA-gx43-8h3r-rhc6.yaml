@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-gx43-8h3r-rhc6
+date: '2026-12-30'
+vendor: mozilla
+product: sccache
+cvss: null
+credit: Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-GUIBRJN7.
+status: published
+cve_link: null
+ghsa_link: https://github.com/mozilla/sccache/security/advisories/GHSA-gx43-8h3r-rhc6
+notes: Anthropic finding ANT-2026-GUIBRJN7, seen in the repository advisory
+auto_discovered: true
