@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-fx92-g6g4-3frr
+date: '2026-12-28'
+vendor: ArcadeData
+product: com.arcadedb:arcadedb-bolt
+cvss: null
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/ArcadeData/arcadedb/security/advisories/GHSA-fx92-g6g4-3frr
+notes: null
+auto_discovered: true

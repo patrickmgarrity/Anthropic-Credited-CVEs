@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-m62f-7fpj-pwrr
+date: '2026-12-28'
+vendor: ArcadeData
+product: com.arcadedb:arcadedb-engine
+cvss: null
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/ArcadeData/arcadedb/security/advisories/GHSA-m62f-7fpj-pwrr
+notes: null
+auto_discovered: true
