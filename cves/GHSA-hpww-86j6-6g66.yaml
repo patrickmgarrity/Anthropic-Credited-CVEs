@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-hpww-86j6-6g66
+date: '2026-12-28'
+vendor: ArcadeData
+product: com.arcadedb:arcadedb-engine
+cvss: null
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/ArcadeData/arcadedb/security/advisories/GHSA-hpww-86j6-6g66
+notes: null
+auto_discovered: true

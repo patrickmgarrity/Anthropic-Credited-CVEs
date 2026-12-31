@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-7c34-mg3g-8p7m
+date: '2026-12-28'
+vendor: ArcadeData
+product: com.arcadedb:arcadedb-server
+cvss: null
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/ArcadeData/arcadedb/security/advisories/GHSA-7c34-mg3g-8p7m
+notes: null
+auto_discovered: true

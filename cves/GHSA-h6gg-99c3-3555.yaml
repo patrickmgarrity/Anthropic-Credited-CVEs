@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-h6gg-99c3-3555
+date: '2026-12-28'
+vendor: ArcadeData
+product: com.arcadedb:arcadedb-gremlin
+cvss: null
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/ArcadeData/arcadedb/security/advisories/GHSA-h6gg-99c3-3555
+notes: null
+auto_discovered: true
