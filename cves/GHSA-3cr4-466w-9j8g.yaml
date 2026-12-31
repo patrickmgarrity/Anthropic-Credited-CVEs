@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-3cr4-466w-9j8g
+date: '2026-12-15'
+vendor: easycorp
+product: easyadmin-bundle
+cvss: null
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-3cr4-466w-9j8g
+notes: null
+auto_discovered: true

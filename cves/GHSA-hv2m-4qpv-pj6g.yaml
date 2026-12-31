@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-hv2m-4qpv-pj6g
+date: '2026-12-15'
+vendor: easycorp
+product: easyadmin-bundle
+cvss: null
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-hv2m-4qpv-pj6g
+notes: null
+auto_discovered: true

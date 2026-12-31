@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-2jh6-r7qp-8fg4
+date: '2026-12-15'
+vendor: easycorp
+product: easyadmin-bundle
+cvss: null
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-2jh6-r7qp-8fg4
+notes: null
+auto_discovered: true

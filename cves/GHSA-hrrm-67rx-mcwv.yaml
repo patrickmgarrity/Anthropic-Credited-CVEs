@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-hrrm-67rx-mcwv
+date: '2026-12-15'
+vendor: easycorp
+product: easyadmin-bundle
+cvss: null
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-hrrm-67rx-mcwv
+notes: null
+auto_discovered: true
