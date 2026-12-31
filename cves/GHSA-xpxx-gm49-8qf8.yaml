@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-xpxx-gm49-8qf8
+date: '2026-12-16'
+vendor: gofiber
+product: contrib
+cvss: 3.1
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/gofiber/contrib/security/advisories/GHSA-xpxx-gm49-8qf8
+notes: null
+auto_discovered: true
