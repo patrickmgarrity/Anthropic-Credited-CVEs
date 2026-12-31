@@ -28,7 +28,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 979** · **GHSAs w/o CVE: 2016** · **Advisories w/o GHSA/CVE: 120**
+**CVEs: 979** · **GHSAs w/o CVE: 2039** · **Advisories w/o GHSA/CVE: 120**
 
 ## Anthropic Research
 
@@ -748,6 +748,7 @@ This project is maintained on a best effort basis.
 | [GHSA-27h8-q3p9-wx4g](https://github.com/corazawaf/coraza/security/advisories/GHSA-27h8-q3p9-wx4g) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-2ch7-3w32-hp44](https://github.com/corazawaf/coraza/security/advisories/GHSA-2ch7-3w32-hp44) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-2gfr-48c9-68fg](https://github.com/folbricht/routedns/security/advisories/GHSA-2gfr-48c9-68fg) | 2026-12-16 | folbricht | routedns | 6.5 |  |  | Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-QU5UP91W, ANT-2026-ZIDUXZXU, ANT-2026-KCTCPQ5I, ANT-2026-H1WEQE35 and ANT-2026-3W7X84AR. Anthropic finding ANT-2026-3W7X84AR, ANT-2026-H1WEQE35, ANT-2026-KCTCPQ5I, ANT-2026-QU5UP91W, ANT-2026-ZIDUXZXU, seen in the repository advisory |
+| [GHSA-2m5h-f85g-42qm](https://github.com/gofiber/storage/security/advisories/GHSA-2m5h-f85g-42qm) | 2026-12-16 | gofiber | storage |  |  |  | @oss-scanner (reporter) |
 | [GHSA-2mvw-p5jm-949h](https://github.com/gofiber/fiber/security/advisories/GHSA-2mvw-p5jm-949h) | 2026-12-16 | gofiber | fiber | 7.5 |  |  | Reported by Anthropic Anthropic finding ANT-2026-8MUTLVDQ, ANT-2026-A40YUW67, ANT-2026-LO28VHRA, ANT-2026-ZZTX3HCZ, seen in the repository advisory |
 | [GHSA-2pff-7gg5-xxqp](https://github.com/corazawaf/coraza/security/advisories/GHSA-2pff-7gg5-xxqp) | 2026-12-16 | corazawaf | coraza | 4.0 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-2q6j-pvxf-j89p](https://github.com/gofiber/fiber/security/advisories/GHSA-2q6j-pvxf-j89p) | 2026-12-16 | gofiber | fiber | 5.3 |  |  | Reported by Anthropic Anthropic finding ANT-2026-FNRNGE0T, seen in the repository advisory |
@@ -779,6 +780,7 @@ This project is maintained on a best effort basis.
 | [GHSA-5325-v4fm-h9xx](https://github.com/gofiber/fiber/security/advisories/GHSA-5325-v4fm-h9xx) | 2026-12-16 | gofiber | fiber | 7.5 |  |  | Reported by Anthropic Anthropic finding ANT-2026-6FDAM4PK, ANT-2026-K4F9OSDN, seen in the repository advisory |
 | [GHSA-5783-rrrp-832r](https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-5783-rrrp-832r) | 2026-12-16 | rabbitmq | rabbitmq-server | 8.2 |  |  | @oss-scanner (reporter) |
 | [GHSA-5cfh-hv76-qvwv](https://github.com/corazawaf/coraza/security/advisories/GHSA-5cfh-hv76-qvwv) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
+| [GHSA-5hr9-4g4x-45hw](https://github.com/gofiber/storage/security/advisories/GHSA-5hr9-4g4x-45hw) | 2026-12-16 | gofiber | storage |  |  |  | @oss-scanner (reporter) |
 | [GHSA-5hxc-xjfv-3864](https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-5hxc-xjfv-3864) | 2026-12-16 | rabbitmq | rabbitmq-server |  |  |  | reported by the Anthropic |
 | [GHSA-5jrw-38v3-xj72](https://github.com/corazawaf/coraza/security/advisories/GHSA-5jrw-38v3-xj72) | 2026-12-16 | corazawaf | coraza | 4.0 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-5jw3-qm44-qcxx](https://github.com/corazawaf/coraza/security/advisories/GHSA-5jw3-qm44-qcxx) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | JMak-Security (reporter); yourpwnguy (co-reporter); DogukanK (co-reporter), using Claude. Also found with the Anthropic OSS Scanner (Claude). \| @JMak-Security (reporter) \| @yourpwnguy (reporter) \| @DogukanK (reporter) Anthropic finding ANT-2026-ED7J31RC, seen in the repository advisory |
@@ -796,12 +798,15 @@ This project is maintained on a best effort basis.
 | [GHSA-79xr-gp55-gvjv](https://github.com/corazawaf/coraza/security/advisories/GHSA-79xr-gp55-gvjv) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-7xrh-q7wf-g6rf](https://github.com/corazawaf/coraza/security/advisories/GHSA-7xrh-q7wf-g6rf) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Anthropic OSS Scanner \| M4tteoP (reporter), using Claude Code with Claude Opus 5.5 \| @M4tteoP (reporter) Anthropic finding ANT-2026-RGLJHV0S, seen in the repository advisory |
 | [GHSA-83m5-chq7-j4v5](https://github.com/gofiber/schema/security/advisories/GHSA-83m5-chq7-j4v5) | 2026-12-16 | gofiber | schema | 7.5 |  |  | Reported by Anthropic Anthropic finding ANT-2026-IZJXPVLB, seen in the repository advisory |
+| [GHSA-84pv-h72c-jqgx](https://github.com/gofiber/storage/security/advisories/GHSA-84pv-h72c-jqgx) | 2026-12-16 | gofiber | storage |  |  |  | @oss-scanner (reporter) |
 | [GHSA-857r-97qm-x473](https://github.com/gofiber/fiber/security/advisories/GHSA-857r-97qm-x473) | 2026-12-16 | gofiber | fiber | 6.5 |  |  | Reported by Anthropic Anthropic finding ANT-2026-3RTE5B1J, ANT-2026-5M59WSGX, ANT-2026-IZR1DO5H, ANT-2026-KCMJ0ZN3, ANT-2026-VCU299PM, ANT-2026-VXPOSWS0, seen in the repository advisory |
+| [GHSA-899x-pfcp-pq2f](https://github.com/gofiber/storage/security/advisories/GHSA-899x-pfcp-pq2f) | 2026-12-16 | gofiber | storage |  |  |  | @oss-scanner (reporter) |
 | [GHSA-8cw8-7vc3-56pv](https://github.com/corazawaf/coraza/security/advisories/GHSA-8cw8-7vc3-56pv) | 2026-12-16 | corazawaf | coraza | 4.0 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-8f8p-rc9h-jxfx](https://github.com/corazawaf/coraza/security/advisories/GHSA-8f8p-rc9h-jxfx) | 2026-12-16 | corazawaf | coraza | 5.9 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-8j8m-6h6g-rfcc](https://github.com/corazawaf/coraza/security/advisories/GHSA-8j8m-6h6g-rfcc) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-8jjj-rpxg-mcc3](https://github.com/gofiber/fiber/security/advisories/GHSA-8jjj-rpxg-mcc3) | 2026-12-16 | gofiber | fiber | 6.5 |  |  | Reported by Anthropic Anthropic finding ANT-2026-0WXM2K8R, ANT-2026-E9JOXL1W, ANT-2026-F3ZLONDW, ANT-2026-FF9HXDFT, ANT-2026-XYQJJ3VI, seen in the repository advisory |
 | [GHSA-8r4w-h428-g8g3](https://github.com/corazawaf/coraza/security/advisories/GHSA-8r4w-h428-g8g3) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
+| [GHSA-8wpv-pp9f-phrj](https://github.com/gofiber/storage/security/advisories/GHSA-8wpv-pp9f-phrj) | 2026-12-16 | gofiber | storage |  |  |  | @oss-scanner (reporter) |
 | [GHSA-8xm8-jx8h-fq66](https://github.com/corazawaf/coraza/security/advisories/GHSA-8xm8-jx8h-fq66) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-9275-h9m8-p6rh](https://github.com/corazawaf/coraza/security/advisories/GHSA-9275-h9m8-p6rh) | 2026-12-16 | corazawaf | coraza | 4.0 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-92h4-p5g8-m828](https://github.com/corazawaf/coraza/security/advisories/GHSA-92h4-p5g8-m828) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
@@ -811,7 +816,9 @@ This project is maintained on a best effort basis.
 | [GHSA-99p7-jr88-98gv](https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-99p7-jr88-98gv) | 2026-12-16 | rabbitmq | rabbitmq-server | 8.2 |  |  | @oss-scanner (reporter) |
 | [GHSA-99wj-4rm8-hm5q](https://github.com/corazawaf/coraza/security/advisories/GHSA-99wj-4rm8-hm5q) | 2026-12-16 | corazawaf | coraza | 4.0 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-9cpq-8ccw-xhmw](https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-9cpq-8ccw-xhmw) | 2026-12-16 | rabbitmq | rabbitmq-server | 4.9 |  |  | @oss-scanner (reporter) |
+| [GHSA-9h77-925h-2fxf](https://github.com/gofiber/storage/security/advisories/GHSA-9h77-925h-2fxf) | 2026-12-16 | gofiber | storage |  |  |  | @oss-scanner (reporter) |
 | [GHSA-9qv4-x33h-8gwq](https://github.com/corazawaf/coraza/security/advisories/GHSA-9qv4-x33h-8gwq) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
+| [GHSA-c486-8rch-mrvg](https://github.com/gofiber/storage/security/advisories/GHSA-c486-8rch-mrvg) | 2026-12-16 | gofiber | storage |  |  |  | @oss-scanner (reporter) |
 | [GHSA-c7fr-6q72-h2xw](https://github.com/corazawaf/coraza/security/advisories/GHSA-c7fr-6q72-h2xw) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-ccjc-pc4q-6ww7](https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-ccjc-pc4q-6ww7) | 2026-12-16 | rabbitmq | rabbitmq-server | 5.9 |  |  | @oss-scanner (reporter) |
 | [GHSA-cg23-cv27-838v](https://github.com/corazawaf/coraza/security/advisories/GHSA-cg23-cv27-838v) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
@@ -826,7 +833,9 @@ This project is maintained on a best effort basis.
 | [GHSA-f4rm-534x-hp48](https://github.com/corazawaf/coraza/security/advisories/GHSA-f4rm-534x-hp48) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-f668-j86x-788r](https://github.com/corazawaf/coraza/security/advisories/GHSA-f668-j86x-788r) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-f765-73xr-67p8](https://github.com/corazawaf/coraza/security/advisories/GHSA-f765-73xr-67p8) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
+| [GHSA-f7rr-j7hj-f5mm](https://github.com/gofiber/storage/security/advisories/GHSA-f7rr-j7hj-f5mm) | 2026-12-16 | gofiber | storage |  |  |  | @oss-scanner (reporter) |
 | [GHSA-f93x-hc58-5f9r](https://github.com/corazawaf/coraza/security/advisories/GHSA-f93x-hc58-5f9r) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
+| [GHSA-fcf5-3wj3-f9r3](https://github.com/gofiber/storage/security/advisories/GHSA-fcf5-3wj3-f9r3) | 2026-12-16 | gofiber | storage |  |  |  | @oss-scanner (reporter) |
 | [GHSA-fxvh-74vr-5g8w](https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-fxvh-74vr-5g8w) | 2026-12-16 | rabbitmq | rabbitmq-server | 2.3 |  |  | @oss-scanner (reporter) |
 | [GHSA-g26p-w5j7-2g8j](https://github.com/corazawaf/coraza/security/advisories/GHSA-g26p-w5j7-2g8j) | 2026-12-16 | corazawaf | coraza | 4.0 |  |  | Found with the Anthropic OSS Scanner (Claude). \| @fzipi (reporter) |
 | [GHSA-g52m-g26x-m9h6](https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-g52m-g26x-m9h6) | 2026-12-16 | rabbitmq | rabbitmq-server | 6.9 |  |  | @oss-scanner (reporter) |
@@ -843,6 +852,7 @@ This project is maintained on a best effort basis.
 | [GHSA-h3h6-2x2h-533p](https://github.com/corazawaf/coraza/security/advisories/GHSA-h3h6-2x2h-533p) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-h6jr-ffqg-x3gx](https://github.com/corazawaf/coraza/security/advisories/GHSA-h6jr-ffqg-x3gx) | 2026-12-16 | corazawaf | coraza | 7.5 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-h6mj-rc96-wm33](https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-h6mj-rc96-wm33) | 2026-12-16 | rabbitmq | rabbitmq-server | 8.2 |  |  | @oss-scanner (reporter) |
+| [GHSA-h72r-jwrq-qrpq](https://github.com/gofiber/storage/security/advisories/GHSA-h72r-jwrq-qrpq) | 2026-12-16 | gofiber | storage |  |  |  | @oss-scanner (reporter) |
 | [GHSA-h7f7-r4mh-9397](https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-h7f7-r4mh-9397) | 2026-12-16 | rabbitmq | rabbitmq-server | 8.2 |  |  | @oss-scanner (reporter) |
 | [GHSA-h7vf-vp34-q4xg](https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-h7vf-vp34-q4xg) | 2026-12-16 | rabbitmq | rabbitmq-server | 6.3 |  |  | @oss-scanner (reporter) |
 | [GHSA-h7vp-j6r6-8762](https://github.com/corazawaf/coraza/security/advisories/GHSA-h7vp-j6r6-8762) | 2026-12-16 | corazawaf | coraza | 4.0 |  |  | Found with the Anthropic OSS Scanner (Claude). |
@@ -854,6 +864,7 @@ This project is maintained on a best effort basis.
 | [GHSA-j2rx-6h9q-w52p](https://github.com/corazawaf/coraza/security/advisories/GHSA-j2rx-6h9q-w52p) | 2026-12-16 | corazawaf | coraza | 3.7 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-j3gq-33x7-qp3m](https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-j3gq-33x7-qp3m) | 2026-12-16 | rabbitmq | rabbitmq-server |  |  |  | reported by the Anthropic |
 | [GHSA-j4cw-hpqx-q55x](https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-j4cw-hpqx-q55x) | 2026-12-16 | rabbitmq | rabbitmq-server | 4.9 |  |  | @oss-scanner (reporter) |
+| [GHSA-j4xw-fxxh-97q3](https://github.com/gofiber/storage/security/advisories/GHSA-j4xw-fxxh-97q3) | 2026-12-16 | gofiber | storage |  |  |  | @oss-scanner (reporter) |
 | [GHSA-j6rf-42cg-5962](https://github.com/corazawaf/coraza/security/advisories/GHSA-j6rf-42cg-5962) | 2026-12-16 | corazawaf | coraza | 4.0 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-j7x2-x46f-qhcq](https://github.com/corazawaf/coraza/security/advisories/GHSA-j7x2-x46f-qhcq) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-j845-pr89-224c](https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-j845-pr89-224c) | 2026-12-16 | rabbitmq | rabbitmq-server | 6.0 |  |  | @oss-scanner (reporter) |
@@ -866,19 +877,25 @@ This project is maintained on a best effort basis.
 | [GHSA-jrwh-rp6w-gf3c](https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-jrwh-rp6w-gf3c) | 2026-12-16 | rabbitmq | rabbitmq-server | 8.2 |  |  | @oss-scanner (reporter) |
 | [GHSA-jw4w-cm73-8xmp](https://github.com/corazawaf/coraza/security/advisories/GHSA-jw4w-cm73-8xmp) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-m45q-9cg6-r8j8](https://github.com/corazawaf/coraza/security/advisories/GHSA-m45q-9cg6-r8j8) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
+| [GHSA-m56q-93wm-gmvp](https://github.com/gofiber/storage/security/advisories/GHSA-m56q-93wm-gmvp) | 2026-12-16 | gofiber | storage |  |  |  | @oss-scanner (reporter) |
 | [GHSA-m7cg-7rcm-24p9](https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-m7cg-7rcm-24p9) | 2026-12-16 | rabbitmq | rabbitmq-server |  |  |  | reported by the Anthropic |
+| [GHSA-m82j-v39f-cr3m](https://github.com/gofiber/storage/security/advisories/GHSA-m82j-v39f-cr3m) | 2026-12-16 | gofiber | storage |  |  |  | @oss-scanner (reporter) |
 | [GHSA-mcjc-cvvq-cfmj](https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-mcjc-cvvq-cfmj) | 2026-12-16 | rabbitmq | rabbitmq-server | 2.3 |  |  | @oss-scanner (reporter) |
 | [GHSA-mcmq-59xj-4j68](https://github.com/ZcashFoundation/zebra/security/advisories/GHSA-mcmq-59xj-4j68) | 2026-12-16 | ZcashFoundation | zebra | 5.9 |  |  | oss-scanner \| Reported by oss-scanner. The underlying `serde_json` defect was reported to its maintainer separately by Ruben Fiszel. \| @oss-scanner (reporter) |
 | [GHSA-mjmp-vpvr-8f2v](https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-mjmp-vpvr-8f2v) | 2026-12-16 | rabbitmq | rabbitmq-server | 8.2 |  |  | @oss-scanner (reporter) |
 | [GHSA-mm3p-g2cq-gw74](https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-mm3p-g2cq-gw74) | 2026-12-16 | rabbitmq | rabbitmq-server | 2.3 |  |  | @oss-scanner (reporter) |
+| [GHSA-mv6r-fmm9-gf8m](https://github.com/gofiber/storage/security/advisories/GHSA-mv6r-fmm9-gf8m) | 2026-12-16 | gofiber | storage |  |  |  | @oss-scanner (reporter) |
 | [GHSA-mx2h-372h-vvhr](https://github.com/corazawaf/coraza/security/advisories/GHSA-mx2h-372h-vvhr) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-p288-47vj-38rv](https://github.com/folbricht/routedns/security/advisories/GHSA-p288-47vj-38rv) | 2026-12-16 | folbricht | routedns | 7.5 |  |  | Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-CZKBY6F0, ANT-2026-RNE3RMAO, ANT-2026-H0QKD6IY and ANT-2026-TFU71873. Anthropic finding ANT-2026-CZKBY6F0, ANT-2026-H0QKD6IY, ANT-2026-RNE3RMAO, ANT-2026-TFU71873, seen in the repository advisory |
 | [GHSA-p5vx-cfhh-3x39](https://github.com/corazawaf/coraza/security/advisories/GHSA-p5vx-cfhh-3x39) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-p7gq-g42h-jqqq](https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-p7gq-g42h-jqqq) | 2026-12-16 | rabbitmq | rabbitmq-server | 6.0 |  |  | @oss-scanner (reporter) |
+| [GHSA-pfmg-qhf8-2gh4](https://github.com/gofiber/storage/security/advisories/GHSA-pfmg-qhf8-2gh4) | 2026-12-16 | gofiber | storage |  |  |  | @oss-scanner (reporter) |
 | [GHSA-pj62-v432-f9q3](https://github.com/corazawaf/coraza/security/advisories/GHSA-pj62-v432-f9q3) | 2026-12-16 | corazawaf | coraza | 4.0 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-pj7f-4762-fp3w](https://github.com/gofiber/fiber/security/advisories/GHSA-pj7f-4762-fp3w) | 2026-12-16 | gofiber | fiber | 3.1 |  |  | Reported by Anthropic Anthropic finding ANT-2026-JYAWFX4J, ANT-2026-LV3TFVN0, ANT-2026-LWT18ILZ, seen in the repository advisory |
 | [GHSA-pjf3-2jf3-4gc2](https://github.com/gofiber/fiber/security/advisories/GHSA-pjf3-2jf3-4gc2) | 2026-12-16 | gofiber | fiber | 5.3 |  |  | Reported by Anthropic Anthropic finding ANT-2026-8HBUI3BJ, ANT-2026-NG9CKH4H, ANT-2026-NX34BG5P, seen in the repository advisory |
 | [GHSA-pmf5-p45x-rmcc](https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-pmf5-p45x-rmcc) | 2026-12-16 | rabbitmq | rabbitmq-server | 5.9 |  |  | @oss-scanner (reporter) |
+| [GHSA-pw8x-m43p-pwf7](https://github.com/gofiber/storage/security/advisories/GHSA-pw8x-m43p-pwf7) | 2026-12-16 | gofiber | storage |  |  |  | @oss-scanner (reporter) |
+| [GHSA-pwwq-3c7x-2x6h](https://github.com/gofiber/storage/security/advisories/GHSA-pwwq-3c7x-2x6h) | 2026-12-16 | gofiber | storage |  |  |  | @oss-scanner (reporter) |
 | [GHSA-q2jg-g3f5-w2fg](https://github.com/corazawaf/coraza/security/advisories/GHSA-q2jg-g3f5-w2fg) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-q5wq-qfpc-x3pf](https://github.com/nestjs/nest/security/advisories/GHSA-q5wq-qfpc-x3pf) | 2026-12-16 | @nestjs | microservices | 6.5 |  |  | Reported by Anthropic's OSS Scanner. |
 | [GHSA-qfch-6w85-wxqj](https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-qfch-6w85-wxqj) | 2026-12-16 | rabbitmq | rabbitmq-server | 4.9 |  |  | @oss-scanner (reporter) \| @arg3t (reporter) \| @bahumanyarg11 (reporter) |
@@ -892,6 +909,7 @@ This project is maintained on a best effort basis.
 | [GHSA-r67q-cf5h-r4j9](https://github.com/corazawaf/coraza/security/advisories/GHSA-r67q-cf5h-r4j9) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-r77c-m3hp-c874](https://github.com/corazawaf/coraza/security/advisories/GHSA-r77c-m3hp-c874) | 2026-12-16 | corazawaf | coraza | 4.0 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-r8gj-8pmq-7c8v](https://github.com/corazawaf/coraza/security/advisories/GHSA-r8gj-8pmq-7c8v) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
+| [GHSA-r8qr-rhrf-2pw4](https://github.com/gofiber/storage/security/advisories/GHSA-r8qr-rhrf-2pw4) | 2026-12-16 | gofiber | storage |  |  |  | @oss-scanner (reporter) |
 | [GHSA-r9cg-63p5-63x3](https://github.com/corazawaf/coraza/security/advisories/GHSA-r9cg-63p5-63x3) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-r9vm-gpmh-3366](https://github.com/corazawaf/coraza/security/advisories/GHSA-r9vm-gpmh-3366) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-rf8j-hqpc-jm58](https://github.com/gofiber/fiber/security/advisories/GHSA-rf8j-hqpc-jm58) | 2026-12-16 | gofiber | fiber | 5.3 |  |  | Reported by Anthropic Anthropic finding ANT-2026-CM2KRM0L, seen in the repository advisory |
@@ -907,6 +925,8 @@ This project is maintained on a best effort basis.
 | [GHSA-v6wc-9vmg-mv2f](https://github.com/gofiber/schema/security/advisories/GHSA-v6wc-9vmg-mv2f) | 2026-12-16 | gofiber | schema | 7.5 |  |  | Reported by Anthropic Anthropic finding ANT-2026-ZK4M7C6C, seen in the repository advisory |
 | [GHSA-v873-m98r-x44r](https://github.com/corazawaf/coraza/security/advisories/GHSA-v873-m98r-x44r) | 2026-12-16 | corazawaf | coraza | 4.0 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-v8r9-2qm7-5prq](https://github.com/corazawaf/coraza/security/advisories/GHSA-v8r9-2qm7-5prq) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
+| [GHSA-v9vf-jhwv-5h38](https://github.com/gofiber/storage/security/advisories/GHSA-v9vf-jhwv-5h38) | 2026-12-16 | gofiber | storage |  |  |  | @oss-scanner (reporter) |
+| [GHSA-vfj8-hvm9-jf24](https://github.com/gofiber/storage/security/advisories/GHSA-vfj8-hvm9-jf24) | 2026-12-16 | gofiber | storage |  |  |  | @oss-scanner (reporter) |
 | [GHSA-vmgr-gqxr-xf33](https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-vmgr-gqxr-xf33) | 2026-12-16 | rabbitmq | rabbitmq-server | 8.2 |  |  | @oss-scanner (reporter) |
 | [GHSA-vxff-vvgh-c3c4](https://github.com/corazawaf/coraza/security/advisories/GHSA-vxff-vvgh-c3c4) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | OSS scanner \| Found by an automated OSS scanner (scan coraza-20261116-007); no individual reporter to credit. Anthropic finding ANT-2026-BIQGRSRS, seen in the repository advisory |
 | [GHSA-w2wg-wch9-gm79](https://github.com/corazawaf/coraza/security/advisories/GHSA-w2wg-wch9-gm79) | 2026-12-16 | corazawaf | coraza | 7.5 |  |  | Found with the Anthropic OSS Scanner (Claude). |
@@ -914,6 +934,7 @@ This project is maintained on a best effort basis.
 | [GHSA-w5ch-pq86-p3c6](https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-w5ch-pq86-p3c6) | 2026-12-16 | rabbitmq | rabbitmq-server | 5.9 |  |  | @oss-scanner (reporter) |
 | [GHSA-w78w-54cw-xrmf](https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-w78w-54cw-xrmf) | 2026-12-16 | rabbitmq | rabbitmq-server | 8.2 |  |  | @oss-scanner (reporter) |
 | [GHSA-w933-27p2-cg68](https://github.com/gofiber/fiber/security/advisories/GHSA-w933-27p2-cg68) | 2026-12-16 | gofiber | fiber | 7.5 |  |  | Reported by Anthropic Anthropic finding ANT-2026-M97BEE40, seen in the repository advisory |
+| [GHSA-w93r-j52x-w3g2](https://github.com/gofiber/storage/security/advisories/GHSA-w93r-j52x-w3g2) | 2026-12-16 | gofiber | storage |  |  |  | @oss-scanner (reporter) |
 | [GHSA-wcjq-6q9m-ccx6](https://github.com/gofiber/fiber/security/advisories/GHSA-wcjq-6q9m-ccx6) | 2026-12-16 | gofiber | fiber | 8.1 |  |  | Reported by Anthropic Anthropic finding ANT-2026-1FS6QZJ5, ANT-2026-FSB6LDZ5, ANT-2026-J6S0F1QJ, ANT-2026-LERTGXX5, ANT-2026-TVWZ30A9, ANT-2026-W2ISP5B2, seen in the repository advisory |
 | [GHSA-wfgm-rqhm-7g2r](https://github.com/corazawaf/coraza/security/advisories/GHSA-wfgm-rqhm-7g2r) | 2026-12-16 | corazawaf | coraza | 4.0 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-wfr5-mhjf-78rv](https://github.com/corazawaf/coraza/security/advisories/GHSA-wfr5-mhjf-78rv) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
@@ -921,9 +942,11 @@ This project is maintained on a best effort basis.
 | [GHSA-wqrv-943h-j5c6](https://github.com/corazawaf/coraza/security/advisories/GHSA-wqrv-943h-j5c6) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-wvwm-m2hq-x3vx](https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-wvwm-m2hq-x3vx) | 2026-12-16 | rabbitmq | rabbitmq-server |  |  |  | reported by the Anthropic |
 | [GHSA-wxqm-h544-5x9f](https://github.com/corazawaf/coraza/security/advisories/GHSA-wxqm-h544-5x9f) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
+| [GHSA-x4q5-9394-2w7j](https://github.com/gofiber/storage/security/advisories/GHSA-x4q5-9394-2w7j) | 2026-12-16 | gofiber | storage |  |  |  | @oss-scanner (reporter) |
 | [GHSA-x956-5g5f-3c6r](https://github.com/corazawaf/coraza/security/advisories/GHSA-x956-5g5f-3c6r) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [GHSA-xg37-7wqm-83hw](https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-xg37-7wqm-83hw) | 2026-12-16 | rabbitmq | rabbitmq-server | 8.2 |  |  | @oss-scanner (reporter) |
 | [GHSA-xpfw-gxc2-gmm5](https://github.com/gofiber/fiber/security/advisories/GHSA-xpfw-gxc2-gmm5) | 2026-12-16 | gofiber | fiber | 7.5 |  |  | Reported by Anthropic Anthropic finding ANT-2026-DM0SHBDH, ANT-2026-ZNC28CQF, seen in the repository advisory |
+| [GHSA-xqg9-5w4r-wc85](https://github.com/gofiber/storage/security/advisories/GHSA-xqg9-5w4r-wc85) | 2026-12-16 | gofiber | storage |  |  |  | @oss-scanner (reporter) |
 | [GHSA-xr5r-w5hm-xvh5](https://github.com/corazawaf/coraza/security/advisories/GHSA-xr5r-w5hm-xvh5) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
 | [CVE-2026-151656](https://www.cve.org/CVERecord?id=CVE-2026-151656) | 2026-12-15 | rsyslog | rsyslog | 7.8 |  |  | Anthropic OSS Scanner \| @Iwancof (reporter) Anthropic finding ANT-2026-AGPC072J, seen in the repository advisory |
 | [CVE-2026-136450](https://www.cve.org/CVERecord?id=CVE-2026-136450) | 2026-12-15 | Apache Software Foundation | Apache Tomcat | 7.5 |  |  | Calif.io in collaboration with Anthropic |

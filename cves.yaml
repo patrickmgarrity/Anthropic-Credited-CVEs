@@ -9049,6 +9049,18 @@
     seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-2m5h-f85g-42qm
+  date: '2026-12-16'
+  vendor: gofiber
+  product: storage
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/storage/security/advisories/GHSA-2m5h-f85g-42qm
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-2mvw-p5jm-949h
   date: '2026-12-16'
   vendor: gofiber
@@ -9437,6 +9449,18 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-5hr9-4g4x-45hw
+  date: '2026-12-16'
+  vendor: gofiber
+  product: storage
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/storage/security/advisories/GHSA-5hr9-4g4x-45hw
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-5hxc-xjfv-3864
   date: '2026-12-16'
   vendor: rabbitmq
@@ -9648,6 +9672,18 @@
   notes: Anthropic finding ANT-2026-IZJXPVLB, seen in the repository advisory
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-84pv-h72c-jqgx
+  date: '2026-12-16'
+  vendor: gofiber
+  product: storage
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/storage/security/advisories/GHSA-84pv-h72c-jqgx
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-857r-97qm-x473
   date: '2026-12-16'
   vendor: gofiber
@@ -9660,6 +9696,18 @@
   notes: >-
     Anthropic finding ANT-2026-3RTE5B1J, ANT-2026-5M59WSGX, ANT-2026-IZR1DO5H, ANT-2026-KCMJ0ZN3, ANT-2026-VCU299PM,
     ANT-2026-VXPOSWS0, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-899x-pfcp-pq2f
+  date: '2026-12-16'
+  vendor: gofiber
+  product: storage
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/storage/security/advisories/GHSA-899x-pfcp-pq2f
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-8cw8-7vc3-56pv
@@ -9721,6 +9769,18 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-8r4w-h428-g8g3
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-8wpv-pp9f-phrj
+  date: '2026-12-16'
+  vendor: gofiber
+  product: storage
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/storage/security/advisories/GHSA-8wpv-pp9f-phrj
   notes: null
   auto_discovered: true
 - cve: null
@@ -9835,6 +9895,18 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-9h77-925h-2fxf
+  date: '2026-12-16'
+  vendor: gofiber
+  product: storage
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/storage/security/advisories/GHSA-9h77-925h-2fxf
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-9qv4-x33h-8gwq
   date: '2026-12-16'
   vendor: corazawaf
@@ -9844,6 +9916,18 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-9qv4-x33h-8gwq
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-c486-8rch-mrvg
+  date: '2026-12-16'
+  vendor: gofiber
+  product: storage
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/storage/security/advisories/GHSA-c486-8rch-mrvg
   notes: null
   auto_discovered: true
 - cve: null
@@ -10026,6 +10110,18 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-f7rr-j7hj-f5mm
+  date: '2026-12-16'
+  vendor: gofiber
+  product: storage
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/storage/security/advisories/GHSA-f7rr-j7hj-f5mm
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-f93x-hc58-5f9r
   date: '2026-12-16'
   vendor: corazawaf
@@ -10035,6 +10131,18 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-f93x-hc58-5f9r
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fcf5-3wj3-f9r3
+  date: '2026-12-16'
+  vendor: gofiber
+  product: storage
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/storage/security/advisories/GHSA-fcf5-3wj3-f9r3
   notes: null
   auto_discovered: true
 - cve: null
@@ -10240,6 +10348,18 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-h72r-jwrq-qrpq
+  date: '2026-12-16'
+  vendor: gofiber
+  product: storage
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/storage/security/advisories/GHSA-h72r-jwrq-qrpq
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-h7f7-r4mh-9397
   date: '2026-12-16'
   vendor: rabbitmq
@@ -10374,6 +10494,18 @@
   cve_link: null
   ghsa_link: >-
     https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-j4cw-hpqx-q55x
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-j4xw-fxxh-97q3
+  date: '2026-12-16'
+  vendor: gofiber
+  product: storage
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/storage/security/advisories/GHSA-j4xw-fxxh-97q3
   notes: null
   auto_discovered: true
 - cve: null
@@ -10526,6 +10658,18 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-m56q-93wm-gmvp
+  date: '2026-12-16'
+  vendor: gofiber
+  product: storage
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/storage/security/advisories/GHSA-m56q-93wm-gmvp
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-m7cg-7rcm-24p9
   date: '2026-12-16'
   vendor: rabbitmq
@@ -10536,6 +10680,18 @@
   cve_link: null
   ghsa_link: >-
     https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-m7cg-7rcm-24p9
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-m82j-v39f-cr3m
+  date: '2026-12-16'
+  vendor: gofiber
+  product: storage
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/storage/security/advisories/GHSA-m82j-v39f-cr3m
   notes: null
   auto_discovered: true
 - cve: null
@@ -10592,6 +10748,18 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-mv6r-fmm9-gf8m
+  date: '2026-12-16'
+  vendor: gofiber
+  product: storage
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/storage/security/advisories/GHSA-mv6r-fmm9-gf8m
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-mx2h-372h-vvhr
   date: '2026-12-16'
   vendor: corazawaf
@@ -10645,6 +10813,18 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-pfmg-qhf8-2gh4
+  date: '2026-12-16'
+  vendor: gofiber
+  product: storage
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/storage/security/advisories/GHSA-pfmg-qhf8-2gh4
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-pj62-v432-f9q3
   date: '2026-12-16'
   vendor: corazawaf
@@ -10695,6 +10875,30 @@
   cve_link: null
   ghsa_link: >-
     https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-pmf5-p45x-rmcc
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pw8x-m43p-pwf7
+  date: '2026-12-16'
+  vendor: gofiber
+  product: storage
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/storage/security/advisories/GHSA-pw8x-m43p-pwf7
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-pwwq-3c7x-2x6h
+  date: '2026-12-16'
+  vendor: gofiber
+  product: storage
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/storage/security/advisories/GHSA-pwwq-3c7x-2x6h
   notes: null
   auto_discovered: true
 - cve: null
@@ -10859,6 +11063,18 @@
   status: published
   cve_link: null
   ghsa_link: https://github.com/corazawaf/coraza/security/advisories/GHSA-r8gj-8pmq-7c8v
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-r8qr-rhrf-2pw4
+  date: '2026-12-16'
+  vendor: gofiber
+  product: storage
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/storage/security/advisories/GHSA-r8qr-rhrf-2pw4
   notes: null
   auto_discovered: true
 - cve: null
@@ -11052,6 +11268,30 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-v9vf-jhwv-5h38
+  date: '2026-12-16'
+  vendor: gofiber
+  product: storage
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/storage/security/advisories/GHSA-v9vf-jhwv-5h38
+  notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-vfj8-hvm9-jf24
+  date: '2026-12-16'
+  vendor: gofiber
+  product: storage
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/storage/security/advisories/GHSA-vfj8-hvm9-jf24
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-vmgr-gqxr-xf33
   date: '2026-12-16'
   vendor: rabbitmq
@@ -11139,6 +11379,18 @@
   cve_link: null
   ghsa_link: https://github.com/gofiber/fiber/security/advisories/GHSA-w933-27p2-cg68
   notes: Anthropic finding ANT-2026-M97BEE40, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-w93r-j52x-w3g2
+  date: '2026-12-16'
+  vendor: gofiber
+  product: storage
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/storage/security/advisories/GHSA-w93r-j52x-w3g2
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-wcjq-6q9m-ccx6
@@ -11229,6 +11481,18 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-x4q5-9394-2w7j
+  date: '2026-12-16'
+  vendor: gofiber
+  product: storage
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/storage/security/advisories/GHSA-x4q5-9394-2w7j
+  notes: null
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-x956-5g5f-3c6r
   date: '2026-12-16'
   vendor: corazawaf
@@ -11265,6 +11529,18 @@
   ghsa_link: https://github.com/gofiber/fiber/security/advisories/GHSA-xpfw-gxc2-gmm5
   notes: >-
     Anthropic finding ANT-2026-DM0SHBDH, ANT-2026-ZNC28CQF, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xqg9-5w4r-wc85
+  date: '2026-12-16'
+  vendor: gofiber
+  product: storage
+  cvss: null
+  credit: '@oss-scanner (reporter)'
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/gofiber/storage/security/advisories/GHSA-xqg9-5w4r-wc85
+  notes: null
   auto_discovered: true
 - cve: null
   ghsa: GHSA-xr5r-w5hm-xvh5
