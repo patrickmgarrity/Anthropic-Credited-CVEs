@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-32j2-vqvw-hj3m
+date: '2026-12-15'
+vendor: argoproj
+product: argo-cd
+cvss: 9.9
+credit: >-
+  oss-scanner | The Argo CD team would like to thank @oss-scanner for responsibly disclosing this issue.
+  | @oss-scanner (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/argoproj/argo-cd/security/advisories/GHSA-32j2-vqvw-hj3m
+notes: null
+auto_discovered: true
