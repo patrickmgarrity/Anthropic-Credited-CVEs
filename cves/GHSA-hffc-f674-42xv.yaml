@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-hffc-f674-42xv
+date: '2026-12-16'
+vendor: gofiber
+product: contrib
+cvss: 5.9
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/gofiber/contrib/security/advisories/GHSA-hffc-f674-42xv
+notes: null
+auto_discovered: true

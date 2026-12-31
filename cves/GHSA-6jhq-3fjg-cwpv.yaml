@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-6jhq-3fjg-cwpv
+date: '2026-12-16'
+vendor: gofiber
+product: contrib
+cvss: 3.7
+credit: '@oss-scanner (reporter)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/gofiber/contrib/security/advisories/GHSA-6jhq-3fjg-cwpv
+notes: null
+auto_discovered: true
