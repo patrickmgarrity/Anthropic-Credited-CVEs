@@ -28,7 +28,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 981** · **GHSAs w/o CVE: 2131** · **Advisories w/o GHSA/CVE: 120**
+**CVEs: 984** · **GHSAs w/o CVE: 2131** · **Advisories w/o GHSA/CVE: 120**
 
 ## Anthropic Research
 
@@ -53,6 +53,9 @@ This project is maintained on a best effort basis.
 | [CVE-2026-162343](https://www.cve.org/CVERecord?id=CVE-2026-162343) | 2026-12-31 | rsyslog | rsyslog | 4.3 |  |  | Red Hat would like to thank Anthropic (Claude OSS Scan, ANT-2026-0ALO632L) (Anthropic), VVolFYe (Claude Code), and shoppeeeofshoppeee-png (Antigravity / DeepSeek) for reporting this issue. |
 | [CVE-2026-154266](https://www.cve.org/CVERecord?id=CVE-2026-154266) | 2026-12-31 | rsyslog | rsyslog | 7.5 |  |  | Red Hat would like to thank Anthropic (Claude OSS Scan, ANT-2026-0ALO632L) (Anthropic), VVolFYe (Claude Code), and shoppeeeofshoppeee-png (Antigravity / DeepSeek) for reporting this issue. |
 | [GHSA-v42h-26cv-jpgq](https://github.com/voku/anti-xss/security/advisories/GHSA-v42h-26cv-jpgq) | 2026-12-31 | voku | anti-xss | 7.1 |  |  | OSS Scanner |
+| [CVE-2026-162346](https://www.cve.org/CVERecord?id=CVE-2026-162346) | 2026-12-30 | Red Hat | Red Hat Enterprise Linux 10 | 7.5 |  |  | Red Hat would like to thank Claude OSS Scan, ANT-2026-C6J6UK95 (Anthropic), Hyeonseok-Good (Claude Code), Rainer Gerhards (Adiscon), and VVolFYe (Claude Code) for reporting this issue. |
+| [CVE-2026-162345](https://www.cve.org/CVERecord?id=CVE-2026-162345) | 2026-12-30 | Red Hat | Red Hat Enterprise Linux 10 | 5.9 |  |  | Red Hat would like to thank Claude OSS Scan, ANT-2026-QSORLNXT (Anthropic), Hyeonseok-Good (Claude Code), Rainer Gerhards (Adiscon), and VVolFYe (Claude Code) for reporting this issue. |
+| [CVE-2026-162344](https://www.cve.org/CVERecord?id=CVE-2026-162344) | 2026-12-30 | Red Hat | Red Hat Enterprise Linux 10 | 4.8 |  |  | Red Hat would like to thank Claude OSS Scan, ANT-2026-7I5WPM1T (Anthropic), Hyeonseok-Good (Claude Code), Ievgen Bondarenko (ibondarenko1), Rainer Gerhards (Adiscon), VVolFYe (Claude Code), enclave.ai, and sandragutierrez16540321-art (Antigravity) for reporting this issue. |
 | [GHSA-4j3p-mjmx-fxr3](https://github.com/mozilla/sccache/security/advisories/GHSA-4j3p-mjmx-fxr3) | 2026-12-30 | mozilla | sccache | 5.6 |  |  | OSS Scanner Anthropic finding ANT-2026-AAURE1YU, ANT-2026-RCJIG79J, ANT-2026-ZC8204CR, seen in the repository advisory |
 | [GHSA-725j-wqx9-2f49](https://github.com/mozilla/sccache/security/advisories/GHSA-725j-wqx9-2f49) | 2026-12-30 | mozilla | sccache |  |  |  | Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-S15F5IH4 and ANT-2026-ZTO6SY2Q. Anthropic finding ANT-2026-S15F5IH4, ANT-2026-ZTO6SY2Q, seen in the repository advisory |
 | [GHSA-839r-fj4j-3rg9](https://github.com/mozilla/sccache/security/advisories/GHSA-839r-fj4j-3rg9) | 2026-12-30 | mozilla | sccache |  |  |  | OSS Scanner Anthropic finding ANT-2026-BFG2HAJZ, seen in the repository advisory |
