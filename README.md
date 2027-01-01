@@ -28,7 +28,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 984** · **GHSAs w/o CVE: 2131** · **Advisories w/o GHSA/CVE: 120**
+**CVEs: 984** · **GHSAs w/o CVE: 2141** · **Advisories w/o GHSA/CVE: 120**
 
 ## Anthropic Research
 
@@ -52,7 +52,17 @@ This project is maintained on a best effort basis.
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [CVE-2026-162343](https://www.cve.org/CVERecord?id=CVE-2026-162343) | 2026-12-31 | rsyslog | rsyslog | 4.3 |  |  | Red Hat would like to thank Anthropic (Claude OSS Scan, ANT-2026-0ALO632L) (Anthropic), VVolFYe (Claude Code), and shoppeeeofshoppeee-png (Antigravity / DeepSeek) for reporting this issue. |
 | [CVE-2026-154266](https://www.cve.org/CVERecord?id=CVE-2026-154266) | 2026-12-31 | rsyslog | rsyslog | 7.5 |  |  | Red Hat would like to thank Anthropic (Claude OSS Scan, ANT-2026-0ALO632L) (Anthropic), VVolFYe (Claude Code), and shoppeeeofshoppeee-png (Antigravity / DeepSeek) for reporting this issue. |
+| [GHSA-48cc-57jx-x753](https://github.com/jupnp/jupnp/security/advisories/GHSA-48cc-57jx-x753) | 2026-12-31 | jupnp | org.jupnp:org.jupnp |  |  |  | Anthropic OSS Scanner Anthropic finding ANT-2026-2S24ZVH1, ANT-2026-3YHFRSAC, ANT-2026-41938J8B, ANT-2026-LMMGANQ5, ANT-2026-WM3CIBAB, seen in the repository advisory |
+| [GHSA-49cr-jf55-jfc7](https://github.com/jupnp/jupnp/security/advisories/GHSA-49cr-jf55-jfc7) | 2026-12-31 | jupnp | org.jupnp:org.jupnp |  |  |  | Anthropic OSS Scanner Anthropic finding ANT-2026-9E97YD5N, ANT-2026-M2QVV7H8, ANT-2026-TCIUJSWT, seen in the repository advisory |
+| [GHSA-52m8-9c5j-h952](https://github.com/jupnp/jupnp/security/advisories/GHSA-52m8-9c5j-h952) | 2026-12-31 | jupnp | org.jupnp:org.jupnp |  |  |  | Anthropic OSS Scanner Anthropic finding ANT-2026-5E8K3BK2, ANT-2026-M72W7SUY, seen in the repository advisory |
+| [GHSA-5c9j-qh3w-rgv3](https://github.com/jupnp/jupnp/security/advisories/GHSA-5c9j-qh3w-rgv3) | 2026-12-31 | jupnp | org.jupnp:org.jupnp |  |  |  | Anthropic OSS Scanner Anthropic finding ANT-2026-1ZGTRN97, ANT-2026-9WWHPCEC, ANT-2026-DLLDI0NH, ANT-2026-SDQIDFMB, seen in the repository advisory |
+| [GHSA-68cm-x7x6-cwfc](https://github.com/jupnp/jupnp/security/advisories/GHSA-68cm-x7x6-cwfc) | 2026-12-31 | jupnp | org.jupnp:org.jupnp |  |  |  | Anthropic OSS Scanner Anthropic finding ANT-2026-2VAPK3B7, ANT-2026-GZSFWH9M, ANT-2026-SEEIPZXC, seen in the repository advisory |
+| [GHSA-fjgp-5wv7-xm6g](https://github.com/jupnp/jupnp/security/advisories/GHSA-fjgp-5wv7-xm6g) | 2026-12-31 | jupnp | org.jupnp:org.jupnp.support |  |  |  | Anthropic OSS Scanner Anthropic finding ANT-2026-CD4OHIHT, ANT-2026-D58D3M8Z, seen in the repository advisory |
+| [GHSA-jrf2-28v8-g446](https://github.com/jupnp/jupnp/security/advisories/GHSA-jrf2-28v8-g446) | 2026-12-31 | jupnp | org.jupnp:org.jupnp |  |  |  | Anthropic OSS Scanner \| @inanna-malick (finder) Anthropic finding ANT-2026-ED49XSE9, ANT-2026-JYZMH4HW, ANT-2026-JZLJKOPR, seen in the repository advisory |
+| [GHSA-mq9h-jjwm-mff6](https://github.com/jupnp/jupnp/security/advisories/GHSA-mq9h-jjwm-mff6) | 2026-12-31 | jupnp | org.jupnp:org.jupnp |  |  |  | Anthropic OSS Scanner Anthropic finding ANT-2026-9QSLAHV1, ANT-2026-ITMY7OI7, ANT-2026-TZ95L7BC, seen in the repository advisory |
+| [GHSA-q8fq-rh9p-39xf](https://github.com/jupnp/jupnp/security/advisories/GHSA-q8fq-rh9p-39xf) | 2026-12-31 | jupnp | org.jupnp:org.jupnp |  |  |  | Anthropic OSS Scanner Anthropic finding ANT-2026-A44QKLW6, seen in the repository advisory |
 | [GHSA-v42h-26cv-jpgq](https://github.com/voku/anti-xss/security/advisories/GHSA-v42h-26cv-jpgq) | 2026-12-31 | voku | anti-xss | 7.1 |  |  | OSS Scanner |
+| [GHSA-xxwf-cph3-jp6q](https://github.com/jupnp/jupnp/security/advisories/GHSA-xxwf-cph3-jp6q) | 2026-12-31 | jupnp | org.jupnp:org.jupnp.osgi |  |  |  | Anthropic OSS Scanner \| @inanna-malick (finder) Anthropic finding ANT-2026-PSNUNU1M, ANT-2026-QKMIQ3EE, seen in the repository advisory |
 | [CVE-2026-162346](https://www.cve.org/CVERecord?id=CVE-2026-162346) | 2026-12-30 | Red Hat | Red Hat Enterprise Linux 10 | 7.5 |  |  | Red Hat would like to thank Claude OSS Scan, ANT-2026-C6J6UK95 (Anthropic), Hyeonseok-Good (Claude Code), Rainer Gerhards (Adiscon), and VVolFYe (Claude Code) for reporting this issue. |
 | [CVE-2026-162345](https://www.cve.org/CVERecord?id=CVE-2026-162345) | 2026-12-30 | Red Hat | Red Hat Enterprise Linux 10 | 5.9 |  |  | Red Hat would like to thank Claude OSS Scan, ANT-2026-QSORLNXT (Anthropic), Hyeonseok-Good (Claude Code), Rainer Gerhards (Adiscon), and VVolFYe (Claude Code) for reporting this issue. |
 | [CVE-2026-162344](https://www.cve.org/CVERecord?id=CVE-2026-162344) | 2026-12-30 | Red Hat | Red Hat Enterprise Linux 10 | 4.8 |  |  | Red Hat would like to thank Claude OSS Scan, ANT-2026-7I5WPM1T (Anthropic), Hyeonseok-Good (Claude Code), Ievgen Bondarenko (ibondarenko1), Rainer Gerhards (Adiscon), VVolFYe (Claude Code), enclave.ai, and sandragutierrez16540321-art (Antigravity) for reporting this issue. |

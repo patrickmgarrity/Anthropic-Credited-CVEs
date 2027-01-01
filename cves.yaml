@@ -27,6 +27,128 @@
   notes: null
   auto_discovered: true
 - cve: null
+  ghsa: GHSA-48cc-57jx-x753
+  date: '2026-12-31'
+  vendor: jupnp
+  product: org.jupnp:org.jupnp
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-48cc-57jx-x753
+  notes: >-
+    Anthropic finding ANT-2026-2S24ZVH1, ANT-2026-3YHFRSAC, ANT-2026-41938J8B, ANT-2026-LMMGANQ5, ANT-2026-WM3CIBAB,
+    seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-49cr-jf55-jfc7
+  date: '2026-12-31'
+  vendor: jupnp
+  product: org.jupnp:org.jupnp
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-49cr-jf55-jfc7
+  notes: >-
+    Anthropic finding ANT-2026-9E97YD5N, ANT-2026-M2QVV7H8, ANT-2026-TCIUJSWT, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-52m8-9c5j-h952
+  date: '2026-12-31'
+  vendor: jupnp
+  product: org.jupnp:org.jupnp
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-52m8-9c5j-h952
+  notes: >-
+    Anthropic finding ANT-2026-5E8K3BK2, ANT-2026-M72W7SUY, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-5c9j-qh3w-rgv3
+  date: '2026-12-31'
+  vendor: jupnp
+  product: org.jupnp:org.jupnp
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-5c9j-qh3w-rgv3
+  notes: >-
+    Anthropic finding ANT-2026-1ZGTRN97, ANT-2026-9WWHPCEC, ANT-2026-DLLDI0NH, ANT-2026-SDQIDFMB, seen
+    in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-68cm-x7x6-cwfc
+  date: '2026-12-31'
+  vendor: jupnp
+  product: org.jupnp:org.jupnp
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-68cm-x7x6-cwfc
+  notes: >-
+    Anthropic finding ANT-2026-2VAPK3B7, ANT-2026-GZSFWH9M, ANT-2026-SEEIPZXC, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-fjgp-5wv7-xm6g
+  date: '2026-12-31'
+  vendor: jupnp
+  product: org.jupnp:org.jupnp.support
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-fjgp-5wv7-xm6g
+  notes: >-
+    Anthropic finding ANT-2026-CD4OHIHT, ANT-2026-D58D3M8Z, seen in the repository advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-jrf2-28v8-g446
+  date: '2026-12-31'
+  vendor: jupnp
+  product: org.jupnp:org.jupnp
+  cvss: null
+  credit: Anthropic OSS Scanner | @inanna-malick (finder)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-jrf2-28v8-g446
+  notes: >-
+    Anthropic finding ANT-2026-ED49XSE9, ANT-2026-JYZMH4HW, ANT-2026-JZLJKOPR, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-mq9h-jjwm-mff6
+  date: '2026-12-31'
+  vendor: jupnp
+  product: org.jupnp:org.jupnp
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-mq9h-jjwm-mff6
+  notes: >-
+    Anthropic finding ANT-2026-9QSLAHV1, ANT-2026-ITMY7OI7, ANT-2026-TZ95L7BC, seen in the repository
+    advisory
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-q8fq-rh9p-39xf
+  date: '2026-12-31'
+  vendor: jupnp
+  product: org.jupnp:org.jupnp
+  cvss: null
+  credit: Anthropic OSS Scanner
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-q8fq-rh9p-39xf
+  notes: Anthropic finding ANT-2026-A44QKLW6, seen in the repository advisory
+  auto_discovered: true
+- cve: null
   ghsa: GHSA-v42h-26cv-jpgq
   date: '2026-12-31'
   vendor: voku
@@ -37,6 +159,19 @@
   cve_link: null
   ghsa_link: https://github.com/voku/anti-xss/security/advisories/GHSA-v42h-26cv-jpgq
   notes: null
+  auto_discovered: true
+- cve: null
+  ghsa: GHSA-xxwf-cph3-jp6q
+  date: '2026-12-31'
+  vendor: jupnp
+  product: org.jupnp:org.jupnp.osgi
+  cvss: null
+  credit: Anthropic OSS Scanner | @inanna-malick (finder)
+  status: published
+  cve_link: null
+  ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-xxwf-cph3-jp6q
+  notes: >-
+    Anthropic finding ANT-2026-PSNUNU1M, ANT-2026-QKMIQ3EE, seen in the repository advisory
   auto_discovered: true
 - cve: CVE-2026-162346
   ghsa: null
