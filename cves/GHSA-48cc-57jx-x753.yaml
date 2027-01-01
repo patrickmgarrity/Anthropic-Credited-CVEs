@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-48cc-57jx-x753
+date: '2026-12-31'
+vendor: jupnp
+product: org.jupnp:org.jupnp
+cvss: null
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-48cc-57jx-x753
+notes: >-
+  Anthropic finding ANT-2026-2S24ZVH1, ANT-2026-3YHFRSAC, ANT-2026-41938J8B, ANT-2026-LMMGANQ5, ANT-2026-WM3CIBAB,
+  seen in the repository advisory
+auto_discovered: true

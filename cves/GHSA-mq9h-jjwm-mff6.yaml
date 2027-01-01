@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-mq9h-jjwm-mff6
+date: '2026-12-31'
+vendor: jupnp
+product: org.jupnp:org.jupnp
+cvss: null
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-mq9h-jjwm-mff6
+notes: >-
+  Anthropic finding ANT-2026-9QSLAHV1, ANT-2026-ITMY7OI7, ANT-2026-TZ95L7BC, seen in the repository advisory
+auto_discovered: true

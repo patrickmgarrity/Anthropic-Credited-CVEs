@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-52m8-9c5j-h952
+date: '2026-12-31'
+vendor: jupnp
+product: org.jupnp:org.jupnp
+cvss: null
+credit: Anthropic OSS Scanner
+status: published
+cve_link: null
+ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-52m8-9c5j-h952
+notes: >-
+  Anthropic finding ANT-2026-5E8K3BK2, ANT-2026-M72W7SUY, seen in the repository advisory
+auto_discovered: true
