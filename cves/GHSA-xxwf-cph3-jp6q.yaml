@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-xxwf-cph3-jp6q
+date: '2026-12-31'
+vendor: jupnp
+product: org.jupnp:org.jupnp.osgi
+cvss: null
+credit: Anthropic OSS Scanner | @inanna-malick (finder)
+status: published
+cve_link: null
+ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-xxwf-cph3-jp6q
+notes: >-
+  Anthropic finding ANT-2026-PSNUNU1M, ANT-2026-QKMIQ3EE, seen in the repository advisory
+auto_discovered: true

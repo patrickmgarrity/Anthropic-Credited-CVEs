@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-jrf2-28v8-g446
+date: '2026-12-31'
+vendor: jupnp
+product: org.jupnp:org.jupnp
+cvss: null
+credit: Anthropic OSS Scanner | @inanna-malick (finder)
+status: published
+cve_link: null
+ghsa_link: https://github.com/jupnp/jupnp/security/advisories/GHSA-jrf2-28v8-g446
+notes: >-
+  Anthropic finding ANT-2026-ED49XSE9, ANT-2026-JYZMH4HW, ANT-2026-JZLJKOPR, seen in the repository advisory
+auto_discovered: true
