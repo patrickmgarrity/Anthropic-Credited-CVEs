@@ -28,7 +28,7 @@
 ## Overview
 Tracking vulnerabilities that credit the Anthropic research team and are possibly discovered by [Project Glasswing](https://www.anthropic.com/glasswing).
 
-**CVEs: 979** · **GHSAs w/o CVE: 2131** · **Advisories w/o GHSA/CVE: 120**
+**CVEs: 981** · **GHSAs w/o CVE: 2131** · **Advisories w/o GHSA/CVE: 120**
 
 ## Anthropic Research
 
@@ -50,6 +50,8 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | Ledger | vcKEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [CVE-2026-162343](https://www.cve.org/CVERecord?id=CVE-2026-162343) | 2026-12-31 | rsyslog | rsyslog | 4.3 |  |  | Red Hat would like to thank Anthropic (Claude OSS Scan, ANT-2026-0ALO632L) (Anthropic), VVolFYe (Claude Code), and shoppeeeofshoppeee-png (Antigravity / DeepSeek) for reporting this issue. |
+| [CVE-2026-154266](https://www.cve.org/CVERecord?id=CVE-2026-154266) | 2026-12-31 | rsyslog | rsyslog | 7.5 |  |  | Red Hat would like to thank Anthropic (Claude OSS Scan, ANT-2026-0ALO632L) (Anthropic), VVolFYe (Claude Code), and shoppeeeofshoppeee-png (Antigravity / DeepSeek) for reporting this issue. |
 | [GHSA-v42h-26cv-jpgq](https://github.com/voku/anti-xss/security/advisories/GHSA-v42h-26cv-jpgq) | 2026-12-31 | voku | anti-xss | 7.1 |  |  | OSS Scanner |
 | [GHSA-4j3p-mjmx-fxr3](https://github.com/mozilla/sccache/security/advisories/GHSA-4j3p-mjmx-fxr3) | 2026-12-30 | mozilla | sccache | 5.6 |  |  | OSS Scanner Anthropic finding ANT-2026-AAURE1YU, ANT-2026-RCJIG79J, ANT-2026-ZC8204CR, seen in the repository advisory |
 | [GHSA-725j-wqx9-2f49](https://github.com/mozilla/sccache/security/advisories/GHSA-725j-wqx9-2f49) | 2026-12-30 | mozilla | sccache |  |  |  | Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-S15F5IH4 and ANT-2026-ZTO6SY2Q. Anthropic finding ANT-2026-S15F5IH4, ANT-2026-ZTO6SY2Q, seen in the repository advisory |
@@ -1018,7 +1020,7 @@ This project is maintained on a best effort basis.
 | [GHSA-xpxx-gm49-8qf8](https://github.com/gofiber/contrib/security/advisories/GHSA-xpxx-gm49-8qf8) | 2026-12-16 | gofiber | contrib | 3.1 |  |  | @oss-scanner (reporter) |
 | [GHSA-xqg9-5w4r-wc85](https://github.com/gofiber/storage/security/advisories/GHSA-xqg9-5w4r-wc85) | 2026-12-16 | gofiber | storage |  |  |  | @oss-scanner (reporter) |
 | [GHSA-xr5r-w5hm-xvh5](https://github.com/corazawaf/coraza/security/advisories/GHSA-xr5r-w5hm-xvh5) | 2026-12-16 | corazawaf | coraza | 5.8 |  |  | Found with the Anthropic OSS Scanner (Claude). |
-| [CVE-2026-151656](https://www.cve.org/CVERecord?id=CVE-2026-151656) | 2026-12-15 | rsyslog | rsyslog | 7.8 |  |  | Anthropic OSS Scanner \| @Iwancof (reporter) Anthropic finding ANT-2026-AGPC072J, seen in the repository advisory |
+| [CVE-2026-151656](https://www.cve.org/CVERecord?id=CVE-2026-151656) | 2026-12-15 | rsyslog | rsyslog | 7.8 |  | ✅ | Anthropic OSS Scanner \| @Iwancof (reporter) Anthropic finding ANT-2026-AGPC072J, seen in the repository advisory |
 | [CVE-2026-136450](https://www.cve.org/CVERecord?id=CVE-2026-136450) | 2026-12-15 | Apache Software Foundation | Apache Tomcat | 7.5 |  |  | Calif.io in collaboration with Anthropic |
 | [GHSA-2cr9-jc46-x68j](https://github.com/folbricht/routedns/security/advisories/GHSA-2cr9-jc46-x68j) | 2026-12-15 | folbricht | routedns | 4.8 |  |  | Discovered by Anthropic's OSS Scanner, as vulnerability ANT-2026-2UOZZML9. Anthropic finding ANT-2026-2UOZZML9, seen in the repository advisory |
 | [GHSA-2gvx-58jh-x325](https://github.com/folbricht/routedns/security/advisories/GHSA-2gvx-58jh-x325) | 2026-12-15 | folbricht | routedns | 7.5 |  |  | Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-WCOA30AM, ANT-2026-47VR9ZU1, ANT-2026-QSHUQOM7 and ANT-2026-QXS1WCI8. Anthropic finding ANT-2026-47VR9ZU1, ANT-2026-QSHUQOM7, ANT-2026-QXS1WCI8, ANT-2026-WCOA30AM, seen in the repository advisory |

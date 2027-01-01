@@ -1,3 +1,31 @@
+- cve: CVE-2026-162343
+  ghsa: null
+  date: '2026-12-31'
+  vendor: rsyslog
+  product: rsyslog
+  cvss: 4.3
+  credit: >-
+    Red Hat would like to thank Anthropic (Claude OSS Scan, ANT-2026-0ALO632L) (Anthropic), VVolFYe (Claude
+    Code), and shoppeeeofshoppeee-png (Antigravity / DeepSeek) for reporting this issue.
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-162343
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-154266
+  ghsa: null
+  date: '2026-12-31'
+  vendor: rsyslog
+  product: rsyslog
+  cvss: 7.5
+  credit: >-
+    Red Hat would like to thank Anthropic (Claude OSS Scan, ANT-2026-0ALO632L) (Anthropic), VVolFYe (Claude
+    Code), and shoppeeeofshoppeee-png (Antigravity / DeepSeek) for reporting this issue.
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-154266
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: null
   ghsa: GHSA-v42h-26cv-jpgq
   date: '2026-12-31'
@@ -12423,6 +12451,8 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-151656
   ghsa_link: https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c
+  vulncheck_kev: true
+  kev_date_added: '2026-12-29'
   notes: Anthropic finding ANT-2026-AGPC072J, seen in the repository advisory
   auto_discovered: true
 - cve: CVE-2026-136450
