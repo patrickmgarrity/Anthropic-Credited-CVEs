@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-c3mc-qh7f-hwcv
+date: '2026-11-06'
+vendor: frappe
+product: erpnext
+cvss: 4.3
+credit: '- Google and Ada Logics | @diptanilsaha (remediation_developer)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/frappe/erpnext/security/advisories/GHSA-c3mc-qh7f-hwcv
+notes: null
+auto_discovered: true

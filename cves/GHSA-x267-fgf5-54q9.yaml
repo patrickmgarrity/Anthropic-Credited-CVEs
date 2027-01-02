@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-x267-fgf5-54q9
+date: '2026-11-06'
+vendor: frappe
+product: erpnext
+cvss: 7.7
+credit: >-
+  - meifukun - Google and Ada Logics - Yonas Sisay | @diptanilsaha (remediation_developer) | @meifukun
+  (reporter) | @Pandiyan5273 (remediation_developer) | @yonnn101 (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/frappe/erpnext/security/advisories/GHSA-x267-fgf5-54q9
+notes: null
+auto_discovered: true

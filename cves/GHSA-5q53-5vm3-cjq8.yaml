@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-5q53-5vm3-cjq8
+date: '2026-11-06'
+vendor: frappe
+product: erpnext
+cvss: 8.5
+credit: >-
+  - Nguyễn Tiến Thành (CyStack) - Ada Logics | @vnth4nhnt (reporter) | @diptanilsaha (remediation_developer)
+status: published
+cve_link: null
+ghsa_link: https://github.com/frappe/erpnext/security/advisories/GHSA-5q53-5vm3-cjq8
+notes: null
+auto_discovered: true
