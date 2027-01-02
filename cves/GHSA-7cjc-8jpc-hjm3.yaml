@@ -1,0 +1,14 @@
+cve: null
+ghsa: GHSA-7cjc-8jpc-hjm3
+date: '2027-01-01'
+vendor: randombit
+product: botan
+cvss: null
+credit: >-
+  reported by Anthropic | Independently reported by | @MariusVanDerWijden (reporter) | @tobiasphilipp
+  (reporter)
+status: published
+cve_link: null
+ghsa_link: https://github.com/randombit/botan/security/advisories/GHSA-7cjc-8jpc-hjm3
+notes: Anthropic finding ANT-2026-PSO9J0MN, seen in the repository advisory
+auto_discovered: true
