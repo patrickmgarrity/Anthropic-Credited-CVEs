@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-m8rm-p46w-7x53
+date: '2026-11-17'
+vendor: librechat-ai
+product: LibreChat
+cvss: 5.4
+credit: '@AdamKorcz (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/LibreChat-AI/LibreChat/security/advisories/GHSA-m8rm-p46w-7x53
+notes: null
+auto_discovered: true

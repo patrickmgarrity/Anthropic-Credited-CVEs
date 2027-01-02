@@ -1,0 +1,13 @@
+cve: null
+ghsa: GHSA-2h22-f2xg-f9wp
+date: '2026-11-17'
+vendor: librechat-ai
+product: LibreChat
+cvss: 6.5
+credit: '@AdamKorcz (reporter)'
+status: published
+cve_link: null
+ghsa_link: >-
+  https://github.com/LibreChat-AI/LibreChat/security/advisories/GHSA-2h22-f2xg-f9wp
+notes: null
+auto_discovered: true
