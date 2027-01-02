@@ -1,5 +1,5 @@
 {
-  "last_run_date": "20270101",
+  "last_run_date": "20270102",
   "opened_finding_keys": [
     "73ccf6: all: fix typo in avrcp_attribute_ilegal",
     "alsa: pcm: wake linked drain waiters on unlink",
@@ -2726,6 +2726,10 @@
     "https://lore.kernel.org/all/ayr9W8qhL6JxXQKG@windsurf",
     "https://lore.kernel.org/all/ayr_T6Ox_jlphvQ-@windsurf",
     "https://lore.kernel.org/all/azUakNUVdxnBMLaL@extorris.mess.org",
+    "https://lore.kernel.org/all/azkA7HZFR_EgOwne@redhat.com",
+    "https://lore.kernel.org/all/azkA7yAupfCRkVe_@redhat.com",
+    "https://lore.kernel.org/all/azkA9rmmc1Yopqry@redhat.com",
+    "https://lore.kernel.org/all/azkAzG97N9x6JEue@redhat.com",
     "https://lore.kernel.org/all/b00d325c8fb849c0c5da13bb45abd8dd6d0b7cfe.1785190123.git.yoann.congal@smile.fr",
     "https://lore.kernel.org/all/b138283d74abef3cc62a0e283b959eb6@free.fr",
     "https://lore.kernel.org/all/b20650c2-1adb-4902-b2b1-9bca91b95dec@ovn.org",
